@@ -15,3 +15,11 @@ manifest.jsonl  one JSON line per law: title, state, kind, year, act_number, dep
                 pdf_text_layer (false = the PDF is a scan; use the .txt, India Code's OCR of it)
 
 Not chunked.
+
+PDFs
+----
+The official PDFs are too large for the repository (about 42 GB). They are attached to the
+release "v1-pdfs" as 48 zip files under 2 GB each, one or more per Central/state:
+  https://github.com/mohdmoosa125/data2/releases/tag/v1-pdfs
+Inside each zip the paths match the manifest's "pdf" field (pdf/<Central|State>/<Kind>/<Law name>.pdf).
+pdf_parts.json lists the parts and which part holds each PDF ("pdf_to_part").

@@ -1,0 +1,535 @@
+
+GOVERNMENT or NATIONAL CAPITAL TERRITORY or DELHI
+
+DEPARTMENT or TRADE AND TAXES
+
+POLICY (csr) Branch
+
+VYAPAR BHAVAN:I.P.ESTATE:NEW DELHI-02
+
+P. No. 3(66)/Policy-GST/2017/ lm 425 Dated: .zg/os/ 2018
+
+Circular No. 10/2018-GST
+
+(Ref: Central Circular No. 37/11 /2018-GST)
+
+Subject: Clarifications on exports related refund issues- regarding
+
+Department vide Circular No. 02/2018 - GST dated 11‘h January 2018 and
+
+Circular No. 05/2017 — GST dated 11th January 2018 had clarified various issues in
+
+relation to processing of claims for refunds. Since then, several representations have
+
+been received seeking further clarifications on the issues relating to refund. In order to
+
+clarify these issues and with a view to ensure uniformity in the implementation of the
+
+provisions of the law, the Commissioner. in exercise of powers conferred by section 168
+
+(1] of the Delhi Goods and Services Tax Act, 2017 (DGST Act). hereby clarifies the issues
+
+raised as below:
+
+2. Non—availment of drawback: This has been clarified in paragraph 8.0 of
+
+Circular No. 05/2018
+— GST, dated 11‘h lanuary 2018. In the said paragraph, reference to
+
+”section S4(3)[ii] of the DGST Act" is a typographical error and it should be read as
+
+“section 54(3)(i) ofthe DGST Act". It may be noted that in the said circular reference has
+
+been made only to central tax, integrated tax, State / Union territory tax and not to
+
+customs duty leviable under the Customs Act, 1962‘ Therefore, a supplier availing
+
+drawback only with respect to basic customs duty shall be eligible for refund of
+
+unutilized input tax credit of central tax / State tax / Union territory tax / integrated tax
+
+/ compensation cess under the said provision. it is further clarified that refund of
+
+eligible credit on account of State tax shall be available even if the supplier of goods or
+
+services or both has availed of drawback in respect of central tax.
+
+3. Amendment thrgugh Table 2 g! (25134: It has been reported that refund
+
+claims are not being processed on account of mis-matches among data contained in
+
+FORM GSTR-l, FORM GSTR-SB and shipping bills/bills of export. in this connection, it
+
+may be noted that the facility of filing of Table 9 in FORM GSTR-l, an amendment table
+
+which allows for amendments of invoices/ shipping bills details furnished in FORM
+
+
+
+GSTR-l for earlier tax period, is already available. If a taxpayer has committed an error
+
+while entering the details of an invoice / shipping bill / bill of export in Table 6A or
+
+Table 6B of FORM GSTR-l, he can rectify the same in Table 9 of FORM GSTR—l.
+
+3.1. It is advised that while processing refund claims on account of zero rated
+
+supplies, information contained in Table 9 of FORM GSTR~1 of the subsequent tax
+
+periods should be taken into cognizance, wherever applicable.
+
+3.2. The Proper Officers are also advised to refer to State Circular No. 07/2018 — GST
+
+dated 17th December, 2017, wherein the procedure for rectification of errors made
+
+while filing the returns in FORM GSTR-BB has been provided. Therefore, in case of
+
+discrepancies between the data furnished by the taxpayer in FORM GSTR-3B and
+
+FORM GSTR-l, the officer shall refer to the said Circular and process the refund
+
+application accordingly.
+
+4. 339035 without LUL; Export of goods or services can be made without
+
+payment of integrated tax under the provisions of rule 96A of the Delhi Goods and
+
+Services Tax Rules, 2017 (the DGST Rules), Under the said provisions, an exporter is
+
+required to furnish a bond or Letter of Undertaking (LUT) to the jurisdictional
+
+Commissioner before effecting zero rated supplies. A detailed procedure for filing of
+
+LUT has already been specified vide Circular dated 10/10/2017 (Ref 00] Circular No.
+
+8/8/2017 AGST dated 40‘ October, 2017]. It has been brought to the notice that in some
+
+cases, such zero rated supplies have been made before filing the LUT and refund claims
+
+for unntilized input tax credit have been filed.
+
+4.1. In this regard, it is emphasised that the substantive benefits of zero rating may
+
+not be denied where it has been established that exports in terms of the relevant
+
+provisions have been made. The delay in furnishing of LUT in such cases may be
+
+condoned and the facility for export under LUT may be allowed on ex postfocta basis
+
+taking into account the facts and circumstances of each case.
+
+5. Expgns after specified period: Rule 96A (1] of the DGST Rules provides that
+
+any registered person may export goods or services without payment of integrated tax
+
+after furnishing a LUT / bond and that he would be liable to pay the tax due along with
+
+the interest as applicable within a period of fifteen days after the expiry ofthree months
+
+or such further period as may be allowed by the Commissioner from the date ofissue of
+
+the invoice for export, if the goods are not exported out of lndia. The time period in case
+
+of services is fifteen days after the expiry of one year or such further period as may be
+
+
+
+allowed by the Commissioner from the date of issue of the invoice for export, if the
+
+payment of such services is not received by the exporter in convertible foreign
+
+exchange.
+
+5.1 It has been reported that the exporters have been asked to pay integrated tax
+
+where the goods have been exported but not within three months from the date of the
+
+issue of the invoice for export. In this regard, it is emphasised that exports have been
+
+zero rated under the Integrated Goods and Services Tax Act, 2017 [lGST Act) and as
+
+long as goods have actually been exported even after a period ofthree months, payment
+
+of integrated tax first and claiming refund at a subsequent date should not he insisted
+
+upon. In such cases, the jurisdictional Commissioner may consider granting extension of
+
+time limit for export as provided in the said sub-rule on postfucto basis keeping in view
+
+the facts and circumstances of each case. The same principle should be followed in case
+
+of export of services.
+
+6. Deficiency memo: It may be noted that if the application for refund is complete
+
+in terms of sub-rule [2], (3] and (4) of rule 89 of the DGST Rules, an acknowledgement
+
+in FORM GST RFD-02 should be issued. Rule 90 (3] of the DGST Rules provides for
+
+communication in FORM GST RFD-03 (deficiency memo] where deficiencies are
+
+noticed. The said sub-rule also provides that once the deficiency memo has been issued,
+
+the claimant is required to file a fresh refund application after the rectification of the
+
+deficiencies.
+
+6.1. In this connection, a clarification has been sought whether with respect to a
+
+refund claim, deficiency memo can be issued more than once. in this regard rule 90 of
+
+the DGST Rules may be referred to, wherein it has been clearly stated that once an
+
+applicant has been communicated the deficiencies in respect ofa particular application,
+
+the applicant shall furnish a fresh refund application after rectification of such
+
+deficiencies. [t is therefore, clarified that there can be only one deficiency memo for one
+
+refund application and once such a memo has been issued, the applicant is required to
+
+file a fresh refund application, manually in FORM GST RFD-01A. This fresh application
+
+would be accompanied with the original ARN. debit entry number generated originally
+
+and a hard copy of the refund application filed online earlier. It is further clarified that
+
+once an application has been submitted afresh, pursuant to a deficiency memo, the
+
+proper officer will not serve another deficiency memo with respect to the application
+
+
+
+for the same period, unless the deficiencies pointed out in the original memo remain
+
+unrectified, either wholly or partly,
+
+7. Self-declaration fol; non-mosecution: It is learnt that some Proper Officers are
+
+asking for a self~declaration with every refund claim to the effect that the claimant has
+
+not been prosecuted.
+
+7.1. The facility of export under LUT is available to all exporters in terms of GO]
+
+notification No. 37/2017- Central Tax dated 4th October, 2017, except to those who have
+
+been prosecuted for any offence under the DGST Act or CGST Act or the IGST Act or any
+
+of the existing laws in force in a case where the amount of tax evaded exceeds two
+
+hundred and fifty lakh rupees. Para 2(d) of the 001 Circular No. 8/8/2017-GST dated 4th
+
+October, 2017, mentions that a person intending to export under LUT is required to give
+
+a self-declaration at the time of submission of LUT that he has not been prosecuted.
+
+Persons who are not eligible to export under LUT are required to export under bond.
+
+7.2. it is clarified that this requirement is already satisfied in case of exports under
+
+LUT and asking for self—declaration with every refund claim where the exports have
+
+been made under LUT is not warranted.
+
+8. Refun of nsitjonal c i - Refund of unutilized input tax credit is allowed in
+
+two scenarios mentioned in sub-section [3) of section 54 of the DGST Act. These two
+
+scenarios are zero rated supplies made without payment of tax and inverted tax
+
+structure. In sub—rule [4) and [5) of rule 89 of the DGST Rules, the amount of refund
+
+under these scenarios is to be calculated using the formulae given in the said sub—rules.
+
+The formulae use the phrase 'Net lTC’ and defines the same as "input tax credit availed
+
+on inputs and input sewices during the relevant period other than the input tax credit
+
+availed for which refund is claimed under sub-rules (4A) or [4B] or both". It is clarified
+
+that as the transitional credit pertains to duties and taxes paid under the existing laws
+
+viz., under Delhi Value Added Tax Act, 2004, the same cannot be said to have been
+
+availed during the relevant period and thus, cannot be treated as part of‘Net lTC'.
+
+9. Di e a betwee lu fGST invoi d sh' in bill bi l r :
+
+It has been brought to the notice that in certain cases, where the refund of unutilized
+
+input tax credit on account of export of goods is claimed and the value declared in the
+
+tax invoice is different from the export value declared in the corresponding shipping bill
+
+under the Customs Act, refund claims are not being processed. The matter has been
+
+examined and it is clarified that the zero rated supply of goods is effected under the
+
+
+
+provisions of the GST laws. An exporter, at the time of supply ofgoods declares that the
+
+goods are for export and the same is done under an invoice issued under rule 46 of the
+
+DGS’I‘ Rules. The value recorded in the GST invoice should normally be the transaction
+
+value as determined under section 15 of the DGST Act read with the rules made
+
+thereunder. The same transaction value should normally be recorded in the
+
+corresponding shipping bill / bill of export.
+
+9.1 During the processing of the refund claim, the value of the goods declared in the
+
+GST invoice and the value in the corresponding shipping bill / bill of export should be
+
+examined and the lower ofthe two values should be sanctioned as refund.
+
+10. Refund of taxes paid under existing laws: Subsections (3), (4) and [5) of
+
+section 142 of the DGST Act provide that refunds of tax/duty paid under the existing
+
+law shall be disposed of in accordance with the provisions of the existing law. It is
+
+observed that certain taxpayers have applied for such refund claims in FORM GST RFD-
+
+01A also. In this regard, the Proper Officers are advised to reject such applications and
+
+pass a rejection order in FORM GST PMT-03 and communicate the same on the
+
+common portal in FORM EST RFD-0113. The procedures laid down under the existing
+
+laws viz., Delhi Value Added Tax Act, 2004 read with above referred sub-sections of
+
+section 142 ofthe CGST Act shall be followed while processing such refund claims.
+
+10.1 Furthermore, it has been brought to the notice that the Proper Officers are
+
+rejecting, withholding or re—crediting input tax credit, while processing claims of refund
+
+filed under the existing laws. In this regard, attention is invited to sub-section [3] of
+
+section 142 of the DGST Act which provides that the amount of refund arising out of
+
+such claims shall be refunded in cash. Further, the first proviso to the said sub-section
+
+provides that where any claim for refund of the amount of input tax credit is fully or
+
+partially rejected, the amount so rejected shall lapse and therefore, will not be
+
+transitioned into GST. Furthermore, it should be ensured that no refund of the amount
+
+ofinput tax credit is granted in case the said amount has been transitioned under GST.
+
+The Proper Officers are advised to process such refiind applications accordingly.
+
+11. Filing freguency of Refunds Various representations have been made
+
+regarding the period for which refund applications can be filed. Section 2(107) of the
+
+DGST Act defines the term "tax period" as the period for which the return is required to
+
+be furnished. The terms ‘Net lTC' and 'turnover of zero rated supply of goods/services
+
+
+
+are used in the context of the relevant period in rule 89(4) of DGST Rules. The phrase
+
+'relevant period’ has been defined in the said sub-rule as 'the period for which the claim .
+
+has been filed'.
+
+11.1 In many scenarios, exports may not have been made in that period in which the
+
+inputs or input services were received and input tax credit has been availed. Similarly,
+
+there may be cases where exports may have been made in a period but no input tax
+
+credit has been availed in the said period. The above referred rule, taking into account
+
+such scenarios, defines relevant period in the context of the refund claim and does not
+
+link it to a tax period.
+
+11.2 In this regard. it is hereby clarified that the exporter, at his option, may file
+
+refund claim for one calendar month / quarter or by clubbing successive calendar
+
+months / quarters. The calendar month[s) / quarter[s) for which refund claim has been
+
+filed, however, cannot spread across different financial years.
+
+12. BB! 1 Elk! fig; £32211 of goods: It is clarified that the realization of convertible
+
+foreign exchange is one of the conditions for export of services. In case of export of
+
+goods, realization of consideration is not a precondition. ln rule 89 (2) of the DGST
+
+Rules, a statement containing the number and date of invoices and the relevant Bank
+
+Realisation Certificates [BRC] or Foreign Inward Remittance Certificates [FIRC] is
+
+required in case of export of services whereas, in case of export of goods, a statement
+
+containing the number and date of shipping bills or bills of export and the number and
+
+the date of the relevant export invoices is required to be submitted along with the claim
+
+for refund. It is therefore clarified that insistence on proof of realization of export
+
+proceeds for processing of refund claims related to export of goods has not been
+
+envisaged in the law and should not be insisted upon.
+
+13. Supplies to Merchant Exporters: Notification No. 40/2017 — State Tax [Rate],
+
+dated 27‘1‘ November 2017 and GUI notification No. 41/2017 — integrated Tax (Rate)
+
+dated 23rd October 2017 provide for supplies for exports at a concessional rate of0.05%
+
+and 0.1% respectively, subject to certain conditions specified in the said notifications.
+
+13.1 it is clarified that the benefit of supplies at concessional rate is subject to certain
+
+conditions and the said benefit is optional. The option may or may not be availed by the
+
+
+
+supplier and / or the recipient and the goods may be procured at the normal applicable
+
+tax rate.
+
+13.2 It is also clarified that the exporter will be eligible to take credit of the tax @
+
+0.05% / 0.1% paid by him. The supplier who supplies goods at the concessional rate is
+
+also eligible for refund on account of inverted tax structure as per the provisions of
+
+clause (ii) of the first proviso to sub-section (3] of section 54 of the DGST Act. it may
+
+also be noted that the exporter of such goods can export the goods only under LUT /
+
+bond and cannot export on payment of integrated tax. In this connection, notification
+
+No. 3/2018»State Tax, dated 31.01.2018 may be referred.
+
+14. Reguirement of invoices for processing of claims for refund: It has been
+
+brought to the notice that for processing of refund claims, copies of invoices and other
+
+additional information are being insisted upon by many field formations.
+
+14.1 It was envisaged that only the specified statements would be required for
+
+processing of refund claims because the details of outward supplies and inward
+
+supplies would be available on the common portal which would be matched Most ofthe
+
+other information like shipping bills details etc. would also be available because of the
+
+linkage of the common portal with the Customs system. However, because of delays in
+
+operationalizing the requisite modules on the common portal, in many cases, suppliers'
+
+invoices on the basis of which the exporter is claiming refund may not be available on
+
+the system. For processing of refund claims of input tax credit, verifying the invoice
+
+details is quintessential. In a completely electronic environment, the information of the
+
+recipients‘ invoices would be dependent upon the suppliers' information, thus putting
+
+an in-built check-and-balance in the system. However, as the refund claims are being
+
+filed by the recipient in a semi—electronic environment and is completely based on the
+
+information provided by them, it is necessary that invoices are scrutinized.
+
+14.2 A list of documents required for processing the various categories of refund
+
+claims on exports is provided in the Table below. Apart from the documents listed in the
+
+Table below, no other documents should be called for from the taxpayers, unless the
+
+same are not available with the officers electronically:
+
+
+
+Export 4) Ll \ IL -\ with
+
+pat lllL‘lll oi Ian
+
+, ml lim'i pm! il‘
+
+li\pm‘( [gnmls or
+
+so ‘ILL‘1\)\\‘lUI()IIi
+
+pdvmonl ol’tzn
+
+(liz‘lili'u: in mm
+' [.iilwi
+
+15. These instructions shall apply to exports made on or after 1st July, 2017. It is also
+
+advised that refunds may not be withheld due to minor procedural lapses or non-
+
+substantive errors or omission.
+
+16. It is requested that suitable trade notices may be issued to publicize the contents
+
+of this circular.
+
+17. Difficulty, if any, in implementation of the above instructi may please be
+
+brought to the notice ofthe Policy Branch.
+
+(axiom
+Commissioner (GS'I)
+
+F. No. 3(66)/Policy—GST/2017/ /6/9- 2 5 Dated: 13 /03/ 2018
+
+Copy forwarded for information and necessary action to:
+
+1) A11 Spl/AddL/Joint Commissioners, Depanment of Trade and Taxes, GNCT
+
+of Delhi, Vyapar Bhawan, I.P,Estate, New Delhi-02.
+
+2) Special Commissioner (PR), Department of Trade and Taxes, GNCT of
+
+Delhi, Vyapar Bhawan1 I.P,Esiaie, New Delhi-02 for wide publicity of the
+
+contents of this circular,
+
+3) Joint Director (IT), Department of Trade and Taxes, GNCT of Delhi, Vyapa:
+Bhawan, LP. Estate, New Delhi-02 for uploading the circular on the website
+
+of the Department.
+
+4) The President/General Secretary, Sales Tax Bar Association (Regd),
+
+Vyapar Bhawan, I.Pl Estate, New Delhi.
+
+
+
+5)
+
+6)
+
+7)
+
+All Assistant Commissioners/GSTOS, Department of Trade and Taxes,
+GNCT ofDelhi, Vyapar Bhawan, LP. Estate, New Delhi-02‘ 1%)“?th
+PS to the Commissioner, GST, Department of Trade and Taxes, GNCT of
+
+Delhi Vyapar Bliawan, LP. Estate, New Delhi-02.
+
+Guard File.
+
+$113
+(Sad nd Sah)
+
+Assistant Commissioner (Policy)—V
+
+

@@ -1,0 +1,3396 @@
+
+ 
+ 
+
+ 
+
+
+
+ 
+
+Compiled and Updated 
+
+By 
+
+ 
+ 
+
+Arvind Kumar Baliyan 
+Joint Commissioner (GST), State Tax 
+
+Uttar Pradesh 
+
+ 
+
+Paritosh Kumar Mishra 
+Deputy Commissioner (GST), State Tax 
+
+Uttar Pradesh 
+
+ 
+
+In Association with  
+
+ 
+NTN 
+
+NATIONAL LAW BOOK PUBLICATIONS 
+
+B-2, Modern Plaza Building, Ambedkar Road, Ghaziabad-201001 
+
+email : ntnalerts@gmail.com 
+
+website : www.gstlawsindia.com;  
+ 
+
+DISCLAIMER : 
+
+The text provided here is only for information purposes. Please compare text 
+with original Gazette notification for legal purposes. 
+
+ 
+
+  
+
+
+
+            
+
+ 
+Dr. Nitin Bansal 
+
+I.A.S. 
+Commissioner 
+
+State Taxes 
+Uttar Pradesh 
+
+ 
+
+ 4. Vibhuti Khand, Gomti Nagar  
+Lucknow -226010 
+
+: 0522-2721147/49 
+E-mail : ctcomhqlu up@nic.in 
+
+:cctup2013@gmail.com 
+
+   
+
+{ Do. No: .............. Date ............... 
+
+MESSAGE 
+
+The UPGST Act was implemented on 1st July, 2017. Since its inception, till 
+
+date, various amendments in the Act have been incorporated through 
+Amendment Acts, Ordinances and RoDs ( Removal of Difficulty Orders ) to 
+address the public grievances and make the procedure more taxpayer 
+friendly.  
+
+Despite being a mirror image of CGST Act, UPGST Act has its own elements 
+which makes it slightly distinct from the CGST Act. Although many updated 
+versions of CGST Act are available, but not for UPGST Act. 
+
+There have been frequent changes in the GST Act in the past few years. Being 
+an ongoing process, the regular updation and compilation ( along with past 
+history) of the Act had been the need of the hour. With his updated edition, 
+the said requirement has been fulfilled. 
+
+The hefty work of updation and compilation of the UPGST Act has been 
+carried out successfully by Mr. Arvind Kumar Baliyan, Joint Commissioner 
+(GST), State Tax, UP and Mr. Paritosh Kumar Mishra, Deputy Commissioner, 
+State Tax, UP in association with NTN. 
+
+I hope that this tradition will be carried on in the future also.  
+
+I strongly believe that this version will be useful for all the Departmental 
+Officers and other Stakeholders. 
+
+ 
+(Dr. Nitin Bansal) 
+
+Commissioner, State Tax  
+U.P. 
+
+20th May, 2026 
+
+  
+
+
+
+ 
+
+ 
+
+FOREWORD 
+
+In alignment with the ongoing amendments to the U.P. GST Act, 
+
+the State Tax Headquarters has prepared this comprehensive and 
+updated edition of the Act. 
+
+We extend our sincere gratitude to Dr. Nitin Bansal, I.A.S., 
+
+Commissioner, State Tax, U.P., for his invaluable 
+encouragement and guidance. We also deeply appreciate the 
+
+dedicated efforts and cooperation of National Law Book 
+
+Publications, Ghaziabad, whose support has been instrumental 
+in accomplishing this significant task. 
+
+It is our firm belief that this edition will prove to be a highly useful 
+
+reference for our departmental colleagues as well as for all 
+stakeholders engaged in the field of GST Taxation. 
+
+ 
+
+Arvind Kumar Baliyan 
+
+Joint Commissioner (GST) 
+State Tax, Uttar Pradesh 
+
+ 
+
+ 
+Paritosh Kumar Mishra 
+
+Deputy Commissioner (GST) 
+
+State Tax, Uttar Pradesh 
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+
+ 
+
+ 
+
+
+
+2026 Contents I 
+
+ 
+
+Compiled by State Tax Department, U.P. in Association with National Law Book Publications, Ghaziabad  
+
+THE UTTAR PRADESH GOODS AND SERVICES TAX ACT, 2017 
+(U.P. Act No. 1 to 2017) 
+
+CHAPTER I 
+PRELIMINARY 
+
+Section 1 Short title, extent and commencement 01 
+
+Section 2 Definitions 01 
+
+ 2(1) Actionable claim 01 
+
+ 2(2) Address of delivery 01 
+
+ 2(3) Address on record 01 
+
+ 2(4) Adjudicating authority 02 
+
+ 2(5) Agent 02 
+
+ 2(6) Aggregate turnover 02 
+
+ 2(7) Agriculturist 02 
+
+ 2(8) Appellate Authority 03 
+
+ 2(9) Appellate Tribunal 03 
+
+ 2(10) Appointed day 03 
+
+ 2(11) Assessment 03 
+
+ 2(12) Associated enterprises 03 
+
+ 2(13) Audit 03 
+
+ 2(14) Authorised bank 03 
+
+ 2(15) Authorised representative 03 
+
+ 2(16) Board 04 
+
+ 2(17) Business 04 
+
+ 2(18) Omitted 05 
+
+ 2(19) Capital goods 05 
+
+ 2(20) Casual taxable person 05 
+
+
+
+2026 Contents II 
+
+ 
+
+Compiled by State Tax Department, U.P. in Association with National Law Book Publications, Ghaziabad  
+
+ 2(21) Central tax 05 
+
+ 2(22) Cess 05 
+
+ 2(23) Chartered accountant 05 
+
+ 2(24) Commissioner 06 
+
+ 2(25) Commissioner in the Board 06 
+
+ 2(26) Common portal 06 
+
+ 2(27) Common working days 06 
+
+ 2(28) Company secretary 06 
+
+ 2(29) Competent authority 06 
+
+ 2(30) Composite supply 06 
+
+ 2(31) Consideration 07 
+
+ 2(32) Continuous supply of goods 07 
+
+ 2(33) Continuous supply of services 07 
+
+ 2(34) Conveyance 07 
+
+ 2(35) Cost accountant 08 
+
+ 2(36) Council 08 
+
+ 2(37) Credit note 08 
+
+ 2(38) Debit note 08 
+
+ 2(39) Deemed exports 08 
+
+ 2(40) Designated authority 08 
+
+ 2(41) Document 08 
+
+ 2(42) Drawback 08 
+
+ 2(43) Electronic cash ledger 09 
+
+ 2(44) Electronic commerce 09 
+
+ 2(45) Electronic commerce operator 09 
+
+ 2(46) Electronic credit ledger 09 
+
+
+
+2026 Contents III 
+
+ 
+
+Compiled by State Tax Department, U.P. in Association with National Law Book Publications, Ghaziabad  
+
+ 2(47) Exempt supply 09 
+
+ 2(48) Existing law 09 
+
+ 2(49) Family 09 
+
+ 2(50) Fixed establishment 10 
+
+ 2(51) Fund 10 
+
+ 2(52) Goods 10 
+
+ 2(53) Government 10 
+
+ 2(54) Goods and Services Tax (Compensation to 
+States) Act 
+
+10 
+
+ 2(55) Goods and services tax practitioner 10 
+
+ 2(56) India 10 
+
+ 2(57) Integrated Goods and Services Tax Act 10 
+
+ 2(58) Integrated tax 11 
+
+ 2(59) Input 11 
+
+ 2(60) Input service 11 
+
+ 2(61) Input Service Distributor 11 
+
+ 2(62) Input tax 11 
+
+ 2(63) Input tax credit 12 
+
+ 2(64) Intra-State supply of goods 12 
+
+ 2(65) Intra-State supply of services 12 
+
+ 2(66) Invoice or tax invoice 12 
+
+ 2(67) Inward supply 12 
+
+ 2(68) Job work 12 
+
+ 2(69) Local authority 12 
+
+ 2(70) Location of the recipient of services 13 
+
+ 2(71) Location of the supplier of services 14 
+
+
+
+2026 Contents IV 
+
+ 
+
+Compiled by State Tax Department, U.P. in Association with National Law Book Publications, Ghaziabad  
+
+ 2(72) Manufacture 14 
+
+ 2(73) Market value 14 
+
+ 2(74) Mixed supply 14 
+
+ 2(75) Money 15 
+
+ 2(76) Motor vehicle 15 
+
+ 2(77) Non-resident taxable person 15 
+
+ 2(78) Non-taxable supply 15 
+
+ 2(79) Non-taxable territory 15 
+
+ 2(80) Notification 15 
+
+ 2(80A) online gaming 15 
+
+ 2(80B) online money gaming 15 
+
+ 2(81) Other territory 16 
+
+ 2(82) Output tax 16 
+
+ 2(83) Outward supply 16 
+
+ 2(84) Person 16 
+
+ 2(85) Place of business 17 
+
+ 2(86) Place of supply 17 
+
+ 2(87) Prescribed 17 
+
+ 2(88) Principal 17 
+
+ 2(89) Principal place of business 17 
+
+ 2(90) Principal supply 17 
+
+ 2(91) Proper officer 18 
+
+ 2(92) Quarter 18 
+
+ 2(93) Recipient 18 
+
+ 2(94) Registered person 18 
+
+ 2(95) Regulations 18 
+
+
+
+2026 Contents V 
+
+ 
+
+Compiled by State Tax Department, U.P. in Association with National Law Book Publications, Ghaziabad  
+
+ 2(96) Removal 18 
+
+ 2(97) Return 19 
+
+ 2(98) Reverse charge 19 
+
+ 2(99) Revisional Authority 19 
+
+ 2(100) Schedule 19 
+
+ 2(101) Securities 19 
+
+ 2(102) Services 19 
+
+ 2(102A) Specified actionable claim 19 
+
+ 2(103) State 20 
+
+ 2(104) State tax 20 
+
+ 2(105) Supplier 20 
+
+ 2(106) Tax period 20 
+
+ 2(107) Taxable person 20 
+
+ 2(108) Taxable supply 21 
+
+ 2(109) Taxable territory 21 
+
+ 2(110) Telecommunication service 21 
+
+ 2(111) The Central Goods and Services Tax Act 21 
+
+ 2(112) Turnover in State or turnover in Union 
+territory 
+
+21 
+
+ 2(113) Usual place of residence 21 
+
+ 2(114) Union territory 21 
+
+ 2(115) Union territory tax 22 
+
+ 2(116) Union Territory Goods and Services Tax 
+Act 
+
+22 
+
+ 2(116A) Unique identification marking 22 
+
+ 2(117) Valid return 22 
+
+ 2(117A) Virtual digital asset 22 
+
+
+
+2026 Contents VI 
+
+ 
+
+Compiled by State Tax Department, U.P. in Association with National Law Book Publications, Ghaziabad  
+
+ 2(118) Voucher 22 
+
+ 2(119) Works contract 23 
+
+ 2(120) Words and expressions used 23 
+
+CHAPTER II 
+ADMINISTRATION 
+
+Section 3 Officers under this Act 24 
+
+Section 4 Appointment of officers 24 
+
+Section 5 Powers of officers 24 
+
+Section 6 Authorisation of officers of central tax as proper 
+officer in certain circumstances 
+
+25 
+
+CHAPTER III 
+LEVY AND COLLECTION OF TAX 
+
+Section 7 Scope of supply 26 
+
+Section 8 Tax liability on composite and mixed supplies 27 
+
+Section 9 Levy and collection 27 
+
+Section 10 Composition levy 28 
+
+Section 11 Power to grant exemption from tax 32 
+
+Section 11A Power not to recover Goods and Services Tax 
+not levied or short levied as a result of General 
+Practice. 
+
+33 
+
+CHAPTER IV 
+
+TIME AND VALUE OF SUPPLY 
+
+Section 12 Time of supply of goods 34 
+
+Section 13 Time of supply of services 35 
+
+Section 14 Change in rate of tax in respect of supply of 
+goods or services 
+
+37 
+
+Section 15 Value of taxable supply 38 
+
+CHAPTER V 
+INPUT TAX CREDIT 
+
+
+
+2026 Contents VII 
+
+ 
+
+Compiled by State Tax Department, U.P. in Association with National Law Book Publications, Ghaziabad  
+
+Section 16 Eligibility and conditions for taking input tax 
+credit 
+
+40 
+
+Section 17 Apportionment of credit and blocked credits 43 
+
+Section 18 Availability of credit in special circumstances 46 
+
+Section 19 Taking input tax credit in respect of inputs and 
+capital goods sent for job work 
+
+48 
+
+Section 20 Manner of distribution of credit by Input 
+Service Distributor 
+
+49 
+
+Section 21 Manner of recovery of credit distributed in 
+excess 
+
+50 
+
+CHAPTER - VI 
+
+REGISTRATION 
+
+Section 22 Persons liable for registration 51 
+
+Section 23 Persons not liable for registration 52 
+
+Section 24 Compulsory registration in certain cases 52 
+
+Section 25 Procedure for registration 53 
+
+Section 26 Deemed registration 56 
+
+Section 27 Special provisions relating to casual taxable 
+person and non-resident taxable person 
+
+56 
+
+Section 28 Amendment of registration 57 
+
+Section 29 Cancellation or suspension of registration 57 
+
+Section 30 Revocation of cancellation of registration 59 
+
+CHAPTER- VII 
+TAX INVOICE, CREDIT AND DEBIT NOTES 
+
+Section 31 Tax invoice 61 
+
+Section 31A Facility of digital payment to recipient. 63 
+
+Section 32 Prohibition of unauthorised collection of tax 63 
+
+Section 33 Amount of tax to be indicated in tax invoice and 
+other documents 
+
+63 
+
+
+
+2026 Contents VIII 
+
+ 
+
+Compiled by State Tax Department, U.P. in Association with National Law Book Publications, Ghaziabad  
+
+Section 34 Credit and debit notes 64 
+
+CHAPTER VIII 
+
+ACCOUNTS AND RECORDS 
+
+Section 35 Accounts and other records 66 
+
+Section 36 Period of retention of accounts 67 
+
+CHAPTER- IX  
+
+RETURNS 
+
+Section 37 Furnishing details of outward supplies 68 
+
+Section 38 Communication of details of inward supplies 
+and input tax credit 
+
+70 
+
+Section 39 Furnishing of returns 72 
+
+Section 40 First return 75 
+
+Section 41 Availment of input tax credit 76 
+
+Section 42 Omitted 76 
+
+Section 43 Omitted 76 
+
+Section 43A Omitted 76 
+
+Section 44 Annual return 78 
+
+Section 45 Final return 79 
+
+Section 46 Notice to return defaulters 79 
+
+Section 47 Levy of late fee 79 
+
+Section 48 Goods and services tax practitioners 80 
+
+CHAPTER-X 
+PAYMENT OF TAX 
+
+Section 49 Payment of tax, interest, penalty and other 
+amounts 
+
+81 
+
+Section 49A Utilisation of input tax credit subject to certain 
+conditions 
+
+83 
+
+Section 49B Order of utilization of input tax credit 83 
+
+Section 50 Interest on delayed payment of tax 84 
+
+
+
+2026 Contents IX 
+
+ 
+
+Compiled by State Tax Department, U.P. in Association with National Law Book Publications, Ghaziabad  
+
+Section 51 Tax deduction at source 84 
+
+Section 52 Collection of tax at source 86 
+
+Section 53 Transfer of input tax credit 89 
+
+Section 53A Transfer of certain amounts 89 
+
+CHAPTER XI 
+REFUNDS 
+
+Section 54 Refund of tax 90 
+
+Section 55 Refund in certain cases 94 
+
+Section 56 Interest on delayed refunds 95 
+
+Section 57 Consumer Welfare Fund 95 
+
+Section 58 Utilisation of Fund 95 
+
+CHAPTER- XII 
+ASSESSMENT 
+
+Section 59 Self assessment 97 
+
+Section 60 Provisional assessment 97 
+
+Section 61 Scrutiny of returns 97 
+
+Section 62 Assessment of non-filers of returns 98 
+
+Section 63 Assessment of unregistered persons 99 
+
+Section 64 Summary assessment in certain special cases 99 
+
+CHAPTER XIII 
+AUDIT 
+
+Section 65 Audit by tax authorities 100 
+
+Section 66 Special audit 100 
+
+CHAPTER XIV 
+INSPECTION, SEARCH, SEIZURE AND ARREST 
+
+Section 67 Power of inspection, search and seizure 102 
+
+Section 68 Inspection of goods in movement 103 
+
+Section 69 Power to arrest 104 
+
+
+
+2026 Contents X 
+
+ 
+
+Compiled by State Tax Department, U.P. in Association with National Law Book Publications, Ghaziabad  
+
+Section 70 Power to summon persons to give evidence and 
+produce documents 
+
+104 
+
+Section 71 Access to business premises 105 
+
+Section 72 Officers to assist proper officers 105 
+
+CHAPTER XV 
+
+DEMANDS AND RECOVERY 
+
+Section 73 Determination of tax, pertaining to the period 
+up to Financial Year 2023-24, not paid or short 
+paid or erroneously refunded or input tax credit 
+wrongly availed or utilised for any reason other 
+than fraud or any wilful misstatement or 
+suppression of facts 
+
+106 
+
+Section 74 Determination of tax, pertaining to the period 
+up to Financial Year 2023-24, not paid or short 
+paid or erroneously refunded or input tax credit 
+wrongly availed or utilised by reason of fraud or 
+any wilful misstatement or suppression of facts 
+
+107 
+
+Section 74 Determination of tax not paid or short paid or 
+erroneously refunded or input tax credit 
+wrongly availed or utilised for any reason 
+pertaining to Financial Year 2024-25 onward 
+
+109 
+
+Section 75 General provisions relating to determination of 
+tax 
+
+111 
+
+Section 76 Tax collected but not paid to Government 113 
+
+Section 77 Tax wrongfully collected and paid to Central 
+Government or State Government 
+
+114 
+
+Section 78 Initiation of recovery proceedings 115 
+
+Section 79 Recovery of tax 115 
+
+Section 80 Payment of tax and other amount in 
+instalments 
+
+117 
+
+Section 81 Transfer of property to be void in certain cases 117 
+
+Section 82 Tax to be first charge on property 117 
+
+Section 83 Provisional attachment to protect revenue in 
+certain cases 
+
+118 
+
+
+
+2026 Contents XI 
+
+ 
+
+Compiled by State Tax Department, U.P. in Association with National Law Book Publications, Ghaziabad  
+
+Section 84 Continuation and validation of certain recovery 
+proceedings 
+
+118 
+
+CHAPTER XVI 
+
+LIABILITY TO PAY IN CERTAIN CASES 
+
+Section 85 Liability in case of transfer of business 120 
+
+Section 86 Liability of agent and principal 120 
+
+Section 87 Liability in case of amalgamation or merger of 
+companies 
+
+120 
+
+Section 88 Liability in case of company in liquidation 120 
+
+Section 89 Liability of directors of private company 121 
+
+Section 90 Liability of partners of firm to pay tax 121 
+
+Section 91 Liability of guardians, trustees, etc 122 
+
+Section 92 Liability of Court of Wards, etc 122 
+
+Section 93 Special provisions regarding liability to pay tax, 
+interest or penalty in certain cases 
+
+122 
+
+Section 94 Liability in other cases 123 
+
+CHAPTER XVII 
+ADVANCE RULING 
+
+Section 95 Definitions 125 
+
+ 95(a) Advance Ruling 125 
+
+ 95(b) Appellate Authority 125 
+
+ 95(c) Applicant 125 
+
+ 95(d) Application 125 
+
+ 95(e) Authority 125 
+
+ 95(f) National Appellate Authority 126 
+
+Section 96 Constitution of Authority for Advance Ruling 126 
+
+Section 97 Application for advance ruling 126 
+
+Section 98 Procedure on receipt of application 126 
+
+
+
+2026 Contents XII 
+
+ 
+
+Compiled by State Tax Department, U.P. in Association with National Law Book Publications, Ghaziabad  
+
+Section 99 Constitution of Appellate Authority for Advance 
+Ruling 
+
+127 
+
+Section 100 Appeal to the Appellate Authority 127 
+
+Section 101 Orders of Appellate Authority 128 
+
+Section 101A Constitution of National Appellate Authority for 
+Advance Ruling 
+
+128 
+
+Section 101B Appeal to National Appellate Authority 128 
+
+Section 101C Order of National Appellate Authority 129 
+
+Section 102 Rectification of advance ruling 129 
+
+Section 103 Applicability of advance ruling 130 
+
+Section 104 Advance ruling to be void in certain 
+circumstances 
+
+131 
+
+Section 105 Powers of Authority, Appellate Authority and 
+National Appellate Authority 
+
+131 
+
+Section 106 Procedure of Authority, Appellate Authority and 
+National Appellate Authority 
+
+132 
+
+CHAPTER-XVIII 
+APPEALS AND REVISION 
+
+Section 107 Appeals to Appellate Authority 133 
+
+Section 108 Powers of Revisional Authority 135 
+
+Section 109 Appellate Tribunal 136 
+
+Section 110 Omitted 136 
+
+Section 111 Procedure before Appellate Tribunal 137 
+
+Section 112 Appeals to Appellate Tribunal 138 
+
+Section 113 Orders of Appellate Tribunal 140 
+
+Section 114 Omitted 141 
+
+Section 115 Interest on refund of amount paid for admission 
+of appeal 
+
+141 
+
+Section 116 Appearance by authorised representative 141 
+
+
+
+2026 Contents XIII 
+
+ 
+
+Compiled by State Tax Department, U.P. in Association with National Law Book Publications, Ghaziabad  
+
+Section 117 Appeal to High Court 142 
+
+Section 118 Appeal to Supreme Court 143 
+
+Section 119 Sums due to be paid notwithstanding appeal, 
+etc 
+
+144 
+
+Section 120 Appeal not to be filed in certain cases 144 
+
+Section 121 Non appealable decisions and orders 145 
+
+CHAPTER XIX 
+OFFENCES AND PENALTIES 
+
+Section 122 Penalty for certain offences 146 
+
+Section 122A Penalty for failure to register certain machines 
+
+used in manufacture of goods as per special 
+procedure 
+
+148 
+
+Section 123 Penalty for failure to furnish information return 149 
+
+Section 124 Fine for failure to furnish statistics 149 
+
+Section 125 General penalty 149 
+
+Section 126 General disciplines related to penalty 149 
+
+Section 127 Power to impose penalty in certain cases 150 
+
+Section 128 Power to waive penalty or fee or both 150 
+
+Section 128A Waiver of interest or penalty or both relating to 
+demands raised under section 73, for certain 
+tax periods 
+
+150 
+
+Section 129 Detention, seizure and release of goods and 
+conveyances in transit 
+
+152 
+
+Section 130 Confiscation of goods or conveyances and levy 
+of penalty 
+
+153 
+
+Section 131 Confiscation or penalty not to interfere with 
+other punishments 
+
+155 
+
+Section 132 Punishment for certain offences 155 
+
+Section 133 Liability of officers and certain other persons 157 
+
+Section 134 Cognizance of offences 158 
+
+
+
+2026 Contents XIV 
+
+ 
+
+Compiled by State Tax Department, U.P. in Association with National Law Book Publications, Ghaziabad  
+
+Section 135 Presumption of culpable mental state 158 
+
+Section 136 Relevancy of statements under certain 
+
+circumstances 
+
+158 
+
+Section 137 Offences by companies 158 
+
+Section 138 Compounding of offences 159 
+
+CHAPTER XX 
+
+TRANSITIONAL PROVISIONS 
+
+Section 139 Migration of existing taxpayers 161 
+
+Section 140 Transitional arrangements for input tax credit 161 
+
+Section 141 Transitional provisions relating to job work 164 
+
+Section 142 Miscellaneous transitional provisions 165 
+
+CHAPTER XXI 
+MISCELLANEOUS 
+
+Section 143 Job work procedure 169 
+
+Section 144 Presumption as to documents in certain cases 170 
+
+Section 145 Admissibility of micro films, facsimile copies of 
+documents and computer printouts as documents 
+and as evidence 
+
+171 
+
+Section 146 Common Portal 171 
+
+Section 147 Deemed exports 171 
+
+Section 148 Special procedure for certain processes 172 
+
+Section 148A Special procedure for certain processes 172 
+
+Section 149 Goods and services tax compliance rating 172 
+
+Section 150 Obligation to furnish information return 173 
+
+Section 151 Power to collect statistics 174 
+
+Section 152 Bar on disclosure of information 174 
+
+Section 153 Taking assistance from an expert 175 
+
+Section 154 Power to take samples 175 
+
+
+
+2026 Contents XV 
+
+ 
+
+Compiled by State Tax Department, U.P. in Association with National Law Book Publications, Ghaziabad  
+
+Section 155 Burden of proof 175 
+
+Section 156 Persons deemed to be public servants 175 
+
+Section 157 Protection of action taken under this Act 175 
+
+Section 158 Disclosure of information by a public servant 176 
+
+Section 158A Disclosure of information by a public servant 177 
+
+Section 159 Publication of information in respect of persons 
+in certain cases 
+
+178 
+
+Section 160 Assessment proceedings, etc., not to be invalid on 
+certain grounds 
+
+178 
+
+Section 161 Rectification of errors apparent on the face of 
+
+record 
+
+178 
+
+Section 162 Bar on jurisdiction of civil courts 179 
+
+Section 163 Levy of fee 179 
+
+Section 164 Power of Government to make rules 179 
+
+Section 165 Power to make regulations 179 
+
+Section 166 Laying of rules, regulations and notifications 179 
+
+Section 167 Delegation of powers 180 
+
+Section 168 Power to issue instructions or directions 180 
+
+Section 168A Power of Government to Extend Time in Special 
+Circumstances 
+
+180 
+
+Section 169 Service of notice in certain circumstances 180 
+
+Section 170 Rounding off of tax, etc 181 
+
+Section 171 Anti profiteering measure 181 
+
+Section 172 Removal of difficulties 182 
+
+Section 173 Amendment of certain Acts 182 
+
+Section 174 Repeal and saving 183 
+
+Schedule-I Activities to be treated as supply even if made 
+without consideration 
+
+185 
+
+
+
+2026 Contents XVI 
+
+ 
+
+Compiled by State Tax Department, U.P. in Association with National Law Book Publications, Ghaziabad  
+
+Schedule-II Activities or transactions to be treated as supply 
+of goods or supply of services 
+
+186 
+
+Schedule-III Activities or transactions which shall be treated 
+neither as a supply of goods nor a supply of services 
+
+189 
+
+ 
+
+
+
+2026 UTTAR PRADESH GOODS AND SERVICES TAX ACT, 2017 1 
+
+ 
+
+Compiled by State Tax Department, U.P. in Association with National Law Book Publications, Ghaziabad 
+
+THE UTTAR PRADESH GOODS AND SERVICES TAX ACT, 2017 
+
+(U.P. Act No. 1 to 2017)1 
+
+AN 
+
+ACT 
+
+to make a provision for levy and collection of tax on intra-State supply of 
+goods or services or both by the State of Uttar Pradesh and the matters 
+connected therewith or incidental thereto. 
+
+It is hereby enacted in the Sixty-eight Year of the Republic of India as follows:- 
+
+CHAPTER I 
+
+PRELIMINARY 
+
+1. Short title, extent and commencement - 
+
+(1) This Act may be called the Uttar Pradesh Goods and Services Tax Act, 
+
+2017. 
+
+(2) It extends to the whole of the Uttar Pradesh 
+
+(3) It shall come into force on such date as the State Government may, by 
+notification in the Official Gazette, appoint: 
+
+Provided that different dates may be appointed for different provisions of this 
+Act and any reference in any such provision to the commencement of this Act 
+shall be construed as a reference to the coming into force of that provision. 
+
+2. Definitions - 
+
+In this Act, unless the context otherwise requires,- 
+
+2(1). "actionable claim" 
+
+In this Act, unless the context otherwise requires,- 
+
+(1). "actionable claim" shall have the same meaning as assigned to it in 
+section 3 of the Transfer of Property Act, 1882 (4 of 1882); 2 
+
+2(2). "address of delivery" 
+
+In this Act, unless the context otherwise requires,- 
+
+(2). "address of delivery" means the address of the recipient of goods or 
+services or both indicated on the tax invoice issued by a registered person for 
+delivery of such goods or services or both; 
+
+2(3). "address on record" 
+
+In this Act, unless the context otherwise requires,- 
+
+(3). "address on record" means the address of the recipient as available in 
+the records of the supplier; 
+
+                                                             
+
+1. Passed by the Uttar Pradesh Legislature and assented to by the Governor on May 18, 2017, 
+
+published in the U.P. Gazette Extra-ordinary under Noti. No. 897(2)/LXXIX-V-1-17-1(ka)-1-17, 
+Dated : Lucknow : May 19, 2017. 
+
+2. This section shall be deemed to have come into force on the Ist day of April, 2025. 
+
+
+
+2026 UTTAR PRADESH GOODS AND SERVICES TAX ACT, 2017 2 
+
+ 
+
+Compiled by State Tax Department, U.P. in Association with National Law Book Publications, Ghaziabad 
+
+2(4). "adjudicating authority" 
+
+In this Act, unless the context otherwise requires,- 
+
+(4). "adjudicating authority" means any authority, appointed or authorised 
+to pass any order or decision under this Act, but does not include the 
+Commissioner, Revisional Authority, the Authority for Advance Ruling, the 
+Appellate Authority for Advance Ruling, [the National Appellate Authority for 
+Advance Ruling]3, [the Appellate Authority, the Appellate Tribunal and the 
+Authority referred to in sub-section (2) of Section 171.]4 
+
+2(5). "agent" 
+
+In this Act, unless the context otherwise requires,- 
+
+(5). "agent" means a person, including a factor, broker, commission agent, 
+arhatia, del credere agent, an auctioneer or any other mercantile agent, by 
+whatever name called, who carries on the business of supply or receipt of 
+goods or services or both on behalf of another; 
+
+2(6). "aggregate turnover" 
+
+In this Act, unless the context otherwise requires,- 
+
+(6). "aggregate turnover" means the aggregate value of all taxable supplies 
+(excluding the value of inward supplies on which tax is payable by a person 
+on reverse charge basis), exempt supplies, exports of goods or services or both 
+and inter-State supplies of persons having the same Permanent Account 
+Number, to be computed on all India basis but excludes central tax, State tax, 
+Union territory tax, integrated tax and cess; 5 
+
+2(7). "agriculturist" 
+
+In this Act, unless the context otherwise requires,- 
+
+(7). "agriculturist" means an individual or a Hindu Undivided Family who 
+undertakes cultivation of land- 
+
+(a) by own labour, or 
+
+(b) by the labour of family, or 
+
+(c) by servants on wages payable in cash or kind or by hired labour 
+under personal supervision or the personal supervision of any member 
+
+of the family; 
+
+ 
+
+ 
+
+                                                             
+
+3. Inserted by The Uttar Pradesh Goods and Services Tax (Amendment) Act, 2020 (U.P. Act No. 
+
+5 of 2020) Published vide Notification No. 415/79-V-1-20-1(A) Dated Lucknow, March 12, 
+2020. 
+
+4. Substituted vide The Uttar Pradesh Goods and Services Tax (Amendment) Act, 2018 (U.P. Act 
+
+No. 45 of 2018) Published vide Notification No. 2577(2)/LXXIX-V-1-18-1(Ka)-23-18 Lucknow : 
+Dated : 24 December, 2018 w.e.f. 01 February, 2019 for "the Appellate Authority and the 
+Appellate Tribunal". 
+
+5. This section shall be deemed to have come into force on the Ist day of April, 2025. 
+
+
+
+2026 UTTAR PRADESH GOODS AND SERVICES TAX ACT, 2017 3 
+
+ 
+
+Compiled by State Tax Department, U.P. in Association with National Law Book Publications, Ghaziabad 
+
+ 
+
+2(8). "Appellate Authority" 
+
+In this Act, unless the context otherwise requires,- 
+
+(8). "Appellate Authority" means an authority appointed or authorised to 
+hear appeals as referred to in section 107; 
+
+2(9). "Appellate Tribunal" 
+
+In this Act, unless the context otherwise requires,- 
+
+(9). "Appellate Tribunal" means the Goods and Services Tax Appellate 
+Tribunal referred to in section 109; 
+
+2(10). "appointed day" 
+
+In this Act, unless the context otherwise requires,- 
+
+(10). "appointed day" means the date on which the provisions of this Act 
+shall come into force; 
+
+2(11). "assessment" 
+
+In this Act, unless the context otherwise requires,- 
+
+(11). "assessment" means determination of tax liability under this Act and 
+includes self-assessment, re-assessment, provisional assessment, summary 
+assessment and best judgement assessment; 
+
+2(12). "associated enterprises" 
+
+In this Act, unless the context otherwise requires,- 
+
+(12). "associated enterprises" shall have the same meaning as assigned to it 
+in section 92A of the Income-tax Act, 1961 (43 of 1961); 
+
+2(13). "audit" 
+
+In this Act, unless the context otherwise requires,- 
+
+(13). "audit" means the examination of records, returns and other documents 
+maintained or furnished by the registered person under this Act or the rules 
+made there under or under any other law for the time being in force to verify 
+the correctness of turnover declared, taxes paid, refund claimed and input tax 
+credit availed, and to assess his compliance with the provisions of this Act or 
+
+the rules made there under; 
+
+2(14). "authorised bank" 
+
+In this Act, unless the context otherwise requires,- 
+
+(14). "authorised bank" shall mean a bank or a branch of a bank authorised 
+by the Central Government to collect the tax or any other amount payable 
+under this Act; 
+
+2(15). "authorised representative" 
+
+In this Act, unless the context otherwise requires,- 
+
+(15). "authorised representative" means the representative as referred to 
+under section 116; 
+
+
+
+2026 UTTAR PRADESH GOODS AND SERVICES TAX ACT, 2017 4 
+
+ 
+
+Compiled by State Tax Department, U.P. in Association with National Law Book Publications, Ghaziabad 
+
+ 
+
+2(16). "Board" 
+
+In this Act, unless the context otherwise requires,- 
+
+(16). "Board" means the [Central Board of Indirect Taxes and Customs]6 
+constituted under the Central Boards of Revenue Act, 1963 (54 of 1963); 
+
+2(17). "business" 
+
+In this Act, unless the context otherwise requires,- 
+
+(17). "business" includes,- 
+
+(a) any trade, commerce, manufacture, profession, vocation, adventure, 
+wager or any other similar activity, whether or not it is for a pecuniary 
+benefit; 
+
+(b) any activity or transaction in connection with or incidental or 
+ancillary to sub-clause (a); 
+
+(c) any activity or transaction in the nature of sub-clause (a), whether 
+or not there is volume, frequency, continuity or regularity of such 
+transaction; 
+
+(d) supply or acquisition of goods including capital goods and services 
+in connection with commencement or closure of business; 
+
+(e) provision by a club, association, society, or any such body (for a 
+subscription or any other consideration) of the facilities or benefits to 
+its members; 
+
+(f) admission, for a consideration, of persons to any premises; 
+
+(g) services supplied by a person as the holder of an office which has 
+been accepted by him in the course or furtherance of his trade, 
+profession or vocation; 
+
+[(h) activities of a race club including by way of totalisator or a license 
+to book maker or activities of a licensed book maker in such club, 
+and]7; 
+
+(i) any activity or transaction undertaken by the Central Government, a 
+State Government or any local authority in which they are engaged as 
+
+public authorities; 
+  
+
+                                                             
+
+6. Substituted vide The Uttar Pradesh Goods and Services Tax (Amendment) Act, 2018 (U.P. Act 
+
+No. 45 of 2018) Published vide Notification No. 2577(2)/LXXIX-V-1-18-1(Ka)-23-18 Lucknow : 
+Dated : 24 December, 2018 w.e.f. 01 February, 2019 for "Central Board of Excise and 
+Customs". 
+
+7. Substituted vide The Uttar Pradesh Goods and Services Tax (Amendment) Act, 2018 (U.P. Act 
+
+No. 45 of 2018) Published vide Notification No. 2577(2)/LXXIX-V-1-18-1(Ka)-23-18 Lucknow : 
+Dated : 24 December, 2018 w.e.f. 01 February, 2019. Prior to substitution clause reads as 
+under :- 
+
+"(h) services provided by a race club by way of totalisator or a licence to book maker in such 
+club; and" 
+
+
+
+2026 UTTAR PRADESH GOODS AND SERVICES TAX ACT, 2017 5 
+
+ 
+
+Compiled by State Tax Department, U.P. in Association with National Law Book Publications, Ghaziabad 
+
+2(18). [***]8 
+
+2(19). "capital goods" 
+
+In this Act, unless the context otherwise requires,- 
+
+(19). "capital goods" means goods, the value of which is capitalised in the 
+books of account of the person claiming the input tax credit and which are 
+used or intended to be used in the course or furtherance of business; 
+
+2(20). "casual taxable person" 
+
+In this Act, unless the context otherwise requires,- 
+
+(20). "casual taxable person" means a person who occasionally undertakes 
+transactions involving supply of goods or services or both in the course or 
+furtherance of business, whether as principal, agent or in any other capacity, 
+in the taxable territory where he has no fixed place of business; 
+
+2(21). "central tax" 
+
+In this Act, unless the context otherwise requires,- 
+
+(21). "central tax" means the central goods and services tax levied under 
+section 9 of the Central Goods and Services Tax Act (Act No. 12 of 2017); 
+
+2(22). "cess" 
+
+In this Act, unless the context otherwise requires,- 
+
+(22). "cess" shall have the same meaning as assigned to it in the Goods and 
+Services Tax (Compensation to States) Act (Act No. 15 of 2017); 
+
+2(23). "chartered accountant" 
+
+In this Act, unless the context otherwise requires,- 
+
+(23). "chartered accountant" means a chartered accountant as defined in 
+clause (b) of sub-section (1) of section 2 of the Chartered Accountants Act, 
+1949 (Act No. 38 of 1949); 
+  
+
+                                                             
+
+8. Omitted by The Uttar Pradesh Goods and Services Tax (Amendment) Act, 2018 (U.P. Act No. 
+
+45 of 2018) Published vide Notification No. 2577(2)/LXXIX-V-1-18-1(Ka)-23-18 Lucknow : 
+Dated : 24 December, 2018 w.e.f. 01 February, 2019. Prior to omission clause reads as under:- 
+
+"business vertical" means a distinguishable component of an enterprise that is engaged in the 
+supply of individual goods or services or a group of related goods or services which is subject to 
+risks and returns that are different from those of the other business verticals. 
+
+Explanation.-For the purposes of this clause, factors that should be considered in determining 
+whether goods or services are related include- 
+
+(a) the nature of the goods or services; 
+
+(b) the nature of the production processes; 
+
+(c) the type or class of customers for the goods or services; 
+
+(d) the methods used to distribute the goods or supply of services; and 
+
+(e) the nature of regulatory environment (wherever applicable),including banking, insurance or 
+public utilities;" 
+
+
+
+2026 UTTAR PRADESH GOODS AND SERVICES TAX ACT, 2017 6 
+
+ 
+
+Compiled by State Tax Department, U.P. in Association with National Law Book Publications, Ghaziabad 
+
+2(24). "Commissioner" 
+
+In this Act, unless the context otherwise requires,- 
+
+(24). "Commissioner" means the Commissioner of State tax appointed under 
+section 3 and includes the Chief Commissioner, Principal Commissioner, 
+special commissioner or additional commissioner of State tax appointed under 
+Section 3; 
+
+2(25). "Commissioner in the Board" 
+
+In this Act, unless the context otherwise requires,- 
+
+(25). "Commissioner in the Board" means the Commissioner referred to in 
+section 168 of the Central Goods and Services Tax Act (Act No. 12 of 2017); 
+
+2(26). "common portal" 
+
+In this Act, unless the context otherwise requires,- 
+
+(26). "common portal" means the common goods and services tax electronic 
+
+portal referred to in section 146; 
+
+2(27). "common working days" 
+
+In this Act, unless the context otherwise requires,- 
+
+(27). "common working days" shall mean such days in succession which are 
+not declared as gazetted holidays by the Central Government or the 
+Government of Uttar Pradesh; 
+
+2(28). "company secretary" 
+
+In this Act, unless the context otherwise requires,- 
+
+(28). "company secretary" means a company secretary as defined in clause 
+(c) of subsection (1) of section 2 of the Company Secretaries Act, 1980 (Act No. 
+56 of 1980); 
+
+2(29). "competent authority" 
+
+In this Act, unless the context otherwise requires,- 
+
+(29). "competent authority" means such authority as may be notified by the 
+Government; 
+
+2(30). "composite supply" 
+
+In this Act, unless the context otherwise requires,- 
+
+(30). "composite supply" means a supply made by a taxable person to a 
+recipient consisting of two or more taxable supplies of goods or services or 
+both, or any combination thereof, which are naturally bundled and supplied 
+in conjunction with each other in the ordinary course of business, one of 
+which is a principal supply; 
+
+Illustration: Where goods are packed and transported with insurance, the 
+supply of goods, packing materials, transport 
+
+and insurance is a composite supply and supply of goods is a principal 
+supply. 
+  
+
+
+
+2026 UTTAR PRADESH GOODS AND SERVICES TAX ACT, 2017 7 
+
+ 
+
+Compiled by State Tax Department, U.P. in Association with National Law Book Publications, Ghaziabad 
+
+2(31). "consideration" 
+
+In this Act, unless the context otherwise requires,- 
+
+(31). "consideration" in relation to the supply of goods or services or both 
+includes,- 
+
+(a) any payment made or to be made, whether in money or otherwise, 
+in respect of, in response to, or for the inducement of, the supply of 
+goods or services or both, whether by the recipient or by any other 
+person but shall not include any subsidy given by the Central 
+Government or a State Government; 
+
+(b) the monetary value of any act or forbearance, in respect of, in 
+response to, or for the inducement of, the supply of goods or services or 
+both, whether by the recipient or by any other person but shall not 
+include any subsidy given by the Central Government or a State 
+Government: 
+
+Provided that a deposit given in respect of the supply of goods or services or 
+both shall not be considered as payment made for such supply unless the 
+supplier applies such deposit as consideration for the said supply; 
+
+2(32). "continuous supply of goods" 
+
+In this Act, unless the context otherwise requires,- 
+
+(32). "continuous supply of goods" means a supply of goods which is 
+provided, or agreed to be provided, continuously or on recurrent basis, under 
+a contract, whether or not by means of a wire, cable, pipeline or other 
+conduit, and for which the supplier invoices the recipient on a regular or 
+periodic basis and includes supply of such goods as the Government may, 
+subject to such conditions, as it may, by notification, specify; 
+
+2(33). "continuous supply of services" 
+
+In this Act, unless the context otherwise requires,- 
+
+(33). "continuous supply of services" means a supply of services which is 
+provided, or agreed to be provided, continuously or on recurrent basis, under 
+a contract, for a period exceeding three months with periodic payment 
+obligations and includes supply of such services as the Government may, 
+subject to such conditions, as it may, by notification, specify; 
+
+2(34). "conveyance" 
+
+In this Act, unless the context otherwise requires,- 
+
+(34). "conveyance" includes a vessel, an aircraft and a vehicle; 
+  
+
+
+
+2026 UTTAR PRADESH GOODS AND SERVICES TAX ACT, 2017 8 
+
+ 
+
+Compiled by State Tax Department, U.P. in Association with National Law Book Publications, Ghaziabad 
+
+2(35). "cost accountant" 
+
+In this Act, unless the context otherwise requires,- 
+
+(35). "cost accountant" means a cost accountant as defined in [clause (b)]9 of 
+sub-section (1) of section 2 of the Cost and Works Accountants Act, 1959 ( Act 
+No. 23 of 1959) ; 
+
+2(36). "Council" 
+
+In this Act, unless the context otherwise requires,- 
+
+(36). "Council" means the Goods and Services Tax Council established under 
+article 279A of the Constitution; 
+
+2(37). "credit note" 
+
+In this Act, unless the context otherwise requires,- 
+
+(37). "credit note" means a document issued by a registered person under 
+sub-section (1) of section 34; 
+
+2(38). "debit note" 
+
+In this Act, unless the context otherwise requires,- 
+
+(38). "debit note" means a document issued by a registered person under 
+sub section (3) of section 34; 
+
+2(39). "deemed exports" 
+
+In this Act, unless the context otherwise requires,- 
+
+(39). "deemed exports" means such supplies of goods as may be notified 
+under section 147; 
+
+2(40). "designated authority" 
+
+In this Act, unless the context otherwise requires,- 
+
+(40). "designated authority" means such authority as may be notified by the 
+Commissioner; 
+
+2(41). "document" 
+
+In this Act, unless the context otherwise requires,- 
+
+(41). "document" includes written or printed record of any sort and electronic 
+
+record as defined in clause (t) of section 2 of the Information Technology Act, 
+2000 ( Act No. 21 of 2000 ) ; 
+
+2(42). "drawback" 
+
+In this Act, unless the context otherwise requires,- 
+
+(42). "drawback" in relation to any goods manufactured in India and 
+exported, means the rebate of duty, tax or cess chargeable on any imported 
+inputs or on any domestic inputs or input services used in the manufacture of 
+such goods; 
+
+                                                             
+
+9. Substituted vide The Uttar Pradesh Goods and Services Tax (Amendment) Act, 2018 (U.P. Act 
+
+No. 45 of 2018) Published vide Notification No. 2577(2)/LXXIX-V-1-18-1(Ka)-23-18 Lucknow : 
+Dated : 24 December, 2018 w.e.f. 01 February, 2019 for "clause (c)". 
+
+
+
+2026 UTTAR PRADESH GOODS AND SERVICES TAX ACT, 2017 9 
+
+ 
+
+Compiled by State Tax Department, U.P. in Association with National Law Book Publications, Ghaziabad 
+
+2(43). "electronic cash ledger" 
+
+In this Act, unless the context otherwise requires,- 
+
+(43). "electronic cash ledger" means the electronic cash ledger referred to in 
+subsection (1) of section 49; 
+
+2(44). "electronic commerce" 
+
+In this Act, unless the context otherwise requires,- 
+
+(44). "electronic commerce" means the supply of goods or services or both, 
+including digital products over digital or electronic network; 
+
+2(45). "electronic commerce operator" 
+
+In this Act, unless the context otherwise requires,- 
+
+(45). "electronic commerce operator" means any person who owns, 
+operates or manages digital or electronic facility or platform for electronic 
+commerce; 
+
+2(46). "electronic credit ledger" 
+
+In this Act, unless the context otherwise requires,- 
+
+(46). "electronic credit ledger" means the electronic credit ledger referred to 
+in subsection (2) of section 49; 
+
+2(47). "exempt supply" 
+
+In this Act, unless the context otherwise requires,- 
+
+ (47). "exempt supply" means supply of any goods or services or both which 
+attracts nil rate of tax or which may be wholly exempt from tax under section 
+11, or under section 6 of the Integrated Goods and Services Tax Act, and 
+includes non-taxable supply (Act No. 13 of 2017); 
+
+2(48). "existing law" 
+
+In this Act, unless the context otherwise requires,- 
+
+(48). "existing law" means any law, notification, order, rule or regulation 
+relating to levy and collection of duty or tax on goods or services or both 
+passed or made before the commencement of this Act by the Legislature or 
+any Authority or person having the power to make such law, notification, 
+
+order, rule or regulation; 
+
+2(49). "family" 
+
+In this Act, unless the context otherwise requires,- 
+
+(49). "family" means,- 
+
+(i) the spouse and children of the person, and 
+
+(ii) the parents, grand-parents, brothers and sisters of the person if 
+they are wholly or mainly dependent on the said person; 
+
+  
+
+
+
+2026 UTTAR PRADESH GOODS AND SERVICES TAX ACT, 2017 10 
+
+ 
+
+Compiled by State Tax Department, U.P. in Association with National Law Book Publications, Ghaziabad 
+
+2(50). "fixed establishment" 
+
+In this Act, unless the context otherwise requires,- 
+
+(50). "fixed establishment" means a place (other than the registered place of 
+business) which is characterised by a sufficient degree of permanence and 
+suitable structure in terms of human and technical resources to supply 
+services, or to receive and use services for its own needs; 
+
+2(51). "Fund" 
+
+In this Act, unless the context otherwise requires,- 
+
+(51). "Fund" means the Consumer Welfare Fund established under section 
+57; 
+
+2(52). "goods'' 
+
+In this Act, unless the context otherwise requires,- 
+
+(52). "goods'' means every kind of movable property other than money and 
+
+securities but includes actionable claim, growing crops, grass and things 
+attached to or forming part of the land which are agreed to be severed before 
+supply or under a contract of supply; 
+
+2(53). "Government" 
+
+In this Act, unless the context otherwise requires,- 
+
+(53). "Government" means the Government of Uttar Pradesh 
+
+2(54) "Goods and Services Tax (Compensation to States) Act" 
+
+In this Act, unless the context otherwise requires,- 
+
+(54) "Goods and Services Tax (Compensation to States) Act" means the 
+Goods and Services Tax (Compensation to States) Act, 2017; 
+
+2(55). "goods and services tax practitioner" 
+
+In this Act, unless the context otherwise requires,- 
+
+(55). "goods and services tax practitioner" means any person who has been 
+approved under section 48to act as such practitioner; 
+
+2(56). "India" 
+
+In this Act, unless the context otherwise requires,- 
+
+(56). "India" means the territory of India as referred to in article 1 of the 
+Constitution, its territorial waters, seabed and sub-soil underlying such 
+waters, continental shelf, exclusive economic zone or any other maritime zone 
+as referred to in the Territorial Waters, Continental Shelf, Exclusive Economic 
+Zone and other Maritime Zones Act, 1976 (80 of 1976), and the air space 
+above its territory and territorial waters; 
+
+2(57). "Integrated Goods and Services Tax Act" 
+
+In this Act, unless the context otherwise requires,- 
+
+(57). "Integrated Goods and Services Tax Act" means the Integrated Goods 
+and Services Tax Act, 2017 (Act No. 13 of 2017); 
+  
+
+
+
+2026 UTTAR PRADESH GOODS AND SERVICES TAX ACT, 2017 11 
+
+ 
+
+Compiled by State Tax Department, U.P. in Association with National Law Book Publications, Ghaziabad 
+
+2(58). "integrated tax" 
+
+In this Act, unless the context otherwise requires,- 
+
+(58). "integrated tax" means the integrated goods and services tax levied 
+under the Integrated Goods and Services Tax Act (Act No.13 of 2017); 
+
+2(59). "input" 
+
+In this Act, unless the context otherwise requires,- 
+
+(59). "input" means any goods other than capital goods used or intended to 
+be used by a supplier in the course or furtherance of business; 
+
+2(60). "input service" 
+
+In this Act, unless the context otherwise requires,- 
+
+(60). "input service" means any service used or intended to be used by a 
+supplier in the course or furtherance of business; 
+
+2(61). "Input Service Distributor" 
+
+In this Act, unless the context otherwise requires,- 
+
+["Input Service Distributor" means an office of the supplier of goods or 
+services or both which receives tax invoices towards the receipt of input 
+services, including invoices in respect of services liable to tax under sub- 
+section (3) or sub-section (4) of section 9 [of this Act or under sub-section (3) 
+or sub-section (4) of Section 5 of the Integrated Goods and Services Tax Act, 
+2017]10, for or on behalf of distinct persons referred to in section 25, and 
+liable to distribute the input tax credit in respect of such invoices in the 
+manner provided in section 20;'.]11 
+
+2(62). "input tax" 
+
+In this Act, unless the context otherwise requires,- 
+
+(62). "input tax" in relation to a registered person, means the central tax, 
+State tax, integrated tax or Union territory tax charged on any supply of goods 
+or services or both made to him and includes- 
+
+(a) the integrated goods and services tax charged on import of goods; 
+
+(b) the tax payable under the provisions of sub-sections (3) and (4) of 
+section 9; 
+
+                                                             
+
+10. Inserted by the U.P. Goods and Services Tax (Amendment) Act, 2025 (U.P. Act no. 8 of 2025) 
+
+vide Notification No. 149 (2)/LXXIX-V-1-2025-1-ka-8-2025 Dt. 21st August, 2025 w.e.f. 
+01.04.2025. 
+
+11. Substituted by the U.P. Goods and Services Tax (Amendment) Act, 2024 (U.P. Act no. 16 of 
+
+2024) vide Notification No. 498(2)/LXXIX-V-1-2024-1-ka-28-2024 Dt. 26.12.2024. Prior to 
+substitution clause reads as under :- 
+
+(61). "Input Service Distributor" means an office of the supplier of goods or services or both 
+which receives tax invoices issued under section 31 towards the receipt of input services and 
+issues a prescribed document for the purposes of distributing the credit of central tax, State 
+tax, integrated tax or Union territory tax paid on the said services to a supplier of taxable goods 
+or services or both having the same Permanent Account Number as that of the said office; 
+
+ 
+
+
+
+2026 UTTAR PRADESH GOODS AND SERVICES TAX ACT, 2017 12 
+
+ 
+
+Compiled by State Tax Department, U.P. in Association with National Law Book Publications, Ghaziabad 
+
+(c) the tax payable under the provisions of sub-sections (3) and (4) of 
+section 5 of the Integrated Goods and Services Tax Act (Act No.13 of 
+2017); or 
+
+(d) the tax payable under the provisions of subsections (3) and (4) of 
+section 9 of the Central Goods and Services Tax Act (Act No.12 of 
+2017), but does not include the tax paid under the composition levy; 
+
+2(63). "input tax credit" 
+
+In this Act, unless the context otherwise requires,- 
+
+(63). "input tax credit" means the credit of input tax; 
+
+2(64). "intra-State supply of goods" 
+
+In this Act, unless the context otherwise requires,- 
+
+(64). "intra-State supply of goods" shall have the same meaning as assigned 
+to it in section 8 of the Integrated Goods and Services Tax Act (Act No. 13 of 
+
+2017); 
+
+2(65). "intra-State supply of services" 
+
+In this Act, unless the context otherwise requires,- 
+
+(65). "intra-State supply of services" shall have the same meaning as 
+assigned to it in section 8 of the Integrated Goods and Services Tax Act (Act 
+No. 13 of 2017); 
+
+2(66). "invoice" or "tax invoice" 
+
+In this Act, unless the context otherwise requires,- 
+
+(66). "invoice" or "tax invoice" means the tax invoice referred to in section 
+31; 
+
+2(67). "inward supply" 
+
+In this Act, unless the context otherwise requires,- 
+
+(67). "inward supply" in relation to a person, shall mean receipt of goods or 
+services or both whether by purchase, acquisition or any other means, with or 
+without consideration; 
+
+2(68). "job work" 
+
+In this Act, unless the context otherwise requires,- 
+
+(68). "job work" means any treatment or process undertaken by a person on 
+goods belonging to another registered person and the expression "job worker" 
+shall be construed accordingly; 
+
+2(69). "local authority" 
+
+In this Act, unless the context otherwise requires,- 
+
+(69). "local authority" means,- 
+
+(a) a "Panchayat" as defined in clause (d) of article 243 of the 
+Constitution; 
+
+(b) a "Municipality" as defined in clause (e) of article 243P of the 
+Constitution; 
+
+
+
+2026 UTTAR PRADESH GOODS AND SERVICES TAX ACT, 2017 13 
+
+ 
+
+Compiled by State Tax Department, U.P. in Association with National Law Book Publications, Ghaziabad 
+
+(c) a Municipal Committee, a Zilla Parishad, a District Board, and any 
+other authority legally entitled to, or entrusted by the Central 
+Government or any State Government with the control or management 
+
+of a municipal [fund]12 or local fund; 
+
+[Explanation-For the purposes of this sub-clause,— 
+
+(a) "local fund" means any fund under the control or management of an 
+authority of a local Self-Government established for discharging civic 
+functions in relation to a Panchayat area and vested by law with the 
+powers to levy, collect and appropriate any tax, duty, toll, cess or fee, 
+by whatever name called; 
+
+(b) "municipal fund" means any fund under the control or management 
+of an authority of a local Self-Government established for discharging 
+civic functions in relation to a Metropolitan area or Municipal area and 
+vested by law with the powers to levy, collect and appropriate any tax, 
+duty, toll, cess or fee, by whatever name called.]13 
+
+(d) a Cantonment Board as defined in section 3 of the Cantonments 
+Act, 2006 (Act No. 41 of 2006 ); 
+
+(e) a Regional Council or a District Council constituted under the Sixth 
+Schedule to the Constitution; 
+
+(f) a Development Board constituted under article 371 [and article 
+371J]14 of the Constitution; or 
+
+(g) a Regional Council constituted under article 371A of the 
+Constitution; 
+
+2(70). "location of the recipient of services" 
+
+In this Act, unless the context otherwise requires,- 
+
+(70). "location of the recipient of services" means,- 
+
+(a) where a supply is received at a place of business for which the 
+registration has been obtained, the location of such place of business; 
+
+(b) where a supply is received at a place other than the place of 
+business for which registration has been obtained (a fixed 
+establishment elsewhere), the location of such fixed establishment; 
+
+(c) where a supply is received at more than one establishment, whether 
+the place of business or fixed establishment, the location of the 
+establishment most directly concerned with the receipt of the supply; 
+and 
+
+                                                             
+
+12. Inserted by the U.P. Goods and Services Tax (Amendment) Act, 2025 (U.P. Act no. 8 of 2025) 
+
+vide Notification No. 149 (2)/LXXIX-V-1-2025-1-ka-8-2025 Dt. 21st August, 2025. 
+
+13. Inserted by the U.P. Goods and Services Tax (Amendment) Act, 2025 (U.P. Act no. 8 of 2025) 
+
+vide Notification No. 149 (2)/LXXIX-V-1-2025-1-ka-8-2025 Dt. 21st August, 2025. 
+
+14. Inserted by The Uttar Pradesh Goods and Services Tax (Amendment) Act, 2018 (U.P. Act No. 
+
+45 of 2018) Published vide Notification No. 2577(2)/LXXIX-V-1-18-1(Ka)-23-18 Lucknow : 
+Dated : 24 December, 2018 w.e.f. 01 February, 2019. 
+
+
+
+2026 UTTAR PRADESH GOODS AND SERVICES TAX ACT, 2017 14 
+
+ 
+
+Compiled by State Tax Department, U.P. in Association with National Law Book Publications, Ghaziabad 
+
+(d) in absence of such places, the location of the usual place of 
+residence of the recipient; 
+
+2(71). "location of the supplier of services" 
+
+In this Act, unless the context otherwise requires,- 
+
+(71). "location of the supplier of services" means,- 
+
+(a) where a supply is made from a place of business for which the 
+registration has been obtained, the location of such place of business; 
+
+(b) where a supply is made from a place other than the place of 
+business for which registration has been obtained (a fixed 
+establishment elsewhere), the location of such fixed establishment; 
+
+(c) where a supply is made from more than one establishment, whether 
+the place of business or fixed establishment, the location of the 
+establishment most directly concerned with the provisions of the 
+supply; and 
+
+(d) in absence of such places, the location of the usual place of 
+residence of the supplier; 
+
+2(72). "manufacture" 
+
+In this Act, unless the context otherwise requires,- 
+
+(72). "manufacture" means processing of raw material or inputs in any 
+manner that results in emergence of a new product having a distinct name, 
+character and use and the term "manufacturer" shall be construed 
+accordingly; 
+
+2(73). "market value" 
+
+In this Act, unless the context otherwise requires,- 
+
+(73). "market value" shall mean the full amount which a recipient of a supply 
+is required to pay in order to obtain the goods or services or both of like kind 
+and quality at or about the same time and at the same commercial level where 
+the recipient and the supplier are not related; 
+
+2(74). "mixed supply" 
+
+In this Act, unless the context otherwise requires,- 
+
+(74). "mixed supply" means two or more individual supplies of goods or 
+services, or any combination thereof, made in conjunction with each other by 
+a taxable person for a single price where such supply does not constitute a 
+composite supply. 
+
+Illustration: A supply of a package consisting of canned foods, sweets, 
+chocolates, cakes, dry fruits, aerated drinks and fruit juices when supplied for 
+a single price is a mixed supply. Each of these items can be supplied 
+separately and is not dependent on any other. It shall not be a mixed supply if 
+these items are supplied separately; 
+  
+
+
+
+2026 UTTAR PRADESH GOODS AND SERVICES TAX ACT, 2017 15 
+
+ 
+
+Compiled by State Tax Department, U.P. in Association with National Law Book Publications, Ghaziabad 
+
+2(75). "money" 
+
+In this Act, unless the context otherwise requires,- 
+
+(75). "money" means the Indian legal tender or any foreign currency, cheque, 
+promissory note, bill of exchange, letter of credit, draft, pay order, traveller 
+cheque, money order, postal or electronic remittance or any other instrument 
+recognized by the Reserve Bank of India when used as a consideration to 
+settle an obligation or exchange with Indian legal tender of another 
+denomination but shall not include any currency that is held for its 
+numismatic value; 
+
+2(76). "motor vehicle" 
+
+In this Act, unless the context otherwise requires,- 
+
+(76). "motor vehicle" shall have the same meaning as assigned to it in clause 
+(28) of section 2 of the Motor Vehicles Act, 1988 ( Act No. 59 of 1988); 
+
+2(77). "non-resident taxable person" 
+
+In this Act, unless the context otherwise requires,- 
+
+(77). "non-resident taxable person" means any person who occasionally 
+undertakes transactions involving supply of goods or services or both, 
+whether as principal or agent or in any other capacity, but who has no fixed 
+place of business or residence in India; 
+
+2(78). "non-taxable supply'' 
+
+In this Act, unless the context otherwise requires,- 
+
+(78). "non-taxable supply'' means a supply of goods or services or both which 
+is not leviable to tax under this Act or under the Integrated Goods and 
+Services Tax Act(Act No. 13 of 2017); 
+
+2(79). "non-taxable territory" 
+
+In this Act, unless the context otherwise requires,- 
+
+(79). "non-taxable territory" means the territory which is outside the taxable 
+territory; 
+
+2(80). "notification" 
+
+In this Act, unless the context otherwise requires,- 
+
+(80). "notification" means a notification published in the Official Gazette and 
+the expressions 'notify' and 'notified' shall be construed accordingly; 
+
+[(80A) "online gaming" means offering of a game on the internet or an 
+electronic network and includes online money gaming; 
+
+(80B) "online money gaming" means online gaming in which players pay or 
+deposit money or money's worth, including virtual digital assets, in the 
+expectation of winning money or money's worth, including virtual digital 
+assets, in any event including game, scheme, competition or any other activity 
+or process, whether or not its outcome or performance is based on skill, 
+
+
+
+2026 UTTAR PRADESH GOODS AND SERVICES TAX ACT, 2017 16 
+
+ 
+
+Compiled by State Tax Department, U.P. in Association with National Law Book Publications, Ghaziabad 
+
+chance or both and whether the same is permissible or otherwise under any 
+other law for the time being in force;"]15 
+
+2(81). "other territory" 
+
+In this Act, unless the context otherwise requires,- 
+
+(81). "other territory" includes territories other than those comprising in a 
+State and those referred to in sub-clauses (a) to (e) of clause (114); 
+
+2(82). "output tax" 
+
+In this Act, unless the context otherwise requires,- 
+
+(82). "output tax" in relation to a taxable person, means the tax chargeable 
+under this Act on taxable supply of goods or services or both made by him or 
+by his agent but excludes tax payable by him on reverse charge basis; 
+
+2(83). "outward supply" 
+
+In this Act, unless the context otherwise requires,- 
+
+(83). "outward supply" in relation to a taxable person, means supply of goods 
+or services or both, whether by sale, transfer, barter, exchange, licence, 
+rental, lease or disposal or any other mode, made or agreed to be made by 
+such person in the course or furtherance of business; 
+
+2(84). "person" 
+
+In this Act, unless the context otherwise requires,- 
+
+(84). "person" includes,- 
+
+(a) an individual; 
+
+(b) a Hindu Undivided Family; 
+
+(c) a company; 
+
+(d) a firm; 
+
+(e) a Limited Liability Partnership; 
+
+(f) an association of persons or a body of individuals, whether 
+incorporated or not, in India or outside India; 
+
+(g) any corporation established by or under any Central Act, State Act 
+
+or Provincial Act or a Government company as defined in clause (45) of 
+section 2 of the Companies Act, 2013 ( Act No.18 of 2013 ) ; 
+
+(h) any body corporate incorporated by or under the laws of a country 
+outside India; 
+
+(i) a co-operative society registered under any law relating to co-
+operative societies; 
+
+(j) a local authority; 
+
+                                                             
+
+15.  Inserted The Uttar Pradesh Goods And Services Tax (Second Amendment) Act, 2023 (U.P. 
+
+Act No. 19 Of 2023) Published Vide No. 579(2)/LXXIX-V-1–2023-1-ka-18-2023 Dated Lucknow, 
+December 8, 2023 
+
+ 
+
+
+
+2026 UTTAR PRADESH GOODS AND SERVICES TAX ACT, 2017 17 
+
+ 
+
+Compiled by State Tax Department, U.P. in Association with National Law Book Publications, Ghaziabad 
+
+(k) Central Government or a State Government; 
+
+(l) society as defined under the Societies Registration Act, 1860 (Act No. 
+21 of 1860 ) ; 
+
+(m) trust; and 
+
+(n) every artificial juridical person, not falling within any of the above; 
+
+2(85). "place of business" 
+
+In this Act, unless the context otherwise requires,- 
+
+(85). "place of business" includes,- 
+
+(a) a place from where the business is ordinarily carried on, and 
+includes a warehouse, a godown or any other place where a taxable 
+person stores his goods, supplies or receives goods or services or both; 
+or 
+
+(b) a place where a taxable person maintains his books of account; or 
+
+(c) a place where a taxable person is engaged in business through an 
+agent, by whatever name called; 
+
+2(86). "place of supply" 
+
+In this Act, unless the context otherwise requires,- 
+
+(86). "place of supply" means the place of supply as referred to in Chapter V 
+of the Integrated Goods and Services Tax Act (Act No. 13 of 2017); 
+
+2(87). "prescribed" 
+
+In this Act, unless the context otherwise requires,- 
+
+(87). "prescribed" means prescribed by rules made under this Act on the 
+recommendations of the Council; 
+
+2(88). "principal" 
+
+In this Act, unless the context otherwise requires,- 
+
+(88). "principal" means a person on whose behalf an agent carries on the 
+business of supply or receipt of goods or services or both; 
+
+2(89). "principal place of business" 
+
+In this Act, unless the context otherwise requires,- 
+
+(89). "principal place of business" means the place of business specified as 
+the principal place of business in the certificate of registration; 
+
+2(90). "principal supply" 
+
+In this Act, unless the context otherwise requires,- 
+
+(90). "principal supply" means the supply of goods or services which 
+constitutes the predominant element of a composite supply and to which any 
+other supply forming part of that composite supply is ancillary; 
+  
+
+
+
+2026 UTTAR PRADESH GOODS AND SERVICES TAX ACT, 2017 18 
+
+ 
+
+Compiled by State Tax Department, U.P. in Association with National Law Book Publications, Ghaziabad 
+
+2(91). "proper officer" 
+
+In this Act, unless the context otherwise requires,- 
+
+(91). "proper officer" in relation to any function to be performed under this 
+Act, means the Commissioner or the officer of the State tax who is assigned 
+that function by the Commissioner; 
+
+2(92). "quarter" 
+
+In this Act, unless the context otherwise requires,- 
+
+(92). "quarter" shall mean a period comprising three consecutive calendar 
+months, ending on the last day of March, June, September and December of a 
+calendar year; 
+
+2(93). "recipient" 
+
+In this Act, unless the context otherwise requires,- 
+
+(93). "recipient" of supply of goods or services or both, means,- 
+
+(a) where a consideration is payable for the supply of goods or services 
+or both, the person who is liable to pay that consideration; 
+
+(b) where no consideration is payable for the supply of goods, the 
+person to whom the goods are delivered or made available, or to whom 
+possession or use of the goods is given or made available; and 
+
+(c) where no consideration is payable for the supply of a service, the 
+person to whom the service is rendered, and any reference to a person 
+to whom a supply is made shall be construed as a reference to the 
+recipient of the supply and shall include an agent acting as such on 
+behalf of the recipient in relation to the goods or services or both 
+supplied; 
+
+2(94). "registered person" 
+
+In this Act, unless the context otherwise requires,- 
+
+(94). "registered person" means a person who is registered under section 
+25but does not include a person having a Unique Identity Number. 
+
+2(95). "regulations" 
+
+In this Act, unless the context otherwise requires,- 
+
+(95). "regulations" means the regulations made by the Government under 
+this Act on the recommendations of the Council; 
+
+2(96). "removal'' 
+
+In this Act, unless the context otherwise requires,- 
+
+(96). "removal'' in relation to goods, means- 
+
+(a) despatch of the goods for delivery by the supplier thereof or by any 
+other person acting on behalf of such supplier; or 
+
+(b) collection of the goods by the recipient thereof or by any other 
+person acting on behalf of such recipient; 
+
+  
+
+
+
+2026 UTTAR PRADESH GOODS AND SERVICES TAX ACT, 2017 19 
+
+ 
+
+Compiled by State Tax Department, U.P. in Association with National Law Book Publications, Ghaziabad 
+
+2(97). "return" 
+
+In this Act, unless the context otherwise requires,- 
+
+(97). "return" means any return prescribed or otherwise required to be 
+furnished by or under this Act or the rules made there under; 
+
+2(98). "reverse charge'' 
+
+In this Act, unless the context otherwise requires,- 
+
+(98). "reverse charge'' means the liability to pay tax by the recipient of supply 
+of goods or services or both instead of the supplier of such goods or services 
+or both under subsection (3) or subsection (4) of section 9,or under sub-
+section (3) or sub-section (4) of section 5 of the Integrated Goods and Services 
+Tax Act(Act No. 13 of 2017); 
+
+2(99). "Revisional Authority" 
+
+In this Act, unless the context otherwise requires,- 
+
+(99). "Revisional Authority" means an authority appointed or authorised for 
+revision of decision or orders as referred to in section 108; 
+
+2(100). "Schedule" 
+
+In this Act, unless the context otherwise requires,- 
+
+(100). "Schedule" means a Schedule appended to this Act; 
+
+2(101). "securities" 
+
+In this Act, unless the context otherwise requires,- 
+
+(101). "securities" shall have the same meaning as assigned to it in clause (h) 
+of section 2 of the Securities Contracts (Regulation) Act, 1956 ( Act No. 42 of 
+1956); 
+
+2(102). "services" 
+
+In this Act, unless the context otherwise requires,- 
+
+(102). "services" means anything other than goods, money and securities but 
+includes activities relating to the use of money or its conversion by cash or by 
+any other mode, from one form, currency or denomination, to another form, 
+currency or denomination for which a separate consideration is charged; 
+
+[EXPLANATION.-For the removal of doubts, it is hereby clarified that 
+the expression "services" includes facilitating or arranging transactions 
+in securities;]16 
+
+[(102A) "specified actionable claim" means the actionable claim involved in 
+or by way of- 
+
+(i) betting; 
+
+(ii) casinos; 
+
+                                                             
+
+16. Inserted by The Uttar Pradesh Goods and Services Tax (Amendment) Act, 2018 (U.P. Act No. 
+
+45 of 2018) Published vide Notification No. 2577(2)/LXXIX-V-1-18-1(Ka)-23-18 Lucknow : 
+Dated : 24 December, 2018 w.e.f. 01 February, 2019. 
+
+
+
+2026 UTTAR PRADESH GOODS AND SERVICES TAX ACT, 2017 20 
+
+ 
+
+Compiled by State Tax Department, U.P. in Association with National Law Book Publications, Ghaziabad 
+
+(iii) gambling; 
+
+(iv) horse racing; 
+
+(v) lottery; or 
+
+(vi) online money gaming;]17 
+
+2(103). "State" 
+
+In this Act, unless the context otherwise requires,- 
+
+(103). "State" means the State of Uttar Pradesh 
+
+2(104). "State tax" 
+
+In this Act, unless the context otherwise requires,- 
+
+(104). "State tax" means the tax levied under this Act; 
+
+2(105). "supplier" 
+
+In this Act, unless the context otherwise requires,- 
+
+(105). "supplier" in relation to any goods or services or both, shall mean the 
+person supplying the said goods or services or both and shall include an 
+agent acting as such on behalf of such supplier in relation to the goods or 
+services or both supplied; 
+
+[Provided that a person who organises or arranges, directly or indirectly, 
+supply of specified actionable claims, including a person who owns, operates 
+or manages digital or electronic platform for such supply, shall be deemed to 
+be a supplier of such actionable claims, whether such actionable claims are 
+supplied by him or through him and whether consideration in money or 
+money's worth, including virtual digital assets, for supply of such actionable 
+claims is paid or conveyed to him or through him or placed at his disposal in 
+any manner, and all the provisions of this Act shall apply to such supplier of 
+specified actionable claims, as if he is the supplier liable to pay the tax in 
+relation to the supply of such actionable claims;]18 
+
+2(106). "tax period'' 
+
+In this Act, unless the context otherwise requires,- 
+
+(106). "tax period'' means the period for which the return is required to be 
+furnished; 
+
+2(107). "Taxable person" 
+
+In this Act, unless the context otherwise requires,- 
+
+(107). "Taxable person" means a person who is registered or liable to be 
+registered under section 22 or section 24; 
+
+                                                             
+
+17 .  Inserted The Uttar Pradesh Goods And Services Tax (Second Amendment) Act, 2023 (U.P. 
+
+Act No. 19 Of 2023) Published Vide No. 579(2)/LXXIX-V-1–2023-1-ka-18-2023 Dated Lucknow, 
+December 8, 2023 
+
+18. Inserted The Uttar Pradesh Goods And Services Tax (Second Amendment) Act, 2023 (U.P. 
+
+Act No. 19 Of 2023) Published Vide No. 579(2)/LXXIX-V-1–2023-1-ka-18-2023 Dated Lucknow, 
+December 8, 2023 
+
+
+
+2026 UTTAR PRADESH GOODS AND SERVICES TAX ACT, 2017 21 
+
+ 
+
+Compiled by State Tax Department, U.P. in Association with National Law Book Publications, Ghaziabad 
+
+2(108). "Taxable supply'' 
+
+In this Act, unless the context otherwise requires,- 
+
+(108). "Taxable supply'' means a supply of goods or services or both which is 
+leviable to tax under this Act; 
+
+2(109). "taxable territory" 
+
+In this Act, unless the context otherwise requires,- 
+
+(109). "taxable territory" means the territory to which the provisions of this 
+Act apply; 
+
+2(110). "telecommunication service" 
+
+In this Act, unless the context otherwise requires,- 
+
+(110). "telecommunication service" means service of any description 
+(including electronic mail, voice mail, data services, audio text services, video 
+text services, radio paging and cellular mobile telephone services) which is 
+
+made available to users by means of any transmission or reception of signs, 
+signals, writing, images and sounds or intelligence of any nature, by wire, 
+radio, visual or other electromagnetic means; 
+
+2(111). "the Central Goods and Services Tax Act" 
+
+In this Act, unless the context otherwise requires,- 
+
+(111). "the Central Goods and Services Tax Act" means the Central Goods 
+and Services Tax Act, 2017 (Act No. 12 of 2017); 
+
+2(112). "turnover in State" or "turnover in Union territory" 
+
+In this Act, unless the context otherwise requires,- 
+
+(112). "turnover in State" or "turnover in Union territory" means the 
+aggregate value of all taxable supplies (excluding the value of inward supplies 
+on which tax is payable by a person on reverse charge basis) and exempt 
+supplies made within a State or Union territory by a taxable person, exports 
+of goods or services or both and inter-State supplies of goods or services or 
+both made from the State or Union territory by the said taxable person but 
+excludes central tax, State tax, Union territory tax, integrated tax and cess; 
+
+2(113). "usual place of residence" 
+
+In this Act, unless the context otherwise requires,- 
+
+(113). "usual place of residence" means,- 
+
+(a) in case of an individual, the place where he ordinarily resides; 
+
+(b) in other cases, the place where the person is incorporated or 
+otherwise legally constituted; 
+
+2(114). "Union territory" 
+
+In this Act, unless the context otherwise requires,- 
+
+(114). "Union territory" means the territory of,- 
+
+(a) the Andaman and Nicobar Islands; 
+
+(b) Lakshadweep; 
+
+
+
+2026 UTTAR PRADESH GOODS AND SERVICES TAX ACT, 2017 22 
+
+ 
+
+Compiled by State Tax Department, U.P. in Association with National Law Book Publications, Ghaziabad 
+
+[(c) Dadra and Nagar Haveli and Daman and Diu; 
+
+(d) Ladakh]19 
+
+(e) Chandigarh; and 
+
+(f) other territory; 
+
+Explanation - For the purposes of this Act, each of the territories specified in 
+sub-clauses (a) to (f) shall be considered to be a separate Union territory. 
+
+2(115). "Union territory tax" 
+
+In this Act, unless the context otherwise requires,- 
+
+(115). "Union territory tax" means the Union territory goods and services tax 
+levied under the Union Territory Goods and Services Tax Act(Act No. 14 of 
+2017); 
+
+2(116). "Union Territory Goods and Services Tax Act" 
+
+In this Act, unless the context otherwise requires,- 
+
+(116). "Union Territory Goods and Services Tax Act" means the Union 
+Territory Goods and Services Tax Act, 2017 (Act No. 14 of 2017); 
+
+[2(116A) "unique identification marking" 
+
+(116A) "unique identification marking" means the unique identification 
+marking referred to in clause (b) of sub-section (2) of Section 148A and 
+includes a digital stamp, digital mark or any other similar marking, which is 
+unique, secure and non-removable;]20 
+
+2(117). "valid return" 
+
+In this Act, unless the context otherwise requires,- 
+
+(117). "valid return" means a return furnished under sub-section (1) of 
+section 39 on which self-assessed tax has been paid in full; 
+
+[(117A) "virtual digital asset" shall have the same meaning as assigned to it 
+in clause (47A) of section 2 of the Income-tax Act, 1961]21 
+
+2(118). "voucher" 
+
+In this Act, unless the context otherwise requires,- 
+
+(118). "voucher" means an instrument where there is an obligation to accept 
+it as consideration or part consideration for a supply of goods or services or 
+both and where the goods or services or both to be supplied or the identities 
+
+                                                             
+
+19. Substituted vide The Uttar Pradesh Goods and Services Tax (Third Amendment) Act, 2020 
+
+(U.P. Act no. 24 of 2020) vide Notification No. 1573(2)/LXXIX-V-1-20-1(ka)-27-20 Dated 31st 
+August, 2020. Prior to substitution sub-clause reads as under :- 
+
+"(c) Dadra and Nagar Haveli and (d) Daman and Diu"". 
+
+20. Inserted by the U.P. Goods and Services Tax (Amendment) Act, 2025 (U.P. Act no. 8 of 2025) 
+
+vide Notification No. 149 (2)/LXXIX-V-1-2025-1-ka-8-2025 Dt. 21st August, 2025. 
+
+21. Inserted The Uttar Pradesh Goods And Services Tax (Second Amendment) Act, 2023 (U.P. 
+
+Act No. 19 Of 2023) Published Vide No. 579(2)/LXXIX-V-1–2023-1-ka-18-2023 Dated Lucknow, 
+December 8, 2023 
+
+
+
+2026 UTTAR PRADESH GOODS AND SERVICES TAX ACT, 2017 23 
+
+ 
+
+Compiled by State Tax Department, U.P. in Association with National Law Book Publications, Ghaziabad 
+
+of their potential suppliers are either indicated on the instrument itself or in 
+related documentation, including the terms and conditions of use of such 
+instrument; 
+
+2(119). "works contract" 
+
+In this Act, unless the context otherwise requires,- 
+
+(119). "works contract" means a contract for building, construction, 
+fabrication, completion, erection, installation, fitting out, improvement, 
+modification, repair, maintenance, renovation, alteration or commissioning of 
+any immovable property wherein transfer of property in goods (whether as 
+goods or in some other form) is involved in the execution of such contract; 
+
+2(120). In this Act, unless the context otherwise requires,- 
+
+(120). words and expressions used and not defined in this Act but defined in 
+the Integrated Goods and Services Tax Act (Act No. 13 of 2017), the Central 
+Goods and Services Tax Act (Act No. 12 of 2017), the Union Territory Goods 
+
+and Services Tax Act (Act No. 14 of 2017) and the Goods and Services Tax 
+(Compensation to States) Act (Act No. 15 of 2017)shall have the same 
+meanings as assigned to them in those Acts. 
+
+  
+
+
+
+2026 UTTAR PRADESH GOODS AND SERVICES TAX ACT, 2017 24 
+
+ 
+
+Compiled by State Tax Department, U.P. in Association with National Law Book Publications, Ghaziabad 
+
+CHAPTER II 
+
+ADMINISTRATION 
+
+3. Officers under this Act - 
+
+The Government shall, by notification, appoint the following classes of officers 
+for the purposes of this Act, namely:- 
+
+(a) Principal Commissioner, Chief Commissioner or Commissioner of 
+State tax 
+
+(b) Special Commissioners of State tax 
+
+(c) Additional Commissioners of State tax, 
+
+(d) Joint Commissioners of State tax, 
+
+(e) Deputy Commissioners of State tax, 
+
+(f) Assistant Commissioners of State tax, 
+
+(g) State tax officers and 
+
+(h) any other class of officers as it may deem fit: 
+
+Provided that, the officers appointed under the Uttar Pradesh Value Added 
+Tax Act, 2008 ( U.P. Act No. 5 of 2008) shall be deemed to be the officers 
+appointed under the provisions of this Act. 
+
+4. Appointment of officers - 
+
+(1) The Government may, in addition to the officers as may be notified under 
+section 3, appoint such persons as it may think fit to be the officers under 
+this Act. 
+
+(2) The Commissioner shall have jurisdiction over the whole of the State, the 
+Special Commissioner and an Additional Commissioner in respect of all or 
+any of the functions assigned to them, shall have jurisdiction over the whole 
+of the State or where the State Government so directs, over any local area 
+thereof, and all other officers shall, subject to such conditions as may be 
+specified, have jurisdiction over the whole of the State or over such local areas 
+as the Commissioner may, by order, specify. 
+
+5. Powers of officers - 
+
+(1) Subject to such conditions and limitations as the Commissioner may 
+impose, an officer of State tax may exercise the powers and discharge the 
+duties conferred or imposed on him under this Act. 
+
+(2) An officer of State tax may exercise the powers and discharge the duties 
+conferred or imposed under this Act on any other officer of State tax who is 
+subordinate to him. 
+
+(3) The Commissioner may, subject to such conditions and limitations as may 
+be specified in this behalf by him, delegate his powers to any other officer who 
+is subordinate to him. 
+
+(4) Notwithstanding anything contained in this section, an Appellate Authority 
+shall not exercise the powers and discharge the duties conferred or imposed 
+on any other officer of State tax. 
+
+
+
+2026 UTTAR PRADESH GOODS AND SERVICES TAX ACT, 2017 25 
+
+ 
+
+Compiled by State Tax Department, U.P. in Association with National Law Book Publications, Ghaziabad 
+
+6. Authorisation of officers of central tax as proper officer in certain 
+circumstances - 
+
+(1) Without prejudice to the provisions of this Act, the officers appointed 
+
+under the Central Goods and Services Tax Act, 2017 (Act No. 12 of 2017) are 
+authorised to be the proper officers for the purposes of this Act, subject to 
+such conditions as the Government shall, on the recommendations of the 
+Council, by notification, specify. 
+
+(2) Subject to the conditions specified in the notification issued under sub-
+section (1),- 
+
+(a) where any proper officer issues an order under this Act, he shall 
+also issue an order under the Central Goods and Services Tax Act 2017 
+(Act No. 12 of 2017), as authorised by the said Act under intimation to 
+the jurisdictional officer of central tax; 
+
+(b) where a proper officer under the Central Goods and Services Tax 
+Act, 2017 (Act No. 12 of 2017)has initiated any proceedings on a 
+subject matter, no proceedings shall be initiated by the proper officer 
+under this Act on the same subject matter. 
+
+(3) Any proceedings for rectification, appeal and revision, wherever applicable, 
+of any order passed by an officer appointed under this Act, shall not lie before 
+an officer appointed under the Central Goods and Services Tax Act, 2017(Act 
+No. 12 of 2017). 
+  
+
+
+
+2026 UTTAR PRADESH GOODS AND SERVICES TAX ACT, 2017 26 
+
+ 
+
+Compiled by State Tax Department, U.P. in Association with National Law Book Publications, Ghaziabad 
+
+CHAPTER III 
+
+LEVY AND COLLECTION OF TAX 
+
+7. Scope of supply.- 
+
+(1) For the purposes of this Act, the expression "supply" includes,- 
+
+(a) all forms of supply of goods or services or both such as sale, 
+transfer, barter, exchange, license, rental, lease or disposal made or 
+agreed to be made for a consideration by a person in the course or 
+furtherance of business; 
+
+[(aa) the activities or transactions, by a person, other than an 
+individual, to its members or constituents or vice-versa, for cash, 
+deferred payment or other valuable consideration. 
+
+Explanation.––For the purposes of this clause, it is hereby clarified that, 
+notwithstanding anything contained in any other law for the time being 
+in force or any judgment, decree or order of any Court, Tribunal or 
+
+Authority, the person and its members or constituents shall be deemed 
+to be two separate persons and the supply of activities or transactions 
+inter se shall be deemed to take place from one such person to 
+another;]22 
+
+(b) import of services for a consideration whether or not in the course 
+or furtherance of business;[and]23 
+
+(c) the activities specified in Schedule I, made or agreed to be made 
+without a consideration; [***]24 
+
+(d) [***]25 
+
+[(1A) where certain activities or transactions, constitute a supply in 
+accordance with the provisions of sub-section (1), they shall be treated 
+either as supply of goods or supply of services as referred to 
+in Schedule II.]26 
+
+(2) Notwithstanding anything contained in sub-section (1),- 
+
+(a) activities or transactions specified in Schedule III; or 
+
+                                                             
+
+22. Inserted by The Uttar Pradesh Goods and Services Tax (Amendment) Act, 2021 (U.P. Act No. 
+
+40 of 2021) Published vide Notification No. 1090(2)/LXXIX-V-1-21-1-ka-32-21 Dated Lucknow, 
+December 27, 2021 and shall be deemed to have been inserted w.e.f. 01 July, 2017. 
+
+23. Inserted by The Uttar Pradesh Goods and Services Tax (Amendment) Act, 2018 (U.P. Act No. 
+
+45 of 2018) Published vide Notification No. 2577(2)/LXXIX-V-1-18-1(Ka)-23-18 Lucknow : 
+Dated : 24 December, 2018 w.e.f. 01 July, 2017. 
+
+24. The word "and" omitted by The Uttar Pradesh Goods and Services Tax (Amendment) Act, 
+
+2018 (U.P. Act No. 45 of 2018) Published vide Notification No. 2577(2)/LXXIX-V-1-18-1(Ka)-23-
+18 Lucknow : Dated : 24 December, 2018 w.e.f. 01 July, 2017. 
+
+25. Omitted by The Uttar Pradesh Goods and Services Tax (Amendment) Act, 2018 (U.P. Act No. 
+
+45 of 2018) Published vide Notification No. 2577(2)/LXXIX-V-1-18-1(Ka)-23-18 Lucknow : 
+Dated : 24 December, 2018 w.e.f. 01 July, 2017. 
+
+26. Inserted by The Uttar Pradesh Goods and Services Tax (Amendment) Act, 2018 (U.P. Act No. 
+
+45 of 2018) Published vide Notification No. 2577(2)/LXXIX-V-1-18-1(Ka)-23-18 Lucknow : 
+Dated : 24 December, 2018 w.e.f. 01 July, 2017. 
+
+https://www.taxlok.com/online-gst-new/AC309.htm
+
+
+2026 UTTAR PRADESH GOODS AND SERVICES TAX ACT, 2017 27 
+
+ 
+
+Compiled by State Tax Department, U.P. in Association with National Law Book Publications, Ghaziabad 
+
+(b) such activities or transactions undertaken by the Central 
+Government, a State Government or any local authority in which they 
+are engaged as public authorities, as may be notified by the 
+
+Government on the recommendations of the Council, shall be treated 
+neither as a supply of goods nor a supply of services. 
+
+(3) Subject to the provisions of [sub-sections (1), (1A) and (2)]27, the 
+Government may, on the recommendations of the Council, specify, by 
+notification, the transactions that are to be treated as- 
+
+(a) a supply of goods and not as a supply of services; or 
+
+(b) a supply of services and not as a supply of goods. 
+
+8. Tax liability on composite and mixed supplies - 
+
+The tax liability on a composite or a mixed supply shall be determined in the 
+following manner, namely:- 
+
+(a) a composite supply comprising two or more supplies, one of which is a 
+
+principal supply, shall be treated as a supply of such principal supply; and 
+
+(b) a mixed supply comprising two or more supplies shall be treated as a 
+supply of that particular supply which attracts the highest rate of tax. 
+
+9. Levy and collection - 
+
+(1) Subject to the provisions of sub-section (2), there shall be levied a tax 
+called the Uttar Pradesh goods and services tax on all intra-State supplies of 
+goods or services or both, except on the supply of alcoholic liquor for human 
+consumption [and un-denatured extra neutral alcohol or rectified spirit used 
+for manufacture of alcoholic liquor, for human consumption]28, on the value 
+determined under section 15 and at such rates, not exceeding twenty per 
+cent., as may be notified by the Government on the recommendations of the 
+Council and collected in such manner as may be prescribed and shall be paid 
+by the taxable person. 
+
+(2) The State tax on the supply of petroleum crude, high speed diesel, motor 
+spirit (commonly known as petrol), natural gas and aviation turbine fuel, shall 
+be levied with effect from such date as may be notified by the Government on 
+the recommendations of the Council. 
+
+(3) The Government may, on the recommendations of the Council, by 
+
+notification, specify categories of supply of goods or services or both, the tax 
+on which shall be paid on reverse charge basis by the recipient of such goods 
+or services or both and all the provisions of this Act shall apply to such 
+recipient as if he is the person liable for paying the tax in relation to the 
+supply of such goods or services or both. 
+
+                                                             
+
+27. Inserted by The Uttar Pradesh Goods and Services Tax (Amendment) Act, 2018 (U.P. Act No. 
+
+45 of 2018) Published vide Notification No. 2577(2)/LXXIX-V-1-18-1(Ka)-23-18 Lucknow : 
+Dated : 24 December, 2018 w.e.f. 01 July, 2017. 
+
+28. Inserted by The Uttar Pradesh Goods and Services Tax (Second Amendment) Act, 2024 (U.P. 
+
+Act No. 17 of 2024) Published vide Notification No. No. 492(2)/LXXIX-V-1-2024-1-ka-31-2024 
+Lucknow : Dated : 26 December, 2024. 
+
+
+
+2026 UTTAR PRADESH GOODS AND SERVICES TAX ACT, 2017 28 
+
+ 
+
+Compiled by State Tax Department, U.P. in Association with National Law Book Publications, Ghaziabad 
+
+[(4) The Government may, on the recommendations of the Council, by 
+notification, specify a class of registered persons who shall, in respect of 
+supply of specified categories of goods or services or both received from an 
+
+unregistered supplier, pay the tax on reverse charge basis as the recipient of 
+such supply of goods or services or both, and all the provisions of this Act 
+shall apply to such recipient as if he is the person liable for paying the tax in 
+relation to such supply of goods or services or both.".]29 
+
+(5) The Government may, on the recommendations of the Council, by 
+notification, specify categories of services the tax on intra-State supplies of 
+which shall be paid by the electronic commerce operator if such services are 
+supplied through it, and all the provisions of this Act shall apply to such 
+electronic commerce operator as if he is the supplier liable for paying the tax 
+in relation to the supply of such services: 
+
+Provided that where an electronic commerce operator does not have a physical 
+presence in the taxable territory, any person representing such electronic 
+commerce operator for any purpose in the taxable territory shall be liable to 
+pay tax: 
+
+Provided further that where an electronic commerce operator does not have a 
+physical presence in the taxable territory and also he does not have a 
+representative in the said territory, such electronic commerce operator shall 
+appoint a person in the taxable territory for the purpose of paying tax and 
+such person shall be liable to pay tax. 
+
+10. Composition levy - 
+
+(1) Notwithstanding anything to the contrary contained in this Act but subject 
+to the provisions of sub-sections (3) and (4) of section 9, a registered person, 
+whose aggregate turnover in the preceding financial year did not exceed fifty 
+lakh rupees may opt to pay, [in lieu of the tax payable by him under sub-
+section (1) of section 9, an amount of tax calculated at such rate]30 as may be 
+prescribed, but not exceeding,- 
+
+(a) one per cent. of the turnover in State in case of a manufacturer, 
+
+(b) two and a half per cent. of the turnover in State in case of persons 
+engaged in making supplies referred to in clause (b) of paragraph 6 of 
+Schedule II, and 
+
+(c) half per cent. of the turnover in State in case of other suppliers, 
+subject to such conditions and restrictions as may be prescribed: 
+
+                                                             
+
+29. Substituted vide The Uttar Pradesh Goods and Services Tax (Amendment) Act, 2018 (U.P. 
+
+Act No. 45 of 2018) Published vide Notification No. 2577(2)/LXXIX-V-1-18-1(Ka)-23-18 
+Lucknow : Dated : 24 December, 2018 w.e.f. 01st July, 2017. Prior to substitution clause reads 
+as under :- 
+
+"(4) The State tax in respect of the supply of taxable goods or services or both by a supplier, 
+who is not registered, to a registered person shall be paid by such person on reverse charge 
+basis as the recipient and all the provisions of this Act shall apply to such recipient as if he is 
+the person liable for paying the tax in relation to the supply of such goods or services or both." 
+
+30. Substituted vide The Uttar Pradesh Goods and Services Tax (Amendment) Act, 2018 (U.P. 
+
+Act No. 45 of 2018) Published vide Notification No. 2577(2)/LXXIX-V-1-18-1(Ka)-23-18 
+Lucknow : Dated : 24 December, 2018 w.e.f. 01 February, 2019 for "in lieu of the tax payable 
+by him, an amount calculated at such rate". 
+
+
+
+2026 UTTAR PRADESH GOODS AND SERVICES TAX ACT, 2017 29 
+
+ 
+
+Compiled by State Tax Department, U.P. in Association with National Law Book Publications, Ghaziabad 
+
+Provided that the Government may, by notification, increase the said limit of 
+fifty lakh rupees to such higher amount, not exceeding [one crore and fifty 
+lakh rupees]31, as may be recommended by the Council. 
+
+[PROVIDED FURTHER that a person who opts to pay tax under clause (a) or 
+clause (b) or clause (c) may supply services (other than those referred to in 
+clause (b) of paragraph 6 of Schedule II), of value not exceeding ten per cent, 
+of turnover in the State in the preceding financial year or five lakh rupees, 
+whichever is higher.]32 
+
+[Explanation.––For the purposes of second proviso, the value of exempt supply 
+of services provided by way of extending deposits, loans or advances in so far 
+as the consideration is represented by way of interest or discount shall not be 
+taken into account for determining the value of turnover in a State. ]33 
+
+(2) The registered person shall be eligible to opt under sub-section (1), if,- 
+
+[(a) save as provided in sub-section (1), he is not engaged in the supply 
+of services]34; 
+
+(b) he is not engaged in making any supply of goods [or services]35 
+which are not leviable to tax under this Act; 
+
+(c) he is not engaged in making any inter-State outward supplies of 
+goods [or services]36; 
+
+(d) he is not engaged in making any supply of [omitted]37 services]38 
+through an electronic commerce operator who is required to collect tax 
+at source under section 52; [***]39 
+
+                                                             
+
+31. Substituted vide The Uttar Pradesh Goods and Services Tax (Amendment) Act, 2018 (U.P. 
+
+Act No. 45 of 2018) Published vide Notification No. 2577(2)/LXXIX-V-1-18-1(Ka)-23-18 
+Lucknow : Dated : 24 December, 2018 w.e.f. 01 February, 2019 for "one crore rupees". 
+
+32. Inserted by The Uttar Pradesh Goods and Services Tax (Amendment) Act, 2018 (U.P. Act No. 
+
+45 of 2018) Published vide Notification No. 2577(2)/LXXIX-V-1-18-1(Ka)-23-18 Lucknow : 
+Dated : 24 December, 2018 w.e.f. 01 February, 2019. 
+
+33. Inserted by The Uttar Pradesh Goods and Services Tax (Amendment) Act, 2020 (U.P. Act No. 
+
+5 of 2020) Published vide Notification No. 415/79-V-1-20-1(A) Dated Lucknow, March 12, 2020 
+w.e.f. 01 January, 2020. 
+
+34. Substituted vide The Uttar Pradesh Goods and Services Tax (Amendment) Act, 2018 (U.P. 
+
+Act No. 45 of 2018) Published vide Notification No. 2577(2)/LXXIX-V-1-18-1(Ka)-23-18 
+Lucknow : Dated : 24 December, 2018 w.e.f. 01 February, 2019. Prior to substitution clause 
+reads as under :- 
+
+"(a) he is not engaged in the supply of services other than supplies referred to in clause (b) of 
+paragraph 6 of Schedule II"; 
+
+35. Inserted by The Uttar Pradesh Goods and Services Tax (Third Amendment) Act, 2020 (U.P. 
+
+Act no. 24 of 2020) vide Notification No. 1573(2)/LXXIX-V-1-20-1(ka)-27-20 Dated 31 August, 
+2020 w.e.f. 01 January, 2021. 
+
+36. Inserted by The Uttar Pradesh Goods and Services Tax (Third Amendment) Act, 2020 (U.P. 
+
+Act no. 24 of 2020) vide Notification No. 1573(2)/LXXIX-V-1-20-1(ka)-27-20 Dated 31 August, 
+2020 w.e.f. 01 January, 2021. 
+
+37. The Words "goods or" omitted by The Uttar Pradesh Goods and Services Tax (Amendment) 
+
+Act, 2023 (U.P. Act No. 14 of 2023) Published Vide Notification No. 420(2)/LXXIX-V-1-2023-
+1(ka)-13-2023 Dated Lucknow, August 21, 2023 
+
+
+
+2026 UTTAR PRADESH GOODS AND SERVICES TAX ACT, 2017 30 
+
+ 
+
+Compiled by State Tax Department, U.P. in Association with National Law Book Publications, Ghaziabad 
+
+(e) he is not a manufacturer of such goods as may be notified by the 
+Government on the recommendations of the [Council; and]40: 
+
+[(f) he is neither a casual taxable person nor a non-resident taxable 
+
+person:]41 
+
+[(2A) Notwithstanding anything to the contrary contained in this Act, 
+but subject to the provisions of sub-sections (3) and (4) of section 9, a 
+registered person, not eligible to opt to pay tax under sub-section (1) 
+and sub-section (2), whose aggregate turnover in the preceding 
+financial year did not exceed fifty lakh rupees, may opt to pay, in lieu of 
+the tax payable by him under sub-section (1) of section 9, an amount of 
+tax calculated at such rate as may be prescribed, but not exceeding 
+three percent of the turnover in State, if he is not–– 
+
+ (a) engaged in making any supply of goods or services 
+which are not leviable to tax under this Act; 
+
+ (b) engaged in making any inter-State outward supplies of 
+
+goods or services; 
+
+ (c) engaged in making any supply of [omitted]42 services 
+through an electronic commerce operator who is required to 
+collect tax at source under section 52; 
+
+ (d) a manufacturer of such goods or supplier of such 
+services as may be notified by the Government on the 
+recommendations of the Council; and 
+
+ (e) a casual taxable person or a non-resident taxable 
+person: 
+
+ Provided that where more than one registered person are having the 
+same Permanent Account Number issued under the Income-tax Act, 196143, 
+the registered person shall not be eligible to opt for the scheme under this 
+
+                                                                                                                                                                                  
+
+38. Inserted by The Uttar Pradesh Goods and Services Tax (Third Amendment) Act, 2020 (U.P. 
+
+Act no. 24 of 2020) vide Notification No. 1573(2)/LXXIX-V-1-20-1(ka)-27-20 Dated 31 August, 
+2020 w.e.f. 01 January, 2021. 
+
+39. The word "and" omitted by The Uttar Pradesh Goods and Services Tax (Amendment) Act, 
+
+2020 (U.P. Act No. 5 of 2020) Published vide Notification No. 415/79-V-1-20-1(A) Dated 
+Lucknow, March 12, 2020 w.e.f. 01 January, 2020. 
+
+40 . Substituted by The Uttar Pradesh Goods and Services Tax (Amendment) Act, 2020 (U.P. Act 
+
+No. 5 of 2020) Published vide Notification No. 415/79-V-1-20-1(A) Dated Lucknow, March 12, 
+2020 for "Council" w.e.f. 01 January, 2020. 
+
+41. Inserted by The Uttar Pradesh Goods and Services Tax (Amendment) Act, 2020 (U.P. Act No. 
+
+5 of 2020) Published vide Notification No. 415/79-V-1-20-1(A) Dated Lucknow, March 12, 2020 
+w.e.f. 01 January, 2020 w.e.f. 01 January, 2020. 
+
+42 The Words "goods or" omitted by The Uttar Pradesh Goods and Services Tax (Amendment) 
+
+Act, 2023 (U.P. Act No. 14 of 2023) Published Vide Notification No. 420(2)/LXXIX-V-1-2023-
+1(ka)-13-2023 Dated Lucknow, August 21, 2023 
+
+43. 43 of 1961. 
+
+
+
+2026 UTTAR PRADESH GOODS AND SERVICES TAX ACT, 2017 31 
+
+ 
+
+Compiled by State Tax Department, U.P. in Association with National Law Book Publications, Ghaziabad 
+
+sub-section unless all such registered persons opt to pay tax under this sub-
+section.]44 
+
+Provided that where more than one registered person are having the same 
+
+Permanent Account Number (issued under the Income-tax Act 1961 (Act No. 
+43 of 1961)), the registered person shall not be eligible to opt for the scheme 
+under subsection (1) unless all such registered persons opt to pay tax under 
+that sub-section. 
+
+(3) The option availed of by a registered person under sub-section (1) [or sub-
+section (2A), as the case may be,]45 shall lapse with effect from the day on 
+which his aggregate turnover during a financial year exceeds the limit 
+specified under sub-section (1) [or sub-section (2A), as the case may be,]46. 
+
+(4) A taxable person to whom the provisions of subsection (1) [or, as the case 
+may be, sub-section (2A)]47 apply shall not collect any tax from the recipient 
+on supplies made by him nor shall he be entitled to any credit of input tax. 
+
+(5) If the proper officer has reasons to believe that a taxable person has paid 
+
+tax under sub-section (1) [or sub-section (2A), as the case may be,]48 despite 
+not being eligible, such person shall, in addition to any tax that may be 
+payable by him under any other provisions of this Act, be liable to a penalty 
+and the provisions of section 73 or section 74 [section 73 or section 74]49 
+shall, mutatis mutandis, apply for determination of tax and penalty. 
+
+[Explanation 1.––For the purposes of computing aggregate turnover of a 
+person for determining his eligibility to pay tax under this section, the 
+expression ―aggregate turnover‖ shall include the value of supplies 
+made by such person to the 1st day of April of a financial year up to 
+the date when he becomes liable for registration under this Act, but 
+shall not include the value of exempt supply of services provided by 
+way of extending deposits, loans or advances in so far as the 
+consideration is represented by way of interest or discount. 
+
+                                                             
+
+44. Inserted by The Uttar Pradesh Goods and Services Tax (Amendment) Act, 2020 (U.P. Act No. 
+
+5 of 2020) Published vide Notification No. 415/79-V-1-20-1(A) Dated Lucknow, March 12, 2020 
+w.e.f. 01 January, 2020. 
+
+45. Inserted by The Uttar Pradesh Goods and Services Tax (Amendment) Act, 2020 (U.P. Act No. 
+
+5 of 2020) Published vide Notification No. 415/79-V-1-20-1(A) Dated Lucknow, March 12, 2020 
+w.e.f. 01 January, 2020. 
+
+46. Inserted by The Uttar Pradesh Goods and Services Tax (Amendment) Act, 2020 (U.P. Act No. 
+
+5 of 2020) Published vide Notification No. 415/79-V-1-20-1(A) Dated Lucknow, March 12, 2020 
+w.e.f. 01 January, 2020. 
+
+47. Inserted by The Uttar Pradesh Goods and Services Tax (Amendment) Act, 2020 (U.P. Act No. 
+
+5 of 2020) Published vide Notification No. 415/79-V-1-20-1(A) Dated Lucknow, March 12, 2020 
+w.e.f. 01 January, 2020. 
+
+48. Inserted by The Uttar Pradesh Goods and Services Tax (Amendment) Act, 2020 (U.P. Act No. 
+
+5 of 2020) Published vide Notification No. 415/79-V-1-20-1(A) Dated Lucknow, March 12, 2020 
+w.e.f. 01 January, 2020. 
+
+49. Inserted by The Uttar Pradesh Goods and Services Tax (Second Amendment) Act, 2024 (U.P. 
+
+Act No. 17 of 2024) Published vide Notification No. No. 492(2)/LXXIX-V-1-2024-1-ka-31-2024 
+Lucknow : Dated : 26 December, 2024. 
+
+
+
+2026 UTTAR PRADESH GOODS AND SERVICES TAX ACT, 2017 32 
+
+ 
+
+Compiled by State Tax Department, U.P. in Association with National Law Book Publications, Ghaziabad 
+
+ Explanation 2.––For the purposes of determining the tax payable 
+by a person under this section, the expression ―turnover in State or 
+turnover in Union territory‖ shall not include the value of following 
+
+supplies, namely:–– 
+
+ (i) supplies to the first day of April of a financial year up to 
+the date when such person becomes liable for registration under 
+this Act; and 
+
+ (ii) exempt supply of services provided by way of extending 
+deposits, loans or advances in so far as the consideration is 
+represented by way of interest or discount.’.]50 
+
+11. Power to grant exemption from tax- 
+
+(1) Where the Government is satisfied that it is necessary in the public 
+interest so to do, it may, on the recommendations of the Council, by 
+notification, exempt

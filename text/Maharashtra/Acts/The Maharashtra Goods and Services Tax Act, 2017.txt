@@ -1,0 +1,2713 @@
+
+2017 : Mah. XLIII]   1 
+
+ THE MAHARASHTRA GOODS AND SERVICES TAX ACT, 2017 
+
+[Text as on 10th October 2025] 
+
+_____________ 
+
+CONTENTS 
+
+PREAMBLE.  
+
+SECTIONS. 
+
+CHAPTER I 
+
+PRELIMINARY 
+
+ 1. Short title, extent and commencement. 
+
+ 2. Definitions. 
+
+CHAPTER II 
+
+ADMINISTRATION 
+
+ 3. Officers under this Act. 
+
+ 4. Appointment of officers. 
+
+ 5. Powers of officers. 
+
+ 6. Authorisation of officers of central tax as proper officer in certain circumstances. 
+
+CHAPTER III 
+
+LEVY AND COLLECTION OF TAX 
+
+ 7. Scope of supply. 
+
+ 8. Tax liability on composite and mixed supplies. 
+
+ 9. Levy and collection. 
+
+ 10. Composition levy. 
+
+ 11. Power to grant exemption from tax. 
+
+ 11A. Power not to recover Goods and Services Tax not levied or short-levied as a result of  
+
+  general practice. 
+
+CHAPTER IV 
+
+TIME AND VALUE OF SUPPLY 
+
+ 12. Time of supply of goods. 
+
+ 13. Time of supply of services. 
+
+ 14. Change in rate of tax in respect of supply of goods or services.  
+
+ 15. Value of taxable supply. 
+
+CHAPTER V 
+
+INPUT TAX CREDIT 
+
+ 16. Eligibility and conditions for taking input tax credit. 
+
+ 17. Apportionment of credit and blocked credits. 
+
+ 18. Availability of credit in special circumstances. 
+
+ 19. Taking input tax credit in respect of inputs and capital goods sent for job work. 
+
+ 20. Manner of distribution of credit by Input Service Distributor. 
+
+
+
+2 The Maharashtra Goods and Services Tax Act, 2017 [2017 : Mah. XLIII 
+
+ 21. Manner of recovery of credit distributed in excess. 
+
+CHAPTER VI 
+
+REGISTRATION 
+
+ 22. Persons liable for registration. 
+
+ 23. Persons not liable for registration. 
+
+ 24. Compulsory registration in certain cases. 
+
+ 25. Procedure for registration. 
+
+ 26. Deemed registration. 
+
+ 27. Special provisions relating to casual taxable person and non-resident taxable person. 
+
+ 28. Amendment of registration. 
+
+ 29. Cancellation or suspension of registration. 
+
+ 30. Revocation of cancellation of registration. 
+
+CHAPTER VII 
+
+TAX INVOICE, CREDIT AND DEBIT NOTES 
+
+ 31. Tax invoice. 
+
+ 31A. Facility of digital payment to recipient. 
+
+ 32. Prohibition of unauthorised collection of tax.   
+
+ 33. Amount of tax to be indicated in tax invoice and other documents. 
+
+ 34. Credit and debit notes. 
+
+CHAPTER VIII 
+
+ACCOUNTS AND RECORDS 
+
+ 35. Accounts and other records. 
+
+ 36. Period of retention of accounts. 
+
+CHAPTER IX 
+
+RETURNS 
+
+ 37. Furnishing details of outward supplies. 
+
+ 38. Communication of details of inward supplies and input tax credit. 
+
+ 39. Furnishing of returns.  
+
+ 40. First Return. 
+
+ 41. Availment of input tax credit. 
+
+ 42. [Deleted]. 
+
+ 43. [Deleted]. 
+
+ 43A. [Deleted]. 
+
+ 44. Annual return. 
+
+ 45. Final return. 
+
+ 46. Notice to return defaulters. 
+
+ 47. Levy of late fee. 
+
+ 48. Goods and services tax practitioners. 
+
+ 
+
+
+
+2017 : Mah. XLIII]  The Maharashtra Goods and Services Tax Act, 2017 3 
+CHAPTER X 
+
+PAYMENT OF TAX 
+
+ 49. Payment of tax, interest, penalty and other amounts. 
+
+ 49A. Utilisation of input tax credit subject to certain conditions. 
+
+ 49B. Order of utilization of input tax credit. 
+
+ 50. Interest on delayed payment of tax. 
+
+ 51. Tax deduction at source. 
+
+ 52. Collection of tax at source. 
+
+ 53. Transfer of input tax credit. 
+
+ 53A. Transfer of certain amounts. 
+
+CHAPTER XI 
+
+REFUNDS 
+
+ 54. Refund of tax. 
+
+ 55. Refund in certain cases. 
+
+ 56. Interest on delayed refunds. 
+
+ 57. Consumer Welfare Fund. 
+
+ 58. Utilisation of Fund. 
+
+CHAPTER XII 
+
+ASSESSMENT 
+
+ 59. Self-assessment. 
+
+ 60. Provisional assessment. 
+
+ 61. Scrutiny of returns. 
+
+ 62. Assessment of non-filers of returns. 
+
+ 63. Assessment of unregistered persons. 
+
+ 64. Summary assessment in certain special cases. 
+
+CHAPTER XIII 
+
+AUDIT 
+
+ 65. Audit by tax authorities. 
+
+ 66. Special audit. 
+
+CHAPTER XIV 
+
+INSPECTION, SEARCH, SEIZURE AND ARREST 
+
+ 67. Power of inspection, search and seizure. 
+
+ 68. Inspection of goods in movement. 
+
+ 69. Power to arrest. 
+
+ 70. Power to summon persons to give evidence and produce documents. 
+
+ 71. Access to business premises. 
+
+
+
+4 The Maharashtra Goods and Services Tax Act, 2017 [2017 : Mah. XLIII 
+
+ 72. Officers to assist proper officers. 
+
+CHAPTER XV 
+
+DEMANDS AND RECOVERY 
+
+ 73. Determination of tax, pertaining to the period upto Financial Year 2023-24,  not paid or short 
+
+paid or erroneously refunded or input tax credit wrongly availed or utilized for any reason 
+
+other than fraud or any wilful misstatement or suppression of facts. 
+
+ 74. Determination of tax not paid or short paid or erroneously refunded or input tax credit wrongly 
+
+availed or utilised by reason of fraud or any wilful misstatement or suppression of facts. 
+
+ 74A. Determination of tax not paid or short paid or erroneously refunded or input tax credit wrongly 
+
+availed or utilised for any reason pertaining to Financial year 2024-2025 onward.   
+
+ 75. General provisions relating to determination of tax. 
+
+ 76. Tax collected but not paid to Government. 
+
+ 77. Tax wrongfully collected and paid to Central Government or State Government. 
+
+ 78. Initiation of recovery proceedings. 
+
+ 79. Recovery of tax. 
+
+ 80. Payment of tax and other amount in instalments. 
+
+ 81. Transfer of property to be void in certain cases. 
+
+ 82. Tax to be first charge on property. 
+
+ 83. Provisional attachment to protect revenue in certain cases. 
+
+ 84. Continuation and validation of certain recovery proceedings. 
+
+CHAPTER XVI 
+
+LIABILITY TO PAY IN CERTAIN CASES 
+
+ 85. Liability in case of transfer of business. 
+
+ 86. Liability of agent and principal. 
+
+ 87. Liability in case of amalgamation or merger of companies. 
+
+ 88. Liability in case of company in liquidation. 
+
+ 89. Liability of directors of private company. 
+
+ 90. Liability of partners of firm to pay tax. 
+
+ 91. Liability of guardians, trustees, etc. 
+
+ 92. Liability of Court of Wards, etc. 
+
+ 93. Special provisions regarding liability to pay tax, interest or penalty in certain cases. 
+
+ 94. Liability in other cases. 
+
+CHAPTER XVII 
+
+ADVANCE RULING 
+
+ 95. Definitions. 
+
+ 96. Constitution of Authority for Advance Ruling. 
+
+ 97. Application for advance ruling. 
+
+ 98. Procedure on receipt of application. 
+
+ 99. Constitution of Appellate Authority for Advance Ruling. 
+
+ 100. Appeal to the Appellate Authority. 
+
+
+
+2017 : Mah. XLIII]  The Maharashtra Goods and Services Tax Act, 2017 5 
+ 101. Orders of Appellate Authority. 
+
+ 102. Rectification of advance ruling. 
+
+ 103. Applicability of advance ruling. 
+
+ 104. Advance ruling to be void in certain circumstances. 
+
+ 105. Powers of Authority and Appellate Authority. 
+
+ 106. Procedure of Authority and Appellate Authority. 
+
+CHAPTER XVIII 
+
+APPEALS AND REVISION 
+
+ 107. Appeals to Appellate Authority. 
+
+ 108. Powers of Revisional Authority. 
+
+ 109. Appellate Tribunal and Benches thereof. 
+
+ 110. [Deleted]. 
+
+ 111. Procedure before Appellate Tribunal. 
+
+ 112. Appeals to Appellate Tribunal. 
+
+ 113.  Orders of Appellate Tribunal. 
+
+ 114. [Deleted]. 
+
+ 115. Interest on refund of amount paid for admission of appeal. 
+
+ 116. Appearance by authorised representative. 
+
+ 117. Appeal to High Court. 
+
+ 118. Appeal to Supreme Court. 
+
+ 119. Sums due to be paid notwithstanding appeal, etc. 
+
+ 120. Appeal not to be filed in certain cases. 
+
+ 121. Non-appealable decisions and orders. 
+
+CHAPTER XIX 
+
+OFFENCES AND PENALTIES 
+
+ 122. Penalty for certain offences. 
+
+ 122A. Penalty for failure to register certain machines used in manufacture of goods as per special 
+
+procedure. 
+
+ 122B.  Penalty for failure to comply with track and trace mechanism.  
+
+ 123. Penalty for failure to furnish information return. 
+
+ 124. Fine for failure to furnish statistics. 
+
+ 125. General penalty. 
+
+ 126. General disciplines related to penalty. 
+
+ 127. Power to impose penalty in certain cases. 
+
+ 128. Power to waive penalty or fee or both. 
+
+ 128A. Waiver of interest or penalty or both relating to demands raised under section 73 for certain 
+
+tax periods. 
+
+ 129. Detention, seizure and release of goods and conveyances in transit. 
+
+ 130. Confiscation of goods or conveyances and levy of penalty. 
+
+
+
+6 The Maharashtra Goods and Services Tax Act, 2017 [2017 : Mah. XLIII 
+
+ 131. Confiscation or penalty not to interfere with other punishments. 
+
+ 132. Punishment for certain offences. 
+
+ 133. Liability of officers and certain other persons. 
+
+ 134. Cognizance of offences. 
+
+ 135. Presumption of culpable mental state. 
+
+ 136. Relevancy of statements under certain circumstances. 
+
+ 137. Offences by Companies. 
+
+ 138. Compounding of offences. 
+
+CHAPTER XX 
+
+TRANSITIONAL PROVISIONS 
+
+ 139. Migration of existing tax payers. 
+
+ 140. Transitional arrangements for input tax credit. 
+
+ 141. Transitional provisions relating to jobwork. 
+
+ 142. Miscellaneous transitional provisions. 
+
+CHAPTER XXI 
+
+MISCELLANEOUS 
+
+ 143. Jobwork procedure. 
+
+ 144. Presumption as to documents in certain cases. 
+
+ 145. Admissibility of micro films, facsimile copies of documents and computer printouts as 
+
+documents and as evidence. 
+
+ 146. Common Portal. 
+
+ 147. Deemed Exports. 
+
+ 148. Special procedure for certain processes. 
+
+ 148A.  Track and trace mechanism for certain goods. 
+
+ 149. Goods and services tax compliance rating. 
+
+ 150. Obligation to furnish information return. 
+
+ 151. Power to call for information. 
+
+ 152. Bar on disclosure of information. 
+
+ 153. Taking assistance from an expert. 
+
+ 154. Power to take samples. 
+
+ 155. Burden of proof. 
+
+ 156. Persons deemed to be public servants. 
+
+ 157. Protection of action taken under this Act. 
+
+ 158. Disclosure of information by a public servant. 
+
+ 158A. Consent based sharing of information furnished by taxable person. 
+
+ 159. Publication of information in respect of persons in certain cases. 
+
+ 160. Assessment proceedings, etc. not to be invalid on certain grounds. 
+
+ 161. Rectification of errors apparent on the face of record. 
+
+
+
+2017 : Mah. XLIII]  The Maharashtra Goods and Services Tax Act, 2017 7 
+ 162. Bar on jurisdiction of civil courts. 
+
+ 163. Levy of fee. 
+
+ 164. Power of Government to make rules. 
+
+ 165. Power to make regulations. 
+
+ 166. Laying of rules, regulations and notifications. 
+
+ 167. Delegation of powers. 
+
+ 168. Power to issue instructions or directions. 
+
+ 168A. Power of Government to extend time limit in special circumstances. 
+
+ 169. Service of notice in certain circumstances. 
+
+ 170. Rounding off of tax, etc. 
+
+ 171. Antiprofiteering measure. 
+
+ 172. Removal of difficulties. 
+
+ 173. Repeals. 
+
+ 174. Savings. 
+
+  SCHEDULE I 
+
+  SCHEDULE II 
+
+  SCHEDULE III 
+
+ 
+
+ 
+
+ 
+
+  
+
+
+
+8 The Maharashtra Goods and Services Tax Act, 2017 [2017 : Mah. XLIII 
+
+  
+
+
+
+2017 : Mah. XLIII]  The Maharashtra Goods and Services Tax Act, 2017 9 
+LIST OF AMENDMENT ACTS 
+
+ 1.  Amended by Removal of Difficulties Order No. 1/2017, dated 13th October 2017.  
+
+ 2. Amended by Mah.  26 of 2018 (1-4-2018) 
+
+ 3. Amended by Mah.  67 of 20181, 2, 3 
+
+ 4. Amended by Second Removal of Difficulties Order No. 2/2018, dated 31st December 2018.  
+
+ 5. Amended by Second Removal of Difficulties Order No. 3/2018, dated 31st December 2018. 
+
+ 6. Amended by Removal of Difficulties Order No. 4/2018, dated 31st December 2018. 
+
+ 7. Amended by Removal of Difficulties Order No. 1/2019, dated 4th February 2019. 
+
+ 8. Amended by Second Removal of Difficulties Order No. 2/2019, dated 4th February 2019. 
+
+ 9. Amended by Removal of Difficulty Order No. 3/2019, dated 8th March 2019. 
+
+ 10. Amended by Fourth Removal of Difficulties Order No. 4/2019, dated 30th March 2019. 
+
+ 11. Amended by Fifth Removal of Difficulties Order No. 5/2019, dated 23rd April 2019. 
+
+ 12. Amended by Sixth Removal of Difficulties Order No. 6/2019, dated 4th July 2019. 
+
+ 13. Amended by Removal of Difficulties Order No. 7/2019, dated 19th August 2019. 
+
+ 14. Amended by Mah.  31 of 20194, 5, 6, 7 
+
+ 15. Amended by Eight Removal of Difficulties Order No. 8/2019, dated 2nd January 2020. 
+
+ 16. Amended by Ninth Removal of Difficulties Order No. 9/2019, dated 6th January 2020. 
+
+ 17. Amended by Tenth Removal of Difficulties Order No. 10/2019, dated 6th January 2020. 
+
+ 18. Amended by Mah.  5 of 2020 (5-2-2020) 
+
+ 19. Amended by Removal of Difficulties Order No. 1/2020, dated 17th July 2020. 
+
+ 20. Amended by Mah.  22 of 2020 (12-5-2020) 
+
+ 21. Amended by Mah.  23 of 20208, 9, 10, 11 
+
+ 22. Amended by Mah.  13 of 2021 
+
+ 23. Amended by Mah.  39 of 202212 
+
+                                                   
+1  Maharashtra Ordinance No. XXII of 2018 was repealed by Mah. 67 of 2018, s. 32. 
+2  1st February 2018, the date on which provision of Mah. 67 of 2018 has come into force except s. 8(b), 17, 18 and 20(a) 
+
+vide Government Notification, Finance Department, No. GST-1019/C.R. 15/Taxation-1, dated 30th January 2019. 
+3  Sections 8(b), 17, 18 and 20(a) of this Act have not come into force till 1st January 2024, therefore, the amendments carried 
+
+out by these sections are not incorporated. 
+4  Sections 2 and 13 to 20 of this Act have not come into force till 1st January 2024, therefore, the amendments carried out 
+
+by these sections are not incorporated. 
+5  Section 7 of Mah. 31 of 2019 came into force w.e.f. 10th January 2020 vide Government Notification, Finance Department, 
+
+No. GST-1020/C.R. 99/Taxation-1, dated 20th November 2020. 
+6  Sections 3 to 6, 8, 9, 11, 12 and 21 of Mah. 31 of 2019 came into force on the 1st January 2020 by Mah. 5 of 2020, s. 2. 
+7  Section 10 of Mah. 31 of 2019 came into force w.e.f. 1st September 2020 vide Government Notification, Finance 
+
+Department, No. GST-1020/CR. 81/Taxation-1, dated 2nd September 2020. 
+8  Maharashtra Ordinance No. XI of 2020 was repealed by Mah. 23 of 2020, s. 15. 
+9  Section 2 and 12 of Mah. 23 of 2020 came into force on 30th June 2020 vide Government Notification, Finance Department 
+
+No. GST-1020/C.R. 107B/Taxation-1, dated 7th December 2020. 
+10  Section 11 of Mah. 23 of 2020 came into force on 18th May 2020 vide Government Notification, Finance Department No. 
+
+GST/1020/C.R. 107A/Taxation-1, dated 7th December 2020. 
+11  Sections 3, 4, 5, 6, 7, 8, 9, 10 and 13 of Mah. 23 of 2020 came into force on 1st January 2021 vide Government Notification, 
+
+Finance Department No. GST-1020/C.R. 119/Taxation-1, dated 4th January 2021. 
+12  Sections 2 to 15, except section 13, of Mah. 39 of 2022, came into force w.e.f. 1st October 2022, vide Government 
+
+Notification, Finance Department, No. GST-1022/C.R. 41/Taxation-1, dated 13th October 2022. 
+
+ 
+
+Note.- The date mentioned in the bracket indicates the date of commencement of the Act. 
+
+
+
+10 The Maharashtra Goods and Services Tax Act, 2017 [2017 : Mah. XLIII 
+
+ 24. Amended by Mah. 32 of 20231, 2 
+
+ 25. Amended by Mah.  1 of 20243, 4 
+
+ 26. Amended by Mah.  8 of 20255, 6, 7, 8, 9,10 
+
+ 27. Amended by Mah.  39 of 202511 
+
+ 
+
+ 
+
+  
+
+                                                   
+1  Sections 2 to 23 (except sections 14 to 18) of Mah. 32 of 2023, came into force w.e.f. 1st October 2023, vide Government 
+
+Notification, Finance Department, No. GST.1023/C.R.42/Taxation-1, dated the 22nd August 2023. 
+2  Sections 14 to 18 of Mah. 32 of 2023, came into force w.e.f. 1st August 2023, vide Government Notification, Finance 
+
+Department, No. GST.1023/C.R.42/Taxation-1, dated the 22nd August 2023. 
+3  Maharashtra Ordinance No. VII of 2023 was repealed by Mah. 1 of 2024, s. 6. 
+4  Provisions of the Mah. Ord. VII of 2023 came into force w.e.f. 1st October 2023, vide Government Notification, Finance 
+
+Department, No. MGST-1023/C.R. 52/Taxation-1, dated 16th October 2023. 
+5  Maharashtra Ordinance No. IX of 2024 was repealed by Mah. 8 of 2025, s. 41. 
+6  Section 40 of Mah. 8 of 2025 reads as under:— 
+
+  40. No refund of tax paid or input tax credit reversed.— No refund shall be made of all the tax paid or the input 
+
+tax credit reversed, which would not have been so paid, or not reversed, had section 7 of this Act been in force at all 
+
+material times. 
+7  Section 35 of Mah. 8 of 2025, came into force w.e.f. 1st October 2024, vide Government Notification, Finance Department, 
+
+No. MGST-1025/C.R.-03/Taxation-1, dated the 28th January 2025. 
+8  Sections 2 and 9 of Mah. 8 of 2025, came into force w.e.f. 1st April 2025, vide Government Notification, Finance 
+
+Department, No. MGST-1025/C.R.-03/Taxation-1, dated the 28th January 2025. 
+9  Sections 7, 32, 38 and 40 of Mah. 8 of 2025, came into force w.e.f. 1st September 2024, vide Government Notification, 
+
+Finance Department, No. MGST-1025/C.R.-03/Taxation-1, dated the 28th January 2025. 
+10  Sections 3 to 6, 8, 10 to 31, 33, 34, 36, 37 and 39 of Mah. 8 of 2025, came into force w.e.f. 1st November 2024, vide 
+
+Government Notification, Finance Department, No. MGST-1025/C.R.-03/Taxation-1, dated the 28th January 2025. 
+11  Clauses (ii) and (iii) of section 2, sections 3 to 5 and sections 7 to 15 of Mah. 39 of 2025, came into force w.e.f. 1st October 
+
+2025, vide Government Notification, Finance Department, No. MGST.2025/C.R.-36(3)/Taxation-1, dated the 1st October 
+
+2025. 
+
+ 
+
+Note.- The date mentioned in the bracket indicates the date of commencement of the Act. 
+
+
+
+2017 : Mah. XLIII]  The Maharashtra Goods and Services Tax Act, 2017 11 
+MAHARASHTRA ACT No. XLIII OF 20171 
+
+[THE MAHARASHTRA GOODS AND SERVICES TAX ACT, 2017.] 
+
+[This Act received the assent of the Governor on the 15th June 2017; assent was first  
+
+published in the Maharashtra Government Gazette, Part IV, on the 15th June 2017.] 
+
+An Act to make provisions for levy and collection of tax on intra-State  
+
+supply of goods or, services or, both in the State of Maharashtra  
+
+and the matters connected therewith or incidental thereto. 
+
+WHEREAS, it is expedient to make provisions for levy and collection of tax on intra-State supply 
+
+of goods or, services or, both in the State of Maharashtra and the matters connected therewith or 
+
+incidental thereto; it is hereby enacted in the Sixty-eighth Year of the Republic of India as follows :— 
+
+CHAPTER I 
+
+PRELIMINARY 
+
+1.  Short title, extent and commencement.–– (1) This Act may be called the Maharashtra Goods 
+
+and Services Tax Act, 2017.  
+
+(2) It extends to the whole of the State of Maharashtra.  
+
+(3) It shall come into force on such 2date as the State Government may, by notification in the 
+
+Official Gazette, appoint:  
+
+Provided that different 3dates may be appointed for different provisions of this Act and any 
+
+reference in any such provision to the commencement of this Act shall be construed as a reference to the 
+
+coming into force of that provision. 
+
+2.  Definitions.–– In this Act, unless the context otherwise requires,––  
+
+(1) “actionable claim” shall have the same meaning as assigned to it in section 3 of the Transfer of 
+
+Property Act, 1882 (4 of 1882);  
+
+(2) “address of delivery” means the address of the recipient of goods or services or both indicated 
+
+on the tax invoice issued by a registered person for delivery of such goods or services or both;  
+
+(3) “address on record” means the address of the recipient as available in the records of the  
+
+supplier;  
+
+(4) “adjudicating authority” means any authority, appointed or authorised to pass any order or 
+
+decision under this Act, but does not include the Commissioner, Revisional Authority, the Authority for 
+
+Advance Ruling, the Appellate Authority for Advance Ruling, 4[the Appellate Authority, the Appellate 
+
+Tribunal and the Authority referred to in sub-section (2) of section 171];  
+
+(5) “agent” means a person, including a factor, broker, commission agent, arhatia, del credere 
+
+agent, an auctioneer or any other mercantile agent, by whatever name called, who carries on the business 
+
+of supply or receipt of goods or services or both on behalf of another;  
+
+(6) “aggregate turnover” means the aggregate value of all taxable supplies (excluding the value of 
+
+inward supplies on which tax is payable by a person on reverse charge basis), exempt supplies, exports 
+
+of goods or services or both and inter-State supplies of persons having the same Permanent Account 
+
+Number, to be computed on all India basis but excludes Central tax, State tax, Union territory tax, 
+
+integrated tax and cess; 
+
+                                                   
+1  For Statement of Objects and Reasons of the L. A. Bill No. XXXVI of 2017, see Maharashtra Government Gazette, 2017, 
+
+Extraordinary, Part V-A, pages 113-115, dated 12th May 2017.  
+2  Sections 1, 2, 3, 4, 5, 10, 22, 23, 24, 25, 26, 27, 28, 29, 30, 139, 146 and 164 came into force w.e.f. 22nd June 2017 vide 
+
+Government Notification, Finance Department No. GST 1017/CR 94(A)/Taxation-1, dated the 21st June 2017. 
+3  Sections 6 to 9, 11, 21, 31 to 41, 42 except the proviso to sub-section (9) of section 42, 43 except the proviso to  
+
+sub-section (9) of section 43, 44 to 50, 53 to 138, 140 to 145, 147 to 163, 165 to 174 came into force  w.e.f. 1st July 2017 
+
+vide Government Notification, Finance Department No. MGST. 1017/CR 103/Taxation-1, dated the 29th June 2017. 
+4  These words, brackets and figures were substituted for the words “the Appellate Authority and the Appellate Tribunal”  
+
+by Mah. 67 of 2018, s. 2(a), w.e.f. 1st February 2019. 
+
+
+
+12 The Maharashtra Goods and Services Tax Act, 2017 [2017 : Mah. XLIII 
+
+(7) “agriculturist” means an individual or a Hindu Undivided Family who undertakes  
+
+cultivation of land—  
+
+(a) by own labour, or  
+
+(b) by the labour of family, or  
+
+(c) by servants on wages payable in cash or kind or by hired labour under personal supervision 
+
+or the personal supervision of any member of the family;  
+
+(8) “Appellate Authority” means an authority appointed or authorised to hear appeals as referred 
+
+to in section 107;  
+
+(9) “Appellate Tribunal” means the Goods and Services Tax Appellate Tribunal referred to in 
+
+section 109;  
+
+(10) “appointed day” means the date on which the provisions of this Act shall come into force;  
+
+(11) “assessment” means determination of tax liability under this Act and includes  
+
+self-assessment, re-assessment, provisional assessment, summary assessment and best judgement 
+
+assessment;  
+
+(12) “associated enterprises” shall have the same meaning as assigned to it in section 92A of the 
+
+Income-tax Act, 1961 (43 of 1961);  
+
+(13) “audit” means the examination of records, returns and other documents maintained or 
+
+furnished by the registered person under this Act or the rules made thereunder or under any other law for 
+
+the time being in force to verify the correctness of turnover declared, taxes paid, refund claimed and 
+
+input tax credit availed, and to assess his compliance with the provisions of this Act or the rules made 
+
+thereunder;  
+
+(14) “authorised bank” shall mean a bank or a branch of a bank authorised by the Central 
+
+Government to collect the tax or any other amount payable under this Act;  
+
+(15) “authorised representative” means the representative as referred to under section 116;  
+
+(16) “Board” means the 1[Central Board of Indirect Taxes and Customs] constituted under the 
+
+Central Boards of Revenue Act, 1963 (54 of 1963);  
+
+(17) “business” includes––  
+
+(a) any trade, commerce, manufacture, profession, vocation, adventure, wager or any other 
+
+similar activity, whether or not it is for a pecuniary benefit;  
+
+(b) any activity or transaction in connection with or incidental or ancillary to  
+
+sub-clause (a);  
+
+(c) any activity or transaction in the nature of sub-clause (a), whether or not there is volume, 
+
+frequency, continuity or regularity of such transaction;  
+
+(d) supply or acquisition of goods including capital goods and services in connection with 
+
+commencement or closure of business;  
+
+(e) provision by a club, association, society, or any such body (for a subscription or any other 
+
+consideration) of the facilities or benefits to its members;  
+
+(f) admission, for a consideration, of persons to any premises;  
+
+(g) services supplied by a person as the holder of an office which has been accepted by him 
+
+in the course or furtherance of his trade, profession or vocation;  
+
+2[(h) activities of a race club including by way of totalisator or a license to book maker or 
+
+activities of a licensed book maker in such club; and]  
+
+                                                   
+1  These words were substituted for the words “Central Board of Excise and Customs” by Mah. 67 of 2018, s. 2(b), w.e.f.  
+
+1st February 2019. 
+2  This sub-clause was substituted by Mah. 67 of 2018, s. 2(c), w.e.f. 1st February 2019. 
+
+
+
+2017 : Mah. XLIII]  The Maharashtra Goods and Services Tax Act, 2017 13 
+(i) any activity or transaction undertaken by the Central Government, a State Government or 
+
+any local authority in which they are engaged as public authorities;  
+
+1[* * *] 
+
+(19) “capital goods” means goods, the value of which is capitalised in the books of account of the 
+
+person claiming the input tax credit and which are used or intended to be used in the course or furtherance 
+
+of business;  
+
+(20) “casual taxable person” means a person who occasionally undertakes transactions involving 
+
+supply of goods or services or both in the course or furtherance of business, whether as principal, agent 
+
+or in any other capacity, in the taxable territory where he has no fixed place of business;  
+
+(21) “central tax” means the central goods and services tax levied under section 9 of the Central 
+
+Goods and Services Tax Act;  
+
+(22) “cess” shall have the same meaning as assigned to it in the Goods and Services Tax 
+
+(Compensation to States) Act;  
+
+(23) “chartered accountant” means a chartered accountant as defined in clause (b) of sub-section 
+
+(1) of section 2 of the Chartered Accountants Act, 1949 (38 of 1949);  
+
+(24) “Commissioner” means the Commissioner of State tax appointed under section 3 and includes 
+
+the Principal Commissioner or Chief Commissioner of State tax appointed under section 3;  
+
+(25) “Commissioner in the Board” means the Commissioner referred to in section 168 of the 
+
+Central Goods and Services Tax Act;  
+
+(26) “common portal” means the common goods and services tax electronic portal referred to in 
+
+section 146;  
+
+(27) “common working days” shall mean such days in succession which are not declared as 
+
+gazetted holidays by the Central Government or the Government of Maharashtra;  
+
+(28) “company secretary” means a company secretary as defined in clause (c) of sub-section (1) of 
+
+section 2 of the Company Secretaries Act, 1980 (56 of 1980);   
+
+(29) “competent authority” means such authority as may be notified by the Government;  
+
+(30) “composite supply” means a supply made by a taxable person to a recipient consisting of two 
+
+or more taxable supplies of goods or services or both, or any combination thereof, which are naturally 
+
+bundled and supplied in conjunction with each other in the ordinary course of business, one of which is 
+
+a principal supply.  
+
+Illustration.— Where goods are packed and transported with insurance, the supply of goods, 
+
+packing materials, transport and insurance is a composite supply and supply of goods is a principal 
+
+supply;  
+
+(31) “consideration” in relation to the supply of goods or services or both includes–– 
+
+(a) any payment made or to be made, whether in money or otherwise, in respect of, in response 
+
+to, or for the inducement of, the supply of goods or services or both, whether by the recipient or by 
+
+any other person but shall not include any subsidy given by the Central Government or a State 
+
+Government;  
+
+(b) the monetary value of any act or forbearance, in respect of, in response to, or for the 
+
+inducement of, the supply of goods or services or both, whether by the recipient or by any other 
+
+person but shall not include any subsidy given by the Central Government or a State Government:  
+
+Provided that a deposit given in respect of the supply of goods or services or both shall not be 
+
+considered as payment made for such supply unless the supplier applies such deposit as 
+
+consideration for the said supply; 
+
+(32) “continuous supply of goods” means a supply of goods which is provided, or agreed to be 
+provided, continuously or on recurrent basis, under a contract, whether or not by means of a wire, cable, 
+
+                                                   
+1  Clause (18) was deleted by Mah. 67 of 2018, s. 2(d), w.e.f. 1st February 2019. 
+
+
+
+14 The Maharashtra Goods and Services Tax Act, 2017 [2017 : Mah. XLIII 
+
+pipeline or other conduit, and for which the supplier invoices the recipient on a regular or periodic basis 
+and includes supply of such goods as the Government may, subject to such conditions, as it may, by 
+notification, specify;  
+
+(33) “continuous supply of services” means a supply of services which is provided, or agreed to be 
+provided, continuously or on recurrent basis, under a contract, for a period exceeding three months with 
+periodic payment obligations and includes supply of such services as the Government may, subject to 
+such conditions, as it may, by notification, specify;  
+
+(34) “conveyance” includes a vessel, an aircraft and a vehicle;  
+
+(35) “cost accountant” means a cost accountant as defined in 1[clause (b)] of sub-section (1) of 
+section 2 of the Cost and Works Accountants Act, 1959 (23 of 1959);  
+
+(36) “Council” means the Goods and Services Tax Council established under article 279A of the 
+Constitution;  
+
+(37) “credit note” means a document issued by a registered person under sub-section (1) of  
+section 34;  
+
+(38) “debit note” means a document issued by a registered person under sub-section (3) of  
+section 34;  
+
+(39) “deemed exports” means such supplies of goods as may be notified under  
+section 147;  
+
+(40) “designated authority” means such authority as may be notified by the Commissioner;  
+
+(41) “document” includes written or printed record of any sort and electronic record as defined in 
+clause (t) of section 2 of the Information Technology Act, 2000 (21 of 2000);  
+
+(42) “drawback” in relation to any goods manufactured in India and exported, means the rebate of 
+duty, tax or cess chargeable on any imported inputs or on any domestic inputs or input services used in 
+the manufacture of such goods;  
+
+(43) “electronic cash ledger” means the electronic cash ledger referred to in sub-section (1) of 
+section 49;  
+
+(44) “electronic commerce” means the supply of goods or services or both, including digital 
+products over digital or electronic network;  
+
+(45) “electronic commerce operator” means any person who owns, operates or manages digital or 
+electronic facility or platform for electronic commerce;  
+
+(46) “electronic credit ledger” means the electronic credit ledger referred to in sub-section (2) of 
+section 49;  
+
+(47) “exempt supply” means supply of any goods or services or both which attracts nil rate of tax 
+or which may be wholly exempt from tax under section 11, or under section 6 of the Integrated Goods 
+and Services Tax Act, and includes non-taxable supply;  
+
+(48) “existing law” means any law, notification, order, rule or regulation relating to levy and 
+collection of duty or tax on goods or services or both passed or made before the commencement of this 
+Act by the Legislature or any Authority or person having the power to make such law, notification, order, 
+rule or regulation;  
+
+(49) “family” means,— 
+
+(i) the spouse and children of the person, and 
+
+(ii) the parents, grand-parents, brothers and sisters of the person if they are wholly or mainly 
+dependent on the said person; 
+
+(50) “fixed establishment” means a place (other than the registered place of business) which is 
+
+characterised by a sufficient degree of permanence and suitable structure in terms of human and technical 
+
+resources to supply services, or to receive and use services for its own needs;  
+
+                                                   
+1  These word, brackets and letter were substituted for the words, brackets and letter “clause (c)” by Mah. 67 of 2018,  
+
+s. 2(e), w.e.f. 1st February 2019. 
+
+
+
+2017 : Mah. XLIII]  The Maharashtra Goods and Services Tax Act, 2017 15 
+(51) “Fund” means the Consumer Welfare Fund established under section 57;  
+
+(52) “goods’’ means every kind of movable property other than money and securities but includes 
+
+actionable claim, growing crops, grass and things attached to or forming part of the land which are agreed 
+
+to be severed before supply or under a contract of supply;  
+
+(53) “Government” means the Government of Maharashtra;  
+
+(54) “Goods and Services Tax (Compensation to States) Act” means the Goods and Services Tax 
+
+(Compensation to States) Act, 2017 (15 of 2017);  
+
+(55) “goods and services tax practitioner” means any person who has been approved under section 
+
+48 to act as such practitioner;  
+
+(56) “India” means the territory of India as referred to in article 1 of the Constitution, its territorial 
+
+waters, seabed and sub-soil underlying such waters, continental shelf, exclusive economic zone or any 
+
+other maritime zone as referred to in the Territorial Waters, Continental Shelf, Exclusive Economic Zone 
+
+and other Maritime Zones Act, 1976 (80 of 1976), and the air space above its territory and territorial 
+
+waters;  
+
+(57) “Integrated Goods and Services Tax Act” means the Integrated Goods and Services Tax Act, 
+
+2017 (13 of 2017);  
+
+(58) “integrated tax” means the integrated goods and services tax levied under the Integrated Goods 
+
+and Services Tax Act;  
+
+(59) “input” means any goods other than capital goods used or intended to be used by a supplier in 
+
+the course or furtherance of business;  
+
+(60) “input service” means any service used or intended to be used by a supplier in the course or 
+
+furtherance of business;  
+
+1[(61) “Input Service Distributor” means an office of the supplier of goods or services or both which 
+
+receives tax invoices towards the receipt of input services, including invoices in respect of services liable 
+
+to tax under sub-section (3) or sub-section (4) of section 9 2[of this Act or under sub-section (3) or  
+
+sub-section (4) of section 5 of the Integrated Goods and Services Tax Act,] for or on behalf of distinct 
+
+persons referred to in section 25, and liable to distribute the input tax credit in respect of such invoices 
+
+in the manner provided in section 20];  
+
+(62) “input tax” in relation to a registered person, means the central tax, State tax, integrated tax or 
+
+Union territory tax charged on any supply of goods or services or both made to him and includes— 
+
+(a) the integrated goods and services tax charged on import of goods;  
+
+(b) the tax payable under the provisions of sub-sections (3) and (4) of section 9;  
+
+(c) the tax payable under the provisions of sub-sections (3) and (4) of section 5 of the 
+
+Integrated Goods and Services Tax Act; or  
+
+(d) the tax payable under the provisions of sub-sections (3) and (4) of section 9 of the Central 
+
+Goods and Services Tax Act,  
+
+but does not include the tax paid under the composition levy; 
+
+(63) “input tax credit” means the credit of input tax;  
+
+(64) “intra-State supply of goods” shall have the same meaning as assigned to it in section 8 of the 
+
+Integrated Goods and Services Tax Act; 
+
+(65) “intra-State supply of services” shall have the same meaning as assigned to it in section 8 of 
+
+the Integrated Goods and Services Tax Act;  
+
+(66) “invoice” or “tax invoice” means the tax invoice referred to in section 31;  
+
+                                                   
+1  This clause was substituted by Mah. 8 of 2025, s. 2, w.e.f. 1st April 2025. 
+2  These words, brackets and figures were inserted and shall be deemed to have been inserted with effect from 1st April 2025 
+
+by Mah. 39 of 2025, s. 2(i). 
+
+
+
+16 The Maharashtra Goods and Services Tax Act, 2017 [2017 : Mah. XLIII 
+
+(67) “inward supply” in relation to a person, shall mean receipt of goods or services or both whether 
+
+by purchase, acquisition or any other means, with or without consideration;  
+
+(68) “job work” means any treatment or process undertaken by a person on goods belonging to 
+
+another registered person and the expression “job worker” shall be construed accordingly;  
+
+(69) “local authority” means––  
+
+(a) a “Panchayat” as defined in clause (d) of article 243 of the Constitution;  
+
+(b) a “Municipality” as defined in clause (e) of article 243P of the Constitution;  
+
+(c) a Municipal Committee, a Zilla Parishad, a District Board, and any other authority legally 
+
+entitled to, or entrusted by the Central Government or any State Government with the control or 
+
+management of a municipal 1[fund] or local fund; 
+
+ 2[Explanation.— For the purposes of this sub-clause,—  
+
+(a) “local fund” means any fund under the control or management of an authority of a 
+
+local self-government established for discharging civic functions in relation to a Panchayat 
+
+area and vested by law with the powers to levy, collect and appropriate any tax, duty, toll, 
+
+cess or fee, by whatever name called;  
+
+(b) “municipal fund” means any fund under the control or management of an authority 
+
+of a local self-government established for discharging civic functions in relation to a 
+
+Metropolitan area or Municipal area and vested by law with the powers to levy, collect and 
+
+appropriate any tax, duty, toll, cess or fee, by whatever name called;] 
+
+(d) a Cantonment Board as defined in section 3 of the Cantonments Act, 2006  
+
+(41 of 2006);  
+
+(e) a Regional Council or a District Council constituted under the Sixth Schedule to the 
+
+Constitution;  
+
+(f) a Development Board constituted under article 371 3[and article 371J] of the  
+
+Constitution; or  
+
+(g) a Regional Council constituted under article 371A of the Constitution;  
+
+(70) “location of the recipient of services” means,—  
+
+(a) where a supply is received at a place of business for which the registration has been 
+
+obtained, the location of such place of business;  
+
+(b) where a supply is received at a place other than the place of business for which registration 
+
+has been obtained (a fixed establishment elsewhere), the location of such fixed establishment;  
+
+(c) where a supply is received at more than one establishment, whether the place of business 
+
+or fixed establishment, the location of the establishment most directly concerned with the receipt 
+
+of the supply; and  
+
+(d) in absence of such places, the location of the usual place of residence of the recipient;  
+
+(71) “location of the supplier of services” means,—  
+
+(a) where a supply is made from a place of business for which the registration has been 
+
+obtained, the location of such place of business;  
+
+(b) where a supply is made from a place other than the place of business for which registration 
+
+has been obtained (a fixed establishment elsewhere), the location of such fixed establishment;  
+
+                                                   
+1  These words were inserted by Mah. 39 of 2025, s. 2(ii)(a), w.e.f. 1st October 2025. 
+2  This Explanation was inserted by Mah. 39 of 2025, s. 2(ii)(b), w.e.f. 1st October 2025. 
+3  These words were inserted by Mah. 67 of 2018, s. 2(f), w.e.f. 1st February 2019.  
+
+
+
+2017 : Mah. XLIII]  The Maharashtra Goods and Services Tax Act, 2017 17 
+(c) where a supply is made from more than one establishment, whether the place of business 
+
+or fixed establishment, the location of the establishment most directly concerned with the 
+
+provisions of the supply; and  
+
+(d) in absence of such places, the location of the usual place of residence of the supplier;  
+
+(72) “manufacture” means processing of raw material or inputs in any manner that results in 
+
+emergence of a new product having a distinct name, character and use and the term “manufacturer” shall 
+
+be construed accordingly; 
+
+(73) “market value” shall mean the full amount which a recipient of a supply is required to pay in 
+
+order to obtain the goods or services or both of like kind and quality at or about the same time and at the 
+
+same commercial level where the recipient and the supplier are not related;  
+
+(74) “mixed supply” means two or more individual supplies of goods or services, or any 
+
+combination thereof, made in conjunction with each other by a taxable person for a single price where 
+
+such supply does not constitute a composite supply.  
+
+Illustration : A supply of a package consisting of canned foods, sweets, chocolates, cakes, dry 
+
+fruits, aerated drinks and fruit juices when supplied for a single price is a mixed supply. Each of these 
+
+items can be supplied separately and is not dependent on any other. It shall not be a mixed supply if these 
+
+items are supplied separately;  
+
+(75) “money” means the Indian legal tender or any foreign currency, cheque, promissory note, bill 
+
+of exchange, letter of credit, draft, pay order, traveller cheque, money order, postal or electronic 
+
+remittance or any other instrument recognized by the Reserve Bank of India when used as a consideration 
+
+to settle an obligation or exchange with Indian legal tender of another denomination but shall not include 
+
+any currency that is held for its numismatic value;  
+
+(76) “motor vehicle” shall have the same meaning as assigned to it in clause (28) of section 2 of 
+
+the Motor Vehicles Act, 1988 (59 of 1988);  
+
+(77) “non-resident taxable person” means any person who occasionally undertakes transactions 
+
+involving supply of goods or services or both, whether as principal or agent or in any other capacity, but 
+
+who has no fixed place of business or residence in India;  
+
+(78) “non-taxable supply’’ means a supply of goods or services or both which is not leviable to tax 
+
+under this Act or under the Integrated Goods and Services Tax Act;  
+
+(79) “non-taxable territory” means the territory which is outside the taxable territory;  
+
+(80) “notification” means a notification published in the Official Gazette and the expressions 
+
+‘notify’ and ‘notified’ shall be construed accordingly;  
+
+1[(80A) “online gaming” means offering of a game on the internet or an electronic network and 
+
+includes online money gaming;  
+
+(80B) “online money gaming” means online gaming in which players pay or deposit money or 
+
+money’s worth, including virtual digital assets, in the expectation of winning money or money’s worth, 
+
+including virtual digital assets, in any event including game, scheme, competition or any other activity 
+
+or process, whether or not its outcome or performance is based on skill, chance or both and whether the 
+
+same is permissible or otherwise under any other law for the time being in force;]  
+
+(81) “other territory” includes territories other than those comprising in a State and those referred 
+
+to in sub-clauses (a) to (e) of clause (114);  
+
+(82) “output tax” in relation to a taxable person, means the tax chargeable under this Act on taxable 
+
+supply of goods or services or both made by him or by his agent but excludes tax payable by him on 
+
+reverse charge basis;  
+
+                                                   
+1  These clauses were inserted by Mah. 1 of 2024, s. 2(a), w.e.f. 1st October 2023. 
+
+
+
+18 The Maharashtra Goods and Services Tax Act, 2017 [2017 : Mah. XLIII 
+
+(83) “outward supply” in relation to a taxable person, means supply of goods or services or both, 
+
+whether by sale, transfer, barter, exchange, licence, rental, lease or disposal or any other mode, made or 
+
+agreed to be made by such person in the course or furtherance of business;  
+
+(84) “person” includes—  
+
+(a) an individual;  
+
+(b) a Hindu Undivided Family;  
+
+(c) a company;  
+
+(d) a firm;  
+
+(e) a Limited Liability Partnership;  
+
+(f) an association of persons or a body of individuals, whether incorporated or not, in India or 
+
+outside India;  
+
+(g) any corporation established by or under any Central Act, State Act or Provincial Act or a 
+
+Government company as defined in clause (45) of section 2 of the Companies Act, 2013  
+
+(18 of 2013);  
+
+(h) any body corporate incorporated by or under the laws of a country outside India;  
+
+(i) a co-operative society registered under any law relating to co-operative societies; 
+
+(j) a local authority;  
+
+(k) Central Government or a State Government;  
+
+(l) society as defined under the Societies Registration Act, 1860 (21 of 1860);  
+
+(m) trust; and  
+
+(n) every artificial juridical person, not falling within any of the above;  
+
+(85) “place of business” includes––  
+
+(a) a place from where the business is ordinarily carried on, and includes a warehouse, a 
+
+godown or any other place where a taxable person stores his goods, supplies or receives goods or 
+
+services or both; or  
+
+(b) a place where a taxable person maintains his books of account; or  
+
+(c) a place where a taxable person is engaged in business through an agent, by whatever name 
+
+called;  
+
+(86) “place of supply” means the place of supply as referred to in Chapter V of the Integrated Goods 
+
+and Services Tax Act;  
+
+(87) “prescribed’’ means prescribed by rules made under this Act on the recommendations of the 
+
+Council;  
+
+(88) “principal” means a person on whose behalf an agent carries on the business of supply or 
+
+receipt of goods or services or both;  
+
+(89) “principal place of business” means the place of business specified as the principal place of 
+
+business in the certificate of registration;  
+
+(90) “principal supply” means the supply of goods or services which constitutes the predominant 
+
+element of a composite supply and to which any other supply forming part of that composite supply is 
+
+ancillary;  
+
+(91) “proper officer” in relation to any function to be performed under this Act, means the 
+
+Commissioner or the officer of the State tax who is assigned that function by the Commissioner;  
+
+(92) “quarter” shall mean a period comprising three consecutive calendar months, ending on the 
+
+last day of March, June, September and December of a calendar year;  
+
+
+
+2017 : Mah. XLIII]  The Maharashtra Goods and Services Tax Act, 2017 19 
+(93) “recipient” of supply of goods or services or both, means—  
+
+(a) where a consideration is payable for the supply of goods or services or both, the person 
+
+who is liable to pay that consideration;  
+
+(b) where no consideration is payable for the supply of goods, the person to whom the goods 
+
+are delivered or made available, or to whom possession or use of the goods is given or made 
+
+available; and  
+
+(c) where no consideration is payable for the supply of a service, the person to whom the 
+
+service is rendered,  
+
+and any reference to a person to whom a supply is made shall be construed as a reference to the 
+
+recipient of the supply and shall include an agent acting as such on behalf of the recipient in relation 
+
+to the goods or services or both supplied;  
+
+(94) “registered person” means a person who is registered under section 25 but does not include a 
+
+person having a Unique Identity Number;  
+
+(95) “regulations” means the regulations made by the Government under this Act on the 
+
+recommendations of the Council;  
+
+(96) “removal” in relation to goods, means— 
+
+(a) despatch of the goods for delivery by the supplier thereof or by any other person acting on 
+
+behalf of such supplier; or 
+
+(b) collection of the goods by the recipient thereof or by any other person acting on behalf of 
+
+such recipient;  
+
+(97) “return” means any return prescribed or otherwise required to be furnished by or under this 
+
+Act or the rules made thereunder;  
+
+(98) “reverse charge” means the liability to pay tax by the recipient of supply of goods or services 
+
+or both instead of the supplier of such goods or services or both under sub-section (3) or sub-section (4) 
+
+of section 9, or under sub-section (3) or sub-section (4) of section 5 of the Integrated Goods and Services 
+
+Tax Act;  
+
+(99) “Revisional Authority” means an authority appointed or authorised for revision of decision or 
+
+orders as referred to in section 108;  
+
+(100) “Schedule” means a Schedule appended to this Act;  
+
+(101) “securities” shall have the same meaning as assigned to it in clause (h) of section 2 of the 
+
+Securities Contracts (Regulation) Act, 1956 (42 of 1956);  
+
+(102) “services” means anything other than goods, money and securities but includes activities 
+
+relating to the use of money or its conversion by cash or by any other mode, from one form, currency or 
+
+denomination, to another form, currency or denomination for which a separate consideration is charged; 
+
+1[Explanation.— For the removal of doubts, it is hereby clarified that the expression, “services” 
+
+includes facilitating or arranging transactions in securities;] 
+
+2[(102A) “specified actionable claim” means the actionable claim involved in or by way of,—  
+
+(i) betting;  
+
+(ii) casinos;  
+
+(iii) gambling;  
+
+(iv) horse racing;  
+
+(v) lottery; or  
+
+                                                   
+1  This Explanation was inserted by Mah. 67 of 2018, s. 2(g), w.e.f. 1st February 2019. 
+2  This clause was inserted by Mah. 1 of 2024, s. 2(b), w.e.f. 1st October 2023. 
+
+
+
+20 The Maharashtra Goods and Services Tax Act, 2017 [2017 : Mah. XLIII 
+
+(vi) online money gaming;]  
+
+(103) “State” means the State of Maharashtra;  
+
+(104) “State tax” means the tax levied under this Act;  
+
+(105) “supplier” in relation to any goods or services or both, shall mean the person supplying the 
+
+said goods or services or both and shall include an agent acting as such on behalf of such supplier in 
+
+relation to the goods or services or both supplied:  
+
+1[Provided that, a person who organizes or arranges, directly or indirectly, supply of specified 
+
+actionable claims, including a person who owns, operates or manages digital or electronic platform for 
+
+such supply, shall be deemed to be a supplier of such actionable claims, whether such actionable claims 
+
+are supplied by him or through him and whether consideration in money or money’s worth, including 
+
+virtual digital assets, for supply of such actionable claims is paid or conveyed to him or through him or 
+
+placed at his disposal in any manner, and all the provisions of this Act shall apply to such supplier of 
+
+specified actionable claims, as if he is the supplier liable to pay the tax in relation to the supply of such 
+
+actionable claims]; 
+
+(106) “tax period” means the period for which the return is required to be furnished;  
+
+(107) “taxable person” means a person who is registered or liable to be registered under section 22 
+
+or section 24;  
+
+(108) “taxable supply” means a supply of goods or services or both which is leviable to tax under 
+
+this Act;  
+
+(109) “taxable territory” means the territory to which the provisions of this Act apply;  
+
+(110) “telecommunication service” means service of any description (including electronic mail, 
+
+voice mail, data services, audio text services, video text services, radio paging and cellular mobile 
+
+telephone services) which is made available to users by means of any transmission or reception of signs, 
+
+signals, writing, images and sounds or intelligence of any nature, by wire, radio, visual or other 
+
+electromagnetic means;  
+
+(111) “the Central Goods and Services Tax Act” means the Central Goods and Services Tax Act, 
+
+2017 (12 of 2017);  
+
+(112) “turnover in State” or “turnover in Union territory” means the aggregate value of all taxable 
+
+supplies (excluding the value of inward supplies on which tax is payable by a person on reverse charge 
+
+basis) and exempt supplies made within a State or Union territory by a taxable person, exports of goods 
+
+or services or both and inter-State supplies of goods or services or both made from the State or Union 
+
+territory by the said taxable person but excludes central tax, State tax, Union territory tax, integrated tax 
+
+and cess;  
+
+(113) “usual place of residence” means––  
+
+(a) in case of an individual, the place where he ordinarily resides; 
+
+(b) in other cases, the place where the person is incorporated or otherwise legally constituted;  
+
+(114) “Union territory” means the territory of,—  
+
+(a) the Andaman and Nicobar Islands;  
+
+(b) Lakshadweep;  
+
+2[(c) Dadra and Nagar Haveli and Daman and Diu;  
+
+(d) Ladakh;]  
+
+(e) Chandigarh; and  
+
+(f) other territory. 
+
+                                                   
+1  This proviso was added by Mah. 1 of 2024, s. 2(c), w.e.f. 1st October 2023. 
+2  These sub-clauses were substituted by Mah. 23 of 2020, s. 2, w.e.f. 30th June 2020. 
+
+
+
+2017 : Mah. XLIII]  The Maharashtra Goods and Services Tax Act, 2017 21 
+Explanation.— For the purposes of this Act, each of the territories specified in sub-clauses (a) to 
+
+(f) shall be considered to be a separate Union territory;  
+
+(115) “Union territory tax” means the Union territory goods and services tax levied under the Union 
+
+Territory Goods and Services Tax Act;  
+
+(116) “Union Territory Goods and Services Tax Act” means the Union Territory Goods and 
+
+Services Tax Act, 2017 (14 of 2017); 
+
+1[(116A) “unique identification marking” means the unique identification marking referred to in 
+
+clause (b) of sub-section (2) of section 148A and includes a digital stamp, digital mark or any other 
+
+similar marking, which is unique, secure and non-removable;] 
+
+(117) “valid return” means a return furnished under sub-section (1) of section 39 on which  
+
+self-assessed tax has been paid in full; 
+
+ 2[(117A) “virtual digital asset” shall have the same meaning as assigned to it in clause (47A) of 
+
+section 2 of the Income-tax Act, 1961 (43 of 1961);]  
+
+(118) “voucher” means an instrument where there is an obligation to accept it as consideration or 
+
+part consideration for a supply of goods or services or both and where the goods or services or both to 
+
+be supplied or the identities of their potential suppliers are either indicated on the instrument itself or in 
+
+related documentation, including the terms and conditions of use of such instrument;  
+
+(119) “works contract” means a contract for building, construction, fabrication, completion, 
+
+erection, installation, fitting out, improvement, modification, repair, maintenance, renovation, alteration 
+
+or commissioning of any immovable property wherein transfer of property in goods (whether as goods 
+
+or in some other form) is involved in the execution of such contract;  
+
+(120) words and expressions used and not defined in this Act but defined in the Integrated Goods 
+
+and Services Tax Act, the Central Goods and Services Tax Act, the Union Territory Goods and Services 
+
+Tax Act and the Goods and Services Tax (Compensation to States) Act shall have the same meanings as 
+
+assigned to them in those Acts. 
+
+CHAPTER II 
+
+ADMINISTRATION 
+
+3.  Officers under this Act.–– The Government shall, by notification, appoint the following classes 
+
+of officers for the purposes of this Act, namely:––  
+
+(a) Commissioner of State tax,  
+
+(b) Special Commissioners of State tax,  
+
+(c) Additional Commissioners of State tax,  
+
+(d) Joint Commissioners of State tax,  
+
+(e) Deputy Commissioners of State tax,  
+
+3[(f) Assistant Commissioners of State tax,   
+
+(f-1) State Tax Officers, and]  
+
+(g) any other class of officers as it may deem fit:  
+
+Provided that, the officers appointed under the Maharashtra Value Added Tax Act, 2002 (Mah. IX 
+
+of 2005), shall be deemed to be the officers appointed under the provisions of this Act. 
+
+4.  Appointment of officers.–– (1) The Government may, in addition to the officers as may be 
+
+notified under section 3, appoint such persons as it may think fit to be the officers under this Act.  
+
+                                                   
+1  Clause (116A) was inserted by Mah. 39 of 2025, s. 2(iii), w.e.f. 1st October 2025. 
+2  Clause (117A) was inserted by Mah. 1 of 2024, s. 2(a), w.e.f. 1st October 2023. 
+3  Clause (f) was substituted by Mah. 26 of 2018, s. 15, w.e.f. 1st April 2018. 
+
+
+
+22 The Maharashtra Goods and Services Tax Act, 2017 [2017 : Mah. XLIII 
+
+(2) The Commissioner shall have jurisdiction over the whole of the State, the Special Commissioner 
+
+and an Additional Commissioner in respect of all or any of the functions assigned to them, shall have 
+
+jurisdiction over the whole of the State or where the State Government so directs, over any local area 
+
+thereof, and all other officers shall, subject to such conditions as may be specified, have jurisdiction over 
+
+the whole of the State or over such local areas as the Commissioner may, by order, specify.  
+
+5.  Powers of officers.–– (1) Subject to such conditions and limitations as the Commissioner may 
+
+impose, an officer of State tax may exercise the powers and discharge the duties conferred or imposed 
+
+on him under this Act.  
+
+(2) An officer of State tax may exercise the powers and discharge the duties conferred or imposed 
+
+under this Act on any other officer of State tax who is subordinate to him.  
+
+(3) The Commissioner may, subject to such conditions and limitations as may be specified in this 
+
+behalf by him, delegate his powers to any other officer who is subordinate to him.  
+
+(4) Notwithstanding anything contained in this section, an Appellate Authority shall not exercise 
+
+the powers and discharge the duties conferred or imposed on any other officer of State tax.  
+
+6.  Authorisation of officers of central tax as proper officer in certain  
+
+circumstances.–– (1) Without prejudice to the provisions of this Act, the officers appointed under the 
+
+Central Goods and Services Tax Act are authorised to be the proper officers for the purposes of this Act, 
+
+subject to such conditions as the Government shall, on the recommendations of the Council, by 
+
+notification, specify.   
+
+(2) Subject to the conditions specified in the notification issued under sub-section (1),—  
+
+(a) where any proper officer issues an order under this Act, he shall also issue an order under 
+
+the Central Goods and Services Tax Act, as authorised by the said Act under intimation to the 
+
+jurisdictional officer of central tax;  
+
+(b) where a proper officer under the Central Goods and Services Tax Act has initiated any 
+
+proceedings on a subject matter, no proceedings shall be initiated by the proper officer under this 
+
+Act on the same subject matter.  
+
+(3) Any proceedings for rectification, appeal and revision, wherever applicable, of any order passed 
+
+by an officer appointed under this Act, shall not lie before an officer appointed under the Central Goods 
+
+and Services Tax Act. 
+
+CHAPTER III 
+
+LEVY AND COLLECTION OF TAX 
+
+7.  Scope of supply.–– (1) For the purposes of this Act, the expression “supply” includes––  
+
+(a) all forms of supply of goods or services or both such as sale, transfer, barter, exchange, 
+
+license, rental, lease or disposal made or agreed to be made for a consideration by a person in the 
+
+course or furtherance of business;  
+
+1[(aa) the activities or transactions, by a person, other than an individual, to its members or 
+
+constituents or vice-versa, for cash, deferred payment or other valuable consideration.  
+
+Explanation.— For the purposes of this clause, it is hereby clarified that, notwithstanding anything 
+
+contained in any other law for the time being in force or any judgment, decree or order of any Court, 
+
+tribunal or authority, the person and its members or constituents shall be deemed to be two separate 
+
+persons and the supply of activities or transactions inter se shall be deemed to take place from one such 
+
+person to another;]  
+
+                                                   
+1  This clause and Explanation was inserted and shall be deemed to have been inserted w.e.f. 1st July 2017  
+
+by Mah. 13 of 2021, s. 3. 
+
+
+
+2017 : Mah. XLIII]  The Maharashtra Goods and Services Tax Act, 2017 23 
+(b) import of services for a consideration whether or not in the course or furtherance of 
+
+business 1[and]; 
+
+(c) the activities specified in Schedule I, made or agreed to be made without a consideration; 
+2[* * *]  
+
+3[*  *  *]  
+
+4[(1A) Where certain activities or transactions constitute a supply in accordance with the provisions 
+
+of sub-section (1), they shall be treated either as supply of goods or supply of services as referred to in 
+
+Schedule II.]  
+
+(2) Notwithstanding anything contained in sub-section (1),––  
+
+(a) activities or transactions specified in Schedule III; or  
+
+(b) such activities or transactions undertaken by the Central Government, a State Government 
+
+or any local authority in which they are engaged as public authorities, as may be notified by the 
+
+Government on the recommendations of the Council,  
+
+shall be treated neither as a supply of goods nor a supply of services.  
+
+(3) Subject to the provisions of 5[sub-sections (1), (1A) and (2)], the Government may, on the 
+
+recommendations of the Council, specify, by notification, the transactions that are to be treated as—  
+
+(a) a supply of goods and not as a supply of services; or  
+
+(b) a supply of services and not as a supply of goods.  
+
+8.  Tax liability on composite and mixed supplies.— The tax liability on a composite or a mixed 
+
+supply shall be determined in the following manner, namely:—  
+
+(a) a composite supply comprising two or more supplies, one of which is a principal supply, 
+
+shall be treated as a supply of such principal supply; and  
+
+(b) a mixed supply comprising two or more supplies shall be treated as a supply of that 
+
+particular supply which attracts the highest rate of tax.  
+
+9.  Levy and collection.— (1) Subject to the provisions of sub-section (2), there shall be levied a 
+
+tax called the Maharashtra goods and services tax on all intra-State supplies of goods or services or both, 
+
+except on the supply of alcoholic liquor for human consumption 6[and un-denatured extra neutral alcohol 
+
+or rectified spirit used for manufacture of alcoholic liquor, for human consumption], on the value 
+
+determined under section 15 and at such rates, not exceeding twenty per cent., as may be notified by the 
+
+Government on the recommendations of the Council and collected in such manner as may be prescribed 
+
+and shall be paid by the taxable person.  
+
+(2) The State tax on the supply of petroleum crude, high speed diesel, motor spirit (commonly 
+
+known as petrol), natural gas and aviation turbine fuel, shall be levied with effect from such date as may 
+
+be notified by the Government on the recommendations of the Council.  
+
+(3) The Government may, on the recommendations of the Council, by notification, specify 
+
+categories of supply of goods or services or both, the tax on which shall be paid on reverse charge basis 
+
+by the recipient of such goods or services or both and all the provisions of this Act shall apply to such 
+
+recipient as if he is the person liable for paying the tax in relation to the supply of such goods or services 
+
+or both.  
+
+                                                   
+1  This word was inserted and always be deemed to have been inserted w.e.f. 1st July 2017 by Mah. 67 of 2018, s. 3(a)(i). 
+2  The word “and” was deleted and always be deemed to have been deleted w.e.f. 1st July 2017 by Mah. 67 of 2018, s. 3(a)(ii). 
+3  Clause (d) was deleted and always be deemed to have been deleted w.e.f. 1st July 2017 by Mah. 67 of 2018, s. 3(a)(iii). 
+4  This sub-section was inserted and always be deemed to have been inserted w.e.f. 1st July 2017 by Mah. 67 of 2018, s. 3(b). 
+5  These words, brackets and figures were substituted and always be deemed to have been substituted for the words, brackets 
+
+and figures “sub-section (1) and (2)” by Mah. 67 of 2018, s. 3 (c), w.e.f. 1st February 2019. 
+6  These words were inserted by Mah. 8 of 2025, s. 3, w.e.f. 1st November 2024. 
+
+
+
+24 The Maharashtra Goods and Services Tax Act, 2017 [2017 : Mah. XLIII 
+
+1[(4) The Government may, on the recommendations of the Council, by notification, specify a class 
+
+of registered persons who shall, in respect of supply of specified categories of goods or services or both 
+
+received from an unregistered supplier, pay the tax on reverse charge basis as the recipient of such supply 
+
+of goods or services or both, and all the provisions of this Act shall apply to such recipient as if he is the 
+
+person liable for paying the tax in relation to such supply of goods or services or both.] 
+
+(5) The Government may, on the recommendations of the Council, by notification, specify 
+
+categories of services the tax on intra-State supplies of which shall be paid by the electronic commerce 
+
+operator if such services are supplied through it, and all the provisions of this Act shall apply to such 
+
+electronic commerce operator as if he is the supplier liable for paying the tax in relation to the supply of 
+
+such services:  
+
+Provided that where an electronic commerce operator does not have a physical presence in the 
+
+taxable territory, any person representing such electronic commerce operator for any purpose in the 
+
+taxable territory shall be liable to pay tax:  
+
+Provided further that where an electronic commerce operator does not have a physical presence in 
+
+the taxable territory and also he does not have a representative in the said territory, such electronic 
+
+commerce operator shall appoint a person in the taxable territory for the purpose of paying tax and such 
+
+person shall be liable to pay tax.  
+
+10.  Composition levy.— (1) Notwithstanding anything to the contrary contained in this Act but 
+
+subject to the provisions of sub-sections (3) and (4) of section 9, a registered person, whose aggregate 
+
+turnover in the preceding financial year did not exceed fifty lakh rupees may opt to pay, 2[in lieu of the 
+
+tax payable by him, under sub-section (1) of section 9, an amount of tax calculated at such rate] as may 
+
+be prescribed, but not exceeding,—  
+
+(a) one per cent. of the turnover in State in case of a manufacturer,  
+
+(b) two and a half per cent. of the turnover in State in case of persons engaged in making 
+
+supplies referred to in clause (b) of paragraph 6 of Schedule II, and  
+
+(c) half per cent. of the turnover in State in case of other suppliers, subject to such conditions 
+
+and restrictions as may be prescribed:  
+
+Provided that the Government may, by notification, increase the said limit of fifty lakh rupees to 
+
+such higher amount, not exceeding 3[one crore and fifty lakh rupees], as may be recommended by the 
+
+Council: 
+
+4[Provided further that, a person who opts to pay tax under clause (a) or clause (b) or clause (c) 
+
+may supply services (other than those referred to in clause (b) of paragraph 6 of Schedule II), of value 
+
+not exceeding ten per cent. of turnover in the State in the preceding financial year or five lakh rupees, 
+
+whichever is higher.]  
+
+5[Explanation.— For the purposes of second proviso, the value of exempt supply of services 
+
+provided by way of extending deposits, loans or advances in so far as the consideration is represented by 
+
+way of interest or discount shall not be taken into account for determining the value of turnover in the 
+
+State.]  
+
+(2) The registered person shall be eligible to opt under sub-section (1), if—  
+
+6[(a) save as provided in sub-section (1), he is not engaged in the supply of services;]  
+
+(b) he is not engaged in making any supply of goods 7[or services] which are not leviable to 
+
+tax under this Act;  
+
+                                                   
+1  Sub-section (4) was substituted by Mah. 67 of 2018, s. 4, w.e.f. 1st February 2019. 
+2  These words, brackets and figures were substituted for the words “in lieu of the tax payable by him, and amount calculated 
+
+at such rate” by Mah. 67 of 2018, s. 5(a)(i), w.e.f. 1st February 2019. 
+3  These words were substituted for the words “one crore rupees” by Mah. 67 of 2018, s. 5(a)(ii), w.e.f. 1st February 2019. 
+4  This proviso was inserted by Mah. 67 of 2018, s. 5(a)(iii), w.e.f. 1st February 2019. 
+5  Explanation was inserted by Mah. 31 of 2019, s. 3(a), w.e.f. 1st January 2020. 
+6  Clause (a) was substituted by Mah. 67 of 2018, s. 5(b), w.e.f. 1st February 2019. 
+7  These words were inserted by Mah. 23 of 2020, s. 3(a), w.e.f. 22nd June 2017. 
+
+
+
+2017 : Mah. XLIII]  The Maharashtra Goods and Services Tax Act, 2017 25 
+(c) he is not engaged in making any inter-State outward supplies of goods 1[or services]; 
+
+(d) he is not engaged in making any supply of 2[* * * 3[*] services] through an electronic 
+
+commerce operator who is required to collect tax at source under section 52; 4[*  *  *]  
+
+(e) he is not a manufacturer of such goods as may be notified by the Government on the 
+
+recommendations of the 5[Council; and]  
+
+6[(f) he is neither a casual taxable person nor a non-resident taxable person:]  
+
+Provided that where more than one registered person are having the same Permanent Account 
+
+Number (issued under the Income-tax Act, 1961 (43 of 1961)), the registered person shall not be eligible 
+
+to opt for the scheme under sub-section (1) unless all such registered persons opt to pay tax under that 
+
+sub-section.  
+
+7[(2A) Notwithstanding anything to the contrary contained in this Act, but subject to the provisions 
+
+of sub-sections (3) and (4) of section 9, a registered person, not eligible to opt to pay tax under  
+
+sub-section (1) and sub-section (2), whose aggregate turnover in the preceding financial year did not 
+
+exceed fifty lakh rupees, may opt to pay, in lieu of the tax payable by him under sub-section (1) of section 
+
+9, an amount of tax calculated at such rate as may be prescribed, but not exceeding three per cent. of the 
+
+turnover in State, if he is not,—  
+
+(a) engaged in making any supply of goods or services which are not leviable to tax under 
+
+this Act;  
+
+(b) engaged in making any inter-State outward supplies of goods or services;  
+
+(c) engaged in making any supply of 8[* * *] services through an electronic commerce 
+
+operator who is required to collect tax at source under section 52;  
+
+(d) a manufacturer of such goods or supplier of such services as may be notified by the 
+
+Government on the recommendations of the Council; and  
+
+(e) a casual taxable person or a non-resident taxable person:  
+
+Provided that, where more than one registered person are having the same Permanent Account 
+
+Number issued under the Income-tax Act, 1961 (43 of 1961), the registered person shall not be eligible 
+
+to opt for the scheme under this sub-section unless all such registered persons opt to pay tax under this 
+
+sub-section.]  
+
+(3) The option availed of by a registered person under sub-section (1) 9[or sub-section (2A), as the 
+
+case may be,] shall lapse with effect from the day on which his aggregate turnover during a financial 
+
+year exceeds the limit specified under sub-section (1) 10[or sub-section (2A), as the case may be.]  
+
+(4) A taxable person to whom the provisions of sub-section (1) 11[or, as the case may be,  
+
+sub-section (2A)] apply shall not collect any tax from the recipient on supplies made by him nor shall he 
+
+be entitled to any credit of input tax.  
+
+(5) If the proper officer has reasons to believe that a taxable person has paid tax under sub-section 
+
+(1) 12[or sub-section (2A), as the case may be,] despite not being eligible, such person shall, in addition 
+
+to any tax that may be payable by him under any other provisions of this Act, be liable to a penalty and 
+
+                                                   
+1  These words were inserted by Mah. 23 of 2020, s. 3(b), w.e.f. 22nd June 2017. 
+2  The words “goods or” were deleted by Mah. 32 of 2023, s. 2(a), w.e.f. 1st October 2023. 
+3  These words were inserted by Mah. 23 of 2020, s. 3(c), w.e.f. 22nd June 2017. 
+4  The word “and” was deleted by Mah. 31 of 2019, s. 3(b)(i), w.e.f. 1st January 2020. 
+5  These words were substituted for the word “Council:” by Mah. 31 of 2019, s. 3(b)(ii), w.e.f. 1st January 2020. 
+6  This clause was inserted by Mah. 31 of 2019, s. 3(b)(iii), w.e.f. 1st January 2020. 
+7  Sub-section (2A) was inserted by Mah. 31 of 2019, s. 3(c), w.e.f. 1st January 2020. 
+8  The words “goods or” were deleted by Mah. 32 of 2023, s. 2(b), w.e.f. 1st October 2023. 
+9  These words, brackets, figure and letter were inserted by Mah. 31 of 2019, s. 3(d), w.e.f. 1st January 2020. 
+10  These words, brackets, figure and letter were inserted by Mah. 31 of 2019, s. 3(d), w.e.f. 1st January 2020. 
+11  These words, brackets, figure and letter were inserted by Mah. 31 of 2019, s. 3(e), w.e.f. 1st January 2020. 
+12  These words, brackets, figure and letter were inserted by Mah. 31 of 2019, s. 3(f), w.e.f. 1st January 2020. 
+
+
+
+26 The Maharashtra Goods and Services Tax Act, 2017 [2017 : Mah. XLIII 
+
+the provisions of section 73 or section 74 shall 1[or section 74A], mutatis mutandis, apply for 
+
+determination of tax and penalty.  
+
+2[Explanation 1.— For the purposes of computing aggregate turnover of a person for determining 
+
+his eligibility to pay tax under this section, the expression “aggregate turnover” shall include the value 
+
+of supplies made by such person from the 1st day of April of financial year upto the date when he becomes  
+
+liable for registration under this Act. But shall not include the value of exempt supply of services 
+
+provided by way of extending deposits, loans or advances in so far as the consideration is represented by 
+
+way of interest or discount.  
+
+Explanation 2.— For the purposes of determining the tax payable by a person under this section, 
+
+the expression “turnover in State” shall not include the value of following supplies, namely:—  
+
+(i) supplies from the first day of April of a financial year upto the date when such person 
+
+becomes liable for registration under this Act; and  
+
+(ii) exempt supply of services provided by way of extending deposits, loans or advances in so 
+
+far as the consideration is represented by way of interest or discount.] 
+
+11. Power to grant exemption from tax.— (1) Where the Government is satisfied that it is 
+
+necessary in the public interest so to do, it may, on the recommendations of the Council, by notification, 
+
+exempt generally, either absolutely or subject to such conditions as may be specified therein, goods or 
+
+services or both of any specified description from the whole or any part of the tax leviable thereon with 
+
+effect from such date as may be specified in such notification.  
+
+(2) Where the Government is satisfied that it is necessary in the public interest so to do, it may, on 
+
+the recommendations of the Council, by special order in each case, under circumstances of an exceptional 
+
+nature to be stated in such order, exempt from payment of tax any goods or services or both on which 
+
+tax is leviable.  
+
+(3) The Government may, if it considers necessary or expedient so to do for the purpose of 
+
+clarifying the scope or applicability of any notification issued under sub-section (1) or order issued under 
+
+sub-section (2), insert an explanation in such notification or order, as the case may be, by notification at 
+
+any time within one year of issue of the notification under sub-section (1) or order under sub-section (2), 
+
+and every such explanation shall have effect as if it had always been the part of the first such notification 
+
+or order, as the case may be.  
+
+(4) Any notification issued by the Central Government, on the recommendations of the Council, 
+
+under sub-section (1) of section 11 or order issued under sub-section (2) of the said section of the Central 
+
+Goods and Services Tax Act shall be deemed to be a notification or, as the case may be, an order issued 
+
+under this Act.  
+
+Explanation.–– For the purposes of this section, where an exemption in respect of any goods or 
+
+services or both from the whole or part of the tax leviable thereon has been granted absolutely, the 
+
+registered person supplying such goods or services or both shall not collect the tax, in excess of the 
+
+effective rate, on such supply of goods or services or both.  
+
+3[11A.  Power not to recover Goods and Services Tax not levied or short-levied as a result of 
+
+general practice.— Notwithstanding anything contained in this Act, if the Government is satisfied 
+
+that,—  
+
+(a) a practice was, or is, generally prevalent regarding levy of State tax (including non-levy 
+
+thereof) on any supply of goods or services or both; and  
+
+(b) such supplies were, or are, liable to,—  
+
+(i) State tax, in cases where according to the said practice, State tax was not, or is not 
+
+being, levied, or  
+
+                                                   
+1  These words, figure and letter were inserted by Mah. 8 of 2025, s. 4, w.e.f. 1st November 2024. 
+2  Explanation was inserted by Mah. 31 of 2019, s. 3(g), w.e.f. 1st January 2020. 
+3  This section was inserted by Mah. 8 of 2025, s. 5, w.e.f. 1st November 2024. 
+
+
+
+2017 : Mah. XLIII]  The Maharashtra Goods and Services Tax Act, 2017 27 
+(ii) a higher amount of State tax than what was, or is being, levied, in accordance with 
+
+the said practice,  
+
+the Government may, on the recommendation of the Council, by notification in the Official Gazette, 
+
+direct that the whole of the State tax payable on such supplies, or, as the case may be, the State tax in 
+
+excess of that payable on such supplies, but for the said practice, shall not be required to be paid in 
+
+respect of the supplies on which the State tax was not, or is not being levied, or was, or is being,  
+
+short-levied, in accordance with the said practice.] 
+
+CHAPTER IV 
+
+TIME AND VALUE OF SUPPLY 
+
+12.  Time of supply of good.— (1) The liability to pay tax on goods shall arise at the time of 
+
+supply, as determined in accordance with the provisions of this section.  
+
+(2) The time of supply of goods shall be the earlier of the following dates, namely:—  
+
+(a) the date of issue of invoice by the supplier or the last date on which he is required, under  
+1[*  *  *] section 31, to issue the invoice with respect to the supply; or  
+
+(b) the date on which the supplier receives the payment with respect to the supply:  
+
+Provided that where the supplier of taxable goods receives an amount up to one thousand rupees in 
+
+excess of the amount indicated in the tax invoice, the time of supply to the extent of such excess amount 
+
+shall, at the option of the said supplier, be the date of issue of invoice in respect of such excess amount. 
+
+Explanation 1.–– For the purposes of clauses (a) and (b), “supply” shall be deemed to have been 
+
+made to the extent it is covered by the invoice or, as the case may be, the payment.  
+
+Explanation 2.–– For the purposes of clause (b), “the date on which the supplier receives the 
+
+payment” shall be the date on which the payment is entered in his books of account or the date on which 
+
+the payment is credited to his bank account, whichever is earlier.  
+
+(3) In case of supplies in respect of which tax is paid or liable to be paid on reverse charge basis, 
+
+the time of supply shall be the earliest of the following dates, namely:—  
+
+(a) the date of the receipt of goods; or  
+
+(b) the date of payment as entered in the books of account of the recipient or the date on which 
+
+the payment is debited in his bank account, whichever is earlier; or  
+
+(c) the date immediately following thirty days from the date of issue of invoice or any other 
+
+document, by whatever name called, in lieu thereof by the supplier:  
+
+Provided that where it is not possible to determine the time of supply under clause (a) or clause (b) 
+
+or clause (c), the time of supply shall be the date of entry in the books of account of the recipient of 
+
+supply.  
+
+2[* * *]  
+
+(5) Where it is not possible to determine the time of supply under the provisions of sub-section (2) 
+
+or sub-section (3) or sub-section (4), the time of supply shall––  
+
+(a) in a case where a periodical return has to be filed, be the date on which such return is to 
+
+be filed; or  
+
+(b) in any other case, be the date on which the tax is paid.  
+
+(6) The time of supply to the extent it relates to an addition in the value of supply by way of interest, 
+
+late fee or penalty for delayed payment of any consideration shall be the date on which the supplier 
+
+receives such addition in value.  
+
+                                                   
+1  The words, brackets and figure “sub-section (2) of” were deleted by Mah. 67 of 2018, s. 6, w.e.f. 1st February 2019. 
+2  Sub-section (4) was deleted by Mah. 39 of 2025, s. 3, w.e.f. 1st October 2025. 
+
+
+
+28 The Maharashtra Goods and Services Tax Act, 2017 [2017 : Mah. XLIII 
+
+13.  Time of supply of services.— (1) The liability to pay tax on services shall arise at the time of 
+
+supply, as determined in accordance with the provisions of this section.  
+
+(2) The time of supply of services shall be the earliest of the following dates, namely:—  
+
+(a) the date of issue of invoice by the supplier, if the invoice is issued within the period 
+
+prescribed under 1[*  *  *] section 31 or the date of receipt of payment, whichever is earlier; or  
+
+(b) the date of provision of service, if the invoice is not issued within the period prescribed 
+
+under 2[*  *  *] section 31 or the date of receipt of payment, whichever is earlier; or  
+
+(c) the date on which the recipient shows the receipt of services in his books of account, in a 
+
+case where the provisions of clause (a) or clause (b) do not apply:  
+
+Provided that where the supplier of taxable service receives an amount upto one thousand rupees 
+
+in excess of the amount indicated in the tax invoice, the time of supply to the extent of such excess 
+
+amount shall, at the option of the said supplier, be the date of issue of invoice relating to such excess 
+
+amount.  
+
+Explanation.–– For the purposes of clauses (a) and (b)—  
+
+(i) the supply shall be deemed to have been made to the extent it is covered by the invoice or, 
+
+as the case may be, the payment;  
+
+(ii) “the date of receipt of payment” shall be the date on which the payment is entered in the 
+
+books of account of the supplier or the date on which the payment is credited to his bank account, 
+
+whichever is earlier. 
+
+(3) In case of supplies in respect of which tax is paid or liable to be paid on reverse charge basis, 
+
+the time of supply shall be the earlier of the following dates, namely:––  
+
+(a) the date of payment as entered in the books of account of the recipient or the date on which 
+
+the payment is debited in his bank account, whichever is earlier; or  
+
+(b) the date immediately following sixty days from the date of issue of invoice or any other 
+
+document, by whatever name called, in lieu thereof 3[by the supplier, in care where invoice is 
+
+required to be issued by the supplier; or]  
+
+4[(c) the date of issue of invoice by the recipient, in cases where invoice is to be issued by the 
+
+recipient:] 
+
+Provided that where it is not possible to determine the time of supply under clause (a) or clause (b) 
+5[or clause (c)], the time of supply shall be the date of entry in the books of account of the recipient of 
+
+supply:  
+
+Provided further that in case of supply by associated enterprises, where the supplier of service is 
+
+located outside India, the time of supply shall be the date of entry in the books of account of the recipient 
+
+of supply or the date of payment, whichever is earlier.  
+
+6[* * *]  
+
+(5) Where it is not possible to determine the time of supply under the provisions of sub-section (2) 
+
+or sub-section (3) or sub-section (4), the time of supply shall––  
+
+(a) in a case where a periodical return has to be filed, be the date on which such return is to 
+
+be filed; or  
+
+(b) in any other case, be the date on which the tax is paid.  
+
+                                                   
+1  The words, brackets and figure “sub-section (2) of” were deleted by Mah. 67 of 2018, s. 7, w.e.f. 1st February 2019. 
+2  The words, brackets and figure “sub-section (2) of” were deleted by Mah. 67. of 2018, s. 7, w.e.f. 1st February 2019. 
+3  These words were substituted for the words “by the supplier” by Mah. 8 of 2025, s. 6(1), w.e.f. 1st November 2024. 
+4  This clause was inserted by Mah. 8 of 2025, s. 6(2), w.e.f. 1st November 2024. 
+5  These words were inserted by Mah. 8 of 2025, s. 6(3), w.e.f. 1st November 2024. 
+6  Sub-section (4) was deleted by Mah. 39 of 2025, s. 4, w.e.f. 1st October 2025. 
+
+
+
+2017 : Mah. XLIII]  The Maharashtra Goods and Services Tax Act, 2017 29 
+(6) The time of supply to the extent it relates to an addition in the value of supply by way of interest, 
+
+late fee or penalty for delayed payment of any consideration shall be the date on which the supplier 
+
+receives such addition in value.  
+
+14.  Change in rate of tax in respect of supply of goods or services.— Notwithstanding anything 
+
+contained in section 12 or section 13, the time of supply, where there is a change in the rate of tax in 
+
+respect of goods or services or both, shall be determined in the following manner, namely:––  
+
+(a) in case the goods or services or both have been supplied before the change in rate of tax,––  
+
+(i) where the invoice for the same has been issued and the payment is also received after the 
+
+change in rate of tax, the time of supply shall be the date of receipt of payment or the date of issue 
+
+of invoice, whichever is earlier; or  
+
+(ii) where the invoice has been issued prior to the change in rate of tax but payment is received 
+
+after the change in rate of tax, the time of supply shall be the date of issue of  
+
+invoice; or  
+
+(iii) where the payment has been received before the change in rate of tax, but the invoice for 
+
+the same is issued after the change in rate of tax, the time of supply shall be the date of receipt of 
+
+payment;  
+
+(b) in case the goods or services or both have been supplied after the change in rate of tax,––  
+
+(i) where the payment is received after the change in rate of tax but the invoice has been issued 
+
+prior to the change in rate of tax, the time of supply shall be the date of receipt of  
+
+payment; or  
+
+(ii) where the invoice has been issued and payment is received before the change in rate of 
+
+tax, the time of supply shall be the date of receipt of payment or date of issue of invoice, whichever 
+
+is earlier; or  
+
+(iii) where the invoice has been issued after the change in rate of tax but the payment is 
+
+received before the change in rate of tax, the time of supply shall be the date of issue of  
+
+invoice: 
+
+Provided that the date of receipt of payment shall be the date of credit in the bank account if 
+
+such credit in the bank account is after four working days from the date of change in the rate  
+
+of tax.  
+
+Explanation.–– For the purposes of this section, “the date of receipt of payment” shall be the 
+
+date on which the payment is entered in the books of account of the supplier or the date on which 
+
+the payment is credited to his bank account, whichever is earlier.  
+
+15.  Value of taxable supply.— (1) The value of a supply of goods or services or both shall be the 
+
+transaction value, which is the price actually paid or payable for the said supply of goods or services or 
+
+both where the supplier and the recipient of the supply are not related and the price is the sole 
+
+consideration for the supply.  
+
+(2) The value of supply shall include–––  
+
+(a) any taxes, duties, cesses, fees and charges levied under any law for the time being in force 
+
+other than this Act, the Central Goods and Services Tax Act and the Goods and Services Tax 
+
+(Compensation to States) Act, if charged separately by the supplier;  
+
+(b) any amount that the supplier is liable to pay in relation to such supply but which has been 
+
+incurred by the recipient of the supply and not included in the price actually paid or payable for the 
+
+goods or services or both;  
+
+(c) incidental expenses, including commission and packing, charged by the supplier to the 
+
+recipient of a supply and any amount charged for anything done by the supplier in respect of the 
+
+supply of goods or services or both at the time of, or before delivery of goods or supply of services;  
+
+
+
+30 The Maharashtra Goods and Services Tax Act, 2017 [2017 : Mah. XLIII 
+
+(d) interest or late fee or penalty for delayed payment of any consideration for any  
+
+supply; and  
+
+(e) subsidies directly linked to the price excluding subsidies provided by the Central 
+
+Government and State Governments.  
+
+Explanation.–– For the purposes of this sub-section, the amount of subsidy shall be included in the 
+
+value of supply of the supplier who receives the subsidy.  
+
+(3) The value of the supply shall not include any discount which is given—  
+
+(a) before or at the time of the supply if such discount has been duly recorded in the invoice 
+
+issued in respect of such supply; and  
+
+(b) after the supply has been effected, if—  
+
+(i) such discount is established in terms of an agreement entered into at or before the 
+
+time of such supply and specifically linked to relevant invoices; and  
+
+(ii) input tax credit as is attributable to the discount on the basis of document issued by 
+
+the supplier has been reversed by the recipient of the supply.  
+
+(4) Where the value of the supply of goods or services or both cannot be determined under  
+
+sub-section (1), the same shall be determined in such manner as may be prescribed.  
+
+(5) Notwithstanding anything contained in sub-section (1) or sub-section (4), the value of such 
+
+supplies as may be notified by the Government on the recommendations of the Council shall be 
+
+determined in such manner as may be prescribed.  
+
+Explanation.— For the purposes of this Act,—  
+
+(a) persons shall be deemed to be “related persons” if—  
+
+(i) such persons are officers or directors of one another’s businesses;  
+
+(ii) such persons are legally recognised partners in business;  
+
+(iii) such persons are employer and employee;  
+
+(iv) any person directly or indirectly owns, controls or holds twenty-five per cent. or 
+
+more of the outstanding voting stock or shares of both of them; 
+
+(v) one of them directly or indirectly controls the other;  
+
+(vi) both of them are directly or indirectly controlled by a third person;  
+
+(vii) together they directly or indirectly control a third person; or  
+
+(viii) they are members of the same family;  
+
+(b) the term “person” also includes legal persons;  
+
+(c) persons who are associated in the business of one another in that one is the sole agent or 
+
+sole distributor or sole concessionaire, howsoever described, of the other, shall be deemed to be 
+
+related. 
+
+CHAPTER V 
+
+INPUT TAX CREDIT 
+
+16.  Eligibility and conditions for taking input tax credit.— (1) Every registered person shall, 
+
+subject to such conditions and restrictions as may be prescribed and in the manner specified in section 
+
+49, be entitled to take credit of input tax charged on any supply of goods or services or both to him which 
+
+are used or intended to be used in the course or furtherance of his business and the said amount shall be 
+
+credited to the electronic credit ledger of such person.  
+
+(2) Notwithstanding anything contained in this section, no registered person shall be entitled to the 
+
+credit of any input tax in respect of any supply of goods or services or both to him unless,––  
+
+
+
+2017 : Mah. XLIII]  The Maharashtra Goods and Services Tax Act, 2017 31 
+(a) he is in possession of a tax invoice or debit note issued by a supplier registered under this 
+
+Act, or such other tax paying documents as may be prescribed;  
+
+1[(aa) the details of the invoice or debit note referred to in clause (a) has been furnished by 
+
+the supplier in the statement of outward supplies and such details have been communicated to the 
+
+recipient of such invoice or debit note in the manner specified under section 37;]  
+
+(b) he has received the goods or services or both.  
+
+2[Explanation.— For the purposes of this clause, it shall be deemed that the registered person has 
+
+received the goods or, as the case may be, services—  
+
+(i) where the goods are delivered by the supplier to a recipient or any other person on the 
+
+direction of such registered person, whether acting as an agent otherwise, before or during 
+
+movement of goods, either by way of transfer of documents of title to goods or otherwise;  
+
+(ii) where the services are provided by the supplier to any person on the direction of and on 
+
+account of such registered person;]   
+
+3[(ba) the details of input tax credit in respect of the said supply communicated to such 
+
+registered person under section 38 has not been restricted;] 
+
+(c) subject to the provisions of 4[section 41 5[* * *]], the tax charged in respect of such supply 
+
+has been actually paid to the Government, either in cash or through utilisation of input tax credit 
+
+admissible in respect of the said supply; and  
+
+(d) he has furnished the return under section 39:  
+
+Provided that where the goods against an invoice are received in lots or instalments, the registered 
+
+person shall be entitled to take credit upon receipt of the last lot or instalment:  
+
+Provided further that where a recipient fails to pay to the supplier of goods or services or both, other 
+
+than the supplies on which tax is payable on reverse charge basis, the amount towards the value of supply 
+
+along with tax payable thereon within a period of one hundred and eighty days from the date of issue of 
+
+invoice by the supplier, an amount equal to the input tax credit availed by the recipient shall be 6[paid by 
+
+him along with interest payable under section 50], in such manner as may be prescribed:  
+
+Provided also that the recipient shall be entitled to avail of the credit of input tax on payment made 
+
+by him 7[to the supplier] of the amount towards the value of supply of goods or services or both along 
+
+with tax payable thereon. 
+
+(3) Where the registered person has claimed depreciation on the tax component of the cost of capital 
+
+goods and plant and machinery under the provisions of the Income-tax Act, 1961 (43 of 1961), the input 
+
+tax credit on the said tax component shall not be allowed.  
+
+(4) A registered person shall not be entitled to take input tax credit in respect of any invoice or debit 
+
+note for supply of goods or services or both after the 8[thirtieth day of November] following the end of 
+
+financial year to which such invoice or 9[* * *] debit note pertains or furnishing of the relevant annual 
+
+return, whichever is earlier: 
+
+10[Provided that the registered person shall be entitled to take input tax credit after the due date of 
+
+furnishing of the return under section 39 for the month of September, 2018 till the due date of furnishing 
+
+                                                   
+1  This clause was inserted by Mah. 13 of 2021, s. 3, w.e.f. 1st January 2022. 
+2  This Explanation was substituted for the existing Explanation by Mah. 67 of 2018, s. 8(a), w.e.f. 1st February 2019. 
+3  This clause was inserted by Mah. 39 of 2022, s. 2(a)(i), w.e.f. 1st October 2022. 
+4  These words, figures and letter were substituted for the word and figures “section 41” by Mah. 67 of 2018, s. 8(b), w.e.f. 
+
+1st February 2019. 
+5  The words, figures and letter “or section 43A” were deleted by Mah. 39 of 2022, s. 2(a)(ii), w.e.f. 1st October 2022. 
+6  These words and figures were substituted for the words “added to his output tax liability, along with interest thereon” by 
+
+Mah. 32 of 2023, s. 3(i), w.e.f. 1st October 2023. 
+7  These words were inserted by Mah. 32 of 2023, s. 3(ii), w.e.f. 1st October 2023. 
+8  These words were substituted for the words and figures “due date of furnishing of the return under section 39 for the month 
+
+of September” by Mah. 39 of 2022, s. 2(b), w.e.f. 1st October 2022. 
+9  The words “invoice relating to such” were deleted by Mah. 23 of 2020, s. 4, w.e.f. 1st January 2021. 
+10  This proviso was inserted by the Maharashtra Goods and Services Tax (Removal of Difficulties) Order, 2018, s. 2. 
+
+
+
+32 The Maharashtra Goods and Services Tax Act, 2017 [2017 : Mah. XLIII 
+
+of the return under the said section for the month of March, 2019 in respect of any invoice or invoice 
+
+relating to such debit note for supply of goods or services or both made during the financial year  
+
+2017-18, the details of which have been uploaded by the supplier under sub-section (1) of section 37 till 
+
+the due date for furnishing the details under sub-section (1) of said section for the month of March, 2019.] 
+
+1[(5) Notwithstanding anything contained in sub-section (4), in respect of an invoice or debit note 
+
+for supply of goods or services or both pertaining to the Financial Years 2017-18, 2018-19, 2019-20 and 
+
+2020-21, the registered person shall be entitled to take input tax credit in any return under section 39 
+
+which is filed up to the thirtieth day of November 2021.  
+
+(6) Where registration of a registered person is cancelled under section 29 and subsequently the 
+
+cancellation of registration is revoked by any order, either under section 30 or pursuant to any order 
+
+made by the Appellate Authority or the Appellate Tribunal or court and where availment of input tax 
+
+credit in respect of an invoice or debit note was not restricted under sub-section (4) on the date of order 
+
+of cancellation of registration, the said person shall be entitled to take the input tax credit in respect of 
+
+such invoice or debit note for supply of goods or services or both, in a return under section 39,—  
+
+(i) filed up to thirtieth day of November following the financial year to which such invoice or 
+
+debit note pertains or furnishing of the relevant annual return, whichever is earlier; or  
+
+(ii) for the period from the date of cancellation of registration or the effective date of 
+
+cancellation of registration, as the case may be, till the date of order of revocation of cancellation 
+
+of registration, where such return is filed within thirty days from the date of order of revocation of 
+
+cancellation of registration, whichever is later.] 
+
+17.  Apportionment of credit and blocked credits.— (1) Where the goods or services or both are 
+
+used by the registered person partly for the purpose of any business and partly for other purposes, the 
+
+amount of credit shall be restricted to so much of the input tax as is attributable to the purposes of his 
+
+business.  
+
+(2) Where the goods or services or both are used by the registered person partly for effecting taxable 
+
+supplies including zero-rated supplies under this Act or under the Integrated Goods and Services Tax 
+
+Act and partly for effecting exempt supplies under the said Acts, the amount of credit shall be restricted 
+
+to so much of the input tax as is attributable to the said taxable supplies including zero-rated supplies.  
+
+(3) The value of exempt supply under sub-section (2) shall be such as may be prescribed, and shall 
+
+include supplies on which the recipient is liable to pay tax on reverse charge basis, transactions in 
+
+securities, sale of land and, subject to clause (b) of paragraph 5 of Schedule II, sale of building.  
+
+2[Explanation.— For the purposes of this sub-section, the expression “value of exempt supply” 
+
+shall not include the value of activities or transactions specified in Schedule III, 3[except,—  
+
+(i) the value of activities or transactions specified in paragraph 5 of the said Schedule ; and  
+
+(ii) the value of such activities or transactions as may be prescribed in respect of clause (a) of 
+
+paragraph 8 of the said Schedule.]]  
+
+(4) A banking company or a financial institution including a non-banking financial company, 
+
+engaged in supplying services by way of accepting deposits, extending loans or advances shall have the 
+
+option to either comply with the provisions of sub-section (2), or avail of, every month, an amount equal 
+
+to fifty per cent. of the eligible input tax credit on inputs, capital goods and input services in that month 
+
+and the rest shall lapse:  
+
+Provided that the option once exercised shall not be withdrawn during the remaining part of the 
+
+financial year: 
+
+Provided furthe

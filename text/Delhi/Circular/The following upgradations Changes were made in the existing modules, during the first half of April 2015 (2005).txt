@@ -1,0 +1,83 @@
+
+  
+
+OFFICE OF THE ADDITIONAL COMMISSIONER - SYSTEMS 
+DEPARTMENT OF TRADES & TAXES — 
+
+_VYAPAR BHAWAN IP ESTATE DELHI 
+
+re QOS . | Date: 24] yrs 
+
+CIRCULAR®| 
+
+The following up-gradations/Changes were made in the existing modules, aunng the first half of 
+Apri?2015. 
+
+1. Item add link (for dealers): 
+
+The “item add” link initially provided to the dealer for online downloading of central 
+forms has been removed. Now, the item can be adced through amendment or DP-1 link only. 
+
+2. Change of Part A/B Option in the DVAT-17 (for dealers, department) 
+
+Some work contractor dealers have wrongly opted the part A instead of part B at the time of 
+
+filing the DVAT-17 return. Such dealers were unable to file the correct DVAT-17 return. A Front 
+
+end application has been developed and provided to the System Branch to change the option 
+selected at the time of filing of DVAT- 17. 
+
+3. Composition applications Form WC 01.( (for dealer) 
+
+For dealer intending to opts the composition scheme Form for contractor, WC O1 form has been . 
+
+made available online. The Composition Forms: DVAT 01, 02, 03 BU-01, BU-02, DM 01, DM- 
+
+02 :DAVT 01,BU-01,DM-01 are also online. All dealers apkenel ng to opts composition scheme 
+
+need to furnish the online application only. 
+
+4. Updation of Tax Challans (for dealer, department) 
+
+For updating the tax period & type related in the tax challan of the dealer, the link has now 
+been provided to respective nodal officers of the Zones. The concerned AA shall ensure the 
+
+challan is not utilized using CIN verification report and forward the dealers request to the 
+concerned nodal officer through their zona! Incharge.
+
+
+
+  
+
+5. Processing of Refund (for Department) 
+
+For administrative reason built in check has been provided in the Systems to process only one | 
+refund per week for a dealer. - A 7 
+
+aus 
+
+O
+p
+ 
+e
+h
+ 
+
+ul’ 
+(Abdul Matin 
+
+Assistant Commissioner 
+
+Copy forwarded to: 
+
+All Special Commissioner/Additiona! Commissioner/Joint Commissioner 
+
+PS to Commissioner 
+
+All VATO/AVATO through Zonal Incharge 
+
+President, Sales Tax Bar Association 
+
+Programmer (EDP)
+
+

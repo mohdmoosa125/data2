@@ -1,0 +1,516 @@
+
+  
+
+Office of the Commissioner, 
+
+Commercial Tax, Uttar Pradesh, 
+
+(GST Section) 
+
+Letter No. GST/2020-21/1006 /Commercial Tax 
+
+Dated:26 March, 2020 
+
+To 
+All Zonal Additional Commissioner, Grade -l, 
+
+Additional Commissioner, Grade -2, (S.1.B.), 
+
+Joint Commissioner, (Executive/Corporate Circle/ S.1.B), 
+
+Commercial Tax, Uttar Pradesh. 
+
+ax credit (ITC) in cases_of business 
+Sub: Clarification in respect of apportionment_of_input t 
+
+le 41(1) of UPSGST Rules - reg. 
+reorganization under section 18 (3) of UPSGST Act read with ru 
+
+ived from various taxpayers secking clarification in respect of 
+
+demerger, amalgamation or change in the 
+
+sed regarding the interpretation of sub- 
+
+d Services Tax Act, 2017 (hereinafter 
+
+radesh Goods and Services Tax 
+
+Representations have been rece 
+
+apportionment and transfer of ITC in the event of merger, 
+
+constitution/ownership of business. Certain doubts have been rai 
+
+section (3) of section 18 of the Uttar Pradesh State Goods an 
+
+referred to as the UPSGST Act) and sub-rule (1) of rule 4lof the Uttar P 
+
+Rules, 2017 (hereinafter referred to as the UPSGST Rules) in the context of business reorganization. 
+
+2. According to sub-section (3) of section 18 of the UPSGST Act, 
+
+“Where there is a change in the constitution of a registered person on account of sale, merger, 
+
+demerger, amalgamation, lease or transfer of the business with the specific provisions for transfer of 
+
+liabilities, the said registered person shall be allowed to transfer the input tax credit which remains 
+
+unutilized in his electronic credit ledger to such sold. merged, demerged, amalgamated, leased or 
+
+transferred business in such manner as may be prescribed.” 
+
+Further, according to sub-rule (1) of rule 41 of the UPSGST Rules: 
+
+“4 registered person shall, in the event of sale, merger, de-merger, amalgamation, lease or transfer or 
+
+change in the ownership of business for any reason, furnish the details of sale, merger, de- merger, 
+
+amalgamation, lease or transfer of business, in FORM GST ITC-02, electronically on the common portal 
+
+along with a request for transfer of unutilized input tax credit lying in his electronic credit ledger to the 
+
+transferee: 
+
+Provided that in the case of demerger, the input tax credit shall be apportioned in the ratio of 
+
+the value of assets of the new units as specified in the demerger scheme. 
+
+Explanation:- For the purpose of this sub-rule, it is hereby clarified that the “value of assets” means 
+
+the value of the entire assets of the business, whether or not input fax credit has been availed thereon. 
+
+3. The issues raised in various representations have been analyzed in the light of various legal 
+
+provisions under GST. In order to ensure uniformity in the implementation of the provisions of the law, 
+
+the Commissioner, in exercise of its powers conferred by section 168 of the UPSGST Act clarifies the 
+
+issues involved in the Table below. 
+  
+
+S. Issue/ Question Clarification 
+
+No. 
+  
+
+      
+
+(i) In case of demerger, | Proviso to sub-rule (1) of rule 41 of the UPSGST Rules provides 
+
+proviso to rule 41 (1) of the | for apportionment of the input tax credit in the ratio of the value 
+
+UPSGST Rules provides that | of assets of the new units as specified in the demerger scheme. 
+
+the input tax credit shall be | Further, the explanation to sub-rule (1) of rule 41 of the UPSGST 
+
+apportioned in the ratio of the | Rules states that “value of assets” means the value of the entire 
+
+value of assets of the new | assets of the business, whether or not input tax credit has been 
+
+units as specified in the | availed thereon. Under the provisions of the UPSGST Act, a 
+
+demerger scheme. However, it | person/ company (having same PAN) is required to obtain   
+  
+
+  
+
+A 
+= a tenets cecaniinies 
+
+Scanned with CamScanner 
+
+eset fee 
+
+ 
+
+
+
+  
+
+  
+
+is not clear as to whether the 
+
+value of assets of the new 
+
+units is to be considered at 
+
+State level or at all-India level. 
+
+separate registration in different States and cach such registration 
+
+d a distinct person for the purpose of the Act. 
+
+Accordingly, for the purpose of apportionment of ITC pursuant to 
+
+a demerger under sub- rule (1) of rule 41 of the UPSGST Rules, 
+
+the valuc of assets of the new units is to be taken at the State level 
+
+(at the level of distinct person) and not at the all-India level. 
+
+Tilustration A company XYZ is registered in two States of MLP. 
+
+and U.P. Its total value of assets is worth Rs. 100 crore, while 
+
+its assets in State of 
+
+M.P. and U.P are Rs 60 crore and Rs 40 crore respectively. It 
+
+is considere 
+
+demerges a 
+
+part of its business to company ABC. As a part of such 
+
+demerger, assets 
+
+of XYZ amounting to Rs 30 Crore arc transferred to company 
+
+ABC in State of M.P, while assets amounting to Rs 10 crore only 
+
+are transferred to ABC in State of U.P. (Total assets amounting 
+
+to Rs 40 crore at all-India Icvel arc transferred from XYZ to 
+
+ABC). The unutilized ITC of XYZ in State of M.P. shall be 
+
+transferred to ABC on the basis of ratio of value of assets in State 
+
+of M_P.. i.c. 30/60 = 0.5 and pot on the basis of all-India ratio of 
+
+value of assets, ic. 40/100=0.4. Similarly, unutilized ITC of 
+
+XYZ in State of U.P. will be transferred to ABC in ratio of valuc 
+
+of assets in State of U.P.,i.e. 10/40 = 0.25. 
+
+  
+
+(ii) Is the transferor required 
+
+to file FORM GST ITC -02 
+
+in all States where it is 
+
+registered? 
+
+No. The transferor is required to file FORM GST ITC-02 only in 
+
+those States where both transferor and transferee are registered. 
+
+  
+
+The proviso to rule 41 (1) of 
+
+the UPSGST Rules 
+
+explicitly mentions 
+
+‘demerger’. Other forms of 
+
+business reorganization 
+
+where part of business is 
+
+hived off or business is 
+
+transferred as a going 
+
+concern etc. have not been 
+
+covered in the said rule. 
+
+Wherever business 
+
+reorganization results in 
+
+partial transfer of business 
+
+assets along with liabilities, 
+
+whether the proviso to rule 
+
+41(1) of the UPSGST Rules, 
+
+2017 shall be applicable to 
+
+calculate the amount of 
+
+transferable ITC? 
+
+Yes, the formula for apportionment of ITC, as prescribed under 
+
+proviso to sub-rule (1) of rule 41 of the UPSGST Rules, shall be 
+
+applicable for all forms of business re-organization that results in 
+
+partial transfer of business assets along with liabilities. 
+
+      (i) Whether the ratio of 
+
+value of assets, as prescribed 
+
+under proviso to rule 41 (1) 
+
+of the UPSGST Rules, shall 
+
+be applied in respect of each 
+
+of the heads of input tax 
+
+credit viz, CGST/ UPSGST/ 
+
+IGST/ Cess’?   No, the ratio of value of assets, as prescribed under proviso to 
+
+sub-rule (1) of rule 41 of the UPSGST Rules, shall be applied to 
+
+the total amount of unutilized input tax credit (ITC) of the 
+
+transferor i.c, sum of UPSGST, CGST/ and IGST credit. The 
+
+said formula need not be applied separately in respect of each 
+
+heads of ITC (CGST/UPGST/IGST). Further, the said formula 
+
+shall also be applicable for apportionment of Cess between the 
+
+transferor and transferee, 
+
+HMlustration A: The ITC balances of transferor X in the State of 
+
+Maharashtra under SGST, CGST and IGST heads are 5 lakh, 5 
+  
+
+  
+
+  
+Scanned with CamScanner
+
+
+
+  
+
+  
+
+e
+ lakh and 10 lakh respectively. Pursuant to a scheme of demerger, 
+
+rs 60% of its assels to transferee B. Accordingly, the 
+X transfe 
+
+amount of ITC to be transferred from A to B shall be 60% of 20 
+
+lakh (total sum of CGST, SGST and IGST credit) i.c. 12 lakh. 
+  
+
+  
+
+  
+
+The total amount of ITC to be transferred to the transferee (i-c. 
+
+sum of SGST, CGST/ and IGST credit) should not exceed the 
+
+transferred to the transferec amount of ITC to be transferred, as determined under sub-rule 
+
+under each tax head (IGST/ | (1) of rule 41 of the UPSGST Rules [refer 3 (c) (i) above]. 
+
+CGST /SGST) while filing | However, the transferor shall be at liberty to determine the 
+
+of FORM GST ITC-02 by amount to be transferred under cach tax head (IGST, CGST, 
+
+C balance 
+
+(ii) How to determine the 
+
+amount of ITC that is to be 
+
+    
+  
+
+  
+
+  
+
+  
+
+    
+  
+
+  
+
+  
+
+    
+  
+
+  
+
+  
+
+  
+
+the transferor? SGST) within this total amount, subject to the IT 
+
+available with the transferor under the concerned tax head. This 
+
+is shown in the illustration below: 
+
+1) 2) 3) 4) 5) 6) 
+
+State Assct Tax ITC _ balance Total ITC balance 
+
+Ratio of Heads of Transferor amount of of Transferor 
+
+Transfe (pre- ITC (post- 
+
+rec apportionmen transferred apportionme 
+
+t) as on the to the nt) after 
+
+date of filing Transferee filing of 
+
+FORM GST under FORM GST 
+
+ITC-02) FORM ITC-02) 
+
+GST ITC- 02 
+
+[Col (4) - 
+Col (5)] 
+
+ICGST 10,00,000 10,00,000 0 
+
+Delhi 70% SGST 10,00,000 10,00,000 0 
+
+IGST 30,00,000 15,00,000 15,00,000 
+
+(Total 50,00,000 35,00,000 15,00,000 
+
+CGST 25,00,000 3,00,000 22,00,000 
+
+Haryana 40% SGST 25,00,000 5,00,000 20,00,000 
+
+IGST 20,00,000 20,00,000 0 
+
+(Total 70,00,000 28,00,000 42,00,000                 
+| 
+
+Scanned with CamScanner
+
+
+
+  
+
+  
+
+  
+  
+
+18 of the UPSGST Act, d. i : 
+- 
+
+(i) In order to calculate the According to sub-section (3) of section 
+
+gistered person om amount of transferable ITC,| “Where there is a change in the constitution ofare 
+
+the apportionment formula] account of sale, merger, demerger, amalgamation, lease or wransfer of 
+
+under proviso to rule 41(1) of | the business with the specific provisions for transfer of liabilities, the 
+
+the UPSGST Rules has to be} said registered person shall be allowed to transfer the input tax credit 
+
+AA ; ger to such sold, 
+applicd to the unutilized ITC} which remains unutilized in his electronic credit ledger 
+
+balance of the transferor.) merged demerged, amalgamated, leased or transferred business ip 
+
+However, it is not clear as to} such manner as may be prescribed.” Further, sub-rule (1) of rule 41 of 
+
+which date shall be the UPSGST Rules prescribes that the registered person shall file the 
+
+FORM GST ITC-02 for transfer of unutilized input tax 
+
+ledger to the transferee. 
+
+(3) of section 18 of the UPSGST Act 
+
+along with sub-rule (1) of rule 41 of the UPSGST Rules would imply 
+
+that the apportionment formula shall be applied on the ITC balance of 
+
+c in clectronic credit ledger on the date af 
+
+relevant to calculate the| details in 
+
+amount of unutilized ITC} credit lying in his electronic credit 
+
+balance of transferor. A conjoint reading of sub-section 
+
+the transferor as availabl 
+
+filing of FORM GST ITC — 02 by the transferor. 
+
+        
+According to section 232 (6) of the Companies Act, 2013, 
+
+“The scheme under this section shall clearly indicate an appointed date 
+
+of value of assets, as | from which it shall be effective and the scheme shall be deemed to be 
+
+prescribed in the proviso to | effective from such date and not ata date subsequent to the appointed 
+
+rule 41 (1) of the UPSGST | dare”. The said legal provision appcars to indicate that the “appointed 
+
+Rules, 2017? date of demerger” is the date from which the scheme for demerger 
+
+comes into force and it is specified in the respective scheme of 
+
+demerger. Therefore, for the purpose of apportionment of ITC under 
+
+rule sub-rule 
+
+(1) of rule 41 of the UPSGST Rules, the ratio of the value of assets 
+
+should be taken as on the “appointed date of demerger”. 
+
+In other words, for the purpose of apportionment of ITC under sub-rule 
+
+(1) of rule 41 of the UPSGST Rules, while the ratio of the value of assets 
+
+should be taken as on the “appointed date of demerger”, the said ratio is 
+
+to be applied on the ITC balance of the transferor on the date of filing 
+
+FORM GST ITC - 02 to calculate the amount to transferable ITC. 
+
+(ii) Which date shall be 
+
+relevant to calculate the ratio 
+
+          
+4. It is requested that suitable trade notices may be issued to publicize the contents of this circular. 
+
+5. Difficulty, if any, in the implementation of the above instructions may please be brought to the notice of 
+
+the Commissioner. 
+
+6. Hindi version will follow soon. 
+
+(Amrita Soni) 
+
+Commissioner, Commercial Tax, 
+
+Uttar Pradesh 
+
+  
+
+  
+
+Scanned with CamScanner 
+
+ 
+
+

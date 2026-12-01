@@ -1,0 +1,336 @@
+
+Uttar Pradesh Shasan 
+
+Rajya Kar Anubhag-2 
+
+In pursuance of the provision of clause (3) of Article 348 of the Constitution of 
+
+India, the Governor is pleased to order the publication of the following English 
+
+translation of Government Notification no.-652/XI-2-21-9(42)/17-U.P. GST Rules- 
+
+2017-Order-(194)-2021, dated July 24 , 2021. 
+
+NOTIFICATION 
+
+No.-652/XI-2-21-9(42)/17-U.P. GST Rules-2017-Order-(194)-2021 
+
+Lucknow : Dated: July 29 —, 2021 
+
+In exercise of the powers conferred by section 164 of the Uttar Pradesh Goods 
+
+and Services Tax Act, 2017 (U.P. Act no 1 of 2017), the Governor, on the 
+
+recommendations of the Council, hereby makes the following rules further to amend 
+
+the Uttar Pradesh Goods and Services Tax Rules, 2017, namely:- 
+
+Uttar Pradesh Goods and Services Tax (Fifty First Amendment) Rules, 2021 
+
+  
+
+  
+
+  
+
+Short title 1. | These rules may be called the Uttar Pradesh Goods and Services Tax (Fifty 
+
+First Amendment) Rules, 2021. 
+
+      
+2. In the Uttar Pradesh Goods and Services Tax Rules, 2017:- 
+
+(i) in rule 23, in sub-rule (1), with effect from the 18" day of May, 2021, after the words “date 
+
+of the service of the order of cancellation of registration”, the words and figures “or within 
+
+such time period as extended by the Additional Commissioner or the Joint Commissioner or 
+
+the Commissioner, as the case may be, in exercise of the powers provided under the proviso to 
+
+sub-section (1) of section 30,” shall be inserted; 
+
+(ii) in sub-rule (4) of rule 36, after the first proviso, the following proviso shall be inserted,with 
+
+effect from the 1* day of May, 2021, namely:- 
+
+“Provided further that such condition shall apply cumulatively for the period April and 
+
+May, 2021 and the return in FORM GSTR-3B for the tax period May, 2021 shall be furnished 
+
+with the cumulative adjustment of input tax credit for the said months in accordance with the 
+
+condition above.”; 
+
+(iii)in sub-rule (2) of rule 59, the following proviso shall be inserted with effect from the i™ day 
+
+of May, 2021 namely:- 
+
+“Provided that a registered person may furnish such details, for the month of April, 
+
+2021, using IFF from the 1* day of May, 2021 till the 28" day of May, 2021.”. 
+
+(iv)in rule 90, with effect from the 13" day of May, 2021,, - 
+
+(a) in sub-rule (3), the following proviso shall be inserted, - 
+
+“Provided that the time period, from the date of filing of the refund claim in FORM GST 
+
+RFD-01 till the date of communication of the deficiencies in FORM GST RFD-03 by the 
+
+proper officer, shall be excluded from the period of two years as specified under sub-section 
+
+(1) of section 54, in respect of any such fresh refund claim filed by the applicant after 
+
+rectification of the deficiencies."; 
+
+(b) after sub-rule (4), the following sub-rules shall be inserted, namely: -
+
+
+
+“(5) The applicant may, at any time before issuance of provisional refund sanction order in 
+FORM GST RFD-04 or final refund sanction order in FORM GST RFD-06 or payment order 
+
+in FORM GST RFD-05 or refund withhold order in FORM GST RFD-07 or notice in 
+FORM GST RFD-08, in respect of any refund application filed in FORM GST RFD-01, 
+withdraw the said application for refund by filing an application in FORM GST RFD-01W. 
+
+(6) On submission of application for withdrawal of refund in FORM GST RFD-01W, any 
+
+amount debited by the applicant from electronic credit ledger or electronic cash ledger, as the 
+
+case may be, while filing application for refund in FORM GST RFD-01, shall be credited 
+back to the ledger from which such debit was made.”; 
+
+(v)in rule 92,with effect from the 18" day of May, 2021, - 
+
+(a) in sub-rule (1), the proviso shall be omitted; 
+
+(b) in sub-rule (2), - 
+
+(i) for the word and letter “Part B”, the word and letter “Part A” shall be substituted; 
+
+(ii) the following proviso shall be inserted, namely: - 
+
+“Provided that where the proper officer or the Commissioner is satisfied that the 
+refund is no longer liable to be withheld, he may pass an order for release of 
+withheld refund in Part B of FORM GST RFD- 07.”: 
+
+(vi) in rule 96,with effect from the 18" day of May, 2021, - 
+
+(a) in sub-rule (6), for the word and letter “Part B”, the word and letter “Part A” shall be 
+
+substituted; 
+
+(b) in sub-rule (7), for the words, letters and figures, “after passing an order in FORM GST 
+
+RFD-06”, the words, letters and figures, “by passing an order in FORM GST RFD-06 after 
+
+passing an order for release of withheld refund in Part B of FORM GST RFD-07” shall be 
+
+substituted; 
+
+(vii)in FORM GST REG-21, with effect from the 1s" day of May, 2021, under the sub- 
+
+heading “Instructions for submission of application for revocation of cancellation of 
+registration”, in the first bullet point “after the words “date of service of the order of 
+cancellation of registration”, the words and figures “or within such time period as extended by 
+the Additional Commissioner or the Joint Commissioner or Commissioner, as the case may be, 
+
+in exercise of the powers provided under proviso to sub-section (1) of section 30,” shall be 
+
+inserted; 
+
+(viii) in rule 138E, with effect from the 18" day of May, 2021, for the words “in respect of a 
+
+registered person, whether as a supplier or a recipient, who, —” the words ‘’in respect of any 
+outward movement of goods of a registered person, who, —” shall be substituted. 
+
+(ix)forFORM GST RFD-07.with effect from the 18" day of May, 2021 the following FORM 
+
+shall be substituted, namely: - 
+
+“FORM GST RFD-07 
+
+[See rules 92/2) & 96(6)]
+
+
+
+Reference No. Date: <DD/MM/Y Y Y Y> 
+
+To 
+
+(GSTIN/UIN/Temp. ID) 
+(Name) 
+
+(Address) 
+
+(ARN) 
+
+Part-A 
+
+Order for withholding the refund 
+
+Refund payable to the taxpayer with respect to ARN specified above are hereby withheld in 
+accordance with the provisions of sub-section (10)/ (11) of section 54 of the UPSGST Act, 
+2017. The reasons for withholding are given as under: 
+
+  
+
+  
+
+  
+
+  
+
+S.No. Particulars 
+
+I ARN 
+
+2 Amount Claimed in RFD-01 <Auto-populated> 
+
+3 Amount Inadmissible in RFD-06 | <Auto-populated> 
+  
+
+4 Amount Adjusted in RFD-06 <Auto-populated> 
+  
+
+  
+
+  
+
+    
+5 Amount Withheld 
+
+o Recoverable dues not paid 
+
+© In view of sub-section 11 of 
+
+Reasons for withholding Section 54 
+6 (More than one reason can be o Onaccount of fraud (s) of serious 
+
+selected) nature 
+
+o Others, (specify) 
+
+(Up to 500 characters, separate file can be 
+a Description of the reasons attached for detailed reasons) 
+
+8 Record of Personal Hearing (Up to 500 characters, separate file can be 
+attached for detailed records)       
+
+  
+
+Part-B 
+
+Order for release of withheld refund 
+
+This has reference to your refund application <ARN> dated <date> against which the 
+payment of refund amount sanctioned vide order <RFD-06 order no> dated <date> was 
+withheld by this office order <Order Reference No> dated <date>. It has been now found to
+
+
+
+my satisfaction that the conditions for withholding of refund no longer exist and therefore, the 
+
+refund amount withheld is hereby allowed to be released as given under: 
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+            
+
+S.No. Particulars 
+
+1 ARN 
+
+2 Amount Claimed in RFD-01 <Auto-populated> 
+
+3 Amount Inadmissible in RFD-06 | <Auto-populated> 
+
+4 Amount Adjusted in RFD-06 <Auto-populated> 
+
+5 Amount Withheld in RFD-07 A | <Auto-populated> 
+
+6 Amount Released 
+
+7 Amount to be Paid 
+
+Date: Signature (DSC): 
+
+Place: Name: 
+Designation: 
+Office Address: ”; 
+
+(x)afterFORM GST RFD-01 B,with effect from the 18" day of May, 2021,the following 
+
+FORM shall be inserted, namely: - 
+
+1. ARN: 
+
+GSTIN: 
+
+Name of Business (Legal): 
+
+I 
+D
+w
+ 
+
+Y
+N
+ 
+
+“FORM GST RFD-01 W 
+[Refer Rule 90(5)] 
+
+Application for Withdrawal of Refund Application 
+
+Trade Name, if any: 
+
+Tax Period: 
+
+Amount of Refund Claimed: 
+
+Grounds for Withdrawing Refund Claim: 
+
+Filed the refund application by mistake 
+
+Filed Refund Application under wrong category 
+
+Wrong details mentioned in the refund application 
+
+Others (Please Specify)
+
+
+
+8. Declaration: I/We <Taxpayer Name> hereby solemnly affirm and declare that the 
+
+information given herein is true and correct to the best of my/ our knowledge and belief and 
+
+nothing has been concealed therefrom. 
+
+Place: Signature of Authorised Signatory 
+
+Date: Name 
+Designation/ Status”. 
+
+By Order, 
+
+. 
+(Sanjiv Mittal) 
+
+Apar Mukhya Sachiv
+
+

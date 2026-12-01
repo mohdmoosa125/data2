@@ -1,0 +1,330 @@
+
+ompcmac’ URSA 2° 2223087. Feng G:)| 2022 
+
+  
+
+State Tax, Uttar Pradesh,- 
+(GST Section) 
+
+Letter No. GST/2022-23/' =<SO  /State Tax 
+Lucknow: Dated: AS, November , 2022 
+
+To 
+
+All Zonal Additional Commissioner Grade -1, 
+Additional Commissioner, Grade -2.(S.LB.). 
+Joint Commissioner (Executive/Corporate Circle/ S.LB) 
+State Tax, Uttar Pradesh. oe , 
+
+Subject: Manner of filing refund of unutilized ITC on account of export of électricity- 
+reg. 3 7 me 
+
+Reference has been. received from Ministry of Power regarding the problem being 
+faced by power generating units in filing of refund of unutilised Input Tax Credit (ITC) on 
+account of export of electricity. It has been represented that though electricity is classified as 
+“goods” in GST, there-is no requirement for filing of Shipping Bill/ Bill of Export in respect 
+of export of electticity. However; the extant provisions under Rule 89 of UPGST Rules, 2017 
+provided for requirement of furnishing the details of shipping bill/ bill of export in respect of 
+such refund of unutilised ITC in respect of export of goods. Accordingly, a clause (ba) has 
+been inserted.in sub-rule (2) of rule 89 and a Statement 3B has been inserted in FORM GST 
+RFD-01 of. the UPGST. Rules, 2017 vide Notification No. 1009/X1-2-22-9(47)/17-T.C.61- 
+U.P.GST Rules-2017-Order-(255)-2022 Dated 17.11.2022. In order to clarify various issues 
+and procedure for filing of refund. claim pertaining to export of electricity, the Commissioner, 
+in exercise of its powers conferred by section 168 of the UPGST. Act, hereby prescribes the 
+following. procedure. for ‘filing ‘and ‘processing of refund of unutilised ITE on -account of 
+export of electricity: : : » nes : 
+
+2. Filing of refund claim: - 
+
+2.1 Till the time necessary changes are carried out on the portal, the applicant would be 
+required. to file the. application’ for refund under “Any Other” category electronically in 
+FORM GST RFD-01,‘on the portal. In remark column of the.application, the taxpayer would 
+enter “Export: of electricity- without payment of tax (accumulated ITC)”. At this stage, the 
+
+“ applicant is not required to.make any debit from the electronic credit ledger. 
+
+2.2 The applicant would be required to furnish/upload the details contained in Statement 
+3B (and not in statement 3) of FORM GST RFD-01 (in pdf format), containing the number 
+and date of thé export invoices, details of energy exported, tariff per unit for export of 
+electricity as per agreement, , 
+
+Pageiof4 
+Ofe
+
+
+
+2.3. The applicant will also be required-to upload the copy of statement of scheduled 
+
+energy for electricity.exported by the Generation Plants (in format.attached:as Annexure- 
+
+T) ‘issued .as_ part of Regional. Energy Account by Regional. Power Committee 
+
+Secretariat(“RPC”) under regulation 2 (1)(nnn) of the CERC(Indian- Electricity Grid Code) 
+
+Regulations, 2010, for: the period for which refund has been claimed and the copy: of the 
+
+relevant agreement(s) detailing the tariff per. unit for the electricity exported. The applicant 
+
+will also. give details of calculation of the refund amount in Statement -3A of FORM. GST 
+
+RFD-01 by uploading the. same in pdf format along with refund application ‘in. FORM GST 
+
+RFD-01. 
+us 5 : 
+
+3. Relevant date for filing of refund: 
+
+As per sub-section (1) of section 54 of the UPGST Act, 2017, time period of two 
+
+_ years from the relevant date has been specified for filing an application of refund. Electrical 
+
+energy is in nature of “goods” under GST and is exported on a continuous basis through the 
+
+transmission lines attached to the land. Therefore, it is not possible to determine the specific 
+
+date on which a specific Unit of electricity passes through the frontier. However, astatement 
+
+of scheduled energy for export of electricity by a Generation Plant is issued by Regional 
+
+Power Committee RPC Secretariat, as a part of Regional Energy Account (hereinafter 
+
+referred to as “REA”) under Regulation 2(1)(nnn) of the Central Electricity Regulatory 
+
+Commission (Indian Electricity Grid Code) Regulations, 2010. Accordingly, it is hereby 
+
+clarified that in case of export of electricity, the relevant date shall be the last date of the 
+
+month, in which the electricity has been exported as per monthly Regional Energy Account 
+
+(REA) issued by the Regional Power Committee Secretariat under regulation 2(1)(ann) of the 
+
+CERC(Indian Electricity Grid Code) Regulations, 2010. , 
+
+4, Processing of refund claim by proper officer 
+
+41 Rule 89(4) provides for the formula for calculation of refund of unutilised ITC on 
+
+account of zero-rated supplies which is reproduced as under: 
+
+Refund Amount = (Turnover of zero-rated supply of goods.+ Turnover of zero rated 
+
+_ supply of services) x Net ITC +Adjusted T otal Turnover 
+
+Export of electricity being zero-rated supply, refund of unutilised Ire on account of export of 
+
+electricity would also be calculated using the same formula: - : : 
+
+4.2 The turnover of export of electricity would be calculated by multiplying the enefgy 
+
+exported during the petiod of refund with the tariff per unit of electricity, specified in the 
+
+agreement. It is clarified that quantum of Scheduled Energy exported, as reflected in the 
+
+Regional Energy Account (REA) issued by Regional Power Committee (RPC) 
+
+Secretariat for a particular month, will be deemed to be the quaptity of electricity 
+
+exported during the said month and will be used for calculating the value of zero-rated 
+
+supply in case of export of electricity. Such monthly Regional Energy Account (REA) 
+
+- issued by Regional Power Committee (RPC) Secretariat, as uploaded on the websites of 
+
+RPC Secretariat, can be downloaded by GST officers as well as the concerned electricity 
+
+generator for the purpose of refund under Rule 89(4) of UPGST Rules 2017.The calculation 
+
+of the value of the exports of electricity during the month, can be done ‘based on the 
+
+O}c Page 2 of 4
+
+
+
+quantity of scheduled electricity exported-during the month by the exporter (as detailed in the 
+REA for the month) and the tariff rate per unit (details of which will have to be provided by 
+the concerned exporter based on agreed contracted rates). 
+
+43 It is also mentioned that usually, the quantum of electricity exported as’ specified in 
+the statement of scheduled energy exported and on invoice should be same: However, in 
+certain cases, it might happen that the quantum of electricity exported as mentioned’ on 
+invoice is different from the quantum of electricity.exported mentioned on the statement of 
+scheduled energy uploaded with REA on Regional Power Committee website. In such cases, 
+turnover of export of electricity shall be calculated using the lower of the quantum of 
+
+electricity exported mentioned on the statement of scheduled energy exported and that . 
+mentioned on the i invoice issued on account of export of electricity. 
+
+44. Adjusted Total Turnover shall be calculated as ‘per the clause (E) of sub-rule (4) of 
+tule 89, However, as electricity has been wholly exempted from the levy of GST, therefore, 
+as per the definition: of adjusted total turnover provided at clause (E) of the sub-rule (4) of 
+rule 89, the turnover of electricity supplied domestically would be excluded while calculating 
+the adjusted total turnover. The ‘proper officer shall invariably verify that no ITC has’ been 
+availed on the inputs and inputs services utilised i in making domestic supply of electricity. 
+
+4.5 The proper officer shall calculate the admissible refund amount as. per the formula 
+provided under rule 89(4), and as per-the clarification furnished above. Further, upon scrutiny 
+of the application for. completeness and eligibility, ifthe proper officer is satisfied. that the 
+whole or any part of the amount claimed is payable as refund, he shall request the applicant, 
+in writing, if required, to debit the said amount from the electronic credit ledger. through 
+FORM GST DRC-03. Once the proof of such debit i is received by the proper officer, he shall 
+proceed to issue the refund order in FORM GST RFD- 06 and the payment order i in FORM 
+GST RED-05. 
+
+5. ‘Difficulties, if any, in implementation of these instructions may be informed to the 
+Undersigned. 
+
+_, BY Order, 
+
+a «A 
+ (Ministhy S.) - 
+
+Commissioner, State-Tax, 
+
+rn ig 
+
+4. Uttar Pradesh ©. 
+
+Copy To: - 
+
+1. Joint Commissioner (I. T.), State Tax HQ, Lucknow for uploading the Circulay n the 
+Departmental Website... eee oo a 8 bub < 90 
+
+. Additional Commissioner (GST) 
+
+State Tax HQ, Lucknow. fe. - a 
+ae Page 3 of 4
+
+
+
+  
+
+‘ Annexure-I 
+
+Statement_of Scheduled Energy for exported electricity by Generation ‘Plants (Using 
+
+Fuel except nuclear, gas, domestic linkage coal, mix fuel) for claiming Input Tax Credit 
+
+oi. Month. in which electricity was exported: - (mmm/yyyy). cu 
+
+2. Name of Generating Station and Location... : (insert name of Generating’. 
+
+station, vo. Doe oe District, State) . 
+
+3, Name of Company . ot (insert name of Company) . 
+
+4. GSTIN of Company : ot (insert GSTIN of Company). 
+
+5. Installed capacity of Generating Station. + (insert Installed capacity in MW) 
+
+6. Connection point, State and region : (specify “STU/ISTS” — insert 
+
+_ 
+a name of sub-station), state, region’ 
+
+. Details of the Scheduled Energy during the month: 
+
+Scheduled Energy. in (MU) 
+
+   
+   
+
+   
+
+     
+
+   
+
+       
+      
+
+   
+
+     
+
+    
+
+Name of Domestic Entity 
+
+= : ; 
+
+(buyer entity 1) 
+
+(buyer entity 2) | fe a 
+eens 
+
+Sum of (del+de2+......+deN) 
+“ 
+
+| 
+
+      
+
+(buyerentityN) 
+
+Subtotal Domestic Sale (A) - 
+
+  
+
+    
+    
+
+    
+
+      
+
+     
+
+t 1 
+
+Cross B 
+
+Country 1_entity1 . 
+order 
+
+: 
+
+ey ls 
+fe 
+
+Com gs 
+fo 
+
+Subtotal Export (B) Sum of (eel+ee2+....teeN) 
+- 
+
+Total Scheduled Energy of Generating ‘(insert sum of subtotal-A and subtotal-B) 
+
+Station (C=A+B) 
+
+  
+
+    
+   
+
+      
+
+     
+   
+
+| 
+
+    
+
+   
+
+  
+
+   
+   
+
+    
+
+Note:: As per Complementary Commercial Mechanism under Section 6.1 @ of CERC 
+
+(indian Electricity Grid Code) Regulations, 2010; beneficiaries shall pay energy charges for 
+
+” the scheduled dispatch, in accordance with the relevant contracts/ orders of CERC- 
+
+Page 4 of 4
+
+

@@ -1,0 +1,2926 @@
+
+ 
+ 
+
+ 
+
+ 
+THE 
+
+JHARKHAND GAZETTE 
+
+EXTRAORDINARY 
+
+PUBLISHED BY AUTHORITY 
+21  Maagh, 1941(S) 
+
+Ranchi, Monday,   10th  February, 2020 
+
+COMMERCIAL TAXES DEPARTMENT 
+
+-------------- 
+
+Notification No. 56/2019 – State Tax  
+ 
+
+ 
+ 
+
+S.O. No. 2 Dated. 10th  February, 2020-   In exercise of the powers conferred by section 164 
+of the Jharkhand Goods and Services Tax Act, 2017 (12 of 2017), the Government of Jharkhand 
+hereby makes the following rules further to amend the Jharkhand Goods and Services Tax Rules, 
+2017, namely:-  
+
+1. (1) These rules may be called the Jharkhand Goods and Services Tax (Seventh Amendment) Rules, 
+2019. 
+
+(2) Save as otherwise provided in these rules, they shall be deemed to be effective from the 14th 
+November, 2019. 
+
+2.  In the Jharkhand Goods and Services Tax Rules, 2017 (hereinafter referred to as the said rules),- 
+
+(i) in FORM GST RFD-01, in Annexure 1,  
+
+(a) for Statement 1A, the following Statement shall be substituted, namely:- 
+
+ 
+
+ 
+
+ 
+
+ 
+
+No. 87 
+
+
+
+ 
+
+2 
+Jharkhand Gazette (Extraordinary), Monday, 10th  February, 2020 
+
+ 
+ 
+
+“Statement 1A [rule 89(2)(h)] 
+Refund Type: ITC accumulated due to inverted tax structure [clause (ii) of first proviso to section 54(3)] 
+
+Sl
+
+. 
+
+N
+
+o. 
+
+Details of documents of inward supplies 
+
+received of inputs received 
+
+Tax paid on inward 
+
+supplies 
+
+Details of documents of 
+
+outward supplies issued 
+
+Tax paid on outward 
+
+supplies 
+
+Typ
+
+e of 
+
+Inw
+
+ard 
+
+Sup
+
+ply 
+
+GSTIN 
+
+of 
+
+Suppli
+
+er/Self 
+
+GSTIN 
+
+Type 
+
+of 
+
+Docu
+
+ment 
+
+No.
+
+/B/
+
+E 
+
+Po
+
+rt 
+
+Co
+
+de 
+
+D
+
+at
+
+e 
+
+Tax
+
+able 
+
+Val
+
+ue 
+
+Integ
+
+rated 
+
+Tax 
+
+Cen
+
+tral 
+
+Tax 
+
+Stat
+
+e/UT 
+
+Tax 
+
+Type 
+
+of 
+
+Out
+
+war
+
+d 
+
+Sup
+
+ply 
+
+Type 
+
+of 
+
+Docu
+
+ment 
+
+N
+
+o. 
+
+D
+
+at
+
+e 
+
+Tax
+
+able 
+
+Val
+
+ue 
+
+Integ
+
+rated 
+
+Tax 
+
+Cen
+
+tral 
+
+Tax 
+
+Stat
+
+e/UT 
+
+Tax 
+
+1 2 3 4 5 6 7 8 9 10 11 12 13 
+1
+
+4 
+15 16 17 18 19 
+
+                      
+B2B/
+
+B2C 
+            
+
+”; 
+
+ 
+
+ 
+ 
+
+(b) for Statement 2, the following Statement shall be substituted, namely:- 
+
+“Statement 2 [rule 89(2)(c)] 
+
+Refund Type: Export of services with payment of tax (accumulated ITC) 
+
+Sr. 
+
+No. 
+
+Document Details 
+Integrated 
+
+Tax 
+Cess 
+
+BRC/ FIRC 
+
+ Type of 
+
+Document 
+No. Date Value 
+
+Taxable 
+
+value 
+No. Date Value 
+
+ 1 2 3 4 5 6 7 8 9 10 11 
+
+                      ”; 
+
+ (c) for Statement 3, the following Statement shall be substituted, namely:- 
+
+“Statement 3 [rule 89(2)(b) and rule 89(2)(c)] 
+
+Refund Type: Export without payment of tax (accumulated ITC) 
+
+Sr.  
+
+No. 
+
+Document Details 
+
+Goods/ 
+
+Services (G/S) 
+
+Shipping bill/ Bill of 
+
+export 
+EGM Details BRC/ FIRC 
+
+Type of 
+
+Document  
+No. Date Value 
+
+Port 
+
+code 
+No. Date 
+
+Ref 
+
+No. 
+Date No. Date Value 
+
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 
+
+                           ”; 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+
+Jharkhand Gazette (Extraordinary), Monday, 10th  February, 2020 
+
+ 
+
+3 
+
+ 
+
+ 
+
+(d) for Statement 4, the following Statement shall be substituted, namely:- 
+
+“Statement 4 [rule 89(2)(d) and rule 89(2)(e)] 
+
+Refund Type: On account of supplies made to SEZ unit or SEZ Developer (on payment of tax) 
+
+ 
+
+GSTIN of 
+
+recipient 
+
+Document Details 
+
+Shipping bill/ 
+
+Bill of export/ 
+
+Endorsed 
+
+invoice by SEZ 
+Taxable 
+
+Value 
+Integrated Tax Cess 
+
+Type of 
+
+Document 
+No. Date Value No. Date 
+
+1 2 3 4 5 6 7 8 9 10 
+
+         ”; 
+
+ 
+
+ 
+
+(e) after Statement 4, the following Statement shall be inserted, namely:- 
+
+“Statement 4A 
+
+Refund by SEZ on account of supplies received from DTA – With payment of tax 
+
+ 
+
+GSTIN 
+
+of 
+
+Supplier 
+
+Document Details 
+
+Shipping bill/ 
+
+Bill of export/ 
+
+Endorsed 
+
+invoice by 
+
+SEZ 
+Taxable 
+
+Value 
+
+Integrated 
+
+Tax 
+Cess 
+
+Type of 
+
+Document 
+No. Date Value No. Date 
+
+1 2 3 4 5 6 7 8 9 10 
+
+         ”; 
+
+           
+
+ 
+(f) for Statement 5, the following Statement shall be substituted, namely:- 
+
+ 
+
+“Statement 5 [rule 89(2)(d) and rule 89(2)(e)] 
+
+Refund Type: On account of supplies made to SEZ unit or SEZ Developer (without payment of tax) 
+
+Sr.  No. 
+
+Document Details 
+Goods/ 
+
+Services (G/S) 
+
+Shipping bill/ Bill 
+
+of export/ 
+
+Endorsed invoice 
+
+no. 
+
+Type of 
+
+Document  
+No. Date Value No. Date 
+
+1  2 3 4 5 6 7 8 
+
+       ”; 
+
+        
+
+
+
+ 
+
+4 
+Jharkhand Gazette (Extraordinary), Monday, 10th  February, 2020 
+
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+(g) for Statement 5B, the following Statement shall be substituted, namely:- 
+
+“Statement 5B [rule 89(2)(g)] 
+
+Refund Type: On account of deemed exports claimed by supplier 
+
+ 
+Sl. 
+
+No. 
+
+Document details of inward supplies 
+
+in case refund is claimed by Supplier 
+Tax paid 
+
+  
+Type of 
+
+Document 
+No. 
+
+         
+
+Date 
+
+Taxable 
+
+Value 
+
+Integrated 
+
+Tax 
+
+Central 
+
+Tax 
+
+State/Union 
+
+Territory 
+
+Tax 
+
+Cess 
+
+1 2 3 4 5 6 7 8 9 
+
+                  
+
+ 
+ 
+
+Statement 5B [rule 89(2)(g)] 
+
+Refund Type: On account of deemed exports claimed by recipient 
+ 
+
+Sl. 
+
+No. 
+  
+
+Document details of inward 
+
+supplies in case refund is claimed 
+
+by recipient 
+
+Tax paid 
+
+  
+
+GSTIN 
+
+of 
+
+Supplier 
+
+Type of 
+
+Document 
+No. Date 
+
+Taxable 
+
+Value 
+
+Integrated 
+
+Tax 
+
+Central 
+
+Tax 
+
+State/Union 
+
+Territory 
+
+Tax 
+
+Cess 
+
+1 2 3 4 5 6 7 8 9 10 
+
+                  ”;  
+
+ 
+(h) for Statement 6, the following Statement shall be substituted, namely:- 
+
+“Statement 6 [rule 89(2)(j)] 
+
+Refund Type: On account of change in POS (inter-state to intra-state and vice versa) 
+
+ 
+
+
+
+Jharkhand Gazette (Extraordinary), Monday, 10th  February, 2020 
+
+ 
+
+5 
+
+ 
+
+Document Type  
+
+B2C/Registered  
+
+Recipeint 
+
+GSTIN/UIN 
+
+Name 
+
+(in 
+
+case 
+
+of 
+
+B2C) 
+
+Document Details 
+
+Type of 
+
+Document 
+No. Date Value 
+
+Taxable 
+
+Value 
+
+1 2 3 4 5 6 7 8 
+
+                
+
+ 
+
+Details of documents covering transaction considered as intra –State / inter-State 
+
+transaction earlier 
+
+Inter/Intra 
+Integrated 
+
+Tax 
+Central tax 
+
+State/UT 
+
+Tax 
+Cess PoS 
+
+9 10 11 12 13 14 
+
+            
+
+      
+
+ 
+
+Transaction which were held inter State / intra-State supply subsequently 
+
+Inter/Intra 
+Integrated 
+
+Tax 
+Central tax 
+
+State/UT 
+
+Tax 
+Cess PoS 
+
+15 16 17 18 19 20 
+
+          ”. 
+
+ 
+(ii) in FORM GSTR-9, in the Table,- 
+
+(a) against serial number 8C, in column 2,- 
+
+(A.) before the letters and words “ITC on inward supplies”, the word, letters and figures 
+
+“For FY 2017-18” shall be inserted; 
+
+(B.) after the entry ending with the words and figures, “April 2018 to March 2019”, the 
+
+following entry shall be inserted, namely :-  
+
+“For FY 2018-19, ITC on inward supplies (other than imports and inward supplies liable 
+
+to reverse charge but includes services received from SEZs) received during 2018-19 
+
+but availed during April 2019 to September 2019”; 
+
+(b) in Pt. V,- 
+
+(A.) before the words “Particulars of the transactions”, the word, letters and figures “For 
+
+FY 2017-18” shall be inserted; 
+
+(B.) after the heading ending with the words and figures  “April 2018 till March 2019”, the 
+
+following entry shall be inserted, namely :- 
+
+“For FY 2018-19, Particulars of the transactions for the FY 2018-19 declared in returns 
+
+between April 2019 till September 2019”; 
+
+(iii)  in FORM GSTR-9, in the instructions, 
+
+(a) for paragraph 2, the following paragraph shall be substituted, namely: - 
+
+“2. It is mandatory to file all FORM GSTR-1 and FORM GSTR-3B for the financial year for which 
+
+the return is being filed for before filing this return and for FY 2017-18, the details for the 
+
+period between July 2017 to March 2018 are to be provided in this return.”; 
+
+(b) in  paragraph 4, - 
+
+(A.) before the words, “It may be noted”, the word, letters and figures “For FY 2017-18,” 
+
+shall be inserted; 
+
+(B.) after the words, letters and figures, “that additional liability for the FY 2017-18”, the 
+
+letters and figures “or FY 2018-19” shall be inserted; 
+
+
+
+ 
+
+6 
+Jharkhand Gazette (Extraordinary), Monday, 10th  February, 2020 
+
+ 
+(C.) after the words, “taxpayers cannot claim input tax credit”, the words, letters and 
+
+figures “unclaimed during FY 2017-18”, shall be omitted; 
+
+(D.) in the Table, in second column ,- 
+
+(I) against serial number 4I, after the entry ending with the words “ filling up these 
+
+details.”, the following entry shall be inserted, namely:- 
+
+“For FY 2017-18 and 2018-19, the registered person shall have an option to fill Table 
+
+4B to Table 4E net of credit notes in case there is any difficulty in reporting such 
+
+details separately in this table.”; 
+
+(II) against serial number 4J, after the entry ending with the words “ filling up these 
+
+details.”, the following entry shall be inserted, namely:- 
+
+“For FY 2017-18 and 2018-19, the registered person shall have an option to fill Table 
+
+4B to Table 4E net of debit notes in case there is any difficulty in reporting such details 
+
+separately in this Table.”; 
+
+(III) against serial number 4K & 4L, after the entry ending with the words “ filling up these 
+
+details.”, the following entry shall be inserted, namely:- 
+
+“For FY 2017-18 and 2018-19, the registered person shall have an option to fill Table 
+
+4B to Table 4E net of amendments in case there is any difficulty in reporting such 
+
+details separately in this table.”; 
+
+(IV) against serial number 5D, 5E and 5F, after the entry ending with the words, figures 
+
+and brackets “under Non-GST supply (5F).”, the following entry shall be inserted, 
+
+namely:- 
+
+“For FY 2017-18 and 2018-19, the registered person shall have an option to either 
+
+separately report his supplies as exempted, nil rated and Non-GST supply or report 
+
+consolidated information for all these three heads in the “exempted” row only.”; 
+
+(V)  against serial number 5H, after the entry ending with the words “filling up these 
+
+details.”, the following entry shall be inserted, namely:-  
+
+“For FY 2017-18 and 2018-19, the registered person shall have an option to fill Table 
+
+5A to Table 5F net of credit notes in case there is any difficulty in reporting such 
+
+details separately in this Table.”; 
+
+(VI) against serial number 5I, after the entry ending with the words “filling up these 
+
+details.”, the following entry shall be inserted, namely:-“For FY 2017-18 and 2018-19, 
+
+the registered person shall have an option to fill Table 5A to Table 5F net of debit 
+
+notes in case there is any difficulty in reporting such details separately in this Table.”; 
+
+(VII) against serial number 5J & 5K, after the entry ending with the words “filling up 
+
+these details.”, the following entry shall be inserted, namely:- 
+
+“For FY 2017-18 and 2018-19, the registered person shall have an option to fill Table 
+
+5A to Table 5F net of amendments in case there is any difficulty in reporting such 
+
+details separately in this Table.”; 
+
+(c) in paragraph 5, in the Table, in second column ,- 
+
+(A.) against serial number 6B, after the entry ending with the words, figure, brackets and 
+
+letter “under 6(H) below.”, the following entry shall be inserted, namely:- 
+
+“For FY 2017-18 and 2018-19, the registered person shall have an option to either 
+
+report the breakup of input tax credit as inputs, capital goods and input services or 
+
+report the entire input tax credit under the “inputs” row only.”; 
+
+(B.) against serial number 6C and serial number 6D, after the entry ending with the words 
+
+“filling up these details.”, the following entry shall be inserted, namely:- 
+
+“For FY 2017-18 and 2018-19, the registered person shall have an option to either 
+
+report the breakup of input tax credit as inputs, capital goods and input services or 
+
+report the entire input tax credit under the “inputs” row only.  
+
+For FY 2017-18 and 2018-19, the registered person shall have an option to either 
+
+report Table 6C and Table 6D separately or report the consolidated details of Table 6C 
+
+and 6D in Table 6D only.”; 
+
+(C.) against serial number 6E, after the entry ending with the words “filling up these 
+
+details.”, the following entry shall be inserted, namely:- 
+
+“For FY 2017-18 and 2018-19, the registered person shall have an option to either 
+
+report the breakup of input tax credit as inputs and capital goods or report the entire 
+
+input tax credit under the “inputs” row only.”; 
+
+
+
+Jharkhand Gazette (Extraordinary), Monday, 10th  February, 2020 
+
+ 
+
+7 
+
+(D.) against serial number 7A, 7B, 7C, 7D, 7E, 7F, 7G and 7H, after the entry ending with 
+
+the words, figures and letters “in 7E of FORM GSTR-9.”, the following entry shall be 
+
+inserted, namely:- 
+
+“For FY 2017-18 and 2018-19, the registered person shall have an option to either fill 
+
+his information on reversals separately in Table 7A to 7E or report the entire amount 
+
+of reversal under Table 7H only. However, reversals on account of TRAN-1 credit 
+
+(Table 7F) and TRAN-2 (Table 7G) are to be mandatorily reported.”; 
+
+(E.) against serial number 8A,- 
+
+(I) for the letters and figures, “FY 2017-18”, the words “the financial year for which the 
+
+return is being for” shall be substituted; 
+
+(II) before the words, “It may be noted”, the word, letters and figures, “For FY 2017-18,” 
+
+shall be inserted; 
+
+(III) after the entry ending with the words “auto-populated in this table.”, the following 
+
+entry shall be inserted, namely:- 
+
+“For FY 2018-19, It may be noted that the FORM GSTR-2A generated as on the 
+
+1
+st
+
+November, 2019 shall be auto-populated in this table. For FY 2017-18 and 2018-19, 
+
+the registered person shall have an option to upload the details for the entries in Table 
+
+8A to 8D duly signed, in PDF format in FORM GSTR-9C (without the CA certification).”; 
+
+(F.) against serial number 8B, after the entry ending with the words “be auto-populated 
+
+here.”, the following entry shall be inserted, namely:- 
+
+“For FY 2017-18 and 2018-19, the registered person shall have an option to upload the 
+
+details for the entries in Table 8A to 8D duly signed, in PDF format in FORM GSTR-9C 
+
+(without the CA certification).” ; 
+
+(G.) against serial number 8C,– 
+
+(I) before the words, “Aggregate value of”, the word, letters and figures, “For FY 2017-
+
+18,” shall be inserted; 
+
+(II) after the entry ending with the words “shall be declared here.”, the following entry 
+
+shall be inserted, namely:- 
+
+“For FY 2018-19, Aggregate value of input tax credit availed on all inward supplies 
+
+(except those on which tax is payable on reverse charge basis but includes supply of 
+
+services received from SEZs) received during April 2018 to March 2019 but credit on 
+
+which was availed between April 2019 to September 2019 shall be declared here.”; 
+
+(III) after the entry ending with the words “for filling up these details.”, the following entry 
+
+shall be inserted, namely:- 
+
+“For FY 2017-18 and 2018-19, the registered person shall have an option to upload the 
+
+details for the entries in Table 8A to Table 8D duly signed, in PDF format in FORM 
+
+GSTR-9C (without the CA certification).”; 
+
+(H.) against serial number 8D, after the entry ending with the words “shall be negative.”, 
+
+the following entry shall be inserted, namely:- 
+
+“For FY 2017-18 and 2018-19, the registered person shall have an option to upload the 
+
+details for the entries in Table 8A to Table 8D duly signed, in PDF format in FORM 
+
+GSTR-9C (without the CA certification).” ; 
+
+(d)  in paragraph 7,– 
+
+(A.) before the words and letter “Part V consists”, the word, letters and figures “For FY 
+
+2017-18,” shall be inserted; 
+
+(B.) after the entry ending with the words and figures “April 2018 to March 2019”, the 
+
+following entry shall be inserted, namely:- 
+
+“For FY 2018-19, Part V consists of particulars of transactions for the previous financial 
+
+year but paid in the FORM GSTR-3B between April 2019 to September 2019.”; 
+
+(C.) in the Table, in second column ,- 
+
+(I) against serial number 10 & 11,  
+
+(1.) before the words, “Details of additions”, the word, letters and figures, “For FY 
+
+2017-18,” shall be inserted; 
+
+(2.) after the entry ending with the words “shall be declared here.”, the following 
+
+entry shall be inserted, namely:- 
+
+
+
+ 
+
+8 
+Jharkhand Gazette (Extraordinary), Monday, 10th  February, 2020 
+
+ 
+“For FY 2018-19, Details of additions or amendments to any of the supplies 
+
+already declared in the returns of the previous financial year but such 
+
+amendments were furnished in Table 9A, Table 9B and Table 9C of FORM 
+
+GSTR-1 of April 2019 to September 2019 shall be declared here.”; 
+
+(II) against serial number 12,  
+
+(1.) before the words, “Aggregate value of”, the word, letters and figures, “For FY 
+
+2017-18,” shall be inserted; 
+
+(2.) after the entry ending with the words “filling up these details.”, the following 
+
+entry shall be inserted, namely:- 
+
+“For FY 2018-19, Aggregate value of reversal of ITC which was availed in the 
+
+previous financial year but reversed in returns filed for the months of April 
+
+2019 to September 2019 shall be declared here. Table 4(B) of FORM GSTR-3B 
+
+may be used for filling up these details. For FY 2017-18 and 2018-19, the 
+
+registered person shall have an option to not fill this table.”; 
+
+(III) against serial number 13, – 
+
+(1.) before the words, “Details of ITC for”, the word, letters and figures, “For FY 
+
+2017-18,” shall be inserted; 
+
+(2.) after the entry ending with the words, letters and figures “annual return for FY 
+
+2018-19.”, the following entry shall be inserted, namely:- 
+
+“For FY 2018-19, Details of ITC for goods or services received in the previous 
+
+financial year but ITC for the same was availed in returns filed for the months 
+
+of April 2019 to September 2019 shall be declared here. Table 4(A) of FORM 
+
+GSTR-3B may be used for filling up these details. However, any ITC which was 
+
+reversed in the FY 2018-19 as per second proviso to sub-section (2) of section 
+
+16 but was reclaimed in FY 2019-20, the details of such ITC reclaimed shall be 
+
+furnished in the annual return for FY 2019-20. For FY 2017-18 and 2018-19, 
+
+the registered person shall have an option to not fill this table.”; 
+
+(e) in paragraph 8, in the Table, in second column ,– 
+
+(A.) against serial number 15A,  15B,  15C and  15D, after the words and letters “details of 
+
+non-GST refund claims.”, the words and figures “For FY 2017-18 and 2018-19, the 
+
+registered person shall have an option to not fill this Table.” shall be inserted; 
+
+(B.) against serial number 15E,  15F and 15G, after the words “shall be declared here.”, the 
+
+words, letters and figures “For FY 2017-18 and 2018-19, the registered person shall 
+
+have an option to not fill this Table.” shall be inserted; 
+
+(C.) against serial number 16A, after the words “filling up these details.”, the words, letters 
+
+and figures “For FY 2017-18 and 2018-19, the registered person shall have an option 
+
+to not fill this Table.” shall be inserted; 
+
+(D.) against serial number 16B and serial number 16C, after the words “shall be declared 
+
+here.”, the words, letters and figures “For FY 2017-18 and 2018-19, the registered 
+
+person shall have an option to not fill this table.” shall be inserted; 
+
+(E.) against serial number 17 & 18, after the words “value of inward supplies.”, the 
+
+words, letters and figures “For FY 2017-18 and 2018-19, the registered person shall 
+
+have an option to not fill this table.” shall be inserted; 
+
+3.  In the said rules, in FORM GST GSTR-9C, in the instructions, in paragraph 2,  
+
+(i) for the letters and figures, “FY 2017-18”, the words “current financial year” shall be 
+
+substituted; 
+
+(ii) before the words, “The details for the”, the word, letters and figures “For FY 2017-18,” shall be 
+
+inserted; 
+
+(iii) in Paragraph 4, in the Table, in second column,– 
+
+(a) against serial number 5B and serial number 5C, after the entry ending with the words 
+
+and brackets “shall be declared here.”, the following entry shall be inserted, namely:- 
+
+“For FY 2017-18 and 2018-19, the registered person shall have an option to not fill this 
+
+table. If there are any adjustments required to be reported then the same may be 
+
+reported in Table 5O.”; 
+
+(b) against serial number 5D, after the entry ending with the words “not required to be 
+
+included here.”, the following entry shall be inserted, namely:- 
+
+
+
+Jharkhand Gazette (Extraordinary), Monday, 10th  February, 2020 
+
+ 
+
+9 
+
+“For FY 2017-18 and 2018-19, the registered person shall have an option to not fill this 
+
+table. If there are any adjustments required to be reported then the same may be 
+
+reported in Table 5O.”; 
+
+(c) against serial number 5E and serial number 5F, after the entry ending with the words 
+
+“shall be declared here.”, the following entry shall be inserted, namely:- 
+
+“For FY 2017-18 and 2018-19, the registered person shall have an option to not fill this 
+
+table. If there are any adjustments required to be reported then the same may be 
+
+reported in Table 5O.”; 
+
+(d) against serial number 5G, after the entry ending with the words “shall be declared 
+
+here.”, the following entry shall be inserted, namely:- 
+
+“For FY 2017-18, the registered person shall have an option to not fill this table. If 
+
+there are any adjustments required to be reported then the same may be reported in 
+
+Table 5O.”; 
+
+(e) against serial number 5H, serial number 5I, serial number 5J, serial number 5K, serial 
+
+number 5L, serial number 5M and serial number 5N, after the entry ending with the 
+
+words “shall be declared here.”, the following entry shall be inserted, namely:- 
+
+“For FY 2017-18 and 2018-19, the registered person shall have an option to not fill this 
+
+table. If there are any adjustments required to be reported then the same may be 
+
+reported in Table 5O.”; 
+
+ 
+
+(iv) in paragraph 6, in second column ,– 
+
+(A.) against serial number 12B, after the entry ending with the words and figures “availed 
+
+during Financial Year 2017-18.”, the following entry shall be inserted, namely:- 
+
+“For FY 2017-18 and 2018-19, the registered person shall have an option to not fill this 
+
+Table.”; 
+
+(B.) against serial number 12C, after the entry ending with the words “ shall be declared 
+
+here.”, the following entry shall be inserted, namely:- 
+
+“For FY 2017-18 and 2018-19, the registered person shall have an option to not fill this 
+
+Table.”; 
+
+(C.) against serial number 14, after the entry ending with the words “are to be declared 
+
+here.”, the following entry shall be inserted, namely:- 
+
+“For FY 2017-18 and 2018-19, the registered person shall have an option to not fill this 
+
+Table.”; 
+
+(v) for Part B, the following shall be substituted, namely:- 
+
+ 
+
+“PART – B- CERTIFICATION 
+
+I. Certification in cases where the reconciliation statement (FORM GSTR-9C) is drawn up by the person 
+
+who had conducted the audit: 
+
+ 
+
+* I/we have examined the— 
+
+(a) balance sheet as on ………  
+
+(b) the *profit and loss account/income and expenditure account for the period beginning from ………..…to 
+
+ending on ……., and 
+
+(c) the cash flow statement (if available) for the period beginning from ……..…to ending on ………, —attached 
+
+herewith, of M/s …………… (Name), …………………….………… (Address), ..…………………(GSTIN).  
+
+2. Based on our audit I/we report that the said registered person—  
+
+*has maintained the books of accounts, records and documents as required by the IGST/CGST/JGST Act, 2017 
+
+and the rules/notifications made/issued thereunder 
+
+
+
+ 
+
+10 
+Jharkhand Gazette (Extraordinary), Monday, 10th  February, 2020 
+
+ 
+*has not maintained the following accounts/records/documents as required by the IGST/CGST/JGST Act, 2017 
+
+and the rules/notifications made/issued thereunder: 
+
+1. 
+
+2. 
+
+3. 
+
+3. (a) *I/we report the following observations/ comments / discrepancies / inconsistencies; if any:  
+
+……………………………………. 
+
+……………………………………. 
+
+3. (b) *I/we further report that, -  
+
+(A) *I/we have obtained all the information and explanations which, to the best of *my/our knowledge and 
+
+belief, were necessary for the purpose of the audit/ information and explanations which, to the best of 
+
+*my/our knowledge and belief, were necessary for the purpose of the audit were not provided/partially 
+
+provided to us.  
+
+(B) In *my/our opinion, proper books of account *have/have not been kept by the registered person so far as 
+
+appears from*my/ our examination of the books.  
+
+(C) I/we certify that the balance sheet, the *profit and loss/income and expenditure account and the cash flow 
+
+Statement (if available) are *in agreement/not in agreement with the books of account maintained at the 
+
+Principal place of business at ……………………and ** ……………………additional place of business within the State.  
+
+4. The documents required to be furnished under section 35 (5) of the CGST Act / JGST Act and Reconciliation 
+
+Statement required to be furnished under section 44(2) of the CGST Act / JGST Act is annexed herewith in 
+
+Form No. GSTR-9C.  
+
+5. In *my/our opinion and to the best of *my/our information and according to explanations given to *me/us, 
+
+the particulars given in the said Form No.GSTR-9C are true and fair subject to following 
+
+observations/qualifications, if any:  
+
+(a) …………………………………………………………………………………… 
+
+(b) ……………………………………………………………………………………  
+
+(c) …………………………………………………………………………………… 
+
+……………………………………… 
+
+……………………………………… 
+
+**(Signature and stamp/Seal of the Auditor)  
+
+Place: ……………  
+
+Name of the signatory …………………  
+
+Membership No……………… 
+
+Date: ……………  
+
+Full address ……………………… 
+
+II. Certification in cases where the reconciliation statement (FORM GSTR-9C) is drawn up by a person other 
+
+than the person who had conducted the audit of the accounts: 
+
+
+
+Jharkhand Gazette (Extraordinary), Monday, 10th  February, 2020 
+
+ 
+
+11 
+
+*I/we report that the audit of the books of accounts and the financial statements of M/s. 
+
+………...........…………………. (Name and address of the assessee with GSTIN) was conducted by M/s. 
+
+…………………………………………..………. (full name and address of auditor along with status), bearing membership 
+
+number in pursuance of the provisions of the …………………………….Act, and *I/we annex hereto a copy of their 
+
+audit report dated ……………………………. along with a copy of each of :-  
+
+(a) balance sheet as on ………  
+
+(b) the *profit and loss account/income and expenditure account for the period beginning from ………..…to 
+
+ending on …….,  
+
+(c) the cash flow statement (if available) for the period beginning from ……..…to ending on ………, and 
+
+(d) documents declared by the said Act to be part of, or annexed to, the *profit and loss account/income and 
+
+expenditure account and balance sheet.  
+
+2. I/we report that the said registered person—  
+
+*has maintained the books of accounts, records and documents as required by the IGST/CGST/JGST Act, 2017 
+
+and the rules/notifications made/issued thereunder 
+
+*has not maintained the following accounts/records/documents as required by the IGST/CGST/JGST Act, 2017 
+
+and the rules/notifications made/issued thereunder: 
+
+1. 
+
+2. 
+
+3. 
+
+3. The documents required to be furnished under section 35 (5) of the CGST Act / JGST Act and Reconciliation 
+
+Statement required to be furnished under section 44(2) of the CGST Act / JGST Act is annexed herewith in 
+
+Form No.GSTR-9C.  
+
+4. In *my/our opinion and to the best of *my/our information and according to examination of books of 
+
+account including other relevant documents and explanations given to *me/us, the particulars given in the 
+
+said Form No.9C are true and fair subject to the following observations/qualifications, if any:  
+
+(a) …………………………….…………………………….………………………  
+
+(b) …………………………….…………………………….………………………  
+
+(c) …………………………….…………………………….………………………  
+
+……………………………………… 
+
+**(Signature and stamp/Seal of the Auditor)  
+
+Place: ……………  
+
+Name of the signatory …………………  
+
+Membership No……………… 
+
+Date: ……………  
+
+Full address ………………………”.  
+
+        [File.No Va Kar / GST / 02/ 2019] 
+
+           By the order of the Governor of Jharkhand  
+
+
+
+ 
+
+12 
+Jharkhand Gazette (Extraordinary), Monday, 10th  February, 2020 
+
+ 
+ 
+
+                                                                                                                        (Sukhdeo Singh) 
+
+                   Additional Chief Secretary 
+ 
+
+Note: The principal rules were published in the Gazette of Jharkhand, Extraordinary, vide S.O. No. 28 
+-State Tax, dated the 20th June, 2017 and last amended vide notification No. 49/2019 - State Tax, dated 
+the 27th December, 2019, published vide S.O. No. 100, dated the 27th December, 2019. 
+
+
+
+Jharkhand Gazette (Extraordinary), Monday, 10th  February, 2020 
+
+ 
+
+13 
+
+वा�ण�य-कर 
+वभाग 
+
+--------- 
+
+अ�धसूचना संo. 56/2019- रा� य कर  
+
+ 
+ एस. ओ. सं .  2 !दनांक 10 फ़रवर$, 2020-- झारख�ड सरकार, झारख�ड माल और सेवा कर 
+
+अ�ध�नयम, 2017 (2017 का 12) क� धारा 164  वारा !द#त शि'तय( का !योग करत ेहुए, झारख�ड माल 
+
+और सेवा कर �नयमावल., 2017 का और सशंोधन करने के 0लए �न1न0ल2खत �नयम बनाती है, अथा7त : -  
+
+1. (1) इन �नयम( का स;ं<=त नाम झारख�ड माल और सेवा कर(सातवाँ सशंोधन) �नयमावल., 2019 
+
+है।  
+
+)2 (इन �नयम( मA अBयथा उपब�ंधत के 0सवाय, यह अ�धसचूना 14 नव1बर, 2019, से !व#ृत होगी । 
+
+2. झारख�ड माल और सेवा कर �नयमावल., 2017 (िजसे इसमA इसके पIचात उ'त �नयमावल. कहा गया 
+
+है) मA,- 
+
+(i) )*प जीएसट$ आरएफ़डी -01 के, उपाबधं 1 मA, 
+
+(क) कथन 1क के K थान पर �न1 न0ल2खत कथन रखा जाएगा, अथा7त:- 
+
+“कथन 1क [2नयम 89(2)(ज)] 
+
+!�तदाय का !कार : Mवपर.त Nम कर सरंचना के कारण स�ंचत आईट.सी [धारा 54 (3) के !थम परंतकु का 
+
+खंड (ii)] 
+
+N. 
+
+सं. 
+
+!ा= त इनपटु के !ा=त आवक !दाय( के दK तावेज( के 
+
+Wयौरे  
+
+आवक !दाय( पर 
+
+संद# त कर  
+
+जार. जावक !दाय( के दK तावेज( के 
+
+Wयौरे 
+
+जावक !दाय( पर 
+
+संद# त कर 
+
+आव
+
+क 
+
+!दा
+
+य 
+
+का 
+
+!का
+
+र 
+
+!दायक
+
+ता7 का 
+
+जीएसट.
+
+आईएन/
+
+K वय ंका 
+
+जीएसट.
+
+आईएन 
+
+दK ता
+
+वेज 
+
+का 
+
+!कार 
+
+!वे
+
+श
+
+पZ
+
+सं.  
+
+प
+
+#त
+
+न 
+
+को
+
+ड 
+
+ता
+
+र.ख 
+
+करा
+
+धेय 
+
+मू
+[ य 
+
+एक�कृ
+
+तकर 
+
+के
+
+B \.
+
+य 
+
+कर 
+
+रा] य
+
+/संघ 
+
+रा] य
+
+<ेZ 
+
+कर 
+
+जावक 
+
+!दाय 
+
+के 
+
+!कार 
+
+दK ता
+
+वेज 
+
+के 
+
+!कार 
+
+सं
+
+. 
+
+ता
+
+र.ख 
+
+करा
+
+धेय 
+
+मू
+[ य 
+
+एक�कृ
+
+तकर 
+
+के
+
+B \.
+
+य 
+
+कर 
+
+रा] य
+
+/संघ 
+
+रा] य
+
+<ेZ 
+
+कर 
+
+1 2 3 4 5 6 7 8 9 10 11 12 13 
+1
+
+4 
+15 16 17 18 19 
+
+                      
+ख2ख/
+
+ख2ग 
+            
+
+”; 
+
+ 
+
+ 
+
+(ख) कथन 2 के K थान पर, �न1 न0ल2खत कथन रखा जाएगा, अथा7त:-  
+
+“कथन 2 [2नयम 89(2)(ग)] 
+
+)2तदाय का )कार: कर के सदंाय स!हत सेवाओं का 2नया:त (स�ंचत आईट$सी) 
+
+N.सं. 
+
+दK तावेज के W यौरे 
+
+एक�कृत 
+
+कर 
+उपकर 
+
+बीआरसी/एफआईआरसी 
+
+ दK तावेज 
+
+का  !कार 
+सं. तार.ख मू[ य 
+
+कराधेय 
+
+मू[ य 
+सं. तार.ख मू[ य 
+
+ 1 2 3 4 5 6 7 8 9 10 11 
+
+                      ”; 
+
+ 
+
+
+
+ 
+
+14 
+Jharkhand Gazette (Extraordinary), Monday, 10th  February, 2020 
+
+ 
+ 
+
+ (ग) कथन 3 के K थान पर �न1 न0ल2खत कथन रखा जाएगा, अथा7त:- :- 
+
+“कथन 3 [2नयम 89(2)(ख) और 2नयम 89(2)(ग)] 
+
+)2तदाय का )कार: कर के सदंाय के ?बना 2नया:त (स�ंचत आईट$सी ) 
+
+ 
+
+N.सं. 
+
+दK तावेज के W यौरे 
+
+माल/सेवाएं 
+
+(मा/से) 
+
+पोत प`रवहन  पZ/�नया7त 
+
+पZ 
+ईजीएमW यौरे बीआरसी/एफआईआरसी 
+
+दK तावेजका 
+
+!कार 
+सं. तार.ख मू[ य 
+
+प#तन 
+
+कोड 
+सं. तार.ख 
+
+संदभ7 
+
+सं. 
+तार.ख सं. तार.ख मू[ य 
+
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 
+
+                           ”; 
+
+ (घ) कथन 4, के K थान पर �न1 न0ल2खत कथन रखा जाएगा, अथा7त:-  
+
+“कथन 4 [2नयम 89(2)(घ) और 2नयम 89(2)(ड.)] 
+ 
+
+)2तदाय का )कार: 
+वशषे आ�थ:क ज़ोन (एसईज़ेड) इकाई या एसईज़ेड 
+वकासकता: को Gकए गए )दाय के कारण  
+
+(कर के सदंाय पर )    
+
+ 
+
+!ाि= तकता7 का 
+
+जीएसट.आईएन 
+
+दK तावेज के W यौरे 
+
+पोत प`रवहन 
+
+पZ/�नया7त 
+
+पZ/एसईज़ेड 
+
+ वारा 
+
+पcृ ठांeकत 
+
+बीजक  
+
+कराधेय 
+
+मू[ य 
+एक�कृत कर उपकर 
+
+दK तावेज का  
+
+!कार 
+सं. तार.ख मू[ य सं. तार.ख 
+
+1 2 3 4 5 6 7 8 9 10 
+
+         ”; 
+
+ 
+
+ 
+
+(ड.) कथन 4 के पIचात �न1 न0ल2खत कथन अतंःKथाMपत जाएगा, अथा7त:-  
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+
+Jharkhand Gazette (Extraordinary), Monday, 10th  February, 2020 
+
+ 
+
+15 
+
+“कथन4क 
+
+डीट$ए से )ाH त )दायI के कारण 
+वशषे आ�थ:क ज़ोन (एसईज़ेड) Jवारा )2तदाय-कर के सदंाय स!हत 
+
+ 
+
+!दायकता7 का 
+
+जीएसट.आईएन 
+
+दK तावेज के W यौरे 
+
+पोत 
+
+प`रवहन 
+
+पZ/�नया7त 
+
+पZ/एसईज़ेड 
+
+ वारा 
+
+पcृ ठांeकत 
+
+बीजक 
+
+कराधेय 
+
+म[ू य 
+
+एक�कृत 
+
+कर 
+उपकर 
+
+दK तावेज 
+
+के !कार 
+स.ं तार.ख म[ू य स.ं तार.ख 
+
+1 2 3 4 5 6 7 8 9 10 
+
+         ”; 
+
+           
+ 
+
+(च) कथन 5 के K थान पर, �न1 न0ल2खत कथन रखा जाएगा, अथा7त:्- 
+
+“कथन 5 [2नयम 89(2)(घ) और 2नयम 89(2)(ड.)] 
+
+)2तदाय का )कार : एसईजेड इकाई या एसईजेड 
+वकासकता: को )दाय Gकए जाने के कारण (कर के सदंाय के 
+
+?बना) 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+(छ) कथन 5ख के Kथान पर, �न1 न0ल2खत कथन रखा जाएगा, अथा7त:्- 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+N.स.ं 
+
+दK तावेज के W यौरे 
+
+माल/सेवाएं(मा/से) 
+
+पोत प`रवहन 
+
+पZ/�नया7त 
+
+पZ/पcृ ठाeंकत 
+
+बीजक सiं या 
+
+दK तावेज 
+
+के !कार 
+स.ं तार.ख म[ू य स.ं तार.ख 
+
+1  2 3 4 5 6 7 8 
+
+       ”; 
+
+        
+ 
+
+
+
+ 
+
+16 
+Jharkhand Gazette (Extraordinary), Monday, 10th  February, 2020 
+
+ 
+ 
+
+“कथन 5ख [2नयम 89(2)(छ)] 
+
+)2तदाय का )कार : )दायकता: Jवारा दावाकृत समझे गए 2नया:त के कारण 
+
+ 
+
+N.स.ं 
+
+!दायकता7  वारा दावाकृत !�तदाय के 
+
+मामले मA आवक !दाय( के दK तावेज 
+
+W यौरे 
+
+सदं# त कर 
+
+  
+दK तावेज का 
+
+!कार 
+स.ं तार.ख 
+
+कराधेय 
+
+म[ू य 
+
+एक�कृत 
+
+कर 
+
+केB \.य 
+
+कर 
+
+रा] य/सघं 
+
+रा] य<Zे 
+
+कर 
+
+उपकर 
+
+1 2 3 4 5 6 7 8 9 
+
+                  
+
+ 
+
+ 
+
+कथन 5ख [2नयम 89(2)(छ)] 
+
+)2तदाय का )कार: )ािH तकता: Jवारा दावाकृत समझे गए 2नया:त के कारण 
+
+ 
+
+N.स.ं   
+
+!ाि= तकता7  वारा दावा eकए 
+
+गए !�तदाय के मामले मA 
+
+आवक !दाय( के दK तावेज 
+
+W यौरे 
+
+सदं# त कर 
+
+  
+!दायकता7 का 
+
+जीएसट.आईएन 
+
+दK तावेज 
+
+का 
+
+!कार 
+
+स.ं तार.ख 
+कराधेय 
+
+म[ू य 
+
+एक�कृत 
+
+कर 
+
+केB \.य 
+
+कर 
+
+रा] य/सघं 
+
+रा] य<Zे 
+
+कर 
+
+उपकर 
+
+1 2 3 4 5 6 7 8 9 10 
+
+                  ”;  
+
+ 
+
+ 
+
+(ज) कथन 6 के K थान पर, �न1 न0ल2खत कथन रखा जाएगा, अथा7त:्- 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+
+Jharkhand Gazette (Extraordinary), Monday, 10th  February, 2020 
+
+ 
+
+17 
+
+ 
+
+“कथन 6 [2नयम 89(2)(ञ)] 
+
+)2तदाय का )कार : पीओएस मP पQरवत:न के कारण (अतंरराि� यक से रा�याRतQरक और 
+वपयSन) 
+
+ 
+
+दK तावेज का 
+
+!कार 
+
+ख2ग/रिजK j.कृत 
+
+!ाि= तकता7 
+
+जीएसट.आईएन/ 
+
+यआूईएन 
+
+नाम 
+
+(बी2ग 
+
+के 
+
+मामले 
+
+मA) 
+
+दK तावेज के W यौरे 
+
+दK तावेज 
+
+का !कार 
+स.ं तार.ख म[ू य 
+
+कराधेय 
+
+म[ू य 
+
+1 2 3 4 5 6 7 8 
+
+                
+
+ 
+
+पवू7 के रा]याBत`रक/अतंरराि] यक kप मA Mवचारणीय सlं यवहार आm छाnदत दK तावेज( के 
+
+W यौरे 
+
+अतंरराि] यक/ 
+
+रा]याBत`रक 
+एक�कृत कर केB \.य कर 
+
+रा] य/सघं 
+
+रा] य<Zे कर 
+उपकर पीओएस 
+
+9 10 11 12 13 14 
+
+            
+
+      
+
+ 
+
+सlं यवहार िजसके 0लए अतंरराि] यक/ रा]याBत`रक !दाय पI चातवतp धा`रत eकए गए 
+
+थे  
+
+अतंरराि] यक/ 
+
+रा]याBत`रक 
+एक�कृत कर केB \.य कर 
+
+रा] य/सघं 
+
+रा] य<Zे 
+
+कर 
+
+उपकर पीओएस 
+
+15 16 17 18 19 20 
+
+          ”।  
+
+ 
+
+ 
+
+(ii) )*प जीएसट$आर-9 क� सारणी मA, 
+
+  (क) Nम सiंया 8ग के सामने, Kतभं 2 मA,- 
+
+(अ) “!ा=त आवक !दाय पर आई ट. सी” शWद( के पहले “Mव#तीय वष7 2017-18” 
+
+शWद अतंःKथाMपत eकए जाएंगे ; 
+
+
+
+ 
+
+18 
+Jharkhand Gazette (Extraordinary), Monday, 10th  February, 2020 
+
+ (आ) “(अ!लै 2018 से माच7 2019)” शWद( और अकं( के पIचात ्�न1न0ल2खत !Mविcट 
+
+अतंःKथाMपत क� जाएगी, अथा7त:्- “Mव#तीय वष7 2018-19 के 0लए आवक !दाय( पर 
+
+आईट.सी (`रजव7 भार के 0लए दायी आयात( और आवक !दाय( से 0भBन परंत ुMवशषे 
+
+आ�थ7क जोन से !ा=त सेवाओं सnहत) 2018-19 के दौरान !ा=त eकंत ुअ!लै 2019 से 
+
+0सतबंर 2019 के दौरान उपभोग eकए गए”; 
+
+(ख) भाग V मA,- 
+
+(अ.) “चाल ूMव#तीय वष7” के 0लए शWद( के पहले “Mव#तीय वष7 2017-18” शWद और 
+
+अकं अतंःKथाMपत eकए जाएंगे; 
+
+(आ.) “सlंयवहार( क� Mव0शिcटया”ं शWद( के पIचाि#न1न0ल2खत !Mविcट अतंःKथाMपत 
+
+क� जाएगी, अथा7त:्- “Mव#तीय वष7 2018-19 के 0लए, अ!लै, 2019 से 0सतंबर, 2019 तक 
+
+के बीच Mववर2णय( मA घोMषत Mव#तीय वष7 2018-19 के सlंयवहार( क� Mव0शिcटया”ं; 
+
+(iii) )*प जीएसट$आर-9 के अनदेुश( मA,- 
+
+(क) परैा 2 के Kथान पर �न1न0ल2खत परैा रखा जाएगा, अथा7त:्- “इस Mववरणी को फाइल करने से पवू7 
+
+उस Mव#तीय वष7 के 0लए, िजसके 0लए यह Mववरणी फाइल क� गई है, सभी )*प जीएसट$आर-1 और 
+
+)*प जीएसट$आर-3ख का भरा जाना आsापक है । इस Mववरणी मA जुलाई, 2017 से माच7, 2018 के 
+
+बीच क� अव�ध के Wयौरे उपलWध कराए जाए।”; 
+
+(ख) परैा 4 मA,- 
+
+(अ.) “यह नोट eकया जाए” शWद( के पहले “Mव#तीय वष7 2017-18 के 0लए” शWद और अकं 
+
+अतंःKथाMपत eकए जाएंगे; 
+
+(आ.) “Mव#तीय वष7 2017-18” शWद( और अकं( के पIचात ्“या Mव#तीय वष7 2018-19” शWद 
+
+और अकं अतंःKथाMपत eकए जाएंगे; 
+
+(इ) “इस Mववरणी के माtयम से” शWद( के पIचात ्आने वाले शWद( “Mव#तीय वष7 2017-18 के 
+
+दौरान दावा न eकए गए” का लोप eकया जाएगा; 
+
+(ई) सारणी के दसूरे Kतभं मA,- 
+
+(I) Nम सiंया 4झ के सामने “9ख का उपभोग eकया जा सकेगा” शWद( पर समा=त होने 
+
+वाल. !Mविcट के पIचात ्�न1न0ल2खत !Mविcट अतंःKथाMपत क� जाएगी, अथा7त:्- “Mव#तीय 
+
+वष7 2017-18 और 2018-19 के 0लए यnद इस सारणी मA पथृक kप से ऐसे Wयौर( क� 
+
+`रपोट7 करने मA कोई कnठनाई है तो रिजKj.कृत lयि'त के पास सारणी 4ख से सारणी 4ङ 
+
+मA के जमा पZ( के शwु को भरे जाने का Mवक[प होगा।”; 
+
+(II) Nम सiंया 4ञ के सामने “9ख का उपभोग eकया जा सकेगा” शWद( पर समा=त होने 
+
+वाल. !Mविcट के पIचात ्�न1न0ल2खत !Mविcट अतंःKथाMपत क� जाएगी, अथा7त:्- “Mव#तीय 
+
+वष7 2017-18 और 2018-19 के 0लए यnद इस सारणी मA पथृक kप से ऐसे Wयौर( क� 
+
+`रपोट7 करने मA कोई कnठनाई है तो रिजKj.कृत lयि'त के पास सारणी 4ख से सारणी 4ङ 
+
+मA के नामे नोट के शwु को भरे जाने का Mवक[प होगा।”; 
+
+
+
+Jharkhand Gazette (Extraordinary), Monday, 10th  February, 2020 
+
+ 
+
+19 
+
+(III) Nम सiंया 4ट और 4ठ के सामने “9ग का उपभोग eकया जा सकेगा” शWद( पर 
+
+समा=त होने वाल. !Mविcट के पIचात ् �न1न0ल2खत !Mविcट अतंःKथाMपत क� जाएगी, 
+
+अथा7त:्- “Mव#तीय वष7 2017-18 और 2018-19 के 0लए यnद इस सारणी मA पथृक् kप से 
+
+ऐसे Wयौर( क� `रपोट7 करने मA कोई कnठनाई है तो रिजKj.कृत lयि'त के पास सारणी 4ख 
+
+से सारणी 4ङ मA के सशंोधन( के शwु को भरे जाने का Mवक[प होगा।”; 
+
+(IV) Nम सiंया 5घ, 5ङ और 5च के सामने “(5च) गरै जीएसट. !दाय के अधीन घोMषत 
+
+eकया जाएगा।” शWद(, अकं, अ<र और कोcठक( के पIचात ् �न1न0ल2खत !Mविcट 
+
+अतंःKथाMपत क� जाएगी, अथा7त:्- “Mव#तीय वष7 2017-18 और Mव#तीय वष7 2018-19 के 
+
+0लए रिजKj.कृत lयि'त के पास केवल “छूट !ा=त” पिं'त के इन तीन( सभी शीषy के 
+
+0लए उसके शBूय दर और गरै जीएसट. छूट !ा=त !दाय( क� पथृक् kप से या समेeकत 
+
+kप से सचूना देने का Mवक[प होगा।”; 
+
+(V) Nम सiं यांक 5ज के सामने, “!zप जीएसट.आर – 1 क� सारणी 9ख का उपयोग eकया 
+
+जा सकेगा” शW द( से समा= त होने वाल. !Mविc ट के पI चात ् �न1 न0ल2खत !Mविc ट 
+
+अतं:K थाMपत क� जाएगी, अथा7त ् :- “Mव# तीय वष7 2017-18 और 2018-19 के 0लए, 
+
+रिजK j.कृत l यि' त के पास, इस सारणी मA ऐसे W यौरे पथृक zप से nदए जाने मA कोई 
+
+कnठनाई उ# पB न होने क� दशा मA, नामे नोट का सम| सारणी 5क से 5च मA भरने का 
+
+Mवक[ प होगा ।” 
+
+(VI) Nम सiं यांक 5झ के सामने, “!zप जीएसट.आर – 1 क� सारणी 9ख का उपयोग 
+
+eकया जा सकेगा” शW द( से समा= त होने वाल. !Mविc ट के पI चात ्�न1 न0ल2खत !Mविc ट 
+
+अतं:K थाMपत क� जाएगी, अथा7त ् :- “Mव# तीय वष7 2017-18 और 2018-19 के 0लए, 
+
+रिजK j.कृत l यि' त के पास, इस सारणी मA ऐसे W यौरे पथृक zप से nदए जाने मA कोई 
+
+कnठनाई उ# पB न होने क� दशा मA, नामे नोट का सम| सारणी 5क से 5च मA भरने का 
+
+Mवक[ प होगा ।”; 
+
+(VII) Nम सiं यांक 5ञ और 5ट के सामने, “!zप जीएसट.आर – 1 क� सारणी 9ग का 
+
+उपयोग eकया जा सकेगा” शW द( से समा= त होने वाल. !Mविc ट के पI चात ् �न1 न0ल2खत 
+
+!Mविc ट अतं:K थाMपत क� जाएगी, अथा7त ् :- “Mव# तीय वष7 2017-18 और 2018-19 के 
+
+0लए, रिजK j.कृत l यि' त के पास, इस सारणी मA ऐसे W यौरे पथृक zप से nदए जाने मA 
+
+कोई कnठनाई उ# पB न होने क� दशा मA, सशंोधन( का सम| सारणी 5क से 5च मA भरने 
+
+का Mवक[ प होगा ।”; 
+
+ (ग) परैा 5 क� सारणी के दसूरे K तभं मA, --  
+
+(अ.) Nम सiं यांक 6ख के सामने “इसक� घोषणा नीचे 6(ज) मA पथृक zप से क� जाने 
+
+चाnहए” शW द(, अकं(, कोc ठक( और अ<र( से समा= त होने वाल. !Mविc ट के पI चात ्
+
+�न1 न0ल2खत !Mविc ट अतं:K थाMपत क� जाएगी अथा7त ् :-  “Mव# तीय वष7 2017-18 और 
+
+2018-19 के 0लए, रिजK j.कृत l यि' त के पास यह Mवक[ प होगा eक वह या तो इनपटु, 
+
+पूजंी माल और इनपटु सेवाओ ंके zप मA इनपटु कर !# यय को Mवभािजत करA या केवल 
+
+“इनपटु” पिं' त के अधीन सपंणू7 इनपटु कर !# यय !K ततु करA  ।”; 
+
+
+
+ 
+
+20 
+Jharkhand Gazette (Extraordinary), Monday, 10th  February, 2020 
+
+ (आ.) Nम सiं यांक 6ग और 6घ के सामने “सारणी 4 (क) (3) का उपयोग eकया जा 
+
+सकेगा” शW द( से समा= त होने वाल. !Mविc ट के पI चात ्�न1 न0ल2खत !Mविc ट अतं:K थाMपत 
+
+क� जाएगी अथा7त ्:- “Mव# तीय वष7 2017-18 और 2018-19 के 0लए, रिजK j.कृत l यि' त 
+
+के पास यह Mवक[ प होगा eक वह या तो इनपटु, पूजंी माल और इनपटु सेवाओं के zप मA 
+
+इनपटु कर !# यय को Mवभािजत करA या केवल “इनपटु” पिं' त के अधीन सपंणू7 इनपटु कर 
+
+!# यय !K ततु करA । 
+
+“Mव# तीय वष7 2017-18 और 2018-19 के 0लए, रिजK j.कृत l यि' त के पास 
+
+Mवक[ प होगा eक वह या तो सारणी 6ग और सारणी 6घ मA पथृक zप से !K ततु करे या 
+
+सारणी 6ग और सारणी 6घ के समेeकत W यौरे केवल सारणी 6घ मA !K ततु करA ।”;  
+
+(इ.) Nम सiं यांक 6ड. के सामने “सारणी 4(क)(1) का उपयोग eकया जा सकेगा” शW द(, 
+
+अकं(, कोc ठक( और अ<र( से समाप ्त होने वाल. !Mविc ट के पI चात ्�न1 न0ल2खत !Mविc ट 
+
+अतं:K थाMपत क� जाएगी अथा7त ् :-  “Mव# तीय वष7 2017-18 और 2018-19 के 0लए, 
+
+रिजK j.कृत l यि' त के पास यह Mवक[ प होगा eक वह या तो इनपटु, पूजंी माल और 
+
+इनपटु सेवाओं के zप मA इनपटु कर !# यय को Mवभािजत करA या केवल “इनपटु” पिं' त के 
+
+अधीन सपंणू7 इनपटु कर !# यय !K ततु करA  ।”; 
+
+(ई.) Nम सiं यांक 7क, 7ख, 7ग,7घ, 7ड., 7च,7छ और 7ज के सामने “!Mविc ट !zप 
+
+जीएसट.आर -09 क� 7ड. मA आएगी” से समा= त होने वाले !Mविc ट के पI चात ्
+
+�न1 न0ल2खत !Mविc ट अतं:K थाMपत क� जाएगी अथा7त ् :- “Mव# तीय वष7 2017-18 और 
+
+2018-19 के 0लए, रिजK j.कृत l यि' त के पास यह Mवक[ प होगा eक वह या तो उलटने 
+
+क� सचूना पथृक zप से सारणी  7क से 7ड. मA भरे या उलटने क� सपंणू7 रकम केवल 
+
+सारणी 7ज मA !K ततु करA । तथाMप, jान-1 !# यय (सारणी 7च) और jान–2 (सारणी -
+
+7छ) के कारण उलटना आsापक zप से !K ततु eकया जाना    चाnहए ।”; 
+
+(उ) Nम सiं यांक 8क के सामने, -  
+
+(I) शW द( और अकं(  “Mव# तीय वष7 2017–18” के K थान पर “Mव# तीय वष7 िजसके 0लए 
+
+Mववरणी होनी है” शW द रख ेजाएंगे ; 
+
+(II) शW द(  “यह t यान nदया है eक” से पहले “Mव# तीय वष7 2018-19 के 0लए” शW द, अ<र 
+
+और अकं अतं:K थाMपत eकए जाएंगे ; 
+
+(III) शW द( “K वत: दशा7या जाएगा” से समा= त होने वाल. !Mविc ट के पI चात ् �न1 न0ल2खत 
+
+!Mविc ट अतं:K थाMपत क� जाएगी अथा7त ् :- “Mव# तीय वष7 2018-19 के 0लए यह t यान 
+
+nदया जाए eक 1 नवबंर, 2019 को उ# पB न !zप जीएसट.आर -2 को इस सारणी मA K वत: 
+
+दशा7या जाएगा । 
+
+ “Mव# तीय वष7 2017-18 और 2018-19 के 0लए, रिजK j.कृत l यि' त के पास यह 
+
+Mवक[ प होगा eक वह सारणी 8क से 8घ क� !Mविc टय( के 0लए !zप जीएसट.आर-9ग 
+
+(सीए !माणीकरण के }बना) मA पीडीएफ zप Mवधान मA स1 यक zप से हK ता<`रत W यौरे 
+
+अपलोड करA ।”; 
+
+
+
+Jharkhand Gazette (Extraordinary), Monday, 10th  February, 2020 
+
+ 
+
+21 
+
+(ऊ) Nम सiं यांक 8ख के सामने, “K वत: nदखाया जाएगा ।” शW द( से समा= त होने वाल. 
+
+!Mविc ट के पI चात ् �न1 न0ल2खत !Mविc ट अतं:K थाMपत क� जाएगी, अथा7त:्- “Mव# तीय वष7 
+
+2017-18 और 2018-19 के 0लए, रिजK j.कृत l यि' त के पास यह Mवक[ प होगा eक वह 
+
+सारणी 8क से 8घ क� !Mविc टय( के 0लए !zप जीएसट.आर-9ग (सीए !माणीकरण के 
+
+}बना) मA पीडीएफ zप Mवधान मA स1 यक zप से हK ता<`रत W यौरे अपलोड करA ।”; 
+
+(ऋ) Nम सiं यांक 8ग के सामने, - 
+
+(I) शW द( “सभी आवक !दाय( के 0लए इनपटु” से पहले “Mव# तीय वष7 2018-19 के 0लए” 
+
+शW द, अ<र और अकं अतं:K थाMपत eकए जाएंगे ; 
+
+(II) शW द( “यहां घोषणा क� जाएगी” से समा= त होने वाल. !Mविc ट के पI चात ्�न1 न0ल2खत 
+
+!Mविc ट अतं:K थाMपत क� जाएगी अथा7त:्- Mव# तीय वष7 2018-19 के 0लए सभी आवक 
+
+!दाय( पर 0लए इनपटु कर !# यय का सम| म[ू य (0सवाय उनके िजन पर अनलुोम !भार 
+
+आधार पर कर सदेंय है, िजसके अन ्तग7त अ!लै, 2018 से माच7, 2019 के दौरान Mवशषे 
+
+आ�थ7क जोन( से !ा= त सेवाओं क� प�ूत 7 भी है) eकंत ुऐसे !# यय क�, िजसका अ!लै, 2019 
+
+से 0सतबंर,2019 के बीच उपभोग eकया गया है, यहां घोषणा क� जाएगी । 
+
+(III) “ये Wयौरे भरने के 0लए” शWद( पर समा=त होने वाल. !Mविcट के पIचात,् �न1न0ल2खत 
+
+!Mविcट अतं:KथाMपत क� जाएगी, अथा7त ्:-- 
+
+“Mव#त वष7 2017-18 और Mव#त वष7 2018-19 के 0लए रिजKj.कृत lयि'त के पास 
+
+सारणी 8क से सारणी 8घ मA !Mविcटय( के 0लए !kप जीएसट.आर-9सी मA पीडीएफ !ाkप 
+
+मA (सी.ए. के !माणन के }बना) स1यकत: हKता<`रत Wयौरे अपलोड करने का Mवक[प 
+
+होगा ।”;  
+
+(ए) Nम स0ं 8घ के सामने “नकारा#मक होगा” शWद( पर समा=त होने वाल. !Mविcट के 
+
+पIचात,् �न1न0ल2खत !Mविcट अतं:KथाMपत क� जाएगी, अथा7त ्:--  
+
+“Mव#त वष7 2017-18 और Mव#त वष7 2018-19 के 0लए रिजKj.कृत lयि'त के पास 
+
+सारणी 8क से सारणी 8घ मA !Mविcटय( के 0लए !kप जीएसट.आर-9सी मA पीडीएफ !ाkप 
+
+मA (सी.ए. के !माणन के }बना) स1यकत: हKता<`रत Wयौरे अपलोड करने का Mवक[प 
+
+होगा ।”;  
+
+ (घ) परैा 7 मA,--  
+
+(अ) “भाग V मA पवू7 Mव#तीय वष7 के सlंयवहार क� Mव0शिcटयां अतंMव7cट ह�” शWद( और 
+
+अकं के Kथान पर “Mव#त वष7 2017-18 के 0लए भाग V मA पवू7 Mव#तीय वष7 के सlंयवहार 
+
+क� Mव0शिcटया ंअतंMव7cट ह�” शWद और अकं रखे जाएंगे ;   
+
+(आ) “अ!लै, 2018 से माच7 2019” शWद( और अकं( पर समा=त होने वाले भाग के 
+
+पIचात,् �न1न0ल2खत !Mविcट अतं:KथाMपत क� जाएगी, अथा7त ्:--  
+
+
+
+ 
+
+22 
+Jharkhand Gazette (Extraordinary), Monday, 10th  February, 2020 
+
+ “Mव#त वष7 2018-19 के 0लए, भाग V पवू7वतp Mव#त वष7 के 0लए eकए गए सlंयवहार( क� 
+
+Mव0शिcटय(, eकंत ुजो अ!लै, 2019 से 0सतबंर, 2019 के बीच )*प जीएसट$आर 3ख मA 
+
+सदं#त क� गई है, से 0मलकर बना है ।”; 
+
+(इ) सारणी मA, दसूरे Kतभं मA,--  
+
+(I) Nम स0ं 10 और Nम स0ं 11 के सामने,-- 
+
+(1) “वध7न के Wयौरे” शWद( से पवू7, “Mव#त वष7 2017-18” शWद और अकं अतं:KथाMपत 
+
+eकए जाएंगे ;  
+
+(2) “क� यहां घोषणा क� जाएगी” शWद( पर समा=त होने वाल. !Mविcट के पIचात ्
+
+�न1न0ल2खत !Mविcट अतं:KथाMपत क� जाएगी, अथा7त ्:--  
+
+“Mव#त वष7 2018-19 के 0लए पवू7 Mव#त वष7 क� Mववरणी मA पहले ह. घोMषत eकBह.ं प�ूत 7य( 
+
+मA वध7न या सशंोधन के Wयौरे eकंत ुऐसे सशंोधन अ!लै, 2019 से 0सतबंर, 2019 के )*प 
+
+जीएसट$आर 1 क� सारणी 9क, सारणी 9ख और सारणी 9ग मA यहां घोMषत eकए जाएंगे 
+
+।”;  
+
+(II) Nम स0ं 12 के सामने,-- 
+
+(1) “सम| म[ूय,” शWद( से पवू7, “Mव#त वष7 2017-18 के 0लए” शWद और अकं 
+
+अतं:KथाMपत eकए जाएंगे ;  
+
+(2) “इन Wयौर( को भरने के 0लए !kप जीएसट.आर-3ख क� सारणी 4(ख) का उपयोग 
+
+eकया जा सकेगा” शWद( के Kथान पर �न1न0ल2खत शWद रख ेजाएंगे, अथा7त ्:--  
+
+“Mव#त वष7 2018-19 के 0लए आईट.सी को उलट करने का सम| म[ूय, िजसका पवू7 Mव#त 
+
+वष7 मA लाभ उठाया गया था eकंत ुिजसे अ!लै, 2019 से 0सतबंर, 2019 के मास के 0लए 
+
+फाइल क� गई Mववरणी मA उलट nदया गया था, क� यहां घोषणा क� जाएगी । )*प 
+
+जीएसट$आर 3ख क� सारणी 4ख का इन Wयौरो को भरने के 0लए उपयोग eकया जा सकेगा 
+
+। Mव#त वष7 2017-18 और Mव#त वष7 2018-19 के 0लए रिजKj.कृत lयि'त के पास यह 
+
+सारणी न भरने का Mवक[प होगा ।”;  
+
+(III) Nम स0ं 13 के सामने,-- 
+
+(1) “आईट.सी के Wयौरे” शWद( के Kथान पर ''Mव#तीय वष7 2017-18 के 0लए आईट.सी के 
+
+Wयौरे'' शWद रखे जाएंगे;  
+
+(2) “Mव#तीय वष7 2018-19 के 0लए वाMष7क Mववरणी” शWद( और अकं( के पIचात ्
+
+�न1न0ल2खत अतं:KथाMपत eकया जाएगा, अथा7त ्:--  
+
+“Mव#तीय वष7 2018-19 के 0लए पवू7 Mव#त वष7 मA !ा=त माल या सेवाओं क� आईट.सी के 
+
+Wयौरे eकंत ुिजनके 0लए आईट.सी का अ!लै, 2019 से 0सतबंर, 2019 मास के 0लए फाइल 
+
+क� गई Mववरणी मA लाभ 0लया गया है, क� यहां घोषणा क� जाएगी । )*प जीएसट$आर 
+
+3ख क� सारणी 4(क) का इन Wयौरो को भरने के 0लए उपयोग eकया जा सकेगा । य यMप, 
+
+कोई आईट.सी, िजसे धारा 16 क� उपधारा (2) के दसूरे परंतकु के अनसुार Mव#त वष7 
+
+
+
+Jharkhand Gazette (Extraordinary), Monday, 10th  February, 2020 
+
+ 
+
+23 
+
+2018-19 मA उलट nदया गया था eकंत ुिजसका Mव#त वष7 2019-20 मA पनु: दावा eकया 
+
+गया था, पनु: दावा eकए गए ऐसे आईट.सी के Wयौरे Mव#त वष7 2019-20 क� वाMष7क 
+
+Mववरणी मA !Kततु eकए जाएंगे । Mव#त वष7 2017-18 और Mव#त वष7 2018-19 के 0लए 
+
+रिजKj.कृत lयि'त के पास इस सारणी को न भरने का Mवक[प होगा ।”; 
+
+ (ङ) परैा 8 मA, सारणी मA, दसूरे Kतभं मA,--  
+
+(अ) Nम स.ं 15क, Nम स.ं 15ख, Nम स.ं 15ग और Nम स.ं 15घ के सामने “इसके 
+
+अतंग7त गरै-जीएसट. !�तदाय दावो के Wयौरे नह.ं है” शWद( के पIचात,् “Mव#त वष7 2017-
+
+18 और Mव#त वष7 2018-19 के 0लए रिजKj.कृत lयि'त के पास इस सारणी को न भरने 
+
+का Mवक[प होगा” शWद और अकं अतं:KथाMपत eकए जाएंगे ;  
+
+(आ) 15ङ, 15च और 15छ के सामने “म[ूय यहां घोMषत eकया जाएगा” शWद( के Kथान 
+
+पर, “Mव#त वष7 2017-18 और Mव#त वष7 2018-19 के 0लए रिजKj.कृत lयि'त के पास 
+
+इस सारणी को न भरने का Mवक[प होगा” शWद और अकं अतं:KथाMपत eकए जाएंगे ;  
+
+(इ) Nम सiंयांक 16क के सामने, “इन Wयौर( को भरने के 0लए eकए जा सकेगा” शWद( के 
+
+पIचात “Mव#तीय वष7 2017-18 और 2018-19 के 0लए, रिजKj.कृत lयि'त के पास यह 
+
+Mवक[प होगा eक वह इस सारणी को न भरे।”शWद, अ<र और अकं अतंःKथाMपत eकए 
+
+जाएंगे; 
+
+(ई) Nम सiंयांक 16ख और Nम सiंयांक 16ग के सामने, “यहाँ घोMषत eकया जाएगा” 
+
+शWद( के पIचात “Mव#तीय वष7 2017-18 और 2018-19 के 0लए, रिजKj.कृत lयि'त के 
+
+पास यह Mवक[प होगा eक वह इस सारणी को न भरे।” शWद, अ<र और अकं अतंःKथाMपत 
+
+eकए जाएंगे; 
+
+(उ) Nम सiंयांक 17 और 18 के सामने, “आवक !दाय( के कुल म[ूय से अ�धक या 
+
+KवतZं kप से लेखा का 10% हो ” शWद(, अकं( और �चBह(  के पIचात “Mव#तीय वष7 
+
+2017-18 और 2018-19 के 0लए, रिजKj.कृत lयि'त के पास यह Mवक[प होगा eक वह 
+
+इस सारणी को न भरे।” शWद, अ<र और अकं अतंःKथाMपत eकए जाएंगे 
+
+ 
+
+3.  उ'त �नयम( मA, )*प जीएसट$ जीएसट$आर-9ग के, अनदेुश( मA, परैा 2 मA, 
+
+(i) “Mव#तीय वष7 2017-18” अ<र( और अकं( के Kथान पर “चाल ूMव#तीय वष7” शWद( को रखा जाएगा; 
+
+(ii) “जुलाई, 2017 से माच7, 2018 के बीच क� अव�ध के 0लए Wयौरे” अ<र(, शWद( और अकं( के पवू7 
+
+“Mव#तीय वष7 2017-18 के 0लए” शWद(, अ<र( और अकं( को अतंःKथाMपत eकया जाएगा;  
+
+(iii) परैा 4 मA, सारणी के दसूरे Kत1भ मA, - 
+
+(क) Nम सiंयांक 5ख और Nम सiंयांक 5ग के सामने, “यहाँ घोMषत eकया जाएगा” 
+
+शWद( और कोcठक( से समा=त होने वाल. !Mविcट के पIचात �न1न0ल2खत !Mविcट 
+
+अतंःKथाMपत क� जाएगी, अथा7त:- “Mव#तीय वष7 2017-18 और 2018-19 के 0लए, 
+
+रिजKj.कृत lयि'त के पास यह Mवक[प होगा eक वह इस सारणी को न भरे । यnद 
+
+
+
+ 
+
+24 
+Jharkhand Gazette (Extraordinary), Monday, 10th  February, 2020 
+
+ eकBह.ं समायोजन( का `रपोट7 eकया जाना अपे;<त होता है तो उसे सारणी 5ण मA `रपोट7 
+
+eकया जा सकेगा।”;   
+
+(ख) Nम सiंयांक 5घ के सामने, “यहाँ सि1म0लत eकया जाना अपे;<त नह.ं है” शWद( से 
+
+समा=त होने वाल. !Mविcट के पIचात �न1न0ल2खत !Mविcट अतंःKथाMपत क� जाएगी, 
+
+अथा7त:- “Mव#तीय वष7 2017-18 और 2018-19 के 0लए, रिजKj.कृत lयि'त के पास यह 
+
+Mवक[प होगा eक वह इस सारणी को न भरे। यnद eकBह.ं समायोजन( का `रपोट7 eकया 
+
+जाना अपे;<त होता है तो उसे सारणी 5ण मA `रपोट7 eकया जा सकेगा।”; 
+
+(ग) Nम सiंयांक 5ङ और Nम सiंयांक 5च के सामने, “यहाँ घोMषत eकया जाएगा/क� 
+
+जाएंगी ”शWद( से समा=त होने वाल. !Mविcट के पIचात �न1न0ल2खत !Mविcट अतंःKथाMपत 
+
+क� जाएगी, अथा7त:- “Mव#तीय वष7 2017-18 और 2018-19 के 0लए, रिजKj.कृत lयि'त 
+
+के पास यह Mवक[प होगा eक वह इस सारणी को न भरे। यnद eकBह.ं समायोजन( का 
+
+`रपोट7 eकया जाना अपे;<त होता है तो उसे सारणी 5ण मA `रपोट7 eकया जा सकेगा।”;  
+
+(घ) Nम सiंयांक 5छ के सामने, “यहाँ घोMषत eकया जाएगा” शWद( से समा=त होने वाल. 
+
+!Mविcट के पIचात �न1न0ल2खत !Mविcट अतंःKथाMपत क� जाएगी, अथा7त:- “Mव#तीय वष7 
+
+2017-18 के 0लए, रिजKj.कृत lयि'त के पास यह Mवक[प होगा eक वह इस सारणी को 
+
+न भरे। यnद eकBह.ं समायोजन( का `रपोट7 eकया जाना अपे;<त होता है तो उसे सारणी 
+
+5ण मA `रपोट7 eकया जा सकेगा।”;  
+
+(ङ)   Nम सiंयांक  5ज, Nम सiं यांक 5झ, Nम सiं यांक 5 ञ, Nम सiं याकं 5ट, Nम 
+
+सiं यांक 5ठ, Nम सiं यांक 5ड और Nम सiं यांक 5ढ  के सामने, “यहाँ घोMषत eकया 
+
+जाएगा ”शWद( से समा=त होने वाल. !Mविcट के पIचात �न1न0ल2खत !Mविcट अतंःKथाMपत 
+
+क� जाएगी, अथा7त:- “Mव#तीय वष7 2017-18 और 2018-19 के 0लए, रिजKj.कृत lयि'त 
+
+के पास यह Mवक[प होगा eक वह इस सारणी को न भरे । यnद eकBह.ं समायोजन( का 
+
+`रपोट7 eकया जाना अपे;<त होता है तो उसे सारणी 5ण मA `रपोट7 eकया जा सकेगा।”; 
+
+(iv) परैा 6 मA, दसूरे K तभं मA,-  
+
+(अ) Nम सiं यांक 12ख के सामने, “उपभोग Mव# तीय वष7 2017-18 के दौरान eकया गया” 
+
+शW द( और अकं( से समा= त होने वाल. !Mविc ट के पI चात ् �न1 न0ल2खत !Mविc ट 
+
+अतं:K थाMपत क� जाएगी, अथा7त:्- “Mव#तीय वष7 2017-18 और 2018-19 के 0लए, 
+
+रिजKj.कृत lयि'त के पास यह Mवक[प होगा eक वह इस सारणी को न भरे ।”; 
+
+(आ) Nम सiं यांक 12ग के सामने “यहां घोMषत eकया जाएगा” शW द( से समा= त होने वाल. 
+
+!Mविc ट के पI चात ् �न1 न0ल2खत !Mविc ट अतं:K थाMपत क� जाएगी, अथा7त:्- “Mव#तीय वष7 
+
+2017-18 और 2018-19 के 0लए, रिजKj.कृत lयि'त के पास यह Mवक[प होगा eक वह 
+
+इस सारणी को न भरे ।”; 
+
+(इ) Nम सiं यांक 14 के सामने “यहां घोMषत eकया जाएगा” शW द( से समा= त होने वाल. 
+
+!Mविc ट के पI चात ् �न1 न0ल2खत !Mविc ट अतं:K थाMपत क� जाएगी, अथा7त:्- “Mव#तीय वष7 
+
+2017-18 और 2018-19 के 0लए, रिजKj.कृत lयि'त के पास यह Mवक[प होगा eक वह 
+
+इस सारणी को न भरे ।”; 
+
+
+
+Jharkhand Gazette (Extraordinary), Monday, 10th  February, 2020 
+
+ 
+
+25 
+
+(v) भाग ख के K थान पर, �न1 न0ल2खत रखा जाएगा, अथा7त:्-  
+
+“भाग – ख-)माणीकरण 
+
+I. उन मामलI मP )माणीकरण जहां समाधान कथन ()*प जीएसट$आर -9ग) उस V यिW त Jवारा तयैार 
+
+Gकया जाता है, िजसने सपंर$Yा का सचंालन Gकया है : 
+
+*म�ने/हमने---------- 
+
+(क)------------------------को तलुन-पZ क�  
+
+(ख)-----------------------से आरंभ होने वाले और -------------------को समा= त होने वाल. अव�ध के 0लए *लाभ 
+
+और हा�न लेखा और/ आय और l यय लेखा क�, और 
+
+(ग) यहां सलं� न --------------------से आरंभ होने वाल. और -----------------------को समा= त होने वाल. अव�ध के 
+
+0लए नकद !वाह कथन (यnद उपलबध है), मसैस7 -------------------(नाम) --------------------(पता) ------------
+
+(जीएसट.आईएन) क�  
+
+पर.<ा कर ल. है ।  
+
+2. हमार. सपंर.<ा के आधार पर म�/हम यह `रपोट7 करत ेह� eक उ'त रिजKj.कृत lयि'त— 
+
+*ने एक�कृत माल और सेवा कर/कA \.य माल और सेवा कर/झारख�ड माल और सेवा कर अ�ध�नयम, 2017 और 
+
+उसके अधीन बनाए गए �नयम(/जार. क� गई अ�धसचूनाओं  वारा यथा अपे;<त लेखा बnहय(, अ0भलेख( और 
+
+दKतावेज( को रखा है । 
+
+*ने एक�कृत माल और सेवा कर/कA \.य माल और सेवा कर/झारख�ड माल और सेवा कर अ�ध�नयम, 2017 और 
+
+उसके अधीन बनाए गए �नयम(/जार. क� गई अ�धसचूनाओं  वारा यथा अपे;<त लेखा बnहय(, अ0भलेख( और 
+
+दKतावेज( को नह.ं रखा है । 
+
+1.  
+
+2.  
+
+3.  
+
+3. (क)*म�/हम �न1न0ल2खत !े<ण(/nट=प2णय(/क0मय(/असंगतताओ,ं यnद कोई ह(, को `रपोट7 करत ेह� : 
+
+........................................ 
+
+........................................ 
+
+3. (ख)*म�/हम यह और `रपोट7 करत ेह� eक,--  
+
+(अ)*म�ने/हमने सभी जानकार. और Kपcट.करण !ा=त कर 0लए ह� जो मेरे/हमारे सव�#तम sान और 
+
+MवIवास के अनसुार सपंर.<ा/जानकार. और Kपcट.करण( के 0लए आवIयक थ,े जो मेरे/हमारे सव�#तम 
+
+sान और MवIवास से सपंर.<ा के !योजन के 0लए आवIयक थ,े हमA !दान नह.ं eकए गए/आं0शक kप 
+
+से !दान eकए गए । 
+
+(आ) मेर./हमार. राय मA जहां तक बnहय( के मेर./हमार. पर.<ा से !कृट होता है, रिजKj.कृत lयि'त 
+
+ वारा ढंग से लेखा बnहय( को रखा गया है/नह.ं रखा गया है । 
+
+
+
+ 
+
+26 
+Jharkhand Gazette (Extraordinary), Monday, 10th  February, 2020 
+
+ (इ) म/ैहम यह !मा2णत करत ेह� eकतलुन-पZ, लाभ और हा�न/आय और lयय लेखा तथा नकद !वाह 
+
+कथन(यnद उपलWध हो) रा]य के भीतर ........... पर कारबार के मiुय Kथान और ........... कारबार के 
+
+अ�त`र'त Kथान पर रखी गई लेखा बnहय( के अनसुार ह�/के अनसुार नह.ं ह� । 
+
+4. कA \.य/झारख�ड माल और सेवा कर अ�ध�नयम क� धारा 35(5) के अधीन !Kततु eकए जाने के 0लए अपे;<त 
+
+दKतावेज और कA \.य/झारख�ड माल और सेवा कर अ�ध�नयम क� धारा 44(2) के अधीन !Kततु eकए जाने के 
+
+0लए अपे;<त समाधान कथन !kप स.ं जीएसट.आर 9ग के साथ सलं�न है । 
+
+5. *मेर./हमार. राय मA और *मेर./हमार. सव�#तम जानकार. मA और मझुे/हमA nदए गए Kपcट.करण( के अनसुार 
+
+�न1न0ल2खत !े<ण(/अह7ताओ,ं यnद कोई ह(, के अtयधीन उ'त !ाkप स.ं जीएसट.आर 9ग मA द. गई 
+
+Mव0शिcटया ंस#य और सह. है : 
+
+(क) ........................................................................................................................ 
+
+(ख) ........................................................................................................................ 
+
+(ग) ........................................................................................................................ 
+
+........................................  
+
+........................................ 
+
+**
+(सपंर.<क के हKता<र और महुर/सील) 
+
+Kथान :  
+
+हKता<र. का नाम ........................................ 
+
+सदKयता स.ं ........................................ 
+
+तार.ख : ........................................ 
+
+परूा पता ........................................ 
+
+II. उन मामलI मP )माणीकरण, जहां समाधान कथन ()*प जीएसट$आर 9ग) उस VयिWत से \भRन VयिWत 
+
+Jवारा तयैार Gकया जाता है, िजसने सपंर$Yा का सचंालन Gकया है : 
+*म�/हम `रपोट7 करत ेह� eक मसैस7 .......... (जीएसट.आईएन के साथ �नधा7̀ रती का नाम और पता) क� लेखा बnहय( 
+
+और Mव#तीय कथन( क� सपंर.<ा ............ अ�ध�नयम के उपबधं( के अनसुरण मA सदKयता स.ं ...........धारण 
+
+करने वाले मसैस7 ............... (!ािKथ�त के साथ सपंर.<क का परूा नाम और पता)  वारा क� गई थी, और 
+*म�/हम �न1न0ल2खत क� एक !�त के साथ ................. तार.ख को उनक� सपंर.<ा `रपोट7 क� एक !�त इसके 
+
+साथ सलं�न करत ेह� । 
+
+(क) ........ को तलुन-पZ;   
+
+(ख) ............ से आरंभ होने वाले और ..........को समा=त होने वाल. अव�ध के 0लए 
+*लाभ और हा�न 
+
+लेखा और/आय और lयय लेखा;  
+
+(ग) .......... से आरंभ होने वाल. और ..........को समा=त होने वाल. अव�ध के 0लए नकद !वाह कथन 
+
+; और 
+
+(घ) उ'त अ�ध�नयम  वारा *लाभ और हा�न लेखा/आय और lयय लेखा तथा तलुन-पZ के भाग के kप 
+
+मA या उससे सलं�न घोMषत eकए गए दKतावेज । 
+
+2. म�/हम यह `रपोट7 करत ेह� eक उ'त रिजKj.कृत lयि'त— 
+
+
+
+Jharkhand Gazette (Extraordinary), Monday, 10th  February, 2020 
+
+ 
+
+27 
+
+*ने एक�कृत माल और सेवा कर/कA \.य माल और सेवा कर/झारख�ड माल और सेवा कर अ�ध�नयम, 2017 और 
+
+उसके अधीन बनाए गए �नयम(/जार. क� गई अ�धसचूनाओं  वारा यथा अपे;<त लेखा बnहय(, अ0भलेख( और 
+
+दKतावेज( को रखा है । 
+*ने एक�कृत माल और सेवा कर/कA \.य माल और सेवा कर/झारख�ड माल और सेवा कर अ�ध�नयम, 2017 और 
+
+उसके अधीन बनाए गए �नयम(/जार. क� गई अ�धसचूनाओं  वारा यथा अपे;<त लेखा बnहय(, अ0भलेख( और 
+
+दKतावेज( को नह.ं रखा है । 
+1.  
+
+2.  
+
+3.  
+
+3. केB\.य/झारख�ड माल और सेवा कर अ�ध�नयम क� धारा 35(5) के अधीन !Kततु eकए जाने के 0लए 
+
+अपे;<त दKतावेज और केB\.य/झारख�ड माल और सेवा कर अ�ध�नयम क� धारा 44(2) के अधीन !Kततु eकए 
+
+जाने के 0लए अपे;<त समाधान कथन !kप स.ं जीएसट.आर 9ग के साथ सलं�न है । 
+
+4. 
+*मेर./हमार. राय मA और *मेर./हमार. सव�#तम जानकार. मA और अBय ससुगंत दKतावेज( समेत लेखा बnहय( 
+
+क� पर.<ा के अनसुार और मझुे/हमA nदए गए Kपcट.करण( के अनसुार �न1न0ल2खत !े<ण(/अह7ताओ,ं यnद कोई 
+
+ह(, के अtयधीन उ'त !ाkप स.ं जीएसट.आर 9ग मA द. गई Mव0शिcटयां स#य और सह. है : 
+
+(क) ........................................................................................................................ 
+
+(ख) ........................................................................................................................ 
+
+(ग) ........................................................................................................................ 
+........................................  
+
+........................................ 
+**
+(सपंर.<क के हKता<र और महुर/सील) 
+
+Kथान :  
+
+हKता<र. का नाम ........................................ 
+
+सदKयता स.ं ........................................ 
+
+तार.ख : ........................................ 
+
+परूा पता ........................................" 
+
+[स.ंस ं.वा0कर/जी0एस0ट.0/02/2019] 
+
+झारखंड रा]यपाल के आदेश से, 
+
+ 
+
+सखुदेव \सहं, 
+
+अपर मiुय स�चव 
+ 
+
+nट= पण: मलू �नयम झारख�ड के राजपZ, असाधारण, मA एस. ओ. स.ं 28 - रा] य कर, तार.ख 20 जून, 
+
+2017  वारा !का0शत eकए गए थे और इनमA अ�ंतम सशंोधन एस. ओ. सं .100 , तार.ख 27 nदस1बर, 2019 
+
+ वारा !का0शत अ�धसचूना स.ं 49/2019 – रा] य कर, तार.ख 27 nदस1बर, 2019 के माt यम से eकया  
+
+गया था । 
+
+ 
+
+---------------- 
+
+ 
+
+
+
+ 
+
+28 
+Jharkhand Gazette (Extraordinary), Monday, 10th  February, 2020 
+
+ 
+ 
+
+ 
+
+ 
+
+झारख�ड राजक�य मु\णालयझारख�ड राजक�य मु\णालय,,  राँची  वारा !का0शत एवं मुn\तराँची  वारा !का0शत एवं मुn\त,,  
+
+झारख�ड गजट झारख�ड गजट ((असाधारणअसाधारण) ) 8877  ----  5500 
+
+

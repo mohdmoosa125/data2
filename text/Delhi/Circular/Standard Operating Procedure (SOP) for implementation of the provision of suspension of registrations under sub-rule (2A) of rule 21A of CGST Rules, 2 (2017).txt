@@ -1,0 +1,270 @@
+
+  
+
+GOVERNMENT OF NATIONAL CAPITAL TERRITORY OF DELHI 
+
+DEPARTMENT OF TRADE & TAXES 
+
+(POLICY BRANCH) 
+
+VYAPAR BHAWAN, LP. ESTATE, NEW DELBI-110002 
+
+No. F.3(367)Policy/GST/2021/ S60-36F 
+Deted: [J-f2-2ELA 
+
+CIRCULAR NO.- 13 /2021-GST of State Tar 
+
+(Ref. Circular No. 145/01/2021-GST of Central Tax) 
+
+Subject: Standard Operating Procedure (SOP) for implementation of the provision of 
+
+suspension of registrations under sub-rule (2A) of rule 214 of DGSI_Rale- 
+
+2017 — regarding. 
+
+As you are aware that vide notification No. 94/2020- State Tax dered 2-11 2021. sce 
+
+rule (2A) has been ‘inserted to rule 21A of the Delhi Goods and Services Tex Rules. IF 
+
+(hereinafter referred to as the DGST Rules). The said provision provides for pomecak= 
+
+a measure to safeguard the jnterest of reveans, OF 
+
+s which indicate violation of the provisions of 4&t 
+
+tion of such registration poses fommedizte Hrezt 
+suspension of registration of a person, as 
+
+observance of such discrepancies /anomalie 
+
+and rules made there under; and that continua 
+
+to revenue. 
+
+2.1 Sub-rule (2A) of rule 214 is reproduced hereunder- 
+
+“(2A) Where, a comparison of the returns furnished by a registered persed under section 
+
+39 with 
+
+(a) the details of outward supplies furnished in FORM GSTR-I: or 
+
+Is of inward supplies derived based on the details of ommwerd 
+
+(b) the detai 
+y his suppliers in their FORM GSTR-1, 
+
+supplies furnished b 
+
+or such other analysis, as may be carried out on the recommendations of the Cocactl 
+
+show that there are significant differences or anomalies indicatms commeveation of 
+
+the provisions, of the Act or the rules made thereunder, leading to cocelistion oF 
+
+registration of the said person, his registration shall be suspended. end the seid perso 
+
+shall be intimated in FORM GST REG-31, electronically, on the commen poral or 
+
+by sending a communication to his e-mail address provided at the tme of regiswetion 
+
+ended from time to time, highlighting the said differences and anomalies end 
+
+or as am 
+period of thirty days, as to why his registration sheik 
+
+asking him to explain, within a 
+
+not be cancelled.”; 
+
+22 Till the time an independent functionality for FORM REG-31 is developed 02 te 
+
+portal, in order to ensure uniformity in the implementation of the provisions of 2bave rate 
+
+across the field formations, the Commissioner, in exercise of his‘her powers contered by 
+
+section 168 (1) of the Delhi Goods and Services Tax Act, 2017 (hereinafter referred 19 = 
+
+“DGST Act”), hereby provides the following guidelines for implementation of the ees 
+
+of suspension of registrations under the said rule. 
+: 
+
+Page 1 of 3 
+t a i) 
+
+o 
+“ok 
+
+yy Ute  
+
+
+
+  
+
+   f On the recom 
+‘ 
+
+suspended and igh ponte 
+eee 
+
+registration of spotiod taxpayer
+s at : 
+
+registration in FORM GST REG-31 Oy aa suspension and notice for cance aa 9 
+
+guch taxpayers on their registere . ’ comtalininy the reasons of suspension, shall be
+ sent to 
+
+REG-31 is made available i” r ete address. THI the time functionality for FORM 
+
+taxpayer on their dashboard oan al, such notiec/intimation shall be made available to the 
+
+be able to view the notice int oe portal in FORM GST REG-17. The taxpayets will 
+
+re notice in the “View/Notice and Order” tab post login. 
+
+4 The taxpayer: t cteatt 
+payers, whose registrations are suspended (hereinafter referred to as “the said 
+
+erson”) under isi ; 
+
+P ) the above provisions, would be required to furnish reply to the jurisdictional... eae 
+
+tax officer within thi . er 
+
+Tee tncie i ta days from the receipt of such notice / intimation, explaining the 
+
+PALclestanammaes, if any, and shall furnish the details of compliances made or/and the 
+
+reasons as to why their registration shouldn’t be cancelled: 
+
+a. The said person would be required to reply to the jurisdictional officer against the 
+
+notice for cancellation of registration sent to them, in FORM GST REG-18 online 
+
+through Common Portal within the time limit of thirty days from the receipt of notice/ 
+
+intimation... 
+
+b. In case the intimation for suspension and notice for cancellation of registration is 
+
+issued on ground of non filing of returns, the said person may file all the due returns _ 
+
+and submit the response. Similarly, in other scenarios as specified under FORM GST 
+
+REG-31, they may meet the requirements and submit the reply. 
+
+5.1 Post issuance of FORM GST REG-31 via email, the list of such taxpayers would be 
+
+sent to the concerned Nodal officers. Also, the system generated notice can be viewed by the 
+
+jurisdictional proper officers on their Dashboard for suitable actions. Upon receipt of reply 
+
+from the said person or on expiry of thirty days (reply period), a task would be created in the 
+
+dashboard of the concerned proper officer under “Suo moto cancellation proceed
+ing”. 
+
+52 Proper officer, post examination of the response received from the said person, may pass 
+
+an order either for dropping the proceedings for suspension/ cancellation of registration in 
+
+FORM GST REG-20 or for cancellation of registration in FORM GST REG-19. Based on 
+
+the action taken by the proper officer, the GSTIN status would be changed to “Active” or 
+
+“Cancelled Suo-moto” as the case maybe. 
+
+53 Till the time independent functionality for FORM GST REG-31 is fully ready, it is 
+
+advised that if the proper officer considers it appropriate to drop a proceeding anytime after 
+
+the issuance of FORM GST REG-31, he may advise the said person to furnish his reply on 
+
+the common portal in FORM GST REG-18. 
+
+54: Itis advised that in case the proper officer is prima-facie satisfied with the reply of the 
+
+said person, he may revoke the suspension by passing an order in FORM GST REG-20. 
+
+Post such revocation, if need be, the proper officer can continue with the detailed verification 
+
+of the documents and recovery of short payment of tax, ifany, Further, in such cases, after 
+
+- detailed verification or otherwise, if the proper officer finds-that the registration of the said 
+
+Page 2 of 3
+
+
+
+   ncellation of 
+
+    person 1s liable for cancellation, he can again initiate the proceeding of ca 
+
+registration by issuing notice in FORM GST REG-17. 
+
+6. Difficulties, if any, in implementation of these instructions may be informed to the 
+
+Commissioner, State Tax. 
+
+avitoareO 
+Commissioner 
+
+(State Tax) 
+
+Copy forwarded for information and necessary action to: 
+
+1._All Spl./Addl./Joint Commissioners, Department of Trade & T 
+
+| 
+Vyapar Bhawan LP. Estate, New Delhi-02. 
+
+iy 
+
+2. Special Commissioner (PR), Department of Trade & Taxes, GNCT of Delhi, V yapar 
+
+ntents of this circular. 
+
+| 
+Bhawan LP. Estate, New Delhi-02 for wide publicity of the conten” 
+
+3. Joint Director (IT), Department of Trade & Taxes, GNCT of Delhi, Vyapat Bhawan 
+
+lar on the website of the 
+
+LP. Estate, New Delhi-02 for uploading the circu 
+
+department. 
+
+4, The President/General Secretary, Sales Tax Bar Association (Regd.), Vyapar 
+
+Bhawan, I.P. Estate, New Delhi-02 
+
+5. All Assistant Commissionet/AVATOs
+ Department, of Trade & Taxes, GNCT of 
+
+: (ree Cerne? Tacharged 
+
+Delhi, Vyapar Bhawan LP. Estate, New Delhi-02
+ 
+
+6. PS to the Commissioner, VAT Department of Trade & Taxes, GNCT of Delhi, 
+
+Vyapar Bhawan LP. Estate, New Delhi-02 
+
+7. Guard File. 
+
+\ Que 
+
+(SUNITA) 
+
+ASSISTANT COMMISSIONER 
+(POLICY) 
+
+axes, GNCT 
+of Delhi, 
+
+Page 3 of 3  
+
+

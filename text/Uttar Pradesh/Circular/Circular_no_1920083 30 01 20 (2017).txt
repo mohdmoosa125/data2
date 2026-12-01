@@ -1,0 +1,200 @@
+
+Printed doc 
+
+Correction of Jurisdiction before Approval 
+
+FAQs > Correction of Jurisdiction before 
+/ sproval 
+
+  
+
+  
+
+Yes, you can correct the jurisdiction:in case applicant has entered the wrong jurisdiction in the 
+
+Registration Application. You need not reject the application but forward it to correct jurisdictional 
+
+authority. , 
+
+  
+
+- Once you correct the Jurisdiction of the taxpayer in the Registration Application, the work item will be 
+
+forwarded and gets assigned to the “New Jurisdiction” and that ARN will be forwarded to the correct 
+
+jurisdictional officer for processing. The ARN will be removed from Dashboard of the tax Official who 
+
+originally received the Registration Application. . 
+
+The Registration Application will be deemed approved if tax official did not take any action for three 
+
+working days, even in cases where jurisdiction is corrected by the Tax Official. 
+
+  
+
+337
+
+
+
+FAQs > Correction of Jurisdiction before Approval 
+
+Time limit of processing the Registration Application will NOT be effected. It will remain same and the 
+
+Registration Application has to be processed within <3> working days from the date of receipt of the 
+
+application by the first officer. . 
+
+  
+
+You can correct the jurisdiction in the Registration Application only if no action (Approve/ raise SCN) is 
+
+taken by the Tax Official. Once the Registration Application is processed, Tax official cannot correct the 
+
+jurisdiction. 
+
+  
+
+     jurisdiction does taxpayer recei 
+  
+
+No, Taxpayer will NOT receive any communication regarding correction of Jurisdiction. 
+
+   
+   
+
+    
+
+7: When I las s Tax 
+
+jurisdictional officer does ne drisc 
+
+communication email/mobile? Soe ee 
+
+No, New jurisdictional officer will not receive any communication. ARN will be added to the Dashboard. 
+
+338
+
+
+
+Pr ed doc 
+
+Manual > Correct of Jurisdiction before 
+
+Approval 
+
+  
+
+by ‘a 
+
+| n ect the jurisdiction i in a Registration Appileatons! if itis 
+
+wrongly mentioned by the applicant? 
+
+  
+
+   
+
+To correct the Jurisdiction in a Registration Application, perform following steps: 
+
+1...ccess the GST Portal. The GST Home page is displayed. 
+
+2. Login with valid credentials. The Tax Official’s Dashboard is displayed. 
+
+3. Select the ARN for which Jurisdiction needs to be corrected. ARN will open and Registration 
+
+Application is displayed. 
+
+4. Select the Correct Jurisdiction option. 
+
+   
+@ English 
+
+  
+
+   Flag for Site Report 
+
+ARAN Date of Receipt Due Date Status 
+
+3A070417000025T 19/04/2017 19/04/2017 Pending for Processing 
+
+Po} 
+
+i Business 
+: Details 
+   
+
+  
+
+Remarks 
+
+Details of your Business (3 
+
+Legal Name of Business fas 9er PAN) Trade Name Constitution of Business 
+
+-HONA CH SANGMA Rag Proprietorship 
+
+S. The Correct Jurisdiction screen is displayed. The Jurisdiction details filled by the applicant are 
+
+displayed in the Old Jurisdiction fields. You need to enter the correct jurisdiction details in the New 
+
+Jurisdiction fields. 
+
+6. Enter your comments in the Remarks field and click the Forward button. 
+
+339
+
+
+
+an
+o 
+
+Manual > Correct of Jurisdiction before Approval 
+
+  
+
+Correct Jurisdiction 
+
+Qid Jurisdiction * 
+
+Delhi werd "4 
+
+New Jurisdiction ~ 
+
+: gevernanmeirnASNHE 
+
+Deihi ward : | srocspeca Zor -* 
+Ssh 
+
+Remarks * 
+  
+
+  
+
+    
+      
+
+The work item will be assigned to a tax Official in the New Jurisdiction and the ARN will be removed from 
+
+your Dashboard and ARN will be forwarded to the correct jurisdictional officer for processing. 
+
+Note: 7 —_ ne 
+
+1. There will be no communication regarding Jurisdiction correction sent to Tax Payer or new Tax official . 
+
+vo whom ARN.is forwarded to... . ~ ; 
+
+“7
+ 
+
+2. Tax official need not digitally sign while forwarding the application to new Jurisdiction. 
+
+a
+R
+ 
+
+a
+ 
+
+. 340
+
+

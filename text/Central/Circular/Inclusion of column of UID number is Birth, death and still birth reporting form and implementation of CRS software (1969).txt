@@ -1,0 +1,1544 @@
+
+Speed
+Post
+
+On
+
+No.
+
+1/12/2014—vs
+(CRS)
+
+v.
+
+GOVERNMENT
+OF
+
+INDIA
+
+MINISTRY
+OF
+
+HOME
+
+AFFAIRS
+
+OFFICE
+or
+
+THE
+
+REGISTRAR
+GENERAL,
+
+INDIA
+
+V.S.
+
+Division,
+West
+Block
+—I,
+
+R.K.
+
+Puram,
+New
+
+Delhi
+—
+
+110066
+
+Tele—fax:
+
+26104012
+
+E-maii
+—
+
+dr
+
+-crs.r
+i
+
+censusindia.
+ov.in
+
+Dated:
+
+07-11-2014
+
+CI
+
+RCULAR
+
+Sub:
+
+Inclusion
+of
+
+the
+
+column
+of
+
+UID
+
+number
+in
+
+Birth
+/
+
+Death
+and
+
+Still
+
+birth
+
+reporting
+
+form
+and
+
+implementation
+of
+
+CR8
+
+Software.
+
+As
+
+you
+are
+
+aware,
+Civil
+
+Registration
+System
+(CRS)
+
+Software
+has
+
+been
+
+developed
+for
+
+registration
+of
+
+birth
+and
+
+death,
+
+generation
+of
+
+certificates,
+various
+
+statistical
+reports
+and
+
+for
+
+linkage
+with
+
+National
+
+Population
+Register
+(NPR).
+To
+
+make
+
+every
+
+event
+
+registration
+
+unique,
+all
+
+the
+
+registration
+units
+have
+
+been
+
+coded
+with
+
+unique
+id
+
+as
+
+per
+
+the
+
+office
+
+circular
+number
+No.
+
+9-1/2009—VS
+(CRS)
+dt
+
+5.09.2012.
+The
+
+events
+so
+
+registered
+would
+
+bear
+a
+
+unique
+
+registration
+number
+in
+a
+
+specified
+format,
+for
+
+example,
+for
+
+birth
+
+“B—YYYY—
+
+State
+
+code-registration
+unit
+
+code-registration
+number”.
+The
+
+States
+were
+
+instructed
+to
+
+use
+
+the
+
+CRS
+
+software
+
+throughout
+the
+
+state
+Vide
+
+this
+
+office
+D.O.
+No.
+
+2/17/2013—VS
+(CRS)
+
+dated
+
+19.9.2014(Copy
+enclosed).
+
+2.
+
+To
+
+achieve
+linkage
+
+between
+the
+
+CR8
+
+and
+
+NPR/Aadhaar,
+Unique
+
+Identification
+
+(UID)
+
+number
+being
+the
+
+person’s
+
+authentication
+information
+need
+to
+
+be
+
+collected
+in
+
+birth
+
+and
+
+death
+
+reporting
+forms
+also.
+
+The
+
+UID
+
+number
+of
+
+the
+
+parents
+in
+
+case
+of
+
+birth
+and
+
+still
+
+birth,
+UID
+
+number
+of
+
+deceased,
+parents
+of
+
+the
+
+deceased
+and
+
+spouse
+(if
+
+deceased
+is
+
+married)
+need
+to
+
+be
+
+filled
+in
+
+birth
+and
+
+death
+
+reporting
+form.
+UID
+
+number
+so
+
+collected
+
+would
+be
+
+used
+for
+
+linking
+birth
+and
+
+death
+
+events
+
+occurring
+in
+a
+
+family
+to
+
+NPR
+
+database
+
+through
+the
+
+CRS
+
+Software.
+
+Necessary
+directions
+for
+
+inclusion
+of
+
+UID
+
+number
+in
+
+Birth/
+
+Death
+and
+
+Still
+
+birth
+
+reporting
+form
+as
+
+legal
+
+requirement
+for
+
+issue
+of
+
+birth
+and
+
+death
+
+certificates
+and
+
+linkage
+with
+UID
+/
+
+NPR
+
+database
+has
+
+been
+
+issued
+to
+
+States
+Vide
+
+this
+
+office
+letter
+even
+no
+
+dated
+
+28.10.2014
+[Copy
+
+enclosed).
+
+3.
+
+In
+
+View
+of
+
+the
+
+above,
+you
+
+are
+
+requested
+to
+
+revise
+the
+
+birth,
+
+death
+and
+
+still
+
+birth
+
+reporting
+forms
+and
+
+include
+a
+
+column
+of
+
+UID
+
+number
+of
+
+father
+and
+
+mother
+
+(parents)
+in
+
+these
+
+forms.
+In
+
+addition
+to
+
+that
+UID
+
+number
+of
+
+the
+
+deceased
+and
+
+spouse
+(if
+
+deceased
+is
+
+married)
+should
+also
+be
+
+collected
+in
+
+death
+
+reporting
+form.
+The
+
+specimen
+of
+
+the
+
+revised
+
+reporting
+forms
+is
+
+also
+
+attached
+for
+
+ready
+
+reference.
+
+.n
+
+“Ensure
+
+Registration
+of
+
+Every
+Birth
+and
+
+Death”
+
+0
+
+V
+
+
+
+4.
+
+You
+are
+
+requested
+to
+
+initiate
+the
+
+action
+to
+
+amend
+the
+
+relevant
+Rule
+and
+
+ensure
+the
+
+inclusion
+of
+
+aforesaid
+column
+in
+
+form
+
+number
+1,
+
+2
+
+and
+3.
+
+In
+
+this
+
+connection,
+necessary
+
+permission
+as
+
+required
+under
+
+Section
+30(1)
+of
+
+the
+
+RED
+Act,
+
+1969
+is
+
+granted
+to
+
+amend
+the
+
+respective
+forms.
+
+Necessary
+steps
+in
+
+this
+
+regard
+may
+
+kindly
+be
+
+taken
+on
+
+priority
+basis.
+
+5.
+
+Further
+it
+
+is
+
+also
+
+clarified
+that
+in
+
+order
+to
+
+implement
+the
+
+CRS
+
+software
+
+effectively
+
+in
+
+the
+
+State/
+UT,
+it
+
+is
+
+advisable
+to
+
+collect
+the
+
+UID
+
+number
+of
+
+the
+
+parents
+and
+
+others
+in
+
+the
+
+existing
+
+reporting
+form
+
+itself
+till
+
+the
+
+forms
+are
+
+revised.
+This
+
+office
+may
+be
+
+appraised
+
+about
+the
+
+action
+taken
+in
+
+the
+
+matter.
+
+Yours
+
+faithfully(C.Chandramouli)
+Registrar
+General,
+India
+
+Encl.
+
+Revised
+
+reporting
+forms
+
+To
+
+The
+
+Chief
+
+Registrar
+of
+
+Births
+and
+
+Deaths
+
+(Except
+Odisha,
+West
+
+Bengal,
+Tamil
+
+Nadu,
+
+Chandigarh,
+Delhi,
+
+Daman
+&
+
+Diu,
+
+Dadra
+&
+
+Nagar
+
+Haveli,
+
+Lakshadweep,
+Andaman
+85
+
+Nicobar
+Islands,
+
+Puducherry]
+
+No.
+1/
+
+12/2014
+—
+
+VS
+
+(CRS)
+New
+
+Delhi
+
+Dated
+
+07—11—2014
+
+Copy
+
+forwarded
+to
+
+the
+
+concerned
+DCO
+with
+the
+
+request
+to
+
+take
+up
+
+the
+
+matter
+with
+
+the
+
+Chief
+
+Registrar.
+
+'
+
+K
+
+.
+
+via
+4/
+
+(P.A.Mini)
+
+Deputy
+
+Registrar
+General
+
+(CRS)
+
+0
+
+“Ensure
+
+Registration
+of
+
+Every
+Birth
+and
+
+Death”
+
+0
+
+
+
+BIRTH REPORT
+
+Legal information
+
+FORM No.1
+
+This part to be added to the Birth Register
+
+BIRTH REPORT
+Statistical information
+
+7711': part (a be detached and serrlfor statisticalprocessing
+
+'
+
+In the case of multiple births, fill in a separate
+form tor each child and write 'Twin birth' or
+
+'Triple birth‘ etc. as the case may be, in the
+FORM
+
+No.1
+remarks column in the box belowlefi.
+
+To be filled by the inlormanl
+
+1- Date of Elrth : (Enter the exact day, month
+
+and year the chfld was born e.g. 1-1»2000)
+
+2- Sex: (Enter “Male, or
+‘
+
+Female')
+do not use abbreviation)
+
+Name of the child, If any:
+3~ (it not named, leave blank)
+
+Name ofthe father:
+4- (Full name as usually written)
+
+UlD No of Father (rf any)
+I I I I | I | | I |
+
+Name of the mother:
+
+(Full name as usually written)
+5‘
+
+UlD No oi Mother (tr nay)
+
+lllllillllili
+Address oi parents at the time oi
+
+6-
+Birth oithe Child
+
+7‘
+Permanent address of parents:
+
+8.
+Place of birth : (Tick the appropriate entry 1 or 2 below and give the
+name at the HospitaVlnstitution or the address oi the house where the
+birth took place)
+
+1.Hospitall institution Name 8.
+
+Address:
+
+2.House Address :
+
+3. Others:
+
+9. lnformant’s name:
+
+Address :
+
+(After completing
+all columns 1 to 22,
+lnlonnant will put
+dale and signature
+
+To
+
+be
+
+detached
+and
+
+sent
+for
+
+statistical
+processing
+
+To be filled by the informant
+
+10. Town or Village of Residence of the mother : (Place where the
+mother usually lives, This can be different irom the place where the
+delrvery occurred. The house address is not required to be entered.)
+
+a) Name of TownNillage:
+
+b) Is it a town or village : (Tick the appropriate entry below)
+
+1. Town 2. Village
+
+c) Name of District:
+
+d) Name of State:
+
+11. Religion ofthe Family: (Tick the appropriate entry below)
+
+{Hindu 2. Muslim 3.0hristian
+
+4. Any other religion .(write name oi the religion)
+
+1 2. Father‘s level of education:
+
+(Enter the completed level oi
+
+education 6.9. it studied upto class
+
+Vll but passed only class Vl. write
+
+class VI)
+
+13. Mother's level of education:
+
+(Enter the completed level at
+
+education eg. it studied upto class
+
+VII but passed only class Vl, write
+
+class VI)
+
+14. Father's occupation :
+
+(If no occupation write ‘Nil')
+
+15. Mother‘s occupation :
+
+(it no occupation write ‘Nil')
+
+16.
+
+17.
+
+18.
+
+19.
+
+20.
+
+21.
+
+22.
+
+To be filled by the infannanl
+
+Age of the mother (in completed
+years) at the time of marriage:
+(it married more than once, age at first
+
+marriage may be entered)
+
+Age of the mother (in completed
+years) at the time of this birth :
+
+Number of children born alive to the
+
+mother so far including this child :
+
+(Number oi children born alive to
+
+inctude also those irom earlier
+
+marriageis). it any)
+
+Type of attention at delivery : (Tick the appropriate
+entry below)
+
+1. Institutional — Government
+
+2 lnstitutlonal- Private or Non-Govemment
+
+3 Doctor. Nurse or Trained midwife
+
+4. Traditional Birth Attendant
+
+5 Relatives or others
+
+Method of Delivery : (Tick the appropriate entry below)
+
+1. Natural
+
+2. Caesarean
+
+3. ForcepsNacuum
+
+Birth Weight (in kgs.) (it avaflable):
+
+Duration of pregnancy fin weeks):
+
+here :)
+
+Date: Signature or left thumb mark of the informant
+I I (Columns to be filled are over. Nowpui signature atlelt)1
+| r r I
+
+.
+.
+
+. l r
+rTo be filled by the Regishar To be filled by the Registrar
+
+Registration No. : Registration Date : Name Code No. Registration No. : Registration Date:
+Registration Unit :
+
+District :
+Date ol Birth 2
+
+Towanlage: District: Tahsil: Sex: 1.Male 2.Female
+Remarks : (ii any) Tovallage : Place of Birth : 1.HospilaVlnstitulion 2.House
+
+Registration Unit:
+
+Name and Signature of the Registrar
+Name and Signature ofthe Registrar
+
+(9
+
+army
+998)
+
+L
+
+‘°N
+
+waoa
+
+
+
+FORM No.2 DEATH
+
+REPORT
+
+Legal information
+
+This part to be added 10 [Ire Deal/1 Regisler
+
+To
+
+be
+
+detached
+and
+
+sent
+for
+
+statistical
+processing
+
+11.
+
+12
+
+.5
+
+.7-
+
+DEATH REPORT
+Statistical information
+
+This part (a be detached andsentfor statisticalprocessing
+To be filled byllie
+
+'
+
+lament
+
+Town or Village of Residence of the deceased: (Place where thedeceased actually livedr This can be dttlerent lrom the place where theeath occurred. The house address is not required to be entered.)
+
+a) Name of TownNillage:
+b) ls it a town or village :(Tick the appropriate entry below)
+
+1. Town 2. Village
+
+c) Name of District:
+
+d) Name of State:
+
+Religion : (Tick the appropriate entry below)
+
+1.Hindu 2.Musiim 3.0hristian
+
+4.’Any other religion: (write the name oi the religion)
+
+Occupation of the deceased :
+
+(lino occupation write ‘Nii')
+
+Type of medical attention received before death: (Trek the
+appropriate entry below)
+
+1. institutional
+
+2. Medical attention ctherthan institution
+
+3. No medical attendon
+
+15:
+
+16.
+
+17.
+
+18.
+
+19.
+
+20.
+
+21.
+
+FORM no.2
+
+To be filled by lh armanl
+
+Was the cause ofdeath medically cenilied?: (Tickthe appropriate entry below)
+
+1.Yes 2. No
+
+Name of Disease or Actual Cause of Death : (For all
+deaths irrespective oi whether medically certified or not)
+
+in case this is a female death, did the death occur
+while pregnant. at the time of delivery or within 6
+weeks after the end of pregnancy: (Tick the
+appropriate entry below)
+
+1.Yes 2. No
+
+[fused to habitually smoke -
+
+for how many years?
+
+If used to habitually chew tobacco in
+any form -
+
+(or how many years?
+
+if used to habitually chew arecanut in anyform (including pan masaia) -
+
+(or how many years?
+
+if used to habitually drink alcohol -
+
+for how many years?
+
+(Columns to be filled are over. Now put signature at/efil
+
+F To be filled by the informant
+
+1. Date at Death : (Enterthe exact day,
+month and year the death took place e.g, 1-
+
+1-2000)
+
+2. Name oftha Deceased:
+
+(Ful name as usually written)
+
+UID No afdeteased
+
+(if any)
+3. Sex of the deceased : : (Enter “Male. or“ Female')
+
+do not use abbreviation)
+4- Name orMurim:
+
+UID No ofMoIher
+
+“any
+5'
+
+Name ofFather
+
+Ul'D No of Falhcijifany
+
+5“
+Name ofhusbandhtife
+UID No ofhusband/m‘l’e (ifanv)
+
+| l l I l l I
+6 Age of the deceased: (if the deceased was over 1 year of‘
+
+age. give age in completed years. it the deceased was below
+1 year at age, give age in months, and it below 1 month give
+age in completed number of days, and it below one day. in
+hours)
+
+7- Address ol the deceased at the
+time of death:
+
+8:
+Permanent address 01 the deceased:
+
+9- Place of death: (Tick the appropriate entry 1. 2 or 3 below and give the
+name of the Hospital] institution or the address of the house where the
+death took place. It other place, give location)
+
+1tHospitall Institution Name
+& Address :
+
+2.House Address:
+
+3.0thers:
+
+10. lnfonnant's name:
+
+Address :
+
+(After completing all
+
+columns 1 to 21,
+inlo/manl trill put dale
+and signature here)
+Date: Signature or left thumb mark of the informant
+
+To be filled by the Registrar
+Registration No. :
+
+'
+
+Registration Date :
+
+Registration Unit:
+
+Tm-lilage : District :
+
+Remarks : Glany)
+
+Name and Signature oi the Registrar
+
+District :
+
+DateofDealh: Sex: 1,Male 2.FemaieTahsi :
+
+Age : Years/monthsldayslhoursTowthIage:
+Place oi Death: 1.Hospitalllnstitution 2.House 1 Other PlaceRegistration Unit:
+
+To be filled by the Registrar
+Name
+
+Code No. Registration No. : Registration Date:
+
+WHOJ
+.IHOJ’HX
+HLVHCI
+
+(9
+
+arnar
+998)
+
+z
+
+0N
+
+waoa
+
+
+
+FORM "0-3
+STILL BIRTH REPORT
+
+Legal Information
+
+This par! 10 be added to the Still Birlh Register
+
+In the case at multiple births, fill in a
+
+separate form lor each child and write
+'Twin binh' or Triple birth“ etc, as the
+case may be, in the remarks column in
+the box below Ieflr
+
+STILL BIRTH REPORT
+
+Statistical information
+
+This par! to be detached andJen!fi7r statisticalprocessing
+To be filled by the informant
+
+To be filled by the informant
+
+1. Date of Birth : (Enter the exact day. month and year 7. Town or Village of Residence of the mother : (Place where the mother usually lives. This can be differente.g.1—i-2000) from the place where the delivery occurred. The house address is not required to be entered.)
+2. Sex : (Enter‘Male,or “Female') 3) Name °f T°W“’V"'age‘
+
+(Do "0‘ use abbrevration)
+b) Is it a town or village : (Tick the appropriate entry below)3. Name of the father:
+
+1. Town 2. Village(Full name as usually written)
+UlD No. of father (if any)
+
+(2) Name of District:L | I | I I | I | I I I ‘I
+4- Name of the mother:
+
+E d) Name of state:(Full name as usually written) g
+
+IUID ITO OIIIHOIheIf
+(If
+
+BIIW) I I I I I I I 4]
+§ 8. Age ofthe mother (in completed years)
+5 at the time of this birth :5- Place of birth : (Tick the appropriate entry below and give the
+5name of the HospitaVInstltution or the address of the house where
+2:73 9. Mother's level of education :the birth took place)
+3‘; (Enter the completed level oi education
+
+. ‘f e.g. if studied upto class VII but passed1.Hospltall Institution Name &
+a only class VI. write class VI)Address:
+‘6
+
+3 10. Type of attention at delivery : (Tick the appropriate entry below)2.House Address :
+
+g 6. Institutional — Government
+3.0thers:
+
+E
+7. Institutional - Private or Non-Government
+
+6 Inlormant's name
+,
+
+g 8. Doctor, Nurse or Trained midwife
+‘5
+
+9. Traditional Birth AttendantAddress : 'c
+
+3 10. Relatives or others
+.
+
+O
+
+gffngngo’zplefl'gg 132” '—
+
+11. Duration of pregnancy: (in weeks)
+
+Ezngggémg zgfiezate 12. Cause of foetal death : (lf knovm)
+
+Date Signature or left thumb mark of the informant (Columns to be filled are over. Now at signature at left,0
+
+To be filled by the Registrar
+To be filled by the R islrar99'
+
+Registration No. : Registration Date :
+Name Code No. Registration No. :
+
+Registration Unit :
+District :
+
+Registralion Date :
+
+TownMIlage : District:
+Tahsil: Date of Birth :
+
+Remarks : at any)
+TownMIIage : Sex: trMaIe 2tFemale
+
+Registration Unit: Place of Birth I LHospitaI/Institution 2.House
+
+Name and Signature 0f the Registrar
+Name and Signature of the Registrar
+
+FORM no.3
+
+W805
+.LHOdEIEl
+HlHIS
+TILLS
+
+(9
+
+elna
+ass)
+
+2
+
+‘ON
+
+waoa
+
+

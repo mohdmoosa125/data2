@@ -1,0 +1,2880 @@
+
+1 
+ 
+
+THE GAZETTE OF INDIA  
+
+EXTRAORDINARY 
+
+PART – III – SECTION 4 
+
+PUBLISHED BY AUTHORITY 
+
+NEW DELHI, SEPTEMBER 26, 2014 
+
+SECURITIES AND EXCHANGE BOARD OF INDIA 
+
+NOTIFICATION 
+
+Mumbai, the 26th September, 2014 
+
+SECURITIES AND EXCHANGE BOARD OF INDIA 
+
+(INFRASTRUCTURE INVESTMENT TRUSTS) REGULATIONS, 2014 
+
+ 
+
+No. LAD-NRO/GN/2014-15/10/1577- In exercise of the powers conferred by Section 30 
+
+read with Section 11 and 12 of the Securities and Exchange Board of India Act, 1992 (15 
+
+of 1992), laying a framework for Infrastructure Investment Trusts and registration and 
+
+regulation thereof, the Securities and Exchange Board of India hereby, makes the 
+
+following regulations, namely, — 
+
+CHAPTER I 
+
+PRELIMINARY 
+
+Short title and commencement 
+
+1. (1) These regulations may be called the Securities and Exchange Board of India 
+
+(Infrastructure Investment Trusts) Regulations, 2014. 
+
+(2) They shall come into force on the date of their notification in the Official 
+
+Gazette. 
+
+ 
+
+Definitions 
+
+2. (1) In these regulations, unless the context otherwise requires, the terms defined 
+
+herein shall bear the meanings assigned to them below, and their cognate 
+
+expressions shall be construed accordingly,–   
+
+(a) “Act” means the Securities and Exchange Board of India Act, 1992 (15 of 
+
+1992); 
+
+
+
+2 
+ 
+
+(b) “associate” of any person 1[“means “associate company” as defined under 
+
+the Companies Act, 2013 or under the applicable accounting standards and 
+
+shall also include”,] – 
+
+(i)  any person controlled, directly or indirectly, by the said person;  
+
+(ii)  any person who controls, directly or indirectly, the said person;  
+
+(iii) where the said person is a company or a body corporate, any 
+
+person(s) who is designated as promoter(s) of the company or body 
+
+corporate and any other company or body corporate with the same 
+
+promoter(s); 
+
+(iv) where the said person is an individual, any relative of the individual; 
+
+(v) 2[***] 
+
+(vi) 3[***] 
+
+(vii) 4[***] 
+
+(viii) 5[***]  
+
+(c) "Board" means the Securities and Exchange Board of India established 
+
+under section 3 of the Act; 
+
+(d) “body corporate” shall have  the meaning assigned to it in or under sub-
+
+section (11) of section 2 of the Companies Act, 2013; 
+
+(e) “bonus issue” means additional units allotted to the unit holders, as on the 
+
+record date fixed for the said purpose, without any cost to the unit holder; 
+
+(f)  “certificate” means a certificate of registration granted under these 
+
+regulations; 
+
+(g) "change in control", means,– 
+
+                                                           
+1 Substituted by Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) 
+Regulations, 2016, w.e.f 30.11.2016. Prior to which it read as ‘“associate” of any person includes’. 
+2 Sub clause (v) omitted by Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) 
+Regulations, 2016, w.e.f 30.11.2016. Prior to which it read as ‘where the said person is a company or a body 
+corporate or an LLP, its group companies;’ 
+3 Sub clause (vi) omitted by Securities and Exchange Board of India (Infrastructure Investment Trusts) 
+(Amendment) Regulations, 2016, w.e.f 30.11.2016. Prior to which it read as ‘companies or LLPs under the same 
+management;’ 
+4 Sub clause (vii) omitted by Securities and Exchange Board of India (Infrastructure Investment Trusts) 
+(Amendment) Regulations, 2016, w.e.f 30.11.2016.  Prior to which it read as ‘where the said person is an InvIT, 
+related parties to the InvIT;’ 
+5 Sub clause (viii) omitted by Securities and Exchange Board of India (Infrastructure Investment Trusts) 
+(Amendment) Regulations, 2016, w.e.f 30.11.2016.  Prior to which it read as ‘any company or LLP or body 
+corporate in which the person or its director(s) or partner(s) holds, either individually or collectively, more than 
+fifteen percent of its paid-up equity share capital or partnership interest, as the case may be;’ 
+
+
+
+3 
+ 
+
+(i) In case of a company or body corporate, change in control where 
+
+'control' shall have the meaning as provided in sub-section (27) of 
+
+Section 2 of the Companies Act, 2013; 
+
+(ii) in any other case, change in the controlling interest. 
+
+Explanation.─ For the purpose of sub-clause (ii), the expression “controlling 
+
+interest” means an interest, whether direct or indirect, to the extent of more 
+
+than fifty percent of voting rights or interest; 
+
+(h) “company” means a company as defined under sub-section (20) of section 
+
+2 of the Companies Act, 2013; 
+
+(i) "completed and revenue generating project" means an infrastructure 
+
+project, which prior to the date of its acquisition by, or transfer to, the InvIT, 
+
+satisfies the following conditions,– 
+
+(i) the infrastructure project has achieved the commercial operations 
+
+date as defined under the relevant project agreement including 
+
+concession agreement, power purchase agreement or any other 
+
+agreement of a similar nature entered into in relation to the operation 
+
+of the project or in any agreement entered into with the lenders; 
+
+(ii) the infrastructure project has received all the requisite approvals and 
+
+certifications for commencing operations; and  
+
+(iii) the infrastructure project has been generating revenue from 
+
+operations for a period of not less than one year;        
+
+(j) “concession agreement” means an agreement entered into by a person with 
+
+a concessioning authority for the purpose of implementation of the project 
+
+as provided in the agreement; 
+
+(k) “concessioning authority” means the public sector concessioning authority 
+
+in PPP projects; 
+
+(l) “credit rating agency” means a credit rating agency registered with the 
+
+Board under the Securities and Exchange Board of India (Credit Rating 
+
+Agencies) Regulations, 1999; 
+
+(m) “custodian” means a person registered with the Board under the Securities 
+
+and Exchange Board of India (Custodian of Securities) Regulations, 1996; 
+
+
+
+4 
+ 
+
+6 [“(ma)   “debt securities” shall be defined under Regulation 2(1)(e) of the Securities 
+
+and Exchange Board of India (Issue and Listing of Debt Securities) 
+
+Regulations, 2008;”] 
+
+          
+
+(n) “designated stock exchange” means a recognised stock exchange in which 
+
+units of an InvIT are listed or proposed to be listed and which is chosen by 
+
+the InvIT as a designated stock exchange for the purpose of a particular 
+
+issue of the units of the InvIT under these regulations: 
+
+Provided that where one or more of such stock exchanges have nationwide 
+
+trading terminals, the InvIT shall choose one of them as the designated 
+
+stock exchange: 
+
+Provided further that the InvIT may choose a different recognised stock 
+
+exchange as a designated stock exchange for any subsequent issue of 
+
+units of the InvIT under these regulations; 
+
+(o) "eligible infrastructure project" means an infrastructure project which, prior 
+
+to the date of its acquisition by, or transfer to, the InvIT, satisfies the 
+
+following conditions,– 
+
+(i) For PPP projects,– 
+
+(1) the Infrastructure Project is 7[a] completed and revenue 
+
+ generating [project]8, or 
+
+9 [“(1a) the Infrastructure Project, which has achieved commercial 
+
+operations date and does not have the track record of revenue from 
+
+operations for a period of not less than one year, or”] 
+
+(2) the Infrastructure Project is a pre-COD project; 
+
+(ii) In non-PPP projects, the infrastructure project has received all the 
+
+requisite approvals and certifications for commencing construction of 
+
+the project;  
+
+                                                           
+6 Inserted by the Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) 
+Regulations, 2016, w.e.f 30.11.2016. 
+7 Inserted by the Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) 
+Regulations, 2016, w.e.f 30.11.2016. 
+8 Inserted by the Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) 
+Regulations, 2016, w.e.f 30.11.2016. 
+9Inserted by the Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) 
+Regulations, 2016, w.e.f 30.11.2016. 
+
+
+
+5 
+ 
+
+(p) "follow–on offer” means offer of units of an InvIT to the public for 
+
+subscription and includes an offer for sale of InvIT units by an existing unit 
+
+holder to the public; 
+
+(q) 10[***] 
+
+(r)  “form” means any of the forms set out in the Schedule I; 
+
+         11[(ra)        general purposes" include such identified purposes for which no specific 
+
+amount is allocated or any amount so specified towards general purpose 
+
+or any such purpose by whatever name called, in the draft offer document 
+
+filed with the Board:  
+
+                        Provided that any issue related expenses shall not be considered as a 
+
+part of general purpose merely because no specific amount has been 
+
+allocated for such expenses in the draft offer document filed with the 
+
+Board;”] 
+
+ 
+
+(s) “governing board” in case of an LLP shall mean a group of members 
+
+assigned by the LLP to act in a manner similar to the board of directors in 
+
+case of a company; 
+
+        12 [(sa)      “holdco” or “holding company” means a company or LLP,- 
+
+(i) in which InvIT holds or proposes to hold controlling interest 
+
+and not less than fifty one per cent of the equity share capital 
+
+or interest and which in turn has made investments in other 
+
+SPV(s), which ultimately hold the infrastructure assets; 
+
+(ii) which is not engaged in any other activity other than holding 
+
+of the underlying SPV(s), holding of infrastructure projects 
+
+and any other activities pertaining to and incidental to such 
+
+holdings;”] 
+
+ 
+
+                                                           
+10 Sub clause (q) omitted by the Securities and Exchange Board of India (Infrastructure Investment Trusts) 
+(Amendment) Regulations, 2016, w.e.f 30.11.2016. Prior to omission it read as ‘“follow-on offer document” means 
+any document by which follow-on offer is made to the public by an InvIT;’ 
+11 Inserted by the Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) 
+Regulations, 2016, w.e.f 30.11.2016. 
+12 Inserted by the Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) 
+Regulations, 2016, w.e.f 30.11.2016. 
+
+
+
+6 
+ 
+
+(t) “infrastructure” includes all infrastructure sub-sectors as defined vide 
+
+notification of the Ministry of Finance dated October 07, 2013 and shall 
+
+include any amendments or additions made thereof; 
+
+(u) "infrastructure project" means any project in infrastructure sector; 
+
+13 [(ua)      “initial offer” means the first offer of units of an InvIT including an offer for 
+
+sale of the InvIT units by an existing unit holder whether through public issue 
+
+or private placement;”] 
+
+(v) “initial 14 [public] offer” means the first offer of units of an InvIT to the public 
+
+for subscription and includes an offer for sale of the InvIT units by an existing 
+
+unit holder to the public; 
+
+(w) 15[***] 
+
+(x) “infrastructure developer” in case of PPP projects shall mean the lead 
+
+member of the concessionaire SPV; 
+
+(y) “inspecting officer” means any one or more person appointed by the Board  
+
+to exercise powers conferred under Chapter V; 
+
+16[(ya)   “institutional investor” means -  
+
+(i) a qualified institutional buyer; or 
+
+(ii) family trust or systematically important NBFCs registered with Reserve 
+
+Bank of India or intermediaries registered with the Board, all with net-worth 
+
+of more than five hundred crore rupees, as per the last audited financial 
+
+statements;] 
+
+(z) “investment management agreement” means an agreement between the 
+
+trustee and the investment manager which lays down the roles and 
+
+responsibilities of the investment manager towards the InvIT;  
+
+(za) “InvIT” or 'Infrastructure Investment Trust' shall mean the trust registered as 
+
+such under these regulations; 
+
+                                                           
+13 Inserted by the Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) 
+Regulations, 2016, w.e.f 30.11.2016. 
+ 
+14 Inserted by the Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) 
+Regulations, 2016 w.e.f 30.11.2016, w.e.f 30.11.2016. 
+15 Sub clause (w) omitted by Securities and Exchange Board of India (Infrastructure Investment Trusts) 
+(Amendment) Regulations, 2016, w.e.f 30.11.2016.  Prior to which it read as “initial offer document” means any 
+document by which initial offer is made to the public by an InvIT; 
+16 Inserted by the Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) 
+Regulations, 2018, w.e.f. 10.04.2018.  
+
+
+
+7 
+ 
+
+(zb) "InvIT assets” means assets owned by the InvIT, whether directly or through 
+
+a 17 [holdco and/ or] SPV, and includes all rights, interests and benefits 
+
+arising from and incidental to ownership of such assets;  
+
+(zc) “Lead member” means the lead member of the Concessionaire SPV for 
+
+PPP projects as defined in the project documents; 
+
+(zd) “listed InvIT” means an InvIT whose units are listed on a recognized stock 
+
+exchange; 
+
+(ze) "LLP" means a limited liability partnership as defined under the Limited 
+
+Liability Partnership Act, 2008; 
+
+(zf) “investment manager” means a company or LLP or body corporate which 
+
+manages assets and investments of the InvIT and undertakes activities of 
+
+the InvIT as specified under regulation 10; 
+
+(zg) "NAV" or "net asset value” means the value of the InvIT 18[“ assets reduced 
+
+by the external debt”] divided by the number of outstanding units as on a 
+
+particular date;  
+
+(zh) “net worth” in relation to a company or a body corporate shall have  the 
+
+meaning assigned to it under sub-section (57) of section 2 of the Companies 
+
+Act, 2013;.  
+
+(zi) “non-PPP project” means an infrastructure project that is not a PPP project; 
+
+(zj) "offer document" means any document described or issued as an offer 
+
+document including any notice, circular, advertisement or other document 
+
+inviting offers 19[through a public issue ]for the subscription or purchase of 
+
+units of the 20[***]InvIT and includes initial 21[public]offer document, follow-
+
+on offer document 22[“, letter of offer in case of rights issue] and any other 
+
+offer document as may be specified by the Board; 
+
+                                                           
+17 Inserted by Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) Regulations, 
+2016, w.e.f 30.11.2016. 
+18 Inserted by Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) Regulations, 
+2016, w.e.f 30.11.2016. 
+19 Substituted by Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) 
+Regulations, 2016, w.e.f 30.11.2016. Prior to its substitution it was read as ‘from the public’. 
+20 Omitted by Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) Regulations, 
+2016, w.e.f 30.11.2016. Prior to its omission it read as ‘publically offered’. 
+21 Inserted by Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) Regulations, 
+2016, w.e.f 30.11.2016. 
+22  Inserted by Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) Regulations, 
+2016, w.e.f 30.11.2016. 
+
+
+
+8 
+ 
+
+(zk) “parties to the InvIT” shall include the sponsor(s), investment manager, 
+
+project manager 23[(s)] and the trustee; 
+
+(zl) “placement memorandum” means any document through which private 
+
+placement of units of the InvIT is made; 
+
+(zm) “PPP project” means an infrastructure project undertaken on a Public- 
+
+Private Partnership basis between a public concessioning authority and a 
+
+private SPV concessionaire selected on the basis of open competitive 
+
+bidding or on the basis of an MoU with the relevant authorities; 
+
+(zn) “pre-COD project” means an infrastructure project which,– 
+
+(i) has not achieved commercial operation date as defined under the 
+
+relevant project agreements including the concession agreement, 
+
+power purchase agreement or any other agreement of a similar 
+
+nature entered into in relation to the operation of a project or any 
+
+agreement entered into with the lenders; and 
+
+(ii) has,– 
+
+(1) achieved completion of at least fifty per cent. of the 
+
+construction of the infrastructure project as certified by an 
+
+independent  engineer of such project; or 
+
+(2) expended not less than fifty per cent.  of the total capital cost 
+
+set forth in the financial package of the relevant project agreement; 
+
+(zo) “preferential issue” means an issue of units by a listed InvIT to any select 
+
+person or group of persons on a private placement basis and does not 
+
+include an offer of units made through a public issue, rights issue, bonus 
+
+issue, qualified institutions placement or any other issue as may be 
+
+specified by the Board; 
+
+     24 [(zoa)      “private placement” means an issue of units by an InvIT to any select 
+
+person or group of persons and does not include an offer of units made 
+
+through a public issue; 
+
+       (zob)      “project implementation agreement" or "project management agreement” 
+
+means an agreement between the project manager, the concessionaire 
+
+                                                           
+23 Inserted by Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) Regulations, 
+2016, w.e.f 30.11.2016. 
+24 Inserted by Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) Regulations, 
+2016, w.e.f 30.11.2016. 
+ 
+
+
+
+9 
+ 
+
+SPV and the trustee which sets out obligations of the project manager with 
+
+respect to execution of the project 25[and/or management]: 
+
+                        Provided that in case of PPP projects, such obligations shall be in addition 
+
+to the responsibilities as under the concession agreement or any such 
+
+agreement entered into with the concessioning authority;”] 
+
+(zp) “project manager” means 26[a company or LLP or a body corporate] 
+
+designated as the project manager by the InvIT, responsible for achieving 
+
+execution 27[/management] of the project as specified under regulation 11 
+
+and in case of PPP projects, shall mean the entity responsible for such 
+
+execution and achievement of project milestones in accordance with the 
+
+concession agreement or any other relevant project document; 
+
+(zq) “public” for the purposes of  offer and listing of units means any person other 
+
+than related party of the InvIT or any other person as may be specified by 
+
+the Board: 
+
+Provided that in case any related party to the InvIT is a qualified institutional 
+
+buyer, such person shall be included under the term 'public'; 
+
+(zr)  “public issue” means issue of units by a 28[***] InvIT to the public and 
+
+includes initial 29[public] offer and follow-on offer or any other issue made to 
+
+the public as may be specified by the Board; 
+
+(zs) “qualified Institutional buyer” shall have the meaning assigned to it under 
+
+clause (zd) of sub-regulation (1) of regulation 2 of the Securities and 
+
+Exchange Board of India (Issue Of Capital And Disclosure Requirements) 
+
+Regulations, 2009; 
+
+(zt) “qualified Institutions placement” means allotment of units by a listed InvIT 
+
+to qualified institutional buyers on private placement basis in terms of these 
+
+regulations; 
+
+                                                           
+25 Inserted by the Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) 
+Regulations, 2018, w.e.f. 10.04.2018.  
+26 Inserted ibid in place of the words “the person”.  
+27 Inserted by Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) Regulations, 
+2016, w.e.f 30.11.2016. 
+ 
+28 Omitted by Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) Regulations, 
+2016, w.e.f 30.11.2016. Prior to the omission the clause read as  “public issue” means issue of units by a publically 
+offered  InvIT to the public and includes initial offer and follow-on offer or any other issue made to the public as 
+may be specified by the Board; 
+29 Inserted by Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) Regulations, 
+2016, w.e.f 30.11.2016. 
+
+
+
+10 
+ 
+
+(zu) “recognised stock exchange” means any stock exchange which is 
+
+recognised under section 4 of the Securities Contracts (Regulation) Act, 
+
+1956 (42 of 1956); 
+
+(zv) 30[“related parties”] shall 31[be defined under the Companies Act, 2013 or 
+
+under the applicable accounting standards and shall also] include,– 
+
+(i) parties to the InvIT; 
+
+(ii) 32[***] 
+
+(iii) 33[***]promoters, directors and partners of the persons mentioned in 
+
+clause (i)34[***]; 
+
+(zw) “rights issue” means an offer of units by a listed InvIT to the unit holders of 
+
+the InvIT as on the record date fixed for the said purpose; 
+
+(zx) “right-of-first-refusal” or "ROFR" means the right given to the InvIT by a 
+
+person to enter into a transaction with it before the person is entitled to enter 
+
+that transaction with any other party; 
+
+(zy) "SPV" or "special purpose vehicle" means any company or LLP,– 
+
+(i) in which 35[either] the InvIT 36[or the holdco] holds or proposes to hold 
+
+controlling interest and not less than fifty [37one] per cent. of the equity share 
+
+capital or interest:  
+
+Provided that in case of PPP projects where such acquiring or 
+
+holding is disallowed by government or regulatory provisions under 
+
+the concession agreement or such other agreement, this clause 
+
+                                                           
+30 Substituted by Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) 
+Regulations, 2016, w.e.f 30.11.2016. 
+31 Inserted by Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) Regulations, 
+2016, w.e.f 30.11.2016. 
+32 Omitted by Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) Regulations, 
+2016, w.e.f 30.11.2016. Prior to the omission the clause read as any unit holder holding, directly or indirectly, more 
+than twenty per cent. of the units of the InvIT 
+33 Omitted by Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) Regulations, 
+2016, w.e.f 30.11.2016. Prior to the omission the clause read as associates, promoters, directors and partners of 
+the persons mentioned in clause (i) and (ii); 
+34 Omitted by Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) Regulations, 
+2016, w.e.f 30.11.2016. Prior to the omission the clause read as associates, promoters, directors and partners of 
+the persons mentioned in clause (i) and (ii); 
+35 Inserted by Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) Regulations, 
+2016, w.e.f 30.11.2016. 
+36 Inserted by Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) Regulations, 
+2016, w.e.f 30.11.2016. 
+37 Inserted by Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) Regulations, 
+2016, w.e.f 30.11.2016. 
+
+
+
+11 
+ 
+
+shall not apply and shall be subject to provisions under proviso to 
+
+sub-regulation (3) of regulation 12; 
+
+(ii) which holds not less than ninety per cent. of its assets directly in 
+
+infrastructure projects and does not invest in other SPVs; and 
+
+(iii) which is not 38[***] engaged in any other activity other than activities 
+
+pertaining to and incidental to the underlying infrastructure projects; 
+
+(zz) “sponsor” means any company or LLP or body corporate which sets up the 
+
+InvIT and is designated as such at the time of application made to the Board 
+39[***]; 
+
+(zza) ‘strategic investor’ means,– 
+
+a. an infrastructure finance company registered with Reserve Bank of 
+
+India as a Non Banking Financial Company; 
+
+b. a Scheduled Commercial Bank;  
+
+c. 40[a multilateral and/or bilateral development financial institution];  
+
+d. a systemically important Non Banking Financial Companies 
+
+registered with Reserve Bank of India;  
+
+e. a foreign portfolio investors, 
+
+41[who invest, either jointly or severally,] not less than five per cent. of the 
+
+total offer size of the InvIT or such amount as may be specified by the Board 
+
+from time to time 42[, subject to the compliance with the applicable 
+
+provisions, if any, of the Foreign Exchange Management Act, 1999 and the 
+
+rules or regulations or guidelines made thereunder];  
+
+(zzb) “trustee” means a person who holds the InvIT assets in trust for the benefit 
+
+of the unit holders, in accordance with these regulations; 
+
+(zzc) "under-construction project" means an infrastructure project whether PPP 
+
+or non-PPP, which has 43[either] not achieved commercial operation date 
+
+                                                           
+38 Omitted by Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) Regulations, 
+2016, w.e.f 30.11.2016. Prior to the omission it read as which is not  be engaged in any other activity other than 
+activities pertaining to and incidental to the underlying infrastructure projects; 
+39 Words “and in case of PPP projects, shall mean the infrastructure developer or a special purpose vehicle holding 
+concession agreement”, omitted by the Securities and Exchange Board of India (Infrastructure Investment Trusts) 
+(Amendment) Regulations, 2018, w.e.f. 10.04.2018.  
+40 Substituted ibid for the words “an international multilateral financial institution”.  
+41 Substituted for the words “who together invest” by the Securities and Exchange Board of India (Infrastructure 
+Investment Trusts) (Amendment) Regulations, 2017, w.e.f. 15.12.2017. 
+42 Inserted ibid. 
+43 Inserted by Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) Regulations, 
+2016, w.e.f 30.11.2016. 
+
+
+
+12 
+ 
+
+as defined under the relevant project agreements including the concession 
+
+agreement, power purchase agreement or any other agreement of a similar 
+
+nature entered into in relation to the operation of a project or in any 
+
+agreement entered into with the lenders 44[or has achieved commercial 
+
+operation date and does not have the track record of revenue from 
+
+operations for a period of not less than one year]; 
+
+(zzd) “unit” means beneficial interest of the InvIT; 
+
+(zze) “unit holder” means any person who owns units of the InvIT; 
+
+(zzf) 45[“valuer” means any person who is a “registered valuer” under section 247 
+
+of the Companies Act, 2013 or as specified by the Board from time to time.] 
+
+                                                           
+44 Inserted by Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) Regulations, 
+2016, w.e.f 30.11.2016. 
+45 Substituted by the Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) 
+Regulations, 2017, w.e.f. 15.12.2017. Prior to the substitution, the definition of the term “valuer” read as follows: 
+
+“valuer” means any person 45[(s)] who is a "registered valuer" under section 247 
+
+of the Companies Act, 2013 45[or as defined hereunder] and who has 45[/have] 
+
+been appointed by the investment manager to undertake 45[both financial and 
+
+technical] valuation of the InvIT assets: 
+
+Provided that:- 
+
+                      45[(a) a valuer in respect of financial valuation means,- 
+
+(i) a chartered accountant, company secretary or cost 
+
+accountant who is in whole-time practice, or retired member 
+
+of Indian Corporate Law Service or any person holding 
+
+equivalent Indian or foreign qualification as the Ministry of 
+
+Corporate Affairs may recognize by an order: 
+
+Provided that such foreign qualification is acquired by 
+
+Indian citizen. 
+
+(ii) a Merchant Banker registered with the Securities and 
+
+Exchange Board of India, and who has in his employment 
+
+person(s) having qualifications prescribed under sub-sub-
+
+clause (i) above to carry out valuation by such qualified 
+
+persons. 
+
+(b) a valuer in respect of technical asset valuation, means members of the 
+
+following institutions for specific asset categories,- 
+
+(i) Institution of Valuers;  
+
+(ii) Institution of Surveyors (Valuation Branch); 
+
+(iii) Institution of Government Approved Valuers; 
+
+(iv) Practicing Valuers Association of India; 
+
+(v) Centre for Valuation Studies, Research and Training; 
+
+(vi) Royal Institution of Chartered Surveyors, UK; 
+
+(vii) American Society of Appraisers, United States; 
+
+(viii) Appraisal Institute, United States; 
+
+(ix) Institute of Engineers; 
+
+
+
+13 
+ 
+
+ 
+
+  
+
+ 
+
+(zzg) 46["value of 47[the] InvIT assets"] means 48[49[value of the assets of the 
+
+InvIT]] as assessed by the valuer based on value of the infrastructure and 
+
+other assets owned by the InvIT, whether directly or through 50[holdco 
+
+and/or] SPV 51[***] 
+
+(2) The words and expressions used and not defined in these regulations, but 
+
+defined in the Act, the Securities Contracts (Regulation) Act, 1956, (42 of 1956), the 
+
+Companies Act, 2013 (18 of 2013), or any rules or regulations made thereunder, 
+
+shall have the same meanings respectively assigned to them in those Acts, rules or 
+
+regulations or any statutory modification or re-enactment thereto, as the case may 
+
+be. 
+
+  
+
+                                                           
+
+(x) Council of Architecture or the Indian Institute of Architects: 
+
+Provided that, the persons referred to in sub-sub-clause (i) and 
+
+qualified person referred to in sub-sub-clause (ii) of sub-clause (a) 
+
+above, shall have not less than five years continuous experience after 
+
+acquiring membership of respective institutions:  
+
+Provided further that, persons referred to in sub-sub-clauses (i) to (x) 
+
+of sub-clause (b) above, shall have a minimum working experience of 
+
+five years in relevant areas of valuation practice and in relation to 
+
+relevant asset value and categories; and be citizens of India.” 
+46Substituted by Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) 
+Regulations, 2016, w.e.f 30.11.2016. Prior to the substitution it read as ‘value of InvIT means value of InvIT assets 
+as assessed by the valuer based on value of the infrastructure and other assets owned by the InvIT, whether 
+directly or through SPV excluding any debtor liabilities thereof. 
+47 Inserted by the Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) 
+Regulations, 2018, w.e.f. 10.04.2018. 
+48 Substituted by Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) 
+Regulations, 2016, w.e.f 30.11.2016. Prior to the substitution it read as ‘value of InvIT means value of InvIT assets 
+as assessed by the valuer based on value of the infrastructure and other assets owned by the InvIT, whether 
+directly or through SPV excluding any debtor liabilities thereof. 
+49 Substituted for the words “value of InvIT assets” by the Securities and Exchange Board of India (Infrastructure 
+Investment Trusts) (Amendment) Regulations, 2018, w.e.f. 10.04.2018.  
+50 Inserted by Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) Regulations, 
+2016, w.e.f 30.11.2016. 
+51 Omitted by Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) Regulations, 
+2016, w.e.f 30.11.2016. Prior to the substitution it read as ‘excluding any debtor liabilities thereof’ 
+
+
+
+14 
+ 
+
+CHAPTER II 
+
+REGISTRATION OF InvITs 
+
+ 
+
+Registration of  infrastructure investment trusts 
+
+3. (1) No person shall act as an InvIT unless it has obtained a certificate of 
+
+registration from the Board under these regulations. 
+
+(2) An application for grant of certificate of registration as InvIT shall be made by 
+
+the sponsor 52[on behalf of the trust] in Form A as specified in the Schedule I 
+
+and shall be accompanied by a non-refundable application fee as specified in 
+
+Schedule II.  
+
+(3) The Board may, in order to protect the interests of investors, appoint any 
+
+person to take charge of records, documents of the 53[trust] and for this 
+
+purpose, also determine the terms and conditions of such an appointment. 
+
+(4) The Board shall take into account requirements as specified in these 
+
+regulations for the purpose of considering grant of registration. 
+
+ 
+
+Eligibility criteria.  
+
+4. (1) For the purpose of the grant of certificate to 54[a trust], the Board shall consider 
+
+all matters relevant to the activities as an InvIT. 
+
+(2) Without prejudice to the generality of the foregoing provisions, the Board shall 
+
+consider the following, mandatory requirements namely,–  
+
+(a) the applicant is 55[the sponsor on behalf of the] trust and the 
+
+instrument of trust is in the form of a deed duly registered in India 
+
+under the provisions of the Registration Act, 1908; 
+
+(b) the trust deed has its main objective as undertaking activity of InvIT 
+
+in accordance with these regulations and includes responsibilities of 
+
+the trustee in accordance with regulation 9; 
+
+                                                           
+52 Inserted by Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) Regulations, 
+2016, w.e.f 30.11.2016. 
+ 
+53 Substituted for the word “applicant” by the Securities and Exchange Board of India (Infrastructure Investment 
+Trusts) (Amendment) Regulations, 2018, w.e.f. 10.04.2018.  
+54 Substituted ibid for the words “an applicant”.  
+55 Substituted by Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) 
+Regulations, 2016, w.e.f 30.11.2016. Prior to the substitution it read as the applicant is ‘a’ trust and the instrument 
+of trust is in the form of a deed duly registered in India under the provisions of the Registration Act, 1908; 
+
+
+
+15 
+ 
+
+(c) persons have been designated as sponsor(s), investment manager 
+
+and trustee under these regulations and all such persons are 
+
+separate entities; 
+
+(d) with regard to sponsor(s) ,– 
+
+(i) 56[each sponsor shall be clearly identified in the application 
+
+of registration to the Board and in the offer document/ 
+
+placement memorandum, as applicable]; 
+
+(ii) each sponsor has,– 
+
+(1) a net worth of not less than Rs. 100 crore if it is a body 
+
+corporate or a company; or 
+
+(2) net tangible assets of value not less than Rs 100 crore 
+
+in case it is a limited liability partnership:57[***] 
+
+ (iii) Whether the sponsor or its associate has a sound track record 
+
+in development of infrastructure or fund management in the 
+
+infrastructure sector. 
+
+Explanation.- For the purpose of this clause, ‘sound track record’ 
+
+means experience of at least 5 years and where the sponsor is a 
+
+developer, at least two projects of the sponsor have been completed; 
+
+(e) with regard to the investment manager,- 
+
+(i) the investment manager has a net worth of not less than 
+
+rupees ten crore if the investment manager is a body 
+
+corporate or a company or net tangible assets of value not 
+
+less than ten crore rupees in case the investment manager is 
+
+a limited liability partnership;  
+
+(ii) the investment manager has not less than five years 
+
+experience in fund management or advisory services or 
+
+development in the infrastructure sector;  
+
+(iii) the investment manager has not less than two employees 
+
+who have at least five years experience each, in fund 
+
+management or  advisory services or development in the 
+
+infrastructure sector;  
+
+                                                           
+56 Substituted by Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) 
+Regulations, 2016, w.e.f 30.11.2016. Prior to the substitution it read as ‘there are not more than 3 sponsors’. 
+57 Omitted “Provided that in case of PPP projects, where the sponsor is the SPV, the net worth or net tangible 
+assets shall be as defined in the eligibility criteria of the project documents;” by Securities and Exchange Board of 
+India (Infrastructure Investment Trusts) (Amendment) Regulations, 2016, w.e.f 30.11.2016. 
+
+
+
+16 
+ 
+
+(iv) the investment manager has not less than one employee who 
+
+has at least five years experience in the relevant sub-sector(s) 
+
+in which the InvIT has invested or proposes to invest;  
+
+(v) the investment manager has not less than half of its directors 
+
+in case of a company or members of the governing board in 
+
+case of an LLP as independent and not directors or  members 
+
+of the governing board 58[of an Investment Manager] of 
+
+another InvIT; 
+
+(vi) the investment manager has an office in India from where the 
+
+operations pertaining to the InvIT is proposed to be 
+
+conducted;  
+
+(vii) the investment manager has entered into an investment 
+
+management agreement with the trustee which provides for 
+
+the responsibilities of the investment manager in accordance 
+
+with regulation 10; 
+
+                   (f) 59[ the project manager has been identified and shall be appointed 
+
+in terms of the project implementation/ management agreement: 
+
+                   Provided that the project implementation agreement/ management 
+
+agreement shall be submitted along with the draft offer document/ 
+
+or the placement memorandum; 
+
+(g) with regard to the trustee,– 
+
+(i) the trustee is registered with the Board under Securities and 
+
+Exchange Board of India (Debenture Trustees) Regulations, 
+
+1993 and is not an associate of the sponsor(s) or 
+60[investment] manager; and 
+
+(ii) the trustee has such wherewithal with respect to 
+
+infrastructure, personnel, etc. to the satisfaction of the Board 
+
+                                                           
+58 Inserted by the Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) 
+Regulations, 2018, w.e.f. 10.04.2018. 
+59 Substituted by Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) 
+Regulations, 2016, w.e.f 30.11.2016. Prior to the substitution it read as the project implementation agreement has 
+been entered into between the project manager, the concessionaire SPV and the trustee acting on behalf of the 
+InvIT which sets out obligations of the project manager with respect to execution of the project: 
+Provided that in case of PPP projects, such obligations shall be in accordance with the concession agreement or 
+any such agreement entered into with the concessioning authority; 
+60 Inserted by the Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) 
+Regulations, 2018, w.e.f. 10.04.2018.  
+ 
+
+
+
+17 
+ 
+
+and in accordance with circulars or guidelines as may be 
+
+specified by the Board; 
+
+(h) no unit holder of the InvIT enjoys 61[superior] voting or any other 
+
+rights over another unit holder 62[and there shall not be multiple 
+
+classes of units of InvITs: 
+
+ Notwithstanding the above, subordinate units may be issued only to 
+
+the sponsors and its associates, where such subordinate units shall 
+
+carry only inferior voting or any other rights compared to other units;] 
+
+(i) 63[***] 
+
+(j) the applicant has clearly described at the time of registration, details 
+
+pertaining to proposed activities of the InvIT;  
+
+(k) the 64[InvIT and parties to the InvIT] are fit and proper persons based 
+
+on the criteria as specified in Schedule II of the Securities and 
+
+Exchange Board of India (Intermediaries) Regulations, 2008; 
+
+(l) whether any previous application for grant of certificate made by the 
+65[InvIT or the parties to the InvIT or their directors/members of 
+
+governing board] has been rejected by the Board;  
+
+(m) whether any disciplinary action has been taken by the Board or any 
+
+other regulatory authority against the 66[InvIT or the parties to the 
+
+InvIT or their directors/members of governing board] under any Act 
+
+or the regulations or circulars or  guidelines made thereunder. 
+
+ 
+
+Furnishing of further information, clarification 
+
+                                                           
+61 Substituted by Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) 
+Regulations, 2016, w.e.f 30.11.2016. Prior to the substitution it read as no unit holder of the InvIT enjoys  
+preferential voting or any other rights over another unit holder; 
+62 Inserted by Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) Regulations, 
+2016, w.e.f 30.11.2016. 
+63 Omitted by Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) Regulations, 
+2016, w.e.f 30.11.2016. Prior to the substitution it read as here shall not be multiple classes of units of InvITs; 
+64 Substituted for the words “applicant, sponsor(s), investment manager, project manager(s) and trusts” by the 
+Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) Regulations, 2018, w.e.f. 
+10.04.2018. 
+65 Substituted for the words “applicant or any related party” by the SEBI (Infrastructure Investment Trusts) 
+(Amendment) Regulations, 2017, w.e.f. 15.12.2017.  
+66 Substituted ibid for the words “applicant or any related party”.  
+
+
+
+18 
+ 
+
+5. (1) The Board may require the applicant to furnish any such information or 
+
+clarification as may be required by it for the purpose of processing of the 
+
+application. 
+
+(2) The Board, if it so desires, may require the applicant or its authorized 
+
+representative(s) to appear before the Board for personal representation in 
+
+connection with the grant of certificate. 
+
+ 
+
+Procedure for grant of certificate  
+
+6. (1) The Board on being satisfied that the applicant fulfils, the requirements 
+
+specified in regulation 4 shall send intimation to the applicant and on receipt 
+
+of the payment of registration fees as specified in Schedule II, grant certificate 
+
+of registration in Form B under Schedule I: 
+
+Provided that the Board may grant in-principle approval to the 67[trust], where 
+
+it deems fit and on satisfaction of all requirements as specified in regulation 4, 
+
+grant final registration to the 68[trust]. 
+
+ (2) The registration may be granted with such conditions as may be deemed 
+
+appropriate by the Board. 
+
+ 
+
+Conditions of certificate 
+
+7. The certificate granted under regulation 6 shall, inter-alia, be subject to the 
+
+following conditions,- 
+
+(a) the InvIT shall abide by the provisions of the Act and these regulations;  
+
+(b) the InvIT shall forthwith inform the Board in writing, if any information or 
+
+particulars previously submitted to the Board are found to be false or 
+
+misleading in any material particular or if there is any material change 
+
+in the information already submitted; 
+
+(c) The InvIT and parties to the InvIT shall satisfy with the conditions 
+
+specified in regulation 4 at all times; 
+
+(d) The InvIT and parties to the InvIT shall comply, at all times, with the 
+
+Code of conduct as specified in the Schedule VI, wherever applicable. 
+
+ 
+
+                                                           
+67 Substituted for the word “applicants” by the Securities and Exchange Board of India (Infrastructure Investment 
+Trusts) (Amendment) Regulations, 2018, w.e.f. 10.04.2018. 
+68 Substituted ibid for the word “applicant”.  
+
+
+
+19 
+ 
+
+ 
+
+Procedure where registration is refused  
+
+8. (1) After considering an application made under regulation 3, if the Board is 
+
+of the opinion that a certificate should not be granted to the 69[trust], it 
+
+may reject the application after giving the applicant a reasonable 
+
+opportunity of being heard. 
+
+(2) The decision of the Board to reject the application shall be 
+
+communicated to the applicant within thirty days of such decision. 
+
+ 
+
+CHAPTER III 
+
+RIGHTS AND RESPONSIBILITIES OF PARTIES TO THE InvIT, VALUER AND 
+
+AUDITOR 
+
+ 
+
+Rights and responsibilities of trustee 
+
+9. (1) The trustee shall hold the InvIT assets in the name of the InvIT for the 
+
+benefit of the unit holders in accordance with the trust deed and these 
+
+regulations. 
+
+(2) The trustee shall enter into an investment management agreement with 
+
+the investment manager on behalf of the InvIT. 
+
+(3) The trustee shall oversee activities of the investment manager in the 
+
+interest of the unit holders, ensure that the investment manager 
+
+complies with regulation 10 and shall obtain compliance certificate from 
+
+the investment manager, in the form as may be specified, on a quarterly 
+
+basis. 
+
+(4) The trustee shall oversee activities of the project manager 70[***]with 
+
+respect to compliance with these regulations and the 71[project 
+
+implementation agreement/] project management agreement and shall 
+
+                                                           
+69 Substituted for the word “applicant” by the Securities and Exchange Board of India (Infrastructure Investment 
+Trusts) (Amendment) Regulations, 2018, w.e.f. 10.04.2018.  
+70 Omitted by Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) Regulations, 
+2016, w.e.f 30.11.2016. Prior to the substitution it read as (4) The trustee shall oversee activities of the project 
+manager ‘other than that relating with revenue streams from the projects’ with respect to compliance with these 
+regulations and the project management agreement and shall obtain compliance certificate from the Project 
+manager, in the form as may be specified, on a quarterly basis. 
+71 Inserted by Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) Regulations, 
+2016, w.e.f 30.11.2016. 
+
+
+
+20 
+ 
+
+obtain compliance certificate from the Project manager, in the form as 
+
+may be specified, on a quarterly basis. 
+
+(5) The trustee shall ensure that the investment manager complies with 
+
+reporting and disclosures requirements in accordance with these 
+
+regulations and in case of any delay or discrepancy, require the 
+
+investment manager to rectify the same on an urgent basis. 
+
+(6) The trustee shall review the transactions carried out between the 
+
+investment manager and its associates and where the investment 
+
+manager has advised that there may be a conflict of interest, shall obtain 
+
+confirmation from a practising chartered accountant 72[or valuer, as 
+
+applicable,] that such transaction is on arm's length basis. 
+
+(7) The trustee shall periodically review the status of unit holders' 
+
+complaints and their redressal undertaken by the investment manager. 
+
+(8) The trustee shall make distributions and ensure that investment 
+
+manager makes timely declaration of distributions to the unit holders in 
+
+accordance with sub-regulations (6),(7) and (8) of regulation 18. 
+
+(9) The trustee may require the investment manager to set up such systems 
+
+and procedures and submit such reports to the trustees, as may be 
+
+necessary for effective monitoring of the functioning of the InvIT. 
+
+(10) The trustee shall ensure that subscription amount is kept in a separate 
+
+bank account in name of the InvIT and is only utilized for adjustment 
+
+against allotment of units or refund of money to the applicants till the 
+
+time such units are listed. 
+
+(11) The trustee shall ensure that the remuneration of the valuer is not be 
+
+linked to or based on the value of the assets being valued. 
+
+(12) The trustee shall ensure that the investment manager convenes 
+
+meetings of the unit holders in accordance with these regulations and 
+
+oversee the voting by unit holders. 
+
+(13) The trustee shall ensure that the investment manager convenes 
+
+meetings of unit holders not less than once every year and the period 
+
+between such meetings shall not exceed fifteen months. 
+
+(14) The trustee may take up with the Board or with the designated stock 
+
+exchange, as may be applicable, any matter which has been approved 
+
+in any meeting of unit holders, if the matter requires such action. 
+
+                                                           
+72 Inserted by Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) Regulations, 
+2016, w.e.f 30.11.2016. 
+
+
+
+21 
+ 
+
+(15) In case of any change in investment manager due to removal or 
+
+otherwise,– 
+
+a. prior to such change, the trustee shall obtain approval from unit 
+
+holders in accordance with regulation 22 and from the Board;  
+
+b. the trustee shall appoint the new investment manager within three 
+
+months from the date of termination of the earlier investment 
+
+management agreement; 
+
+c. the previous investment manager shall continue to act as such at the 
+
+discretion of trustee till such time as new investment manager is 
+
+appointed; 
+
+d. the trustee shall ensure that the new investment manager shall stand 
+
+substituted as a party in all the documents to which the earlier 
+
+investment manager was a party; 
+
+e. the trustee shall ensure that the earlier investment manager 
+
+continues to be liable for all its acts of omissions and commissions 
+
+notwithstanding such termination. 
+
+(16) In case of any change in the project manager due to removal or 
+
+otherwise,– 
+
+a. the trustee shall appoint the new project manager within three 
+
+months from the date of termination of the earlier 73[project 
+
+implementation agreement/] project management agreement; 
+
+b. the trustee may, either suo motu or based on the advice of the 
+
+concessioning authority appoint an administrator in connection with 
+
+a infrastructure project(s) for such term and on such conditions as it 
+
+deems fit; 
+
+c. the previous project manager shall continue to act as such at the 
+
+discretion of trustee till such time as new project manager is 
+
+appointed; 
+
+d. all costs and expenses in this regard will be borne by the new project 
+
+manager; 
+
+e. the trustee shall ensure that the new project manager shall stand 
+
+substituted as a party in all the documents to which the earlier project 
+
+manager was a party; 
+
+                                                           
+73 Inserted by Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) Regulations, 
+2016, w.e.f 30.11.2016. 
+
+
+
+22 
+ 
+
+f. the trustee shall ensure that the earlier project manager continues to 
+
+be liable for all its acts of omissions and commissions for the period 
+
+during which it served as the project manager, notwithstanding such 
+
+termination. 
+
+(17) The trustee shall obtain prior approval from the unit holders in 
+
+accordance with regulation 22 and from the Board in case of change in 
+
+control of the  investment manager.  
+
+(18) In case of change in control of the project manager in a PPP project, the 
+
+trustee shall ensure that written consent of the concessioning authority 
+
+is obtained in terms of the concession agreement prior to such change, 
+
+where applicable. 
+
+(19) The trustee74 [of the InvIT] shall not invest in units of the InvIT in which 
+
+it is designated as the trustee. 
+
+(20) The trustee shall ensure that the activity of the InvIT is being operated 
+
+in accordance with the provisions of the trust deed, these regulations 
+
+and the offer document or placement memorandum and if any 
+
+discrepancy is noticed, shall inform the same to the Board immediately 
+
+in writing. 
+
+(21) The trustee shall provide to the Board and to the designated stock 
+
+exchanges, where applicable, such information as may be sought by the 
+
+Board or by the designated stock exchanges pertaining to the activity of 
+
+the InvIT. 
+
+(22) The trustee shall immediately inform the Board in case any act which is 
+
+detrimental to the interest of the unit holders is noted. 
+
+ 
+
+Rights and responsibilities of investment manager 
+
+10. (1) The investment manager shall make the investment decisions with 
+
+respect to the underlying assets or  projects of the InvIT including any 
+
+further investment or divestment of the assets. 
+
+                                                           
+74Substituted by Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) 
+Regulations, 2016, w.e.f 30.11.2016. Prior to the substitution it read as the trustee or its associates shall not invest 
+in units of the InvIT in which it is designated as the trustee. 
+ 
+
+
+
+23 
+ 
+
+(2) The investment manager shall oversee activities of the project manager 
+
+with respect to 75[compliance with these regulations] and the 76[project 
+
+implementation agreement/] project management agreement and shall 
+
+obtain compliance certificate from the project manager, in the form as 
+
+may be specified, on a quarterly basis. 
+
+(3) The investment manager shall ensure that the infrastructure assets of 
+
+the InvIT or 77[holdco or] SPV have proper legal titles, if  applicable, and 
+
+that all the material contracts entered into on behalf of InvIT or SPV are 
+
+legal, valid, binding and enforceable by and on behalf of the InvIT or 
+
+SPV. 
+
+(4) The investment manager shall ensure that the investments made by the 
+
+InvIT are in accordance with the investment conditions specified in 
+
+regulation 18 and in accordance with the investment strategy of the 
+
+InvIT. 
+
+(5) The investment manager, in consultation with trustee, shall appoint the 
+
+valuer(s), auditor, registrar and transfer agent, merchant banker, 
+
+custodian and any other intermediary or service provider or agent as 
+
+may be applicable with respect to activities pertaining to the InvIT in a 
+
+timely manner and in accordance with these regulations. 
+
+(6) The investment manager shall appoint an auditor for a period of not 
+
+more than five consecutive years: 
+
+Provided that the auditor, not being an individual, may be reappointed 
+
+for a period of another five consecutive years, subject to approval of unit-
+
+holders in the annual meeting in accordance with regulation 22.  
+
+(7) The investment manager shall arrange for adequate insurance coverage 
+
+for the 78[InvIT assets]: 
+
+                                                           
+75 Substituted by Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) 
+Regulations, 2016, w.e.f 30.11.2016. Prior to the substitution it read as the investment manager shall oversee 
+activities of the project manager with respect to ‘revenue streams from the projects’ and the project management 
+agreement and shall obtain compliance certificate from the project manager, in the form as may be specified, on a 
+quarterly basis. 
+ 
+76 Inserted by Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) Regulations, 
+2016, w.e.f 30.11.2016. 
+77 Inserted by Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) Regulations, 
+2016, w.e.f 30.11.2016 
+78 Substituted for the words “assets of the InvIT” by the Securities and Exchange Board of India (Infrastructure 
+Investment Trusts) (Amendment) Regulations, 2018, w.e.f. 10.04.2018.  
+
+
+
+24 
+ 
+
+Provided that this shall not apply in case the 79[InvIT] assets are required 
+
+to be insured by any other person under any agreement including a 
+
+concession agreement or under any Act or  regulations or circulars or 
+
+guidelines of any concessioning authority or government or local body: 
+
+Provided further that in 80[case any of the InvIT assets are held] by 
+81[holdco or]SPV, the investment manager shall ensure that assets held 
+
+by the 82[holdco or] SPV are adequately insured. 
+
+(8) The investment manager shall ensure that it has adequate infrastructure 
+
+and sufficient key personnel with adequate experience and qualification 
+
+to undertake management of the InvIT at all times. 
+
+(9) The investment manager 83[and the merchant banker(s)] shall be 
+
+responsible for all activities pertaining to issue of units and listing of units 
+
+of the InvIT including,– 
+
+a. filing of placement memorandum with the Board; 
+
+b. filing the 84[of the] offer document with the Board and the exchanges 
+
+within the prescribed time period; 
+
+c. dealing with all matters up to allotment of units to the unit holders; 
+
+d. obtaining in-principle approval 85[and final listing and trading 
+
+approvals] from the designated stock exchanges; 
+
+e. dealing with all matters relating to issue and listing of the units of the 
+
+InvIT as specified under Chapter IV and any guidelines as may be 
+
+issued by the Board in this regard. 
+
+(10) The investment manager 86[and the merchant bankers(s)], shall ensure 
+
+that disclosures made in the offer document or placement memorandum  
+
+                                                           
+79 Inserted by the Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) 
+Regulations, 2018, w.e.f. 10.04.2018. 
+80 Substituted ibid for the words “case of assets held”.  
+81Inserted by Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) Regulations, 
+2016, w.e.f 30.11.2016 
+82 Inserted by Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) Regulations, 
+2016, w.e.f 30.11.2016 
+83 Inserted by Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) Regulations, 
+2016, w.e.f 30.11.2016 
+84 Substituted by Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) 
+Regulations, 2016, w.e.f 30.11.2016. Prior to the substitution it read as filing ‘the draft and final’ offer document 
+with the Board and the exchanges within the prescribed time period; 
+85 Inserted by Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) Regulations, 
+2016, w.e.f 30.11.2016. 
+86 Inserted by Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) Regulations, 
+2016, w.e.f 30.11.2016 
+
+
+
+25 
+ 
+
+contains material, true, correct and adequate disclosures and are in 
+
+accordance with these regulations and guidelines or circulars issued 
+
+hereunder. 
+
+(11) The investment manager shall declare distributions to the unit holders in 
+
+accordance with sub-regulation (6) and (7) of regulation 18. 
+
+(12) The investment manager shall review the transactions carried out 
+
+between the project manager and its associates and where the project 
+
+manager has advised that there may be a conflict of interest, shall obtain 
+
+confirmation from the 87[practicing chartered accountant or the valuer, 
+
+as applicable,] that such transaction is on arm's length basis. 
+
+(13) The investment manager shall ensure adequate and timely redressal of 
+
+all unit holders' grievances pertaining to activities of the InvIT. 
+
+(14) The  investment manager shall ensure that the disclosures or reporting 
+
+to the unit holders, Board, trustees and designated stock exchanges,  
+
+are in accordance with these regulations and guidelines or circulars 
+
+issued hereunder. 
+
+(15) The investment manager shall provide to the Board and to the 
+
+designated stock exchanges, where applicable, any such information as 
+
+may be sought by the Board or the designated stock exchanges 
+
+pertaining to the activities of the InvIT. 
+
+(16) The investment manager or its associates shall not obtain any 
+
+commission or rebate or any other remuneration, by whatever name 
+
+called, arising out of transactions pertaining to the InvIT other than as 
+
+specified in the offer document or placement memorandum or any other 
+
+document as may be specified by the Board for the purpose of issue of 
+
+units. 
+
+(17) The investment manager shall ensure that the valuation of the InvIT 
+
+assets is done by the valuer(s) in accordance with regulation 21. 
+
+(18) The investment manager shall submit to the trustee,- 
+
+a. quarterly reports on the activities of the InvIT including receipts for 
+
+all funds received by it and for all payments made, position on 
+
+compliance with these regulations, specifically compliance with 
+
+                                                           
+87 Substituted by Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) 
+Regulations, 2016, w.e.f 30.11.2016. Prior to the substitution it read as the investment manager shall review the 
+transactions carried out between the project manager and its associates and where the project manager has 
+advised that there may be a conflict of interest, shall obtain confirmation from the ‘auditor’ that such transaction 
+is on arm's length basis. 
+
+
+
+26 
+ 
+
+regulations 18, 19 and 20, performance report, status of 
+
+development of under-construction projects, within thirty days of 
+
+end of such quarter; 
+
+b. valuation reports as required under these regulations within fifteen 
+
+days of the receipt of the valuation report from the valuer; 
+
+c. decision to acquire or sell or develop or bid for any asset or project  
+
+or expand existing completed assets or projects along with rationale 
+
+for the same; 
+
+d. details of any action which requires approval from the unit holders 
+
+as maybe required under the regulations; 
+
+e. details of any other material fact including change in its directors, 
+
+change in its shareholding, any legal proceedings that may have a 
+
+significant bearing on the activity of the InvIT, within seven working 
+
+days of such action. 
+
+(19) In case the investment manager fails to timely submit to the trustee 
+
+information or reports as specified under sub-regulation (18) above or 
+
+sub-regulation (9) of regulation 9, the trustee shall intimate the same to 
+
+the Board and the Board may take action, as it deems fit. 
+
+(20) The investment manager shall coordinate with trustee, as may be 
+
+necessary, with respect to operations of the InvIT. 
+
+(21) The investment manager shall ensure that computation and declaration 
+
+of NAV of the InvIT based on the valuation done by the valuer 88[, shall 
+
+be disclosed to the stock exchange(s),] not later than fifteen days from 
+
+the date of valuation. 
+
+(22) The investment manager shall ensure that the audit of accounts of the 
+
+InvIT by the auditor is done not less 89[once in a year] and such report 
+
+                                                           
+88 Inserted by Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) Regulations, 
+2016, w.e.f 30.11.2016 
+89 Substituted by Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) 
+Regulations, 2016, w.e.f 30.11.2016. Prior to the substitution it read as the investment manager shall ensure that 
+the audit of accounts of the InvIT by the auditor is done not less than twice annually and such report is submitted 
+to the designated stock exchange within forty five days of end of financial year ending March 31st and half-year 
+ending September 30th. 
+
+
+
+27 
+ 
+
+is submitted to the 90[***] stock exchange91[s] within 92[sixty] days of end 
+
+of financial year ending March 31st 93[***]. 
+
+(23) The investment manager may appoint a custodian in order to provide 
+
+such custodial services as may be authorised by the trustees. 
+
+(24) The investment manager shall place before its board of directors in case 
+
+of company or the governing board in case of an LLP a report on activity 
+
+and performance of the InvIT at least once every quarter within thirty 
+
+days of end of every quarter. 
+
+(25) The investment manager shall designate an employee or director as the 
+
+compliance officer for monitoring of compliance with these regulations 
+
+and guidelines or circulars issued hereunder and intimating the Board in 
+
+case of any non-compliance. 
+
+(26) The investment manager shall convene meetings of the unit holders in 
+
+accordance with regulation 22 and maintain records pertaining to the 
+
+meetings in accordance with regulation 26. 
+
+(27) The investment manager shall ensure that all activities of the 
+
+intermediaries or agents or service providers appointed by the 
+
+investment manager are in accordance with these regulations and 
+
+guidelines or circulars issued hereunder. 
+
+Responsibilities of project manager 
+
+11. (1) The project manager shall undertake operations and management of the 
+
+InvIT assets including making arrangements for the appropriate 
+
+maintenance, as may be applicable, either directly or through the 
+
+appointment and supervision of appropriate agents and as required 
+
+                                                           
+90 Omitted by Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) Regulations, 
+2016, w.e.f 30.11.2016. Prior to the substitution it read as the investment manager shall ensure that the audit of 
+accounts of the InvIT by the auditor is done not less than twice annually and such report is submitted to the 
+designated stock exchange within forty five days of end of financial year ending March 31st and half-year ending 
+September 30th. 
+91 Inserted by Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) Regulations, 
+2016, w.e.f 30.11.2016 
+92 Substituted for the words “forty five” by the Securities and Exchange Board of India (Infrastructure Investment 
+Trusts) (Amendment) Regulations, 2018, w.e.f. 10.04.2018.  
+93 Omitted by Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) Regulations, 
+2016, w.e.f 30.11.2016. Prior to the substitution it read as the investment manager shall ensure that the audit of 
+accounts of the InvIT by the auditor is done not less than twice annually and such report is submitted to the 
+designated stock exchange within forty five days of end of financial year ending March 31st and half-year ending 
+September 30th. 
+ 
+
+
+
+28 
+ 
+
+under any project agreement including a concession agreement in the 
+
+case of a PPP project. 
+
+(2) If the InvIT invests in under construction projects, the project manager 
+
+shall,– 
+
+(a) undertake the operations and management of the projects, either 
+
+directly or through appropriate agents; 
+
+(b) oversee the progress of development, approval status and other 
+
+aspects of the project upto its completion, in case of appointment 
+
+of agents for the purpose of execution. 
+
+(3) The project manager shall discharge all obligations in respect of 
+
+achieving timely completion of the 94[project implementation agreement/] 
+
+infrastructure project, wherever applicable, implementation, operation, 
+
+maintenance and management of such infrastructure project in terms of 
+
+the project management agreement. 
+
+ 
+
+Rights and responsibilities of sponsor(s) 
+
+12. (1) The sponsor(s) shall set up the InvIT and appoint the trustees of the 
+
+InvIT. 
+
+(2) The sponsor(s) shall transfer or undertake to transfer to the InvIT, its 
+
+entire shareholding or interest 95[and rights] in the 96[holdco and/ or] SPV 
+
+or ownership of the infrastructure projects, subject to a binding 
+
+agreement and adequate disclosures in the offer document or 
+
+placement memorandum, prior to allotment of units of the InvIT: 
+
+ 
+
+Provided that this shall not apply to the extent of any mandatory holding 
+
+of shares or interest 97[and rights] in the 98[holdco and/ or] SPV by the 
+
+sponsor(s) as per any Act or regulations or circulars or guidelines of 
+
+government or any regulatory authority or concession agreement.    
+
+ 
+
+                                                           
+94 Inserted by Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) Regulations, 
+2016, w.e.f 30.11.2016 
+95 Inserted by the Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) 
+Regulations, 2018, w.e.f. 10.04.2018. 
+96 Inserted by Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) Regulations, 
+2016, w.e.f 30.11.2016 
+97 Inserted by the Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) 
+Regulations, 2018, w.e.f. 10.04.2018. 
+98 Inserted by Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) Regulations, 
+2016, w.e.f 30.11.2016 
+
+
+
+29 
+ 
+
+(3) With respect to holding of units in the InvIT, the sponsor(s) together shall 
+
+hold not less than 99[fifteen] per cent. of the total units of the InvIT after 
+
+initial offer of units, on a post-issue basis for a period of not less than 3 
+
+years from the date of the listing of such units100[, subject to the 
+
+following]: 
+101[“(i) sponsor(s) would be responsible for all acts, omissions and 
+
+representations/covenants of the InvIT related to formation of 
+
+InvIT, sale/ transfer of assets/holdco/SPV to the InvIT.  
+
+     (ii)   the InvIT/the trustee of the InvIT shall also have recourse 
+
+against the Sponsor for any breach in this regard. 
+
+(iii)        project Manager of the InvIT shall be the sponsor or an 
+
+associate of the sponsor and shall continue to act in such 
+
+capacity for a period of minimum three years from the date of 
+
+listing of InvIT units unless suitable replacement is appointed 
+
+by the unit-holders through the Trustee: 
+
+  
+
+ Provided that the condition as specified at sub clause (iii) above shall 
+
+not be applicable where the sponsor(s) together hold not less than 
+
+twenty five per cent. of the total units of the InvIT after initial offer of units, 
+
+on a post-issue basis for a period of not less than 3 years from the date 
+
+of the listing of such units.] 
+
+ 
+
+Provided 102[further] that in case of PPP projects 103[where the InvIT is 
+
+investing in infrastructure assets through SPV(s)], in case such 
+
+acquiring or holding is disallowed by government or under any 
+
+provisions of the concession agreement or any other such agreement,– 
+
+(i) the sponsor may continue to maintain such holding at the SPV 
+
+level; 
+
+(ii) the consolidated value of all such holdings at the SPV level and 
+
+the value of the units of InvIT held by the sponsor shall not be 
+
+                                                           
+99 Substituted “twenty five” Securities and Exchange Board of India (Infrastructure Investment Trusts) 
+(Amendment) Regulations, 2016, w.e.f 30.11.2016 
+100 Inserted Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) Regulations, 
+2016, w.e.f 30.11.2016 
+101 Inserted Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) Regulations, 
+2016, w.e.f 30.11.2016 
+102 Inserted Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) Regulations, 
+2016, w.e.f 30.11.2016 
+103 Inserted Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) Regulations, 
+2016, w.e.f 30.11.2016 
+
+
+
+30 
+ 
+
+less than the value of 104[fifteen] per cent. of the total units of the 
+
+InvIT after initial issue of units on a post-issue basis; 
+
+(iii) such units of the InvIT and shares or interest in the SPV shall be 
+
+held for a period of not less than three years from the date of the 
+
+listing of units of the InvIT; 
+
+(iv) in case such holding of sponsor in the SPV results in the InvIT 
+
+not having controlling interest and not having more than fifty 
+105[one] per cent. shareholding or interest in the SPV, the 
+
+sponsor shall enter into a binding agreement with the InvIT to 
+
+ensure that decisions taken by the sponsor including voting with 
+
+respect to the SPV are in compliance with these regulations and 
+
+not against the interest of the InvITs or the unit holders and shall 
+
+be subject to further guidelines as may be specified by the 
+
+Board. 
+
+ 
+
+ 
+
+(4) Any holding by  sponsor in InvIT, exceeding 106[fifteen] per cent. on a 
+
+post issue basis, shall be held for a period of not less than one year from 
+
+the date of listing of such units. 
+
+ 
+
+Rights and responsibilities of the valuer and auditor  
+
+13. (1) The valuers shall comply with the following conditions at all times,– 
+
+(a) the valuer shall ensure that the valuation of the InvIT assets is 
+
+impartial, true and fair and is in accordance with regulation 21; 
+
+(b) the valuer shall ensure adequate and robust internal controls to 
+
+ensure the integrity of its valuation reports; 
+
+(c) the valuer shall ensure that it has sufficient key personnel with 
+
+adequate experience and qualification to perform valuations;  
+
+(d) the valuer shall ensure that it has sufficient financial resources to 
+
+enable it to conduct its business effectively and meet its liabilities; 
+
+(e) the valuer and any of its employees involved in valuing of the 
+
+assets of the InvIT, shall not,– 
+
+i. invest in units of the InvIT or in the assets being valued; 
+
+and  
+
+                                                           
+104 Substituted “twenty five” by Securities and Exchange Board of India (Infrastructure Investment Trusts) 
+(Amendment) Regulations, 2016, w.e.f 30.11.2016 
+105 Inserted by Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) 
+Regulations, 2016, w.e.f 30.11.2016 
+106 Substituted “twenty five” by Securities and Exchange Board of India (Infrastructure Investment Trusts) 
+(Amendment) Regulations, 2016, w.e.f 30.11.2016 
+
+
+
+31 
+ 
+
+ii. sell the assets or units of InvITs held prior to being 
+
+appointed as the valuer, 
+
+till the time such person is designated as valuer of such InvIT and 
+
+not less than six months after ceasing to be valuer of the InvIT; 
+
+(f) the valuer shall conduct valuation of the InvIT assets with 
+
+transparency and fairness and shall render, at all times, high 
+
+standards of service, exercise due diligence, ensure proper care 
+
+and exercise independent professional judgment; 
+
+(g) the valuer shall act with independence, objectivity and impartiality 
+
+in performing the valuation; 
+
+(h) the valuer shall discharge its duties towards the InvIT in an 
+
+efficient and competent manner, utilizing its knowledge, skills and 
+
+experience in best possible way to complete given assignment; 
+
+(i) the valuer shall not accept remuneration, in any form, for 
+
+performing a valuation of the InvIT assets from any person other 
+
+than the InvIT or its authorized representative; 
+
+(j) the valuer shall before accepting any assignment,107[ from any 
+
+related party of the InvIT,] disclose to the InvIT any direct or 
+
+indirect consideration which the valuer may have in respect of 
+
+such assignment;  
+
+(k) the valuer shall disclose to the InvIT any pending business 
+
+transactions, contracts under negotiation and other 
+
+arrangements with the investment manager or any other party 
+
+whom the InvIT is contracting with and any other factors that may 
+
+interfere with the valuer’s ability to give an independent and 
+
+professional valuation of the assets; 
+
+(l) the valuer shall not make false, misleading or exaggerated claims 
+
+in order to secure assignments; 
+
+(m) the valuer shall not provide misleading valuation, either by 
+
+providing incorrect information or by withholding relevant 
+
+information; 
+
+(n) the valuer shall not accept an assignment which interferes with 
+
+its ability to do fair valuation; 
+
+(o) the valuer shall, prior to performing a valuation, acquaint itself 
+
+with all laws or regulations relevant to such valuation. 
+
+(2) The auditor shall comply with the following conditions at all times,– 
+
+                                                           
+107 Inserted by Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) 
+Regulations, 2016, w.e.f 30.11.2016 
+
+
+
+32 
+ 
+
+(a) the auditor shall conduct audit of the accounts of the InvIT and 
+
+draft the audit report based on the accounts examined by him and 
+
+after taking into account the relevant accounting and auditing 
+
+standards, as  may be specified by the Board;  
+
+(b) the auditor shall, to the best of his information and knowledge, 
+
+ensure that the accounts and financial statements give a true and 
+
+fair view of the state of the affairs of the InvIT, including profit or 
+
+loss and cash flow for the period and such other matters as may 
+
+be specified; 
+
+(c) the auditor shall have a right of access at all times to the books 
+
+of accounts and vouchers pertaining to activities of the InvIT; 
+
+(d) the auditor shall have a right to require such information and 
+
+explanation pertaining to activities of the InvIT as he may 
+
+consider necessary for the performance of his duties as auditor 
+
+from the employees of InvIT or 108[holdco or] parties to the InvIT 
+
+or 109[holdco or] SPV or any other person in possession of such 
+
+information. 
+
+ 
+
+CHAPTER IV 
+
+OFFER OF UNITS OF InvIT AND LISTING OF UNITS 
+
+ 
+
+Issue of units and allotment 
+
+14. (1) No initial offer of units by an InvIT shall be made unless,– 
+
+(a) The InvIT is registered with the Board under these regulations; 
+
+(b) the value of 110[InvIT assets] is not less than 111[rupees] five 
+
+hundred crore. 
+
+                                                           
+108 Inserted by Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) 
+Regulations, 2016, w.e.f 30.11.2016 
+109 Inserted by Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) 
+Regulations, 2016, w.e.f 30.11.2016 
+110 Substituted for the words “the assets held by the InvIT” by the Securities and Exchange Board of India 
+(Infrastructure Investment Trusts) (Amendment) Regulations, 2018, w.e.f. 10.04.2018. 
+111 Substituted ”ruppes” by Securities and Exchange Board of India (Infrastructure Investment Trusts) 
+(Amendment) Regulations, 2016, w.e.f 30.11.2016 
+
+
+
+33 
+ 
+
+Explanation.- Such value shall mean the value of the specific 
+
+portion of the holding of InvIT in the underlying assets or 
+112[holdco or] SPVs; 
+
+(c) the offer size is not less than rupees two hundred fifty crore: 
+
+Provided that the requirement of ownership of assets under clause (b) 
+
+and offer size under clause (c) may be complied 113[ at any point of time 
+
+before allotment of units in accordance with offer document/placement 
+
+memorandum] subject, to a binding agreement with the relevant 
+
+party(ies) that 114[such] the requirements shall be fulfilled prior to 
+115[such] allotment 116[and] a declaration to the Board and 117[to] the 
+
+designated stock exchanges to that effect, where applicable and 
+
+adequate disclosures in this regard in the 118[***] offer document or 
+
+placement memorandum. 
+
+119[(1A) The minimum offer and allotment to public through an offer document/ 
+
+placement memorandum shall be,- 
+
+(a) atleast twenty five per cent. of the total outstanding units of the InvIT, if 
+
+the post issue capital of the InvIT calculated at offer price is less than rupees 
+
+one thousand six hundred crore: 
+
+Provided that this requirement shall be complied along with the requirement 
+
+under Regulation 14(1)(c) of the InvIT Regulations. 
+
+(b) of the value of atleast Rs 400 crore, if the post issue capital of the InvIT 
+
+calculated at offer price is equal to or more than rupees one thousand six 
+
+hundred crore and less than rupees four thousand crore; 
+
+                                                           
+112 Inserted by Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) 
+Regulations, 2016, w.e.f 30.11.2016 
+113 Substituted “with after initial offer or first offer of units under private placement” by Securities and Exchange 
+Board of India (Infrastructure Investment Trusts) (Amendment) Regulations, 2016, w.e.f 30.11.2016 
+114 Inserted by Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) 
+Regulations, 2016, w.e.f 30.11.2016 
+115 Inserted by Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) 
+Regulations, 2016, w.e.f 30.11.2016 
+116 Substituted “of units,” by Securities and Exchange Board of India (Infrastructure Investment Trusts) 
+(Amendment) Regulations, 2016, w.e.f 30.11.2016 
+117 Inserted by Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) 
+Regulations, 2016, w.e.f 30.11.2016 
+118 Omitted “initial” by Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) 
+Regulations, 2016, w.e.f 30.11.2016 
+119 Inserted by Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) 
+Regulations, 2016, w.e.f 30.11.2016 
+
+
+
+34 
+ 
+
+(c) atleast ten per cent. of the total outstanding units of the InvIT, if the post 
+
+issue capital of the InvIT calculated at offer price is equal to or more than 
+
+rupees four thousand crore: 
+
+Provided that any units offered to sponsor or the investment manager or the 
+
+project manager or their related parties or their associates shall not be 
+
+counted towards units offered to the public. 
+
+Provided further that any listed InvIT which has public holding below twenty 
+
+five per cent on account of sub-clauses (b) and (c) above, such InvIT shall 
+
+increase its public holding to at least twenty five per cent, within a period of 
+
+three years from the date of listing pursuant to initial offer.] 
+
+(2) If the InvIT 120[ raises funds by way of private placement]– 
+
+(a) 121[it shall do it] through a placement memorandum; 
+
+(b) from 122[institutional investors] and body corporate only, whether 
+
+Indian or foreign: 
+
+Provided that in case of foreign investors, such investment shall 
+
+be subject to guidelines as may be specified by Reserve Bank of 
+
+India  and the government from time to time; 
+
+(c) with minimum investment from any investor of rupees one crore; 
+
+123[Notwithstanding the above, if such an privately placed InvIT 
+
+invests or proposes to invest not less than eighty per cent of the 
+
+value of the InvIT assets 124[, in completed and revenue 
+
+generating assets,] the minimum investment from an investor 
+
+shall be rupees twenty five crore;] 
+
+(d) from not less than five and not more than one thousand investors. 
+
+                                                           
+120 Substituted “invests or proposes to invest in under-construction projects, value of which is more than ten per 
+cent. of the value of the InvIT assets, it shall raise funds,” by Securities and Exchange Board of India (Infrastructure 
+Investment Trusts) (Amendment) Regulations, 2016, w.e.f 30.11.2016 
+121 Substituted “by way of private placement only” by Securities and Exchange Board of India (Infrastructure 
+Investment Trusts) (Amendment) Regulations, 2016, w.e.f 30.11.2016 
+122 Substituted for the words “qualified institutional buyers” by the Securities and Exchange Board of India 
+(Infrastructure Investment Trusts) (Amendment) Regulations, 2018, w.e.f. 10.04.2018. 
+123 Inserted by Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) 
+Regulations, 2016, w.e.f 30.11.2016 
+124 Inserted by the SEBI (Infrastructure Investment Trusts) (Amendment) Regulations, 2017, w.e.f. 15.12.2017. 
+
+
+
+35 
+ 
+
+125[(e) shall file a placement memorandum with the Board alongwith the 
+
+fee as specified in Schedule II, atleast 5 days prior to opening of the 
+
+issue: 
+
+Provided that such opening of the issue shall not be at a date later than 
+
+3 months from the receipt of in-principle approval for listing, from 
+
+exchange(s).] 
+
+126[(f) it shall file the final placement memorandum with the Board within 
+
+a period of ten working days from the date of listing of the units issued 
+
+therein.] 
+
+(3) 127[***] 
+
+(4) 128[ If the InvIT raises funds by public issue] 129[***] 130[***]– 
+
+(a) 131[ it shall be by way of initial public offer]; 
+
+(b) any subsequent issue of units after initial 132[public] offer may be 
+
+by way of follow-on offer, preferential allotment, qualified 
+
+institutional placement, rights issue, bonus issue, offer for sale or 
+
+any other mechanism and in the manner as may be specified by 
+
+the Board; 
+
+(c) minimum subscription from any investor in initial and follow-on 
+
+offer shall be 133[one] lakh rupees ; 
+
+                                                           
+125 Inserted by Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) 
+Regulations, 2016, w.e.f 30.11.2016 
+126 Inserted by the Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) 
+Regulations, 2018, w.e.f. 10.04.2018. 
+127 Omitted by Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) 
+Regulations, 2016, w.e.f 30.11.2016. Prior to the substitution it read “The InvIT as specified in sub-regulation (2) 
+shall file the draft placement memorandum for making private placement of units with the Board along with the 
+application for registration and the Board may communicate its comments, to such applicant which shall be 
+incorporated by the applicant in placement memorandum prior to grant of registration.” 
+128 Substituted “with respect to” by Securities and Exchange Board of India (Infrastructure Investment Trusts) 
+(Amendment) Regulations, 2016, w.e.f 30.11.2016 
+129 The word “InvITs” is omitted by the SEBI (Infrastructure Investment Trusts) (Amendment) Regulations, 2017, 
+w.e.f. 15.12.2017.  
+130 Omitted “that hold not less than eighty per cent. of its assets in completed and revenue generating 
+infrastructure projects,” by Securities and Exchange Board of India (Infrastructure Investment Trusts) 
+(Amendment) Regulations, 2016, w.e.f 30.11.2016 
+131 Substituted “initial issue of units shall be by way of initial offer only” by Securities and Exchange Board of India 
+(Infrastructure Investment Trusts) (Amendment) Regulations, 2016, w.e.f 30.11.2016 
+132 Inserted by Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) 
+Regulations, 2016, w.e.f 30.11.2016 
+133 Substituted for “ten” by the Securities and Exchange Board of India (Infrastructure Investment Trusts) 
+(Amendment) Regulations, 2019, w.e.f. 22.4.2019. 
+ 
+
+
+
+36 
+ 
+
+(d) 134[***] 
+
+(e) prior to initial 135[public] offer and follow-on offer, the 136[merchant 
+
+banker] shall file the draft offer document 137[ along with the fee 
+
+as specified in Schedule II,] with the designated stock 
+
+exchange(s) and the Board not less than 138[thirty] working days 
+
+before filing the 139[***] offer document with the designated stock 
+
+exchange 140[and SEBI]; 
+
+(f) the draft offer document filed with the Board shall be made public, 
+
+for comments, if any, 141[***] by hosting it on the websites of the 
+
+Board, designated stock exchanges 142[, InvIT] and merchant 
+
+bankers associated with the issue 143[, for a period of not less 
+
+than twenty one days]; 
+
+(g) the Board may communicate its comments to the lead merchant 
+
+banker and, in the interest of investors, may require the lead 
+
+merchant banker to carry out such modifications in the draft offer 
+
+document as it deems fit;  
+
+(h) the lead merchant banker shall ensure that all comments 
+
+received from the Board on the draft offer document are suitably 
+
+                                                           
+134 Omitted by Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) 
+Regulations, 2016, w.e.f 30.11.2016. Prior to the substitution it read “the units proposed to be offered to the 
+public is not less than twenty five per cent. of the total of the outstanding units of the InvIT and the units being 
+offered by way of the offer document: 
+Provided that if prior to the initial offer, units of the InvIT are held by the public, the units proposed to be offered 
+to the public shall be calculated after reducing such existing units for satisfying the aforesaid percentage 
+requirement;” 
+135 Inserted by Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) 
+Regulations, 2016, w.e.f 30.11.2016 
+136 Substituted “investment manager” by Securities and Exchange Board of India (Infrastructure Investment Trusts) 
+(Amendment) Regulations, 2016, w.e.f 30.11.2016 
+137 Inserted by Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) 
+Regulations, 2016, w.e.f 30.11.2016 
+138 Substituted “twenty one” by Securities and Exchange Board of India (Infrastructure Investment Trusts) 
+(Amendment) Regulations, 2016, w.e.f 30.11.2016 
+139 Omitted “final” by Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) 
+Regulations, 2016, w.e.f 30.11.2016 
+140 Inserted by Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) 
+Regulations, 2016, w.e.f 30.11.2016 
+141 Omitted “to be submitted to the Board, within a period of at least ten days,” by Securities and Exchange Board 
+of India (Infrastructure Investment Trusts) (Amendment) Regulations, 2016, w.e.f 30.11.2016 
+142 Inserted by the Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) 
+Regulations, 2018, w.e.f. 10.04.2018. 
+143 Inserted by Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) 
+Regulations, 2016, w.e.f 30.11.2016 
+
+
+
+37 
+ 
+
+addressed prior to the filing of the 144[***] offer document with the 
+
+designated stock exchanges; 
+
+(i) in case no 145[observations] are 146[issued] by the Board in the 
+
+draft offer document within twenty one working days from the date 
+
+of receipt of satisfactory reply from the lead merchant bankers or 
+
+manager, the InvIT may 147[file] the 148[***] offer document or 
+
+follow-on offer document 149[with the Board and the exchange(s)]; 
+
+(j) the draft 150[offer document] and 151[***] offer document shall be 
+
+accompanied by a due diligence certificate signed by the 152[***] 
+
+lead merchant banker;  
+
+(k) the 153[***] offer document shall be filed with the designated stock 
+
+exchanges and the Board not less than five working days before 
+
+opening of the offer 154[***]; 
+
+                                                           
+144 Omitted “final” by Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) 
+Regulations, 2016, w.e.f 30.11.2016 
+145 Substituted “modifications” by Securities and Exchange Board of India (Infrastructure Investment Trusts) 
+(Amendment) Regulations, 2016, w.e.f 30.11.2016 
+146 Substituted “suggested” by Securities and Exchange Board of India (Infrastructure Investment Trusts) 
+(Amendment) Regulations, 2016, w.e.f 30.11.2016 
+147 Substituted “issue” by Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) 
+Regulations, 2016, w.e.f 30.11.2016 
+148 Omitted “final” by Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) 
+Regulations, 2016, w.e.f 30.11.2016 
+149 Substituted “to the public” by Securities and Exchange Board of India (Infrastructure Investment Trusts) 
+(Amendment) Regulations, 2016, w.e.f 30.11.2016 
+150 Inserted by the Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) 
+Regulations, 2018, w.e.f. 10.04.2018. 
+151 Omitted “final” by Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) 
+Regulations, 2016, w.e.f 30.11.2016 
+152 Omitted “investment manager and” by Securities and Exchange Board of India (Infrastructure Investment 
+Trusts) (Amendment) Regulations, 2016, w.e.f 30.11.2016 
+153 Omitted “final” by Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) 
+Regulations, 2016, w.e.f 30.11.2016 
+154 Omitted “and such filing with the Board shall be accompanied by filing fees as specified under Schedule II” by 
+Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) Regulations, 2016, w.e.f 
+30.11.2016 
+
+
+
+38 
+ 
+
+(l) The InvIT may 155[open] the initial 156[public] offer or follow-on 
+
+offer 157[or rights issue] within a period of not more than 158[one 
+
+year] from the date of 159[***] issuance of observations by the 
+
+Board 160[***]: 
+
+Provided that if the initial 161[public] offer or follow-on offer 162[or 
+
+rights issue] is not made within the prescribed time period, a fresh 
+163[draft] offer document shall be filed;  
+
+(m) The InvIT may invite for subscriptions and allot units to any 
+
+person, whether resident or foreign: 
+
+Provided that in case of foreign investors, such investment shall 
+
+be subject to guidelines as may be specified by Reserve Bank of 
+
+India and the government from time to time. 
+
+(n) the application for subscription shall be accompanied by a 
+
+statement containing the abridged version of the offer document 
+
+detailing the risk factors and summary of the terms of issue; 
+
+(o) initial 164[public] offer and follow-on offer shall not be open for 
+
+subscription for a period of more than thirty days; 
+
+(p) in case of over-subscriptions, the InvIT shall allot units to the 
+
+applicants on a proportionate basis rounded off to the nearest 
+
+integer subject to minimum subscription amount per subscriber 
+
+as specified in clause (c);  
+
+                                                           
+155 Substituted “make” by Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) 
+Regulations, 2016, w.e.f 30.11.2016 
+156 Inserted by Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) 
+Regulations, 2016, w.e.f 30.11.2016 
+157 Inserted by Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) 
+Regulations, 2016, w.e.f 30.11.2016 
+158 Substituted “six months” by Securities and Exchange Board of India (Infrastructure Investment Trusts) 
+(Amendment) Regulations, 2016, w.e.f 30.11.2016 
+159 Omitted “last” by Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) 
+Regulations, 2016, w.e.f 30.11.2016 
+160 Omitted “, if any and if no observations have been issued by the Board, within six months from the date of filing 
+of final offer document with the designated stock exchanges” by Securities and Exchange Board of India 
+(Infrastructure Investment Trusts) (Amendment) Regulations, 2016, w.e.f 30.11.2016 
+161 Inserted by Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) 
+Regulations, 2016, w.e.f 30.11.2016 
+162 Inserted by Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) 
+Regulations, 2016, w.e.f 30.11.2016 
+163 Inserted by Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) 
+Regulations, 2016, w.e.f 30.11.2016 
+164 Inserted by Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) 
+Regulations, 2016, w.e.f 30.11.2016 
+
+
+
+39 
+ 
+
+(q) the InvIT shall allot units  or refund application money,as the case 
+
+may be, within twelve working days from the date of closing of the 
+
+issue; 
+
+(r) the InvIT shall issue units in only in dematerialized form to all the 
+
+applicants; 
+
+(s) the price of InvIT units issued by way of public issue shall be 
+
+determined through the book building process or any other 
+
+process in accordance with the guidelines issued by the Board 
+
+and in the manner as may be specified by the Board; 
+
+(t) the InvIT shall refund money,-  
+
+(i) to all the applicants in case it fails to collect subscription of 
+
+atleast 165[ninety] per cent. of the 166[fresh] issue size as 
+
+specified in the 167[***] offer document; 
+
+(ii) to applicants to the extent of the over subscription, in case 
+
+the moneys received is in excess of the extent of over-
+
+subscription as specified in the 168[***] offer document, 
+
+money shall be refunded to applicants to the extent of the 
+
+oversubscription: 
+
+ Provided that right to retain such over subscription cannot 
+
+exceed twenty five per cent. of the issue size; 
+
+ 169[Provided further, that the offer document shall contain 
+
+adequate disclosures towards the utilisation of such 
+
+oversubscription proceeds, if any, and such proceeds 
+
+retained on account of oversubscription shall not be 
+
+utilised towards general purposes.] 
+
+                                                           
+165 Substituted for “seventy five”by Securities and Exchange Board of India (Infrastructure Investment Trusts) 
+(Amendment) Regulations, 2016, w.e.f 30.11.2016 
+166 Inserted by Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) 
+Regulations, 2016, w.e.f 30.11.2016 
+167 Omitted “final” by Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) 
+Regulations, 2016, w.e.f 30.11.2016 
+168 Omitted “final” by Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) 
+Regulations, 2016, w.e.f 30.11.2016 
+169 Inserted by Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) 
+Regulations, 2016, w.e.f 30.11.2016 
+
+
+
+40 
+ 
+
+(iii) to all the applicants, in case the number of subscribers to 
+
+the initial 170[public] offer forming part of the public is less 
+
+than twenty; 
+
+(u) If the investment manager fails to allot or list the units or refund 
+
+the money within the specified time, then the investment manager 
+
+shall pay interest to the unit holders at the rate of fifteen per cent. 
+
+per annum, till such allotment or  listing or refund and such 
+
+interest shall be not be recovered in the form of fees or any other 
+
+form payable to the investment manager by the InvIT; 
+
+(v) units may be offered for sale to public,– 
+
+i. if such units have been held by the sellers for a period of 
+
+at least one year prior to the filing of draft offer document 
+
+with the Board: 
+
+ Provided that the holding period for the equity shares 171[, 
+
+compulsorily convertible securities (from the date such 
+
+securities are fully paid-up)] or partnership interest in the 
+172[holdco or] SPV against which such units have been 
+
+received shall be considered for the purpose of calculation 
+
+of one year period referred in this sub-regulation: 
+
+ 173[Provided further that the compulsorily convertible 
+
+securities, whose holding period has been included for the 
+
+purpose of calculation for offer for sale, shall be converted 
+
+to equity shares of the holdco or SPV, prior to filing of offer 
+
+document.] 
+
+ii. subject to other guidelines as may be specified by the 
+
+Board in this regard; 
+
+174[(va) The amount for general purposes, as mentioned in objects of 
+
+the issue in the draft offer document filed with the Board, shall not 
+
+exceed Ten per cent of the amount raised by the InvIT by issuance of 
+
+units.] 
+
+                                                           
+170 Inserted by Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) 
+Regulations, 2016, w.e.f 30.11.2016 
+171 Inserted by the Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) 
+Regulations, 2017, w.e.f. 15.12.2017 
+172 Inserted by Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) Regulations, 
+2016, w.e.f 30.11.2016 
+173 Inserted by the Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) 
+Regulations, 2017, w.e.f. 15.12.2017 
+174 Inserted by Securities and Exchange Board of India (Infrastructure Investment Trusts) (Amendment) 
+Regulations, 2016, w.e.f 30.11.2016 
+
+
+
+41 
+ 
+
+(5) If the InvIT fails to make any offer of its units, whether by way of public 
+
+issue or private placement, within three years from the date of 
+
+registration with the Board, it shall surrender its certificate of registration 
+
+to the Board and cease to operate as an InvIT: 
+
+Provided that the Board, if it deems fit, may extend the period by another 
+
+one year: 
+
+Provided further that the InvIT may later re-apply for registration, if it so 
+
+desires. 
+
+(6) The Board may specify by issue of guidelines or circulars any other 
+
+requirements, as it deems fit, pertaining to issue and allotment of units 
+
+by an InvIT, whether by way of public issue or private placement. 
+
+ 
+
+ 
+
+ 
+
+Offer document or placement memorandum and advertisements 
+
+15. (1) The offer document or placement memorandum of the InvIT shall 
+
+contain material, true, correct and adequate disclosures to enable the 
+
+investors to make an informed decision.  
+
+(2)  Without prejudice to the generality of sub-regulation (1), the offer 
+
+document or  placement memorandum shall,– 
+
+(i) not be misleading or contain any untrue statements or mis-
+
+statements; 
+
+(ii) not provide for any guaranteed returns to the investors; and 
+
+(iii) include such other disclosures as may be specified by the 
+
+Board. 
+
+(3)  The offer document shall include all information a

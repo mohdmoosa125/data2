@@ -1,0 +1,449 @@
+
+  
+
+Office of the Commissioner, 
+
+Commercial Tax, Uttar Pradesh, 
+
+(GST Scction) 
+
+Letter No. GST/2020-21/12 /Commercial Tax 
+
+Dated:23 February, 202J 
+
+To 
+All Zonal Additional Commissioner, Grade -1, 
+
+Additional Commissioner, Grade -2, (S.I.B.), 
+
+Joint Commissioner, (Executive/Corporate Circle/ S.I.B), 
+
+Commercial Tax, Uttar Pradesh. 
+
+Subject: Clarification in respect of applicability of Dynamic Quick Response (QR) Code 
+
+on B2C invoices and compliance of notification no.- 429/XI-2-9(47)/17 U.P. Act-1-2017- 
+
+Order-(107)-2020 Dated 30.04.2020 - Reg. 
+
+Notification No. 429/XI-2-9(47)/17 U.P. Act-1-2017-Order-(107)-2020 Dated 
+
+30.04.2020 had been issued which requires Dynamic QR Code on B2C invoice issued by 
+
+taxpayers having aggregate turnover more than 500 crore rupees, w.e.f. 01.12.2020. Further, 
+
+vide Notification No.- 1404/XI-2-20-9(47)/17 -U.P. Act-1-2017-Order-(169)-2020 Dated 
+
+22.12.2020, penalty has been waived for non-compliance of the provisions of Notification 
+
+No.-429/X1-2-9(47)/17 U.P. Act-1-2017-Order-(107)-2020 for the period from oi" 
+
+December, 2020 to 31% March, 2021, subject to the condition that the said person complies 
+
+with the provisions of the said Notification from 01° April, 2021. 
+
+2. Various references have been received from trade and industry seeking clarification 
+
+on applicability of Dynamic Quick Response (QR) Code on B2C (Registered person to 
+
+Customer) invoices and compliance of Notification No. 429/XI-2-9(47V/17 U.P. Act-1-2017- 
+
+Order-(107)-2020 Dated 30.04.2020 as amended. The issues have been examined and in 
+
+order to ensure uniformity in the implementation of the provisions of the law across the field 
+
+formations, the Commissioner, in exercise of its powers conferred under section 168 of the 
+
+UPSGST Act, 2017, hereby clarifies the issues in the table below: 
+
+  
+
+SI. 
+
+No. 
+Issues Clarification 
+
+  
+
+  
+1. This notification is applicable to a tax invoice issued to 
+
+To which’ invoice is 
+
+Notification No 429/XI-2- an unregistered person by a registered person (B2C       
+  
+
+  1 
+
+ema 
+
+Scanned with CamScanner 
+rf
+
+
+
+  
+
+    
+
+9(47)17 U.P. Act-1-2017- 
+
+Order-(107)-2020 Dated 
+
+30.04.2020 applicable? 
+
+Would this requirement be 
+
+applicable on _ invoices 
+
+issued for supplics made 
+
+for Exports? 
+
+  
+
+invoice) whose annual aggregate turnover exceeds 500 
+
+Cr rupees in any of the financial years from 2017-18 
+
+onwards. However, the said notification is not 
+
+applicable to an invoice issued in following cases: 
+
+1, Where the supplier of taxable service 
+
+is: 
+
+a) an insurer or a banking 
+
+company or a financial 
+
+institution, including a 
+
+non-banking financial 
+
+company; 
+
+b) a goods __ transport 
+
+agency supplying 
+
+services in relation to 
+
+transportation of goods 
+
+by road in a_ goods 
+
+carriage; 
+
+c) supplying passenger 
+
+transportation service; 
+
+d) supplying services by 
+
+way of admission to 
+
+exhibition of 
+
+cinematograph in films 
+
+in multiplex screens 
+
+il. OIDAR supplies made by any 
+
+registered person, who has obtained 
+
+registration under section 14 of the 
+
+IGST Act 2017, to an unregistered 
+
+person. 
+
+As regards the supplies made for exports, though such 
+
+supplies are made by a registered person to an 
+
+unregistered person, however, as e-invoices are 
+
+required to be issued in respect of supplies for exports, 
+
+  
+
+Scanned with CamScanner 
+
+ 
+
+
+
+  
+
+in terms of Notification no. 428/XI-2-9(47)/17 U.P. 
+
+Act-1-2017-Order-(106)-2020 Dated 30.04.2020 
+
+treating them as Business to Business (B2B) supplies, 
+
+Notification no.429/XI-2-9(47)/17 U.P. Act-1-2017- 
+
+Order-(107)-2020 Dated 30.04.2020 will not be 
+
+applicable to them. 
+
+  
+
+What parameters/ details 
+
+are required to be captured 
+
+in the Quick Response 
+
+(QR) Code? 
+
+Dynamic QR Code, in terms of Notification No. 
+
+429/XI-2-9(47)/17 U.P. Act-1-2017-Order-(107)-2020 
+
+Dated 30.04.2020 is required, inter-alia, to contain the 
+
+following information: - 
+
+1. Supplier GSTIN number 
+
+il. Supplier UPI ID 
+
+lil. Payee’s Bank A/C number and IFSC 
+
+Iv. Invoice number & invoice date, 
+
+V. Total Invoice Value and 
+
+Vi. GST amount along with breakup Le. 
+
+UPSGST, SGST, IGST, CESS, etc. 
+
+Further, Dynamic QR Code should be 
+
+such that it can be scanned to make a digital 
+
+payment. 
+  
+
+  
+If a supplier provides/ 
+
+displays Dynamic QR 
+
+Code, but the customer 
+
+opts to make payment 
+
+without using Dynamic QR 
+
+Code, then will the cross 
+
+reference of such payment, 
+
+made without use of 
+
+Dynamic QR Code, on the 
+
+invoice, be considered as 
+
+compliance of Dynamic QR 
+
+Code on the invoice?     
+If the supplier has issued invoice having Dynamic QR 
+
+Code for payment, the said invoice shall be deemed to 
+
+have complied with Dynamic QR Code requirements. 
+
+In cases where the supplier, has digitally displayed the 
+
+Dynamic QR Code and the customer pays for the 
+
+invoice: - 
+
+i. Using any mode like UPI, credit/ debit card 
+
+or online banking or cash or combination of 
+
+various modes of payment, with or without 
+
+using Dynamic QR Code, and the supplier 
+
+provides a cross reference of the payment   (transaction id along with date, time and 
+__] 
+
+  
+
+3 
+
+Scanned with CamScanner 
+id
+
+
+
+  
+
+  
+
+amount of payment, mode of payment like 
+
+UPI, Credit card, Debit card, online banking 
+
+etc.) on the invoice ; or 
+
+ii. In cash, without using Dynamic QR Code 
+
+and the supplier provides a cross reference 
+
+of the amount paid in cash , along with date 
+
+of such payment on the invoice; 
+
+The said invoice shall be deemed to have complied 
+
+with the requirement of having Dynamic QR Code. 
+
+  
+
+If the supplier makes 
+
+available to customers an 
+
+electronic mode of payment 
+
+like UPI Collect, UPI Intent 
+
+or similar other modes of 
+
+payment, through mobile 
+
+applications or computer 
+
+based applications, where 
+
+though Dynamic QR Code 
+
+is not displayed, but the 
+
+details of merchant as well 
+
+as transaction are 
+
+displayed/ captured 
+
+otherwise, how can the 
+
+requirement of Dynamic 
+
+QR Code as per this 
+
+notification be complied 
+
+with? 
+
+In such cases, if the cross reference of the payment 
+
+made using such electronic modes of payment is made 
+
+on the invoice, the invoice shall be deemed to comply 
+
+with the requirement of Dynamic QR Code. 
+
+However, if payment is made after generation / 
+
+issuance of invoice, the supplier shall provide Dynamic 
+
+QR Code on the invoice. 
+
+      Is generation/ printing of 
+
+Dynamic QR Code on B2C 
+
+invoices mandatory for pre- 
+
+paid invoices i.e. where 
+
+payment has been made 
+
+before issuance of the   If cross reference of the payment received either 
+
+through electronic mode or through cash or 
+
+combination thereof is made on the invoice, then the 
+
+invoice would be deemed to have complied with the 
+
+requirement of Dynamic QR Code.   In cases other than pre-paid supply i.e. where | 
+
+  4 
+
+Scanned with CamScanner 
+
+  a
+
+
+
+  
+
+  
+
+  
+invoice? 
+
+  
+
+payment is made after generation / issuance of invoice, 
+
+the supplier shall provide Dynamic QR Code on the 
+
+invoice. 
+  
+
+  
+
+  
+
+Once the E-commerce The provisions of the notification shall apply to 
+operator (ECO) or the | cach supplicr/registered person separately, if such 
+online application has person is liable to issue invoices with Dynamic QR 
+
+complied with the Dynamic | Code for B2C supplies as per the said notification. In 
+
+QR Code requirements, | casc, the supplicr is making supply through the E- 
+
+will the suppliers using | commerce portal or application, and the said supplier 
+
+such e-commerce portal or | gives cross references of the payment received in 
+
+application for supplies still | respect of the said supply on the invoice, then such 
+
+be required to comply with | invoices would be deemed to have complied with the 
+
+the requirement of | requirements of Dynamic QR Code. In cases other than 
+
+Dynamic QR Code? pre-paid supply i.e. where payment is made after 
+
+generation / issuance of invoice, the supplier shall 
+
+provide Dynamic QR Code on the invoice.       
+  
+
+3. It is requested that suitable trade notices may be issued to publicize the contents of this 
+
+circular. 
+
+4. Hindi version will follow soon. 
+
+(amma Soni) 
+
+Commissioner, Commercial Tax, 
+
+Uttar Pradesh 
+
+Scanned with CamScanner
+
+

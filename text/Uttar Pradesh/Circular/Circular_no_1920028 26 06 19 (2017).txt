@@ -1,0 +1,129 @@
+
+Advisory reg. new role of “View All-India Records” 
+
+meant for Enforcement Officers 
+
+Background: 
+
+Law Committee has decided to provide a functionality to tax officers of enforcement 
+
+wings to have access to registration/returns/payment records of any taxpayer from 
+
+any part of the country. This is required for investigation of cases, verifications & 
+
+preliminary enquiries before registering new cases etc. 
+
+Present Position: 
+
+Presently, under ‘Record Search’ option (Services > Taxpayer Account>Record 
+
+Search), the officers are able to view records of registered entities pertaining to their 
+
+State only. 
+
+New Functionality: 
+
+As suggested by Law Committee, to enable enforcement officers to access the 
+
+records of registered entities across India(for bona fide use during investigation of 
+
+cases, checks & enquiries before registering new cases etc. ), a new role is created 
+
+namely, “View All India Records”. 
+
+Once mapped with*View All India Records” role, the scope of search in existing 
+
+‘Record Search’ (Services>Taxpayer Account>Record Search) will get 
+
+widened and the concerned officer with new role will be able to view records of 
+
+GSTINs pertaining to other States also. 
+
+é Go ods a nd Services Tax 
+Nuns} MOHAMADBHAL ae 
+
+  
+
+_ Registration ~ Ua ise MIS ~ ete aise td biog Grievances ec at i4 iad Statutory Funchons ~ © - Way Bill System 
+
+inbox Record Search 
+
+@ English 
+
+Othe information on he particulars of th 
+
+  
+
+ayers wewed by you will be notified to the commissioner having jurisdiction over this taxpayer 
+
+indicates mandatory fields * 
+
+Record Search 
+
+GSTIN/UIN® Gnd GS? TAIN Teeegerary 115) 
+
+  
+
+Reference 1D 
+Year 
+
+Ra
+
+
+
+How to assign “View All-India Records” role? 
+
+Given the sensitivity of All-India view facility and to enable Commissioners to 
+
+restrict that facility to select officers, the “View All India Records” feature is 
+
+given as a separate role. 
+
+From the dropdown list of Roles, State Admin has to assign “View All India 
+
+Records” role to specific enforcement officers, as decided by the Commissioner. 
+
+Other Features: 
+
+The widened all-India view is also enabled for the taxpayer details accessible in the 
+
+page “Get Taxpayer Details” (Services>Taxpayer Account>Get Taxpayer 
+
+Details). 
+
+  
+
+     
+
+  
+
+    
+
+aah Be Ba 
+
+ARTA Ee Bemmaarnte 1 legal Name a? Paeoees Comte fF Baatheaee 
+
+SPARED Ts AOR EAP BAMRERG 4 SANG Preprmtars te 
+
+  
+
+    
+
+Tyon of Lashyrr / Regiatae PGR ELE CMY £8} GANS PUTTER ERED 
+
+  
+
+  
+  
+
+A log of such accesses made by concerned officers along with details of records 
+
+viewed will be maintained in the system. The details of searches made/viewed by 
+
+such officers will be made available to concerned Commissioners. 
+
+a a 2k ae ok 
+
+ 
+
+

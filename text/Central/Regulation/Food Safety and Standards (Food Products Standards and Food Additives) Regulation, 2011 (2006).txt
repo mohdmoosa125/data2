@@ -1,0 +1,2134 @@
+
+¹Hkkx III—[k.M 4º Hkkjr dk jkti=k % vlk/kj.k 287
+
+MINISTRY OF HEALTH AND FAMILY WELFARE
+(Food Safety and Standards Authority of India)
+
+Notification
+
+                                                   New Delhi, dated the 1st August, 2011
+
+F.No. 2-15015/30/2010  Whereas in exercise of the powers conferred by section clause (e) of sub section (2) of section 92
+read with 16 of Food Safety and Standards Act, 2006 (34 of 2006) the Food Safety and Standards Authority of India
+proposes to make Food Safety and Standards Regulations in so far they relates to Food Safety and Standards (Food
+Products Standards and Food Additives) Regulations, 2011, and;
+
+Whereas these draft Regulations were published in consolidated form at pages 1 to 776 in the Gazette of India
+Extraordinary Part III – Sec. 4  dated 20th  October 2010 inviting objections and suggestions from all persons likely to be
+affected thereby before the expiry of the period of thirty days from the date on which the copies of the Gazette containing
+the said notification were made available to the public;
+
+And whereas the copies of the Gazette were made available to the public on the 21st  October 2010;
+
+And whereas objections and suggestions received from the  stakeholders within the specified period on the said
+draft Regulations have been considered and finalized by the Food Safety and Standards Authority of India.
+
+Now therefore, the Food Safety and Standards Authority of India hereby makes the following Regulations, namely,—
+
+FOOD SAFETY AND STANDARDS (FOOD PRODUCTS STANDARDS AND FOOD ADDITIVES) REGULATIONS, 2011
+
+CHAPTER 1
+ GENERAL
+
+1.1: Title and commencement
+
+1.1.1:These regulations may be called the Food Safety and Standards (Food Products Standards and Food Additives)
+Regulations, 2011.
+
+1.1.2: These regulatiions shall come into force on or after 5th August, 2011, except the regulations 2.1.7.(1)(2)(3)(4),
+2.1.8 (1)(3), 2.1.11 (1)(2), 2.1.12(1), including table 14 of Appendix A and table 2 of  Appendix B which shall come in to force
+after six months from that date.
+
+Provided that wherever the standards given in these regulations are at variance with any of the provisions of the
+licenses already granted, Food Business Operator shall comply with the provisions of these regulations within six months
+from the date of commencement of the regulations.
+
+1.2: Definitions
+In these regulations unless the context otherwise requires:
+
+1. BOILED MILK means milk which has been brought to boil.
+2. “De-oiled meal” means the residual material left over when oil is extracted by a solvent  from any oil-bearing
+
+material;
+3. DOUBLE TONED MILK means the product prepared by admixture of cow or buffalo milk or both with fresh
+
+skimmed milk, or by admixture of cow or buffalo milk or both that has been standardised to fat and solids-not-fat
+percentage given in the table below in 2.1.1:1 by adjustment of milk solids. It shall be pasteurised and shall show a
+negative Phosphatase Test. When fat or dry non-fat milk solids are used, it shall be ensured that the product
+remains homogeneous and no deposition of solids takes place on standing.
+
+4. “Hydrogenation” means the process of addition of hydrogen to an edible vegetable oil using a catalyst to
+produce a fat with semi-solid consistency;
+
+5. Flavoured Milk, by whatever name called, may contain nuts (whole, fragmented or ground) chocolate,
+coffee or any other edible flavour, edible food colours and cane sugar. Flavoured milk shall be pasteurised, sterilised
+or boiled. The type of milk shall be mentioned on the label.
+
+
+
+288 THE  GAZETTE  OF  INDIA  :  EXTRAORDINARY [PART III—SEC. 4]
+
+6. Full Cream Milk means milk or a combination of buffalo or cow milk or a product prepared by combination
+of both that has been standardised to fat and solids-not-fat percentage, given in the table below in 2.1.1:1, by
+adjustment/addition of milk solids, Full Cream Milk shall be pasteurised. It shall show a negative phosphatase test.
+It shall be packed in clean, sound and sanitary containers properly sealed so as to prevent contamination.
+
+7. ‘Irradiation’ means any physical procedure, involving the intentional exposure of food to ionizing radiations.
+8. ‘Irradiation facility’ means any facility which is capable of being utilized for treatment of food by irradiation.
+9. ‘Irradiated food’ means articles of food subjected to radiation by :—
+
+(i) Gamma Rays;
+(ii) X-rays generated from machine sources operated at or below an energy level of 5 million electron
+
+volts; and
+(iii) Sub-atomic particles, namely, electrons generated from machine sources operated at or below an
+
+energy level of 10 million electron volts, to dose levels as specified in Schedule I of the Atomic Energy
+(Control of Irradiation of Food) Rules 1991.
+10.  MILK is the normal mammary secretion derived from complete milking of healthy milch animal without
+
+either addition thereto or extraction therefrom unless otherwise provided in these Regulations. It shall be free from
+colostrum. Milk of different classes and of different designations shall conform to the standards laid down in the
+Table below in 2.1.1:1
+Total urea content in the milk shall not be more than 700 ppm
+
+11. MIXED MILK means a combination of milk of cow, buffalo, sheep, goat or any other milch animal and may
+be a combination of any of these milk which has been made and conforms to the standards given in the table below
+in 2.1.1:1.
+
+12. MILK PRODUCTS means the products obtained from milk such as cream, malai, curd, skimmed milk curd,
+chhanna, skimmed-milk chhanna, cheese, processed cheese, ice-cream, milk ices, condensed milk-sweetened and
+unsweetened, condensed skimmed milk-sweetened and unsweetened, milk powder, skimmed milk powder, partly
+skimmed milk powder, khoa, infant milk food, table butter and desi butter.
+
+Milk products shall not contain any substance not found in milk unless specified in the standards.
+13.  “Margarine” means an emulsion of edible oils and fats with water;
+14. ‘Operator of irradiation facility’ means any person appointed as such by licensee who satisfies the
+
+qualifications and requirements as for training specified in Schedule II of the Atomic Energy (Control of Irradiation
+of Food) Rules, 1991
+
+15. PASTEURISATION—
+The terms “Pasteurisation”, “Pasteurised” and similar terms shall be taken to refer to the process of
+
+heating every particle of milk of different classes to at least 630 C and holding at such temperature continuously
+for at least 30 minutes or heating it to at least 71.50C and holding at such temperature continuously for at least
+15 seconds or an approved temperature time combination that will serve to give a negative Phosphatase Test.
+
+All pasteurised milk of different classes shall be cooled immediately to a temperature of 100 C, or less
+16. RECOMBINED MILK means the homogenised product prepared from milk fat, non-fat-milk solids and
+
+water. Recombined milk shall be pasteurised and shall show a negative Phosphatase test.
+17. “Refined vegetable oil” means any vegetable oil which is obtained by expression or solvent extraction of
+
+vegetable oil bearing materials, deacidified with alkali and/or by physical refining and/or by miscella refining using
+permitted food grade solvents and/or degumming followed by bleaching with absorbent earth and/or activated
+carbon and deodorized with steam without using any other chemical agents
+
+18. “Refining” means a process by which an expressed vegetable oil or a solvent-extracted oil is deacidified—
+(i) With alkali, or
+(ii) by physical refining, or both, or
+(iii) By miscella refining using permitted food grade solvent, followed by bleaching with absorbent earth
+
+and/or activated carbon or both of them and deodorized with steam without using any other chemical agent;
+(iv) refining if required may include the process of degumming using phosphoric/citric acid.
+
+
+
+¹Hkkx III—[k.M 4º Hkkjr dk jkti=k % vlk/kj.k 289
+
+19. SKIMMED MILK means the product prepared from milk from which almost all the milk fat has been
+removed mechanically.
+
+20. STERILISATION :The term “sterilisation when used in association with milk, means heating milk in sealed
+container continuously to a temperature of either 1150 C for 15 minutes or at least 1300 C for a period of one second
+or more in a continuous flow and then packed under aseptic condition in hermatically sealed containers to ensure
+preservation at room temperature for a period not less than 15 days from the date of manufacture;
+
+21. STANDARDISED MILK means cow milk or buffalo milk or sheep milk or goat milk or a combination of any
+of these milk that has been standardised to fat and solids-not-fat percentage given in the table below in 2.1.1:1 by
+the adjustment of milk solids. Standardised milk shall be pasteurised and shall show a negative Phosphatase Test.
+
+22. “Solvent-extracted oil” means any vegetable oil obtained from oil-bearing material by the process  of
+extraction by a solvent;
+
+23. “Solvent-extracted edible flour” means the ground material obtained from specially prepared deoiled meal,
+that is, the residual material left over when oil is extracted by a solvent from oil cake immediately following the single-
+pressing of good quality edible oilseeds;
+
+24. TONED MILK means the product prepared by admixture of cow or buffalo milk or both with fresh skimmed
+milk; or by admixture of cow or buffalo milk or both that has been standardised to fat and solids-not-fat percentage
+given in the table below in 2.1.1:1 by adjustment of milk solids. It shall be pasteurised and shall show a negative
+Phosphatase Test. When fat or dry non-fat-milk solids are used, it shall be ensured that the product remains
+homogeneous and no deposition of solids takes place on standing.
+
+25. “Vegetable oils” means oils produced from oilcakes or oilseeds or oil-bearing materials of  plant origin and
+containing glycerides;
+
+26. “Vegetable oil product” means any product obtained for edible purposes by subjecting one or more edible
+oils to any or a combination of any of the processes or operations, namely, refining, blending, hydrogenation or
+interesterification and winterization (process by which edible fats and oils are fractioned through cooling), and
+includes any other process which may be notified by the Central Government in the official Gazette;
+
+CHAPTER 2
+FOOD PRODUCT STANDARDS
+
+2.1: DAIRY PRODUCTS AND ANALOGUES
+
+2.1.1: MILK
+1. The standards of different classes and designations of milk shall be as given in the table below. Milk shall
+
+conform to both the parameters for milk fat and milk solids not fat, independently, as prescribed in columns (4) and
+(5) of the said table:
+
+Table
+Minimum
+percent
+
+Class of Milk Designation Locality Milk Fat Milk solids
+not fat
+
+(1) (2) (3) (4) (5)
+
+Buffalo Milk Raw, Assam, 6.0 9.0
+pasteurized, Bihar,
+boiled, Chandigarh
+flavoured, Delhi
+sterlized Gujarat
+
+Haryana
+Jharkhand
+Maharashtra
+Meghalaya
+Punjab
+Sikkim
+Uttar Pradesh
+
+
+
+290 THE  GAZETTE  OF  INDIA  :  EXTRAORDINARY [PART III—SEC. 4]
+
+Uttarakhand
+West Bengal
+
+Buffalo Milk Raw, Andaman and Nicobar 5.0 9.0
+pasteurized, Andhra Pradesh
+boiled, Arunachal Pradesh
+flavoured, Chhatisgarh
+sterlized Dadra & Nagar haveli
+
+Goa, Daman & Diu
+Himachal Pradesh
+Jammu& Kashmir & Karnataka
+Kerala
+Lakshadweep,
+Minicoy & Amindivi Island
+Madhya Pradesh
+Manipur
+Mizoram
+Nagaland
+Orissa
+Puducherry
+Rajasthan
+Tamil Nadu
+Tripura
+
+Cow Milk Raw, Chandigarh 4.0 8.5
+pasteurized, Haryana
+boiled, Punjab
+flavoured,
+sterlized
+
+Cow Milk Raw, boiled, Andaman & Nicobar Islands 3.5 8.5
+pasteurized, Andhra Pradesh
+flavoured and Arunachal Pradesh
+sterlized AssamBihar
+
+Chhatisgarh
+Dadra & Nagar haveli
+Delhi
+Goa,
+Daman & Diu
+Gujarat
+Himachal Pradesh
+Jammu & Kashmir
+Jharkhand
+Karnataka
+Kerala
+Lakshadweep,
+Minicoy & Adminidive Islands
+Madhya Pradesh
+Maharashtra
+Manipur
+Meghalaya
+Nagaland
+Puducherry
+Rajasthan
+Sikkim
+Tamil Nadu
+Tripura
+
+(1) (2) (3) (4) (5)
+
+
+
+¹Hkkx III—[k.M 4º Hkkjr dk jkti=k % vlk/kj.k 291
+
+Uttar Pradesh
+Uttarakh and
+West Bengal
+
+Cow Milk Raw, boiled, Mizoram 3.0 8.5
+pasteurized, Orissa
+flavoured and
+sterlized
+
+Goat or Sheep Milk Raw, boiled, Chandigarh 3.5 9.0
+pasteurized, Chhatisgarh
+flavoured and Haryana
+sterlized Kerala
+
+Madhya Pradesh
+Maharashtra
+Punjab
+Uttar Pradesh
+Uttarakhand
+
+Goat or Sheep Milk Raw, boiled, Andaman & Nicobar Islands 3.0 9.0
+pasteurized, Andhra Pradesh
+flavoured and Arunachal Pradesh
+sterlized Assam
+
+Bihar
+Chhatisgarh
+Dadra and Nagar haveli
+Delhi
+Goa,
+Daman & Diu
+Gujarat
+Himachal Pradesh
+Jammu & Kashmir
+Jharkhand
+Karnataka
+Lakshadweep,
+Minicoy & Amindive Islands
+Manipur
+Meghalaya’
+Mizoram
+Nagaland
+Orissa
+Puducherry
+Rajasthan
+Sikkim,
+Tamil Nadu
+Tripura
+West Bengal
+
+Mixed Milk Raw, All India 4.5 8.5
+pasteurised,
+boiled,
+flavoured and sterilised
+
+Standardized milk Pasteurised, All India 4.5 8.5
+flavoured and
+sterilized
+
+Recombined Milk Pasteurised, All India 3.0 8.5
+flavoured and
+sterilized
+
+(1) (2) (3) (4) (5)
+
+
+
+292 THE  GAZETTE  OF  INDIA  :  EXTRAORDINARY [PART III—SEC. 4]
+
+Toned Milk Pasteurised, All India 3.0 8.5
+flavoured and
+sterilized
+
+Double Toned milk Pasteurised, All India 1.5 9.0
+flavoured and
+sterilized
+
+Skimmed Milk Raw, boiled, All India Not 8.7
+pasteurised, more
+flavoured and than
+sterilized 0.5 percent
+
+Full Cream Milk Pasteurised and All India 6.0 9.0
+sterilized
+
+NOTE :-(i) When milk is offered for sale without indication of the class, the standards prescribed for buffalo milk shall
+apply.
+
+(ii)  The heat treatment for the various designated milk shall be as follows:
+
+Designation Heat treatment
+Raw Nil.
+Pasteurised Pasteurisation.
+Boiled Boiling
+Flavoured Pasteurisation or Sterilisation
+Sterilised Sterilisation
+
+2.1.2 Cream:
+1. Cream including sterilised cream means the product of cow or buffalo milk or a combination thereof. It shall
+
+be free from starch and other ingredients foreign to milk. It may be of following three categories, namely:—
+1. Low fat cream—containing milk fat not less than 25.0 percent by weight.
+2. Medium fat cream—containing milk fat not less than 40.0 percent by weight.
+3. High fat cream—containing milk fat not less than 60.0 percent by weight.
+Note:- Cream sold without any indication about milk fat content shall be treated as high fat cream.
+
+2. Cream Powder means the product obtained by partial removal of water from cream obtained from milk of cow
+and / or buffalo. The fat and / or protein content of the cream may be adjusted by addition and/ or withdrawal of milk
+constituents in such a way as not to alter the whey protein to casein ratio of the milk being adjusted. It shall be of
+uniform colour and shall have pleasant taste and flavour free from off flavour and rancidity. It shall also be free from
+vegetable oil/ fat, mineral oil, added flavour and any substance foreign to milk.
+
+The product may contain food additives permitted in these regulations including Appendix A. It shall conform
+to the microbiological requirements prescribed in Appendix B. It shall conform to the following requirements:—
+
+(i)  Moisture Not more than 5.0 percent
+(ii) Milk fat Not less than 42.0 percent
+(iii)  Milk protein in Milk solid not fat Not less than 34.0 percent
+
+2.1.3: MALAI
+1. Malai means the product rich in butter fat prepared by boiling and cooling cow or buffalo milk or a
+
+combination thereof. It shall contain not less than 25.0 per cent milk fat.
+
+2.1.4: DAHI OR CURD
+1. Dahi or curd means the product obtained from pasteurised or boiled milk by souring, natural or otherwise,
+
+by a harmless lactic acid culture or other harmless bacterial culture may also be used in conjunction with lactic acid
+bacteria cultures for souring. Dahi may contain added cane sugar. Dahi shall have the same minimum percentage of
+milk fat and milk solids-not-fat as the milk from which it is prepared.
+
+(1) (2) (3) (4) (5)
+
+
+
+¹Hkkx III—[k.M 4º Hkkjr dk jkti=k % vlk/kj.k 293
+
+Where dahi or curd is sold or offered for sale without any indication of class of milk, the standards prescribed
+for dahi prepared from buffalo milk shall apply.
+
+Milk solids may also be used in preparation of this product.
+
+2.1.5: CHHANA OR PANEER
+1. Chhana or paneer means the product obtained from the cow or buffalo milk or a combination thereof by
+
+precipitation with sour milk, lactic acid or citric acid. It shall not contain more than 70.0 per cent moisture and the milk
+fat content shall not be less than 50.0 per cent of the dry matter.
+
+Milk solids may also be used in preparation of this product.
+Provided that paneer or chhana when sold as low fat paneer or chhana, it shall conform to the following
+
+requirements:—
+(i) Moisture Not more than 70.0 percent
+(ii) Milk fat Not more than 15.0 percent of dry matter:
+
+Provided further that such low fat paneer/chhana shall be sold in sealed package only and shall bear proper
+label declaration as provided in regulation 2.4.5 (39) of  Food Safety and Standards (Packaging and Labeling)
+Regulations, 2011.
+
+2.1.6: CHEESE
+1. Cheese means the ripened or unripened soft or semihard, hard and extra hard product, which may be coated
+
+with food grade waxes or polyfilm, and in which the whey protein / casein ratio does not exceed that of milk. Cheese
+is obtained by coagulating wholly or partly milk and/ or products obtained from milk through the action of non-
+animal rennet or other suitable coagulating agents and by partially draining the whey resulting from such coagulation
+and/ or processing techniques involving coagulation of milk and/ or products obtained from milk which give a final
+product with similar physical, chemical and organoleptic characteristics. The product may contain starter cultures
+of harmless lactic acid and / or flavour producing bacteria and cultures of other harmless microorganisms, safe and
+suitable enzymes and sodium chloride. It may be in the form of blocks, slices, cut, shredded or grated cheese.
+
+(i) Ripened Cheese is cheese which is not ready for consumption shortly after manufacture but which
+must be held for some time at such temperature and under such other conditions as will result in necessary
+biochemical and physical changes characterizing the cheese in question.
+
+(ii) Mould Ripened cheese is a ripened cheese in which the ripening has been accomplished primarily by
+the development of characteristic mould growth through the interior and/ or on the surface of the cheese.
+
+(iii) Unripened cheese including fresh cheese is cheese which is ready for consumption shortly after
+manufacture.
+
+Cheese or varieties of cheeses shall have pleasant taste and flavour free from off flavour and rancidity.
+It may contain food additives permitted in these regulation including Appendix A. It shall conform to the
+
+microbiological requirements prescribed in Appendix B:
+Provided that cheese or varieties of cheeses coated with food grade waxes/ or polyfilm / or wrapping of cloth
+
+shall bear proper label declaration as provided in regulation 2.4.5 (44) of  Food Safety and Standards (Packaging and
+Labeling) Regulations, 2011. It shall conform to the following requirements:—
+
+Product Moisture Milk Fat on Dry basis
+(1) (2) (3)
+
+(i) Hard Pressed Cheese Not more than 39.0 percent Not less than 48.0
+(ii) Semi Hard Cheese Not more than 45.0 percent Not less than 40.0 percent
+(iii) Semi Soft Cheese Not more than 52.0 percent Not less than 45.0 percent
+(iv) Soft Cheese Not more than 80.0 percent Not less than 20.0 percent
+(v) Extra Hard Cheese Not more than 36.0 percent Not less than 32.0 percent
+(vi) Mozzarella Cheese Not more than 60.0 percent Not less than 35.0  percent
+(vii) Pizza Cheese Not more than 54.0 percent Not less than 35.0 percent
+
+
+
+294 THE  GAZETTE  OF  INDIA  :  EXTRAORDINARY [PART III—SEC. 4]
+
+2. “ Processed Cheese” means the product obtained by grinding, mixing, melting and emulsifying one or more
+varieties of cheeses with the aid of heat and emulsifying agents. It may contain cream, butter, butter oil and other
+milk products subject to maximum 5.0 percent lactose content in the final product and edible common salt, vinegar/
+acetic acid, spices and other vegetable seasoning and foods other than sugars properly cooked or prepared for
+flavouring and characterization of the product provided these additions do not exceed one sixth of the weight of the
+total solids of the final product on dry matter basis and cultures of harmless bacteria and enzymes. It shall have
+pleasant taste and smell free from off flavour and rancidity. It may contain food additives permitted in these
+regulation including Appendix A. It shall conform to the microbiological requirements prescribed in Appendix B. It
+shall conform to the following requirements:—
+
+(i) Moisture - Not more than 47.0 percent
+(ii) Milk fat on dry basis - Not less than 40.0 percent.
+Provided that processed cheese chiplets (packed sliced cheese) when sold in a package other than tin, shall
+
+not contain more than 50.0 percent moisture.
+3.  “ Processed Cheese Spread means the product obtained by grinding, mixing, melting and emulsifying one
+
+or more varieties of cheese with emulsifying agents with the aid of heat. It may contain Cream, Butter oil and other
+dairy products, subject to a maximum limit of 5.0 percent lactose in the final product, salt, vinegar, spices, condiments
+and seasonings, natural carbohydrate sweetening agents namely sucrose, dextrose, corn syrup, corn syrup solids,
+honey, maltose, malt syrup and hydrolysed lactose and food properly cooked or otherwise prepared for flavouring
+and characterization of the product provided these additions do not exceed one sixth of the weight of total solids of
+the final product on dry weight basis and cultures of harmless bacteria and enzymes. It shall have pleasant taste and
+flavour free from off flavour and rancidity. It may contain food additives permitted in these regulation including
+Appendix A. It shall conform to the microbiological requirements prescribed in Appendix B. It shall conform to the
+following requirements:—
+
+(i) Moisture - Not more than 60.0 percent
+(ii) Milk fat on dry basis - Not less than 40.0 percent.
+4. Cheddar Cheese means ripened hard cheese obtained by coagulating heated/pasteurised milk of Cow and/
+
+or Buffalo or mixtures thereof with cultures of harmless lactic acid producing bacteria, non-animal rennet or other
+suitable coagulating enzymes. It shall be in the form of hard pressed block with a coating of food grade waxes or
+wrapping of cloth or polyfilm. It shall have firm, smooth and waxy texture with a pale straw to orange colour without
+any gas holes. It may contain food additives permitted in these Regulations and Appendices including Appendix A.
+It shall conform to the microbiological requirements prescribed in Appendix B. It shall conform to the following
+requirements:—
+
+(i) Moisture - Not more than 39.0 percent
+(ii) Milk Fat on Dry Basis - Not less than 48.0 percent
+5. Danbo Cheese means ripened semi hard cheese obtained by coagulating heated /pasteurised milk of cow
+
+and/ or Buffalo and mixtures thereof with cultures of harmless lactic acid producing bacteria, non-animal rennet or
+other suitable coagulating enzymes. It shall be smooth in appearance with firm texture and uniform yellow colour
+and may be coated with food grade waxes or wrapping of cloth or polyfilm. It may contain food additives permitted
+in these Regulations including Appendix A. It shall conform to the microbiological requirements prescribed in.
+Appendix B. It shall conform to the following requirements:—
+
+(i) Moisture - Not more than 39.0 percent.
+(ii) Milk Fat on Dry Basis - Not less than 45.0 percent
+6. Edam Cheese means the ripened semi hard cheese obtained by coagulating heated / pasteurised milk of Cow
+
+and / or Buffalo or mixtures thereof with cultures of harmless lactic acid producing bacteria non-animal rennet or
+other suitable coagulating enzymes. It shall have a firm texture suitable for cutting with a yellowish colour and a hard
+rind which may be coated with food grade waxes, wrapping of cloth, polyfilm or vegetable oil. It may contain food
+additives permitted in these regulations including Appendix A. It shall conform to the microbiological requirements
+prescribed in Appendix B. It shall conform to the following requirements:—
+
+(i) Moisture - Not more than 46.0 percent.
+(ii) Milk Fat on Dry basis - Not less than 40.0 percent.
+
+
+
+¹Hkkx III—[k.M 4º Hkkjr dk jkti=k % vlk/kj.k 295
+
+7. Gouda Cheese means ripened semi hard cheese obtained by coagulating milk of Cow and/ or Buffalo or
+mixtures thereof with cultures of harmless lactic acid producing bacteria non-animal / rennet or other suitable
+coagulating enzymes. It shall have firm texture suitable for cutting, straw to yellowish colour and a hard rind which
+may be coated with food grade waxes, wrapping of cloth, or vegetable oil. It may contain food additives permitted
+in these Regulations including Appendix “A”. It shall conform to the microbiological requirements prescribed in
+Appendix B. It shall conform to the following requirements:—
+
+(i) Moisture Not more than 43.0 percent
+(ii) Milk Fat on Dry Basis Not less than 48.0 percent.
+8. Havarti Cheese means ripened semi hard cheese obtained by coagulating milk of cow and / or Buffalo or
+
+mixtures thereof with cultures of harmless lactic acid producing bacteria, non-animal rennet or other suitable
+coagulating enzymes. It shall have firm texture suitable for cutting, a light yellow colour and may have a semi soft
+slightly greasy rind. It may contain food additives permitted in these regulations including Appendix A. It shall
+conform to the microbiological requirements prescribed in Appendix B. It shall conform to the following
+requirements:—
+
+Requirements Havarti 30 percent Havarti 60 percent Havarti
+(1)  (2) (3) (4)
+
+Moisture Not more than 48.0 percent Not  moreThan 53.0 percent Notmorethan60.0 percent
+Milk  Fat  on  Dry basisBasis Not  less  than  45.0 percent Not   less than 30.0 percent Notlessthan60.0percent.
+
+9. Tilsiter means ripened semi hard cheese obtained by coagulating milk of Cow and/ or Buffalo or mixtures
+thereof with cultures of harmless lactic acid producing bacteria and cultures of Bacterium linens, non-animal rennet
+or other suitable coagulating enzymes. It shall have firm texture suitable for cutting with a ivory to yellow colour
+with a firm rind which may show red and yellow smear producing bacteria or coated with food grade waxes or
+wrapping of cloth or polyfilm after removal of the smear. It may contain food additives permitted in these regulations
+including Appendix A. It shall conform to the microbiological requirements prescribed in Appendix B. It shall
+conform to the following requirements:–
+
+Requirement Tilsiter 30 percent Tilsiter 60 percent Tilsiter
+(1) (2) (3) (4)
+
+Moisture Not more than 47.0 percent Not more than 53.0 percent Not more than 39.0 percent
+Milk fat on Dry Basis Not less than 45.0 percent Not less than 30.0 percent Not less than 60.0 percent
+
+10. Cottage Cheese and Creamed Cottage Cheese means soft unripened cheese obtained by coagulation of
+pasteurised skimmed milk of Cow and/ or Buffalo or mixtures thereof with cultures of harmless lactic acid bacteria
+with or without the addition of other suitable coagulating enzymes. Creamed Cottage Cheese is cottage cheese to
+which a pasteurised creaming mixture of cream, skimmed milk, condensed milk, non fat dry milk, dry milk protein,
+Sodium/ Potassium/ Calcium/ Ammonium caseinate is added. It shall have a soft texture with a natural white colour.
+It may contain spices, condiments, seasonings and fruits pulp. It may contain food additives permitted in these
+regulations including Appendix A. It shall conform to the microbiological requirements prescribed in Appendix B. It
+shall conform to the following requirements:—
+
+(i) Moisture Not more than 80.0 percent
+(ii) Milk Fat(in Creamed Cottage Cheese) Not less than 4.0 percent
+
+11. Cream Cheese (Rahmfrischkase) means soft unripened cheese obtained by coagulation of pasteurised milk
+of cow and / or buffalo or mixtures thereof and pasteurised cream with cultures of harmless lactic acid producing
+bacteria with or without the addition of suitable coagulating enzymes. It shall have a soft smooth texture with a
+white to light cream colour. It may contain spices, condiments, seasonings and fruits pulp. The product may contain
+food additives permitted in these regulations including Appendix A. It shall conform to the microbiological requirements
+prescribed in Appendix B. It shall conform to the following requirements:—
+
+(i) Moisture  Not more than 55.0 percent.
+(ii) Milk Fat on Dry Basis Not less than 70.0 percent.
+
+
+
+296 THE  GAZETTE  OF  INDIA  :  EXTRAORDINARY [PART III—SEC. 4]
+
+12. Coulommiers Cheese means soft unripened cheese obtained by coagulation of milk of cow and /or buffalo
+or mixtures thereof with cultures of harmless lactic acid producing bacteria and non-animal rennet or other suitable
+coagulating enzymes and moulds characteristic of the variety. It shall have soft texture and white to cream yellow
+colour and may show presence of white mould including orange or red spots on the surface. It may contain food
+additives permitted in these regulations including Appendix A. It shall conform to the microbiological requirements
+prescribed in Appendix B. It shall conform to the following requirements:—
+
+(i) Moisture Not more than 56.0 percent
+(ii) Milk Fat on Dry Basis Not less than 46.0 percent
+
+13. Camembert Cheese means ripened soft cheese obtained by coagulating milk of Cow and/ or Buffalo or
+mixtures thereof with cultures of harmless lactic acid producing bacteria and cultures of Penicillium caseicolum and
+Bacterium linens non-animal rennet or other suitable coagulating enzymes. It may be in the form of flat cylindrical
+shaped cheese covered with white mould (Penicillum caseicolum) with occasional orange coloured spots (Bacterium
+linens). It may contain food additives permitted in these regulations including Appendix A. It shall conform to the
+microbiological requirements prescribed in Appendix B. It shall conform to the following requirements:—
+
+Requirements 30.0 percent Camembert 40.0 percent Camembert 45.0 percent Camembert 50.0 percent
+cheese cheese cheese Camembert cheese
+
+(1)  (2) (3) (4) (5)
+Moisture Not more than Not more than Not more than Not more than
+
+62.0 percent 56.0 percent 56.0 percent 56.0 percent
+Milk fat on Not more than Not more than Not more than Not more than
+Dry Basis 30.0 percent 40.0 percent 45.0 percent 50.0 percent
+
+14. Brie Cheese means soft ripened cheese obtained by coagulating milk of Cow and/ or Buffalo or mixtures
+thereof with cultures of harmless lactic acid producing bacteria and cultures of Penicillium caseicolum and Bacterium
+linens, non-animal rennet and other suitable enzymes. It shall be white to creamy yellow in colour with a smooth
+texture showing presence of white mould (Penicillium caseicolum) with occasional orange coloured spots (Bacterium
+linens) on the rind. It may contain food additives permitted in these regulation including Appendix A. It shall
+conform to the microbiological requirements prescribed in Appendix B.
+
+It shall conform to the following requirements:—
+(i) Moisture Not more than 56.0 percent
+(ii) Milk Fat on Dry basis Not less than 40.0 percent
+
+15. Saint Paulin - means ripened semi hard cheese obtained by coagulating milk of Cow and / or Buffalo or
+mixtures thereof with non-animal rennet, cultures of harmless lactic acid producing bacteria or other suitable enzymes.
+It shall have white to yellow colour with a firm and flexible texture and a hard rind which may be coated with food
+grade waxes or polyfilm. It may contain food additives permitted in these regulations including  Appendix A. It shall
+conform to the microbiological requirements prescribed in Appendix B. It shall conform to the following
+requirements:—
+
+(i) Moisture Not more than 56.0 percent
+(ii) Milk Fat on Dry Basis  Not less than 40.0 percent
+
+16. Samsoe means hard ripened cheese obtained by coagulating milk of Cow and /or Buffalo or combination
+there of with non-animal rennet and cultures of harmless lactic acid producing bacteria or suitable coagulating
+enzymes. It shall be yellow in colour with a firm texture suitable for cutting and may have a rind with or without food
+grade waxes or polyfilm coating. It may contain food additives permitted in these regulations including Appendix A.
+It shall conform to the microbiological requirements prescribed in Appendix B. It shall conform to the following
+requirements:—
+
+Requirements Samsoe 30 percent Samsoe
+(1) (2) (3)
+(i) Moisture Not more than 44.0 percent Not more than 50.0 percent
+(ii) Milk Fat on Dry Basis Not less than 45.0 percent Not less than 30.0 percent
+
+
+
+¹Hkkx III—[k.M 4º Hkkjr dk jkti=k % vlk/kj.k 297
+
+17. Emmentaler means hard ripened cheese with round holes obtained by coagulating milk of Cow and/ or
+Buffalo or mixtures thereof with non-animal rennet, cultures of harmless lactic acid producing bacteria or other
+suitable coagulating enzymes. It may contain Cupric Sulphate not exceeding 15 mgm/Kg expressed as Copper. It
+shall have a light Yellow colour and a firm texture suitable for cutting and may have a hard rind. It may contain food
+additives permitted in these regulations including Appendix A. It shall conform to the microbiological requirements
+prescribed in Appendix B.
+
+ It shall conform to the following requirements:—
+(i) Moisture Not more than 40.0 percent.
+(ii) Milk Fat on Dry Basis Not less than 45.0 percent
+
+18. Provolone means pasta filata cheese obtained by coagulating milk of Cow and/ or Buffalo or mixtures
+thereof with cultures of harmless lactic acid producing bacteria, non-animal rennet or other suitable coagulating
+enzymes. It may be smoked. It shall be white to yellow straw in colour with a fibrous or smooth body and rind which
+may be covered with vegetable fat/ oil, food grade waxes or polyfilm. It may contain food additives permitted in
+these regulations including Appendix A. It shall conform to the microbiological requirements prescribed in Appendix
+B. It shall conform to the following requirements:—
+
+(i) Moisture —
+(a) Unsmoked Cheese Not more than 47.0 percent
+(b) Smoked Cheese Not more than 45.0 percent
+
+(ii) Milk Fat on Dry Basis Not less than 45.0 percent
+19. Extra Hard Grating Cheese means ripened cheese obtained by coagulating milk of Cow and/ or Buffalo,
+
+goat/ sheep milk or mixtures thereof with cultures of harmless lactic acid producing bacteria, non-animal rennet, or
+other suitable coagulating enzymes. It may be white to light cream in colour with a slightly brittle texture and an extra
+hard rind which may be coated with vegetable oil, food grade waxes or polyfilm. It may contain food additives
+permitted in these regulations including Appendix A. It shall conform to the microbiological requirements prescribed
+in Appendix B. It shall conform to the following requirements:—
+
+(i) Moisture Not more than 36.0 percent
+(ii) Milk Fat on Dry Basis Not less than 32.0 percent
+
+2.1.7: DAIRY BASED DESSERTS/ CONFECTIONS
+1. Ice Cream, Kulfi, Chocolate Ice Cream or Softy Ice Cream(hereafter referred to as the said product) means
+
+the product obtained by freezing a pasteurized mix prepared from milk and /or other products derived from milk with
+or without the addition of nutritive sweetening agents, fruit and fruit products, eggs and egg products, coffee,
+cocoa, chocolate, condiments, spices, ginger and nuts and it may also contain bakery products such as cake or
+cookies as a separate layer and/or coating. The said product  may be frozen hard or frozen to a soft consistency; the
+said product shall have pleasant taste and smell free from off flavour and rancidity; the said product may contain
+food additives permitted in these regulation including Appendix A; the said product shall conform to the
+microbiological requirements specified in Appendix B; the said product shall conform to the following requirements,
+namely:—
+
+Requirement Ice Cream Medium Fat Ice Cream Low Fat Ice Cream
+
+(1) (2) (3) (4)
+
+Total Solid Not less than 36.0 percent Not less than 30.0 percent Not less than 26.0 percent
+Wt/Vol (gms/l) Not less than 525 Not less than 475 Not less than 475
+Milk Fat Not less than 10.0 percent More than 2.5  percent but Not more than 2.5 percent
+
+less than 10.0 percent
+Milk Protein (Nx6.38) Not less than 3.5 percent Not less than 3.5 percent Not less than 3.0 percent
+
+Note: In case where Chocolate, Cake or similar food coating, base or layer forms a separate part of the product
+only the Ice Cream portion shall conform to the requirements given above. The type of ice-cream shall be clearly
+indicated on the label otherwise standard for ice-cream shall apply.
+
+
+
+298 THE  GAZETTE  OF  INDIA  :  EXTRAORDINARY [PART III—SEC. 4]
+
+2. Dried Ice Cream Mix/ Dried Frozen Dessert/ Confection(hereafter referred to as the said product) means the
+product in a powder form which on addition of prescribed amount of water shall give a product conforming to the
+requirements of the respective products, namely - ice cream, medium fat ice-cream, low fat ice-cream as prescribed
+under regulation 2.1.7 (1) and frozen confection, medium fat frozen confection and low fat frozen confection as
+prescribed under regulation 2.1.7 (3) of these regulations except the requirement of weight /volume for both the
+products. The moisture content of the product shall not be more than 4.0 percent. It may contain food additives
+permitted in these regulation including Appendix A. It shall conform to the microbiological requirements prescribed
+in Appendix B.
+
+3. Frozen Dessert / Frozen Confection(hereafter referred to as the said product) means the product obtained
+by freezing a pasteurised mix prepared with milk fat and / or edible vegetable oils and fat having a melting point of
+not more than 37.0 degree C in combination and milk protein alone or in combination / or vegetable protein products
+singly or in combination with the addition of nutritive sweetening agents e.g. sugar, dextrose, fructose, liquid
+glucose, dried liquid glucose, maltodextrin, high maltose corn syrup, honey, fruit and fruit products, eggs and egg
+products coffee, cocoa, chocolate, condiments, spices,ginger, and nuts. The said product may also contain bakery
+products such as cake or cookies as a separate layer/or coating, it may be frozen hard or frozen to a soft consistency.
+It shall have pleasant taste and flavour free from off flavour and rancidityand  may contain food additives permitted
+in Appendix A. It shall conform to the microbiological requirements prescribed in Appendix B. It shall conform to the
+following requirements:—
+
+Requirement Frozen Dessert/ Medium Fat Frozen Dessert/ Low Fat Frozen Dessert/
+Frozen Confection Frozen Confection  Frozen Confection
+
+(1) (2) (3) (4)
+
+Total Solid Not less than 36.0 percent Not less than 30.0 percent Not less than 26.0 percent
+
+Wt/Vol (gms/l) Not less than 525 Not less than 475 Not less than 475
+
+Total Fat Not less than 10.0 percent more  than 2.5 percent but Not more than 2.5 percent
+less than 10.0 percent
+
+Total Protein (N x 6.25) Not less than 3.5 percent Not less than 3.5 percent Not less than 3.0 percent
+
+Note: In case where Chocolate, Cake or similar food coating, base or layer forms a separate part of the product only the
+frozen dessert/ confection portion shall conform to the requirements given above. The type of frozen confection shall be
+clearly indicated on the label otherwise, standards of frozen dessert / frozen confection shall apply and every package of
+Frozen Dessert / Frozen Confection shall bear proper label declaration under regulation 2.4.5 (41) of  Food Safety and
+Standards (Packaging and Labeling) Regulations, 2011 .
+
+4. Milk Ice or Milk Lolly (hereafter referred to as the said product) means the product obtained by freezing a
+pasteurized mix prepared from milk and/or other products derived from milk with or without the addition of nutritive
+sweetening agents, fruit and fruit products, eggs and egg products, coffee, cocoa, chocolate, condiments, spices,
+ginger and nuts; the said product may also contain bakery products such as cake or cookies as a separate layer and/
+or coating; the said product shall have pleasant taste and smell free from off flavour and rancidity. It may contain
+food additives permitted in Appendix A; the said product shall conform to the microbiological requirements prescribed
+in Appendix B; the said product shall also conform to the following requirements, namely :—
+
+(1) Total solids (m/m) Not less than 20.0 percent
+
+(2) Milk Fat (m/m) Not more than 2.0 percent
+
+(3) Milk Protein (Nx6.38) Not less than 3.5 percent
+
+5. Khoya by whatever variety of names it is sold such as Pindi, Danedar, Dhap, Mawa or Kava means the
+product obtained from cow or buffalo or goat or sheep milk or milk solids or a combination thereof by rapid drying.
+The milk fat content shall not be less than 30 percent on dry weight basis of finished product. It may contain citric
+acid not more than 0.1 per cent by weight. It shall be free from added starch, added sugar and added colouring
+matter.
+
+
+
+¹Hkkx III—[k.M 4º Hkkjr dk jkti=k % vlk/kj.k 299
+
+2.1.8: EVAPORATED/ CONDENSED MILK & MILK PRODUCTS
+
+1. Evaporated Milk means the product obtained by partial removal of water from milk of cow and/ or buffalo by
+heat or any other process which leads to a product of the same composition and characteristics. The fat and protein
+content of the milk may be adjusted by addition and/ or withdrawal of milk constituents in such a way as not to alter
+the whey protein to casein ratio of the milk being adjusted. It shall have pleasant taste and flavour free from off
+flavour and rancidity. It shall be free from any substance foreign to milk. It may contain food additives permitted in
+these regulation including Appendix A. It shall conform to the microbiological requirements prescribed in Appendix
+B. It shall conform to the following requirements:—
+
+Product Milk Fat Milk Solids Milk Protein in milk
+solids not fat
+
+(1) (2) (3) (4)
+
+(i) Evaporated milk Not less than 8.0 percent Not less than 26.0 percent Not less than 34.0 percent m/m
+m/m m/m
+
+(ii) Evaporated partly Not less than 1.0 percent Not less than 20.0 percent Not less than 34.0 percent m/m
+skimmed milk and not more than  m/m
+
+8.0 percent m/m
+
+(iii) Evaporated Not more than 1.0 percent Not less than 20.0 percent Not less than 34.0 percent m/m
+skimmed milk m/m m/m
+
+(iv) Evaporated high Not less than 15.0 percent Not less than 27.0 percent Not less than 34.0 percent m/m
+fat milk m/m m/m
+
+2. Sweetened Condensed Milk means the product obtained by partial removal of water from milk of Cow and/
+or Buffalo with the addition of sugar or a combination of sucrose with other sugars or by any other process which
+leads to a product of the same composition and characteristics. The fat and/ or protein content of the milk may be
+adjusted by addition and / or withdrawal of milk constituents in such a way as not to alter the whey protein to casein
+ratio of the milk being adjusted. It shall have pleasant taste and flavour free from off flavour and rancidity. It shall be
+free from any substance foreign to milk. It may contain food additives permitted in these regulations including
+Appendix A. It shall conform to the microbiological requirements prescribed in Appendix B. It shall conform to the
+following requirements:—
+
+Product Milk Fat Milk Solids Milk Protein in milk solids
+not fat
+
+(i) Sweetened condensed Not less than 9.0 percent m/m Not less than 31.0 percent Not less than 34.0 percent
+milk  m/m m/m
+
+(ii) Sweetened condensed Not more than 1.0 percent m/m Not less than 26.0 percent Not less than 34.0 percent
+skimmed milk m/m m/m
+
+(iii) Sweetened condensed Not less than 3.0 percent m/m Not less than 28.0 percent Not less than 34.0 percent
+partly skimmed milk and not more than 9.0 percent  m/m m/m m/m
+
+(iv) Sweetened condensed Not less than 16.0 percent m/m Not less than 30.0 percent Not less than 34.0 percent
+high fat milk  m/m m/m
+
+3. Milk Powder - means the product obtained by partial removal of water from milk of Cow and / or Buffalo. The
+fat and / or protein content of the milk may be adjusted by addition and/ or withdrawal of milk constituents in such
+a way as not to alter the whey protein to casein ratio of the milk being adjusted. It shall be of uniform colour and shall
+have pleasant taste and flavour free from off flavour and rancidity. It shall also be free from vegetable oil/ fat, mineral
+oil, thickening agents, added flavour and sweetening agent. It may contain food additives permitted in these
+regulations including Appendix A. It shall conform to the microbiological requirements prescribed in Appendix B. It
+shall conform to the following requirements:—
+
+
+
+300 THE  GAZETTE  OF  INDIA  :  EXTRAORDINARY [PART III—SEC. 4]
+
+Product Moisture Milk Fat Milk protein Titrable acidity Insolubility Total ash
+in milk solids (ml 0.1N NAOH / index on dry
+not fat  10 gm solids  weight
+
+not fat) basis
+
+(i) Whole milk Not more than Not less than Not less than Not more than 18.0 Not more than Not more than
+powder 4.0 percent m/m 26.0 percent m/m 34.0 percent m/m 2 ml  7.3 percent
+
+(ii) Partly Not more than Not less than
+skimmed 5.0 percent 1.5 percent m/m Not less than Not more than Not more than Not more than
+milk and not more than 34.0 percent m/m 18.0 2 ml 8.2 percent
+powder  26.0 percent m/m
+
+(iii) Skimmed Not more than not more than Not less than Not more than 18.0 Not more than Not more than
+milk 5.0 percent 1.5 percent m/m 34.0 percent m/m 2 ml 8.2 percent
+powder
+
+2.1.9: FOODS FOR INFANT NUTRITION
+1. Infant Milk Food means the product prepared by spray drying of the milk of cow or buffalo or a mixture
+
+thereof. The milk may be modified by the partial removal/substitution of different milk solids; carbohydrates, such
+as sucrose, dextrose and dextrins/maltodextrin, maltose and lactose; salts like phosphates and citrates; vitamins A,
+D, E, B Group, Vitamin C and other vitamins; and minerals like iron, copper, zinc and iodine. The source of Mineral
+Salts and Vitamin Compounds may be used from:—
+
+1. Calcium (Ca) - Calcium carbonate, Calcium chloride, Calcium citrate, Calcium phosphate monobasic,
+Calcium phosphate dibasic, Calcium phosphate tribasic;
+
+2. Phosphorous (P) - Calcium phosphate monobasic, Calcium phosphate dibasic, Calcium phosphate tribasic,
+Magnesium phosphate dibasic, Potassium phosphate dibasic;
+
+3. Chloride (Cl) - Calcium chloride, Choline chloride, Magnesium chloride, Manganese chloride, Sodium
+chloride, Sodium chloride iodized;
+
+4. Iron (Fe) - Ferrous citrate, Ferrous lactate, Ferrous sulphate, Ferric pyrophosphate;
+5. Magnesium (Mg) - Magnesium chloride, Magnesium oxide, Magnesium phosphate dibasic;
+6. Sodium (Na) - Sodium bicarbonate, Sodium chloride, Sodium chloride iodized, Sodium citrate, Sodium
+
+phosphate monobasic;
+7. Potassium (K) - Potassium phosphate dibasic;
+8. Copper (Cu) - Cupric citrate, Cupric sulphate;
+9. Iodine (I) - Potassium iodide, Sodium iodide;
+10. Zinc (Zn) - Zinc sulphate;
+11. Manganese (Mn) - Manganese chloride, Manganese sulphate;
+12. Vitamin A - Retinyl acetate, Retinyl palmitate, Retinyl propionate;
+13. Provitamin A - Beta-carotene;
+14. Vitamin D - Vitamin D2 - Ergocalciferol, Vitamin D3 - Cholecalciferol, Cholecalciferol-cholesterol;
+15. Vitamin E - d-alpha-tocopherol, dl-alpha-tocopherol, d-alpha-tocopheryl acetate, dl-alpha-tocopheryl
+
+acetate, d-alpha-tocopheryl succinate, dl-alpha-tocopheryl succinate;
+16. Thiamine (Vitamin B1) - Thiamine chloride hydrochloride, Thiamine mononitrate;
+17. Riboflavin (Vitamin B2) - Riboflavin, Riboflavin 5' -phosphate sodium;
+18. Niacin - Nicotinamide, Nicotinic acid;
+19. Vitamin B6  - Pyridoxine hydrochloride;
+20. Biotin (Vitamin H) - d-biotin;
+21. Folacin - Folic acid;
+22. Pantothenic acid - Calcium pantothenate, Panthenol;
+23. Vitamin B12 - Cyanocobalamin, Hydroxycobalamin;
+
+
+
+¹Hkkx III—[k.M 4º Hkkjr dk jkti=k % vlk/kj.k 301
+
+24. Vitamin K - Phytylmenaquinone;
+25. Vitamin C - Ascorbic acid, Sodium ascorbate, Calcium ascorbate, Ascorbyl-6-palmitate;
+26. Choline - Choline bitartrate, Choline chloride;
+27. Inositol;
+28. Selenium - Sodium selenite.
+The product shall be free of lumps and shall be uniform in appearance. It shall be free from starch and added
+
+antioxidants. It shall also be free from dirt, extraneous matter, preservatives and added colour and flavour and from
+any material which is harmful to human health. It shall not have rancid taste or musty odour. It shall not contain food
+additives.
+
+It shall conform to the following requirements, namely:—
+1. Moisture, per cent by weight (not more than) 4.5
+2. Total milk protein, per cent by weight (not less than) 12.0
+3. Milk fat, per cent by weight (not less than) 18.0
+4. Total ash, per cent by weight (not more than) 8.5
+5. Ash insoluble in dilute Hydrochloric acid, per cent by weight (not more than) 0.1
+6. Solubility:
+
+Solubility Index maximum 2.0 ml
+Solubility per cent by weight (not less than) 98.5
+
+7. Vitamin A (as retinol) μg. per 100 g. (not less than) 350 μg
+8. Added Vitamin D (expressed as Cholecalciferol or Ergocalciferol) μg per 100g.
+
+(not less than) 4.5 μg
+9. Vitamin C, mg per 100 g. (not less than) 35 μg
+10. Thiamine, μg per 100 g. (not less than) 185 μg
+11. Riboflavin, μg per 100 g. (not less than) 275 μg
+12. Niacin, μg per 100 g. (not less than) 1160 μg
+13. Pyridoxine μg per 100 g. (not less than) 160 μg
+14. Folic acid, μg per 100 g. (not less than) 20 μg
+15. Pantothenic acid, mg per 100 g. (not less than) 1.4 mg
+16 Vitamin B12, μg per 100 g. (not less than) 0.7 μg
+17 Choline, mg per 100 g. (not less than) 32 mg
+18 Vitamin K μg per 100 g. (not less than) 18 μg
+19 Biotin, μg per 100 g. (not less than) 7.0 μg
+20 Sodium mg per 100 g. (not less than) 90 mg
+21 Potassium, mg per 100 g. (not less than) 370 mg
+22 Chloride, mg per 100 g. (not less than) 250 mg
+23 Calcium, mg per 100 g. (not less than) 230 mg
+24 Phosphorous, mg per 100 g. (not less than) 115 mg
+25 Magnesium, mg per 100 g. (not less than) 22 mg
+26 Iron, mg per 100 g. (not less than) 5.0 mg
+27 Iodine, μg per 100 g. (not less than) 20 μg
+28 Copper, μg per 100 g. (not less than) 280 μg
+29 Zinc, mg per 100 g. (not less than) and 2.5 mg
+
+not more than 5.0 mg
+30 Manganese, μg per 100g. (not less than) 20 μg
+31 Selenium, μg per 100 g. (not less than) 14 μg
+
+
+
+302 THE  GAZETTE  OF  INDIA  :  EXTRAORDINARY [PART III—SEC. 4]
+
+32.  Bacterial count, per g. (not more than) 10,000
+33 Coliform count absent in 0.1 gram
+34 Yeast and mould count absent in 0.1 gram
+35 Salmonella and Shigella absent in 25 gram
+36 E. coli absent in 0.1 gram
+37 Staphylococcus aureas absent in 0.1 gram
+It shall be packed in hermetically sealed, clean and sound containers or in flexible pack made from film or
+
+combination or any of the substrate made of Board paper, polyethylene, polyester metallised film or in such a way
+to protect from deterioration.
+
+It may be packed in nitrogen or a mixture of nitrogen and carbon dioxide.
+2. Infant formula means the product prepared by spray drying of the milk of cow or buffalo or mixture thereof.
+
+The milk may be modified by partial removal/substitution of milk fat with vegetable oils rich in polyunsaturated fatty
+acids and/or by different milk solids; carbohydrates such as sucrose, dextrose and dextrins/ maltodextrin, maltose
+and lactose; salts such as phosphates and citrates; vitamins A, D, E, B and C group and other vitamins; minerals
+such as iron, copper, zinc and iodine and others. Vegetables oils rich in polyunsaturated fatty acids shall be added
+to partially substitute milk fat to an extent that the product shall contain a minimum of 12 per cent by weight of milk
+fat and a minimum of linoleate content of 1.398 g per 100 g. of the product.
+
+The products shall also contain a minimum of 0.70 I.U. of vitamin E per 100 kcal. It may contain in addition to
+the vitamins and minerals listed, other nutrients may be added when required in order to provide nutrients ordinarily
+found in human milk such as,—
+
+1. Carotenes Not less than 0.25 mg/L
+2. Fluorine Not less than 0.107 mg/L
+3. Amino acids Not less than 9 mg/L (only L forms of amino acids should be used)
+4. Non-protein nitrogen Not less than 173 mg/L
+5. Nucleotides Not less than 11.7 mg/L
+6. Carnitine Not less than 11.27 μg/L
+7. Lactalbumin Not less than 1.4 g/L
+8. Lactoferrin Not less than 0.27 g/L
+9. Lysozyme Not less than 0.8 g/L
+10. Fucose Not less than 1.3 g/L
+11. Glucosamine Not less than 0.7 g/L
+12. Inositol Not less than 0.39 g/L
+13. Citric acid Not less than 0.35 g/L
+14. Cholesterol Not less than 88 mg/L
+15. Lipid Phosphorus Not less than 7 mg/L
+16. Prostaglandins Not less than PGE 150 mg/L
+Not less than PGF 400 mg/L
+When any of these nutrients is added, the amount of these added nutrients shall be declared on the label,
+
+which should be not less than mentioned. It may contain medium chain triglycerides, taurine, molybdenum and
+chromium.
+
+The source of Mineral Salts and Vitamin Compounds may be used from:—
+(1) Calcium (Ca) - Calcium carbonate, Calcium chloride, Calcium citrate, Calcium phosphate monobasic,
+
+Calcium phosphate dibasic, Calcium phosphate tribasic;
+(2) Phosphorous (P) - Calcium phosphate monobasic, Calcium phosphate dibasic, Calcium phosphate
+
+tribasic, Magnesium phosphate dibasic, Potassium phosphate dibasic;
+
+
+
+¹Hkkx III—[k.M 4º Hkkjr dk jkti=k % vlk/kj.k 303
+
+(3) Chloride (Cl) - Calcium chloride, Choline chloride, Magnesium chloride, Manganese chloride, Sodium
+chloride, Sodium chloride iodized;
+
+(4) Iron (Fe) - Ferrous citrate, Ferrous lactate, Ferrous sulphate, Ferric pyrophosphate;
+(5) Magnesium (Mg) - Magnesium chloride, Magnesium oxide, Magnesium phosphate dibasic;
+(6) Sodium (Na) - Sodium bicarbonate, Sodium chloride, Sodium chloride iodized, Sodium citrate, Sodium
+
+phosphate monobasic;
+(7) Potassium (K) - Potassium phosphate dibasic;
+(8) Copper (Cu) - Cupric citrate, Cupric sulphate;
+(9) Iodine (I) - Potassium iodide, Sodium iodide;
+
+(10) Zinc (Zn) - Zinc sulphate;
+(11) Source of Manganese (Mn) - Manganese chloride, Manganese sulphate.
+
+Vitamins
+1. Vitamin A - Retinyl acetate, Retinyl palmitate, Retinyl propionate;
+2. Provitamin A - Beta-carotene;
+3. Vitamin D - Vitamin D2 - Ergocalciferol, Vitamin D3 - Cholecalciferol, Cholecalciferol-cholesterol;
+4. Vitamin E - d-alpha-tocopherol, dl-alpha-tocopherol, d-alpha-tocopheryl acetate, dl-alpha-tocopheryl
+
+acetate, d-alpha-tocopheryl succinate, dl-alpha-tocopheryl succinate;
+5. Thiamine (Vitamin B1) - Thiamine chloride hydrochloride, Thiamin mononitrate;
+6. Riboflavin (Vitamin B2) - Riboflavin, Riboflavin 5' -phosphate sodium;
+7. Niacin - Nicotinamide, Nicotinic acid;
+8. Vitamin B6  - Pyridoxine hydrochloride;
+9. Biotin (Vitamin H) - d-biotin;
+
+10. Folacin - Folic acid;
+11. Pantothenic acid - Calcium pantothenate, Panthenol;
+12. Vitamin B12  - Cyanocobalamin, Hydroxycobalamin;
+13. Vitamin K - Phytylmenaquinone;
+14. Vitamin C - Ascorbic acid, Sodium ascorbate, Calcium ascorbate, Ascorbyl-6-palmitate;
+15. Choline - Choline bitartrate, Choline chloride;
+16. Inositol;
+17. Selenium - Sodium selenite.
+
+The product shall be free of lumps and shall be uniform in appearance. It shall be free from added starch,
+added colour and added flavour. It shall not have rancid taste and musty odour.
+
+It may contain food additive listed below, —
+
+Food Additives Maximum level in 100 ml of the ready-to-drink product
+
+pH - adjusting agents
+Sodium hydroxide
+Sodium hydrogen carbonate Limited by good
+Sodium carbonate manufacturing practice and within the limits for Sodium and
+Potassium Hydroxide Potassium in all types of infant formulae
+Potassium hydrogen Carbonate
+Potassium Carbonate
+Calcium hydroxide
+
+Sodium Citrate
+Potassium Citrate
+
+
+
+304 THE  GAZETTE  OF  INDIA  :  EXTRAORDINARY [PART III—SEC. 4]
+
+L (+) Lactic acid producing Limited by good formulae
+cultures manufacturing practice in all types of infant formulae
+Citric Acid
+
+Antioxidants
+Mixed tocopherols concentrate and 1 mg in all types of infant formulae
+L-Ascorbyl palmitate
+Mono and Diglycerides 0.4 gram
+
+It shall conform to the following requirements namely:
+1. Moisture, per cent by weight (not more than) 4.5
+2. Total milk protein, per cent by weight (not less than) and 10.0
+
+not more than 16.0
+3. Total fat, percent by weight (not less than) 18.0
+
+Milk Fat, percent by weight (not less than) 12.0
+Linoleate per 100 gram (not less than) 1.398g
+
+4. Total ash, per cent by weight (not more than) 8.5
+5 Ash insoluble in dilute Hydrochloric acid, per cent by weight (not more than) 0.1
+6 Solubility:
+
+(a) Solubility Index maximum 2.0 ml
+(b)   Solubility per cent by weight (not less than) 98.5
+
+7. Vitamin A (as retinol) μg. per 100 g. (not less than) 350 μg
+8. Added Vitamin D (expressed as Cholecalciferol or Ergocalciferol) μg. per 100g. (not less than) 4.5 μg
+9. Vitamin C, mg per 100 g. (not less than) 35 mg
+10. Thiamine, μg per 100 g. (not less than) 185 μg
+11. Riboflavin, μg per 100 g. (not less than) 275 μg
+12. Niacin, μg per 100 g. (not less than) 1160 μg
+13. Pyridoxine μg per 100 g. (not less than) 160 μg
+14. Folic acid, μg per 100 g. (not less than) 20 μg
+15. Pantothenic acid, mg per 100 g. (not less than) 1.4 mg
+16. Vitamin B12, μg per 100 g. (not less than) 0.7 μg
+17. Choline, mg per 100 g. (not less than) 32 mg
+18. Vitamin K μg per 100 g. (not less than) 18 μg
+19. Biotin, μg per 100 g. (not less than) 7.0 μg
+20. Vitamin E (as a-tocopherol compounds) IU per 100g. (not less than) 3.15 IU
+21. Sodium mg per 100 g. (not less than) 90 mg
+22. Potassium, mg per 100 g. (not less than) 370 mg
+23. Chloride, mg per 100 g. (not less than) 250 mg
+24. Calcium, mg per 100 g. (not less than) 230 mg
+25. Phosphorous, mg per 100 g. (not less than) 115 mg
+26. Magnesium, mg per 100 g. (not less than) 22 mg
+27. Iron, mg per 100 g. (not less than) 5.0 mg
+28. Iodine, μg per 100 g. (not less than) 20 μg
+29. Copper, μg per 100 g. (not less than) 280 μg
+
+
+
+¹Hkkx III—[k.M 4º Hkkjr dk jkti=k % vlk/kj.k 305
+
+30. Zinc, mg per 100 g. (not less than) and 2.5 mg
+not more than 5.0 mg
+
+31 Manganese, μg per 100g. (not less than) 20 μg
+32. Selenium, μg per 100 g. (not less than) 14 μg
+33. Bacterial count, per g. (not more than) 10,000
+34. Coliform count absent in 0.1 gram
+35. Yeast and mould count absent in 0.1 gram
+36. Salmonella and Shigella absent in 25 gram
+37. E. coli absent in 0.1 gram
+38. Staphylococcus aureas absent in 0.1 gram
+
+Premature/Low birth weight infant milk substitutes—
+Provided that the premature/low birth weight infant milk substitutes shall also meet the following
+
+requirement in addition to the requirements mentioned above:—
+1. Protein shall be 2.25 - 2.75 gram per 100 kcal
+2. Mineral contents shall not be less than 0.5 gram per 100 kcal. The Calcium: Phosphorous ratio
+
+shall be 2:1. The Sodium, Potassium and Chloride combined together shall be not less than 40 milli
+equivalent per Litre;
+
+3. Whey: Casein ratio shall be 60:40. Essential amino acids should include taurine, cystine, tyrosine
+and histidine;
+
+Lactose free infant milk substitute
+Lactose and sucrose free infant milk substitute
+Sucrose free infant milk substitute
+
+Provided that the lactose free or lactose and sucrose free or sucrose free infant milk substitutes shall
+also meet the following requirement in addition to the requirements mentioned in the standard, provided that
+in these three products edible vegetable oil may be used in place of milk fat and lecithin may be used as an
+emulsifier:—
+
+1. Soy protein-based, lactose-free formula shall have soy-protein and carbohydrate as glucose,
+dextrose, dextrin/maltodextrin, maltose and/or sucrose;
+
+2. Lactose-free cow's/buffalo's milk-based formulas shall have carbohydrate as glucose, dextrose,
+dextrin/maltodextrin, maltose and sucrose.
+
+Hypoallergenic infant milk substitutes
+Provided that the Hypoallergenic infant milk substitutes shall also meet the following requirement in
+
+addition to the requirements mentioned in the standard:—
+1. Protein shall be hydrolyzed whey or casein or;
+2. 100% free amino acids as a protein source;
+It shall be packed in hermetically sealed, clean and sound containers or in flexible pack made from
+
+film or combination or any of the substrate made of Board paper, polyethylene, polyester metallised film
+or in such a way to protect from deterioration. It shall be packed in nitrogen or a mixture of nitrogen and
+carbon dioxide."
+3. Milk-cereal based complementary food milk-cereal based complementary food commonly called as
+
+weaning food or supplementary food means foods based on milk, cereal and/or legumes (pulses), soyabean,
+millets, nuts and edible oil seeds, processed to low moisture content and so fragmented as to permit dilution
+with water, milk or other suitable medium.
+Milk-cereal based complementary food is intended to supplement the diet of infants after the age of six
+
+months.
+Milk cereal based complementary food are obtained from milk, variety of cereals, pulses, soyabean, millets,
+
+nuts and edible oil seeds after processing. It may contain edible vegetable oils, milk solid, various carbohydrates
+such as sucrose, dextrose, dextrins/ maltodextrin, maltose and lactose, calcium salts; phosphates and citrates and
+
+
+
+306 THE  GAZETTE  OF  INDIA  :  EXTRAORDINARY [PART III—SEC. 4]
+
+other nutritionally significant minerals and vitamins. It shall contain a minimum of 10 per cent milk protein by weight
+of the product. It shall also contain minimum 5 per cent milk fat by weight. It shall not contain hydrogenated fats
+containing trans-fatty acids. It may contain fungal alfa amylase upto a maximum extent of 0.025 percent by weight,
+fruits and vegetables, egg or egg products. It may also include amino acids such as lysine, methionine, taurine,
+carnitine etc.
+
+The source of Vitamin Compounds and Mineral Salts may be used from,—
+1. Calcium (Ca) - Calcium carbonate, Calcium phosphate tribasic, Calcium sulphate;
+2. Phosphorous (P) - Calcium phosphate tribasic;
+3. Chloride (Cl) - Sodium chloride;
+4. Iron (Fe) - Hydrogen reduced iron, Electrolytic iron;
+5. Magnesium (Mg) - Magnesium chloride, Magnesium oxide, Magnesium phosphate dibasic;
+6. Sodium (Na) - Sodium chloride;
+7. Zinc (Zn) - Zinc sulphate;
+
+Vitamins
+1. Vitamin A - Retinyl acetate, Retinyl palmitate, Retinyl   propionate;
+2. Provitamin A - Beta-carotene;
+3. Vitamin D - Vitamin D2 -Ergocalciferol, Vitamin D3 -Cholecalciferol, Cholecalciferol-cholesterol;
+4. Vitamin E - d-alpha-tocopherol, dl-alpha-tocopherol, d-alpha-tocopheryl acetate, dl-alpha-tocopheryl
+
+acetate, d-alpha-tocopheryl succinate, dl-alpha-tocopheryl succinate;
+5. Thiamine (Vitamin B1) - Thiamine chloride  hydrochloride, Thiamine mononitrate;
+6. Riboflavin (Vitamin B2) -Riboflavin, Riboflavin 5' -phosphate sodium;
+7. Niacin - Nicotinamide, Nicotinic acid;
+8. Vitamin B6  - Pyridoxine hydrochloride;
+9. Biotin (Vitamin H) - d-biotin;
+10. Folacin - Folic acid;
+11. Pantothenic acid - Calcium pantothenate, Panthenol;
+12. Vitamin B12  - Cyanocobalamin, Hydroxycobalamin;
+13. Vitamin K - Phytylmenaquinone;
+14. Vitamin C - Ascorbic acid, Sodium ascorbate, Calcium ascorbate, Ascorbyl-6-palmitate;
+15. Choline - Choline bitartrate, Choline chloride;
+16. Inositol;
+17. Selenium- Sodium selenite.
+
+It shall be in the form of powder, small granules or flakes, free from lumps and shall be uniform in appearance.
+It shall be free from dirt and extraneous matter and free from preservatives and added colour and flavour. It
+
+shall be free from any material, which is harmful to human health.
+It may contain the following additives, —
+
+Emulsifiers Maximum level in 100 gm of the product on a dry weight
+basis
+
+Lecithin 1.5 gms
+Mono and Diglycerides 1.5 gms
+
+PH - adjusting agents
+Sodium hydrogen carbonate
+Sodium carbonate
+
+
+
+¹Hkkx III—[k.M 4º Hkkjr dk jkti=k % vlk/kj.k 307
+
+Sodium Citrate
+
+Potassium hydrogen Carbonate
+
+Potassium Carbonate Limited by good manufacturing practice within the limit for
+
+Potassium Citrate sodium
+
+Sodium Hydroxide
+
+Calcium Hydroxide
+
+Potassium Hydroxide
+
+L (+) Lactic Acid
+
+Citric Acid
+
+Antioxidants
+
+Mixed tocopherols concentrate 300 mg /kg fat, singly or in combination
+
+∞- Tocopherol
+
+L-Ascorbyl Palmitate 200mg / kg fat
+
+It shall conform to the following requirements, namely:—
+
+1. Moisture, per cent by weight (not more than) 5.0
+
+2. Total protein, per cent by weight (not less than) 15.0
+
+3. Fat, per cent by weight (not less than) 7.5
+
+4. Total Carbohydrate, per cent by weight (not less than) 55.0
+
+5. Total ash, per cent by weight (not more than) 5.0
+
+6. Ash insoluble in dilute Hydrochloric acid, per cent by weight (not more than) 0.1
+
+7. Crude fibre (on dry basis) per cent by weight (not more than) 1.0
+
+8. Vitamin A (as retinol) μg per 100 g. (not less than) 350 μg
+
+9. Added Vitamin D, μg per 100 g. (expressed as Cholecalciferol or Ergocalciferol (not less than) 5 μg
+
+10. Vitamin C, mg per 100 g. (not less than) 25 mg
+
+11. Thiamine (as hydrochloride), mg per 100 g. (not less than) 0.5 mg
+
+12. Riboflavin, mg per 100 g. (not less than) 0.3 mg
+
+13. Niacin, mg per 100 g. (not less than) 3.0 mg
+
+14. Folic acid μg per 100 g. (not less than) 20 μg
+
+15. Iron, mg per 100 g. (not less than) 5.0 mg
+
+16. Zinc mg per 100 g. (not less than) 2.5 mg
+and not more than 5.0 mg
+
+17.  Bacterial count, per g. (not more than) 10,000
+
+18. Coliform count absent in 0.1 gram
+
+19. Yeast and mould count absent in 0.1 gram
+
+20. Salmonella and Shigella absent in 25 gram
+
+21. E. coli absent in 0.1 gram
+
+22. Staphylococcus aureas absent in 0.1 gram
+
+It shall be packed in hermetically sealed, clean and sound containers or in flexible pack made from film
+or combination or any of the substrate made of Board paper, polyethylene, polyester metallised film or in such
+a way to protect from deterioration.
+
+
+
+308 THE  GAZETTE  OF  INDIA  :  EXTRAORDINARY [PART III—SEC. 4]
+
+4. Processed cereal based complementary food commonly called as weaning food or supplementary food
+means foods based on cereal and/or legumes (pulses), soyabean, millets, nuts and edible oil seeds, processed to low
+moisture content and so fragmented as to permit dilution with water, milk or other suitable medium.
+
+Processed cereal based complementary food are intended to supplement the diet of infants after the age of six
+months and up to the age of two years.
+
+Processed cereal based complementary food are obtained from variety of cereals, pulses, soyabean, millets,
+nuts and edible oil seeds after processing. It shall contain milled cereal and legumes combined not less than 75
+percent. Where the product is intended to be mixed with water before consumption, the minimum content of protein
+shall not be less than 15% on a dry weight basis and the PER shall not be less than 70% of that of casein. The sodium
+content of the products shall not exceed 100 mg/100 gram of the ready-to-eat product.
+
+Hydrogenated fats containing trans-fatty acids shall not be added to the products. It may also contain
+following ingredients: - protein concentrates, essential amino acids (only natural L forms of amino acids shall be
+used), iodized salt; milk and milk products; eggs; edible vegetable oils and fats; fruits and vegetables; various
+carbohydrates such as sucrose, dextrose, dextrin, maltose dextrin, lactose, honey, corn syrup; malt; potatoes.
+
+The source of Vitamin Compounds and Mineral Salts may be used from,—
+1. Calcium (Ca) - Calcium carbonate, Calcium phosphate tribasic, Calcium sulphate;
+2. Phosphorous (P) - Calcium phosphate tribasic, Phosphoric acid;
+3. Chloride (Cl) - Sodium chloride, Hydrochloric acid;
+4. Iron (Fe) - Hydrogen reduced iron, Electrolytic iron;
+5. Sodium (Na) - Sodium chloride;
+6. Zinc (Zn) - Zinc acetate, Zinc chloride, Zinc oxide, Zinc sulphate;
+
+Vitamins
+1. Vitamin A - Retinyl acetate, Retinyl palmitate, Retinyl propionate;
+2. Provitamin A - Beta-carotene;
+3. Vitamin D - Vitamin D2 - Ergocalciferol, Vitamin D3 - Cholecalciferol, Cholecalciferol-cholesterol;
+4. Vitamin E - d-alpha-tocopherol, dl-alpha-tocopherol, d-alpha-tocopheryl acetate, dl-alpha-
+
+tocopheryl acetate, d-alpha-tocopheryl succinate, dl-alpha-tocopheryl succinate;
+5. Thiamine (Vitamin B1) - Thiamine chloride hydrochloride, Thiamine mononitrate;
+6. Riboflavin (Vitamin B2) - Riboflavin, Riboflavin 5' -phosphate sodium;
+7. Niacin - Nicotinamide, Nicotinic acid;
+8. Vitamin B6  - Pyridoxine hydrochloride;
+9. Biotin (Vitamin H) - d-biotin;
+10. Folacin - Folic acid;
+11. Pantothenic acid - Calcium pantothenate, Panthenol;
+12. Vitamin B12  - Cyanocobalamin, Hydroxycobalamin;
+13. Vitamin K - Phytylmenaquinone;
+14. Vitamin C - Ascorbic acid, Sodium ascorbate, Calcium ascorbate, Ascorbyl-6-palmitate;
+15. Choline - Choline bitartrate, Choline chloride;
+16. Inositol;
+17. Selenium- Sodium selenite.
+
+It shall be in the form of powder, small granules or flakes, free from lumps and shall be uniform in appearance.
+All ingredients, including optional ingredients, shall be clean, safe, suitable and of good quality. It shall be
+
+free from preservatives, added colour and flavour.
+It may contain the following food additives:—
+
+
+
+¹Hkkx III—[k.M 4º Hkkjr dk jkti=k % vlk/kj.k 309
+
+Name of the Food Additives Maximum Level in a 100 g of Product on a dry weight basis
+
+Emulsifiers
+Lecithin 1.5 gram
+Mono and Diglycerides 1.5 gram
+
+pH Adjusting Agents
+Sodium hydrogen carbonate Limited  by  good  manufacturing  practice  and within the limits for
+
+sodium
+
+Potassium hydrogen carbonate Limited by good manufacturing practice
+Calcium carbonate}
+L(+) lactic acid 1.5 gm
+Citric acid 2.5 gm
+
+Antioxidants
+Mixed tocopherols concentrate
+Alpha-tocopherol 300 mg/kg fat, singly or in combination
+
+L-Ascorbyl palmitate 200 mg/kg fat
+L-Ascorbic  acid  and  its  sodium  and 50 mg, expressed as ascorbic acid and within limits for sodium
+potassium salts
+
+Enzymes
+Malt carbohydrates Limited by good manufacturing practice
+
+Leavening Agents
+Ammonium carbonate}
+Ammonium hydrogen carbonate} Limited by good manufacturing practice
+
+It shall also conform to the following requirements namely:—
+1. Moisture, per cent by weight (not more than) 4.0
+2. Total protein, per cent by weight (not less than) 15.0
+3. Total Carbohydrate, per cent by weight (not less than) 55.0
+4. Total ash, per cent by weight (not more than) 5.0
+5. Ash insoluble in dilute Hydrochloric acid, per cent by weight (not more than) 0.1 0.1
+6. Crude fibre (on dry basis) per cent by weight (not more than) 1.0
+7. Vitamin A (as retinol) μg per 100 g. (not less than) 350 μg
+8. Added Vitamin D, μg per 100 g. (expressed as Cholecalciferol or Ergocalciferol (not less than) 5 μg
+9. Vitamin C, mg per 100 g. (not less than) 25 mg
+10. Thiamine (as hydrochloride), mg per 100 g. (not less than) 0.5 mg
+11. Riboflavin, mg per 100 g. (not less than) 0.3 mg
+12. Niacin, mg per 100 g. (not less than) 3.0 mg
+13. Folic acid μg per 100 g. (not less than) 20.0 μg
+14. Iron, mg per 100 g. (not less than) 5.0 mg
+15. Zinc mg per 100 g. (not less than) 2.5 mg
+
+and not more than 5.0 mg
+16. Bacterial count, per g. (not more than) 10,000
+17. Coliform count absent in 0.1 gram
+18. Yeast and mould count absent in 0.1 gram
+
+
+
+310 THE  GAZETTE  OF  INDIA  :  EXTRAORDINARY [PART III—SEC. 4]
+
+19. Salmonella and Shigella absent in 25 gram
+20. E. coli absent in 0.1 gram
+21. Staphylococcus aureas absent in 0.1 gram
+It shall be packed in hermetically sealed clean and sound containers or in flexible pack made from film or
+
+combination of any or the substrate made of board paper, polyethylene, polyester, metalised film or aluminum foil in
+such a way to protect from deterioration."
+
+5. Follow-Up Formula-Complementary Food" means the product prepared by spray drying of the milk of cow
+or buffalos or mixture thereof. It may contain vegetable protein. Follow-up formula based on milk shall be prepared
+from ingredients mentioned below except that a minimum of 3 gram per 100 available Calories (or 0.7 gram per 100
+kilojoules) of protein shall be derived from whole or skimmed milk as such, or with minor modification that does not
+substantially impair the vitamin or mineral content of the milk and which represents a minimum of 90% of the total
+protein.
+
+Follow-up formula for use as a liquid part of the complementary diet for infants after the age of six months and
+up to the age of two years when prepared in accordance with the instructions for use, 100 ml of the ready-for-
+consumption product shall provide not less than 60 kcal (or 250 kJ) and not more than 85 kcal (or 355 kJ).
+
+Follow-up formula shall contain the following nutrients indicated below,
+(1) Protein - Not less than 3.0 gram per 100 available calories (or 0.7 gram per 100 available kilojoules).
+
+Not more than 5.5 g per 100 available calories (or 1.3 g per 100 available kilojoules).
+(Protein shall be of nutritional quality equivalent to that of casein or a greater quantity of other protein in
+
+inverse proportion to its nutritional quality. The quality of the protein shall not be less than 85% of that of casein).
+Essential amino acids may be added to follow-up formula to improve its nutritional value. Only L forms of
+
+amino acids shall be used.
+(2) Fat - Not less than 4 g per 100 Calories (0.93 gram per 100 available kilojoules)
+
+Not more than 6 gram per 100 calories (1.4 gram per 100 available kilojoules)
+Linoleic acid (in the form of glyceride) - Not less than 310 mg
+
+(per 100 Calories or 74.09 mg per 100 available Kj)
+The products shall contain nutritionally available carbohydrates suitable for the feeding of the older
+
+infant and young child in such quantities as to adjust the product to the energy density in accordance with
+the requirements given above.
+
+It may also contain other nutrients when required to ensure that the product is suitable to form part of
+a mixed feeding scheme intended for use after six months of age. When any of these nutrients is added, the
+food shall contain not less than Recommended Dietary Allowances (RDA) amounts of these nutrients.
+
+The source of Mineral Salts and Vitamin Compounds may be used from, —
+1. Calcium (Ca)-Calcium carbonate, Calcium chloride, Calcium citrate, Calcium phosphate monobasic,
+
+Calcium phosphate dibasic, Calcium phosphate tribasic;
+2. Phosphorous (P)- Calcium phosphate monobasic, Calcium phosphate dibasic, Calcium phosphate
+
+tribasic, Magnesium phosphate dibasic, Potassium phosphate dibasic;
+3. Chloride (Cl)-Calcium chloride, Choline chloride, Magnesium chloride, Manganese chloride,
+
+Sodium chloride, Sodium chloride iodized;
+4. Iron (Fe)- Ferrous citrate Ferrous lactate, Ferrous sulphate, Ferric pyrophosphate;
+5. Magnesium (Mg)- Magnesium chloride, Magnesium oxide, Magnesium phosphate dibasic;
+6. Sodium (Na)- Sodium bicarbonate, Sodium chloride, Sodium chloride iodized, Sodium citrate,
+
+Sodium phosphate monobasic;
+7. Potassium (K)- Potassium phosphate dibasic;
+8. Copper (Cu)- Cupric citrate, Cupric sulphate;
+9. Iodine (I)-Potassium iodide, Sodium iodide;
+
+
+
+¹Hkkx III—[k.M 4º Hkkjr dk jkti=k % vlk/kj.k 311
+
+10. Zinc (Zn)- Zinc sulphate;
+
+11. Source of Manganese (Mn)- Manganese chloride, Manganese sulphate.
+
+Vitamins
+
+1. Vitamin A - Retinyl acetate, Retinyl palmitate, Retinyl propionate;
+
+2. Provitamin A - Beta-carotene;
+
+3. Vitamin D - Vitamin D2 - Ergocalciferol, Vitamin D3 - Cholecalciferol, Cholecalciferol-cholesterol;
+
+4. VitaminE-d-alpha-tocopherol, dl-alpha-tocopherol, d-alpha-tocopheryl acetate, dl-alpha-tocopheryl
+acetate, d-alpha-tocopheryl succinate, dl-alpha-tocopheryl succinate;
+
+5. Thiamine (Vitamin B1) - Thiamine chloride hydrochloride, Thiamine mononitrate;
+
+6. Riboflavin (Vitamin B2) - Riboflavin, Riboflavin 5' -phosphate sodium;
+
+7. Niacin-Nicotinamide, Nicotinic acid;
+
+8. Vitamin B6  - Pyridoxine hydrochloride;
+
+9. Biotin (Vitamin H) - d-biotin;
+
+10. Folacin - Folic acid;
+
+11. Pantothenic acid - Calcium pantothenate, Panthenol;
+
+12. Vitamin B12  - Cyanocobalamin, Hydroxycobalamin;
+
+13. Vitamin K - Phytylmenaquinone;
+
+14. Vitamin C - Ascorbic acid, Sodium ascorbate, Calcium ascorbate, Ascorbyl-6-palmitate;
+
+15. Choline - Choline bitartrate, Choline chloride;
+
+16. Inositol;
+
+17. Selenium - Sodium selenite.
+
+The product shall be free of lumps and shall be uniform in appearance. It shall be free from added starch and
+added colour and flavour. It shall not have rancid taste and musty odour.
+
+It may contain the following additives, —
+
+Maximum  Level  in  100  ml  of  Product Ready-for-Consumption
+
+pH-Adjusting Agents
+
+Sodium hydrogen carbonate
+Sodium carbonate
+Sodium citrate
+Potassium hydrogen carbonate
+Potassium carbonate
+Potassium citrate Limited   by   good Manufacturing   Practice within the limit for
+Sodium hydroxide sodium
+Calcium hydorxide
+Potassium hydroxide
+L(+) Lactic acid
+Citric acid
+
+Antioxidants
+
+Mixed tocopherols concentrate
+
+α - Tocopherol 3 mg singly or in combination
+
+L-Ascorbyl palmitate 5 mg singly or in combination.
+
+ 
+
+ 
+
+
+
+312 THE  GAZETTE  OF  INDIA  :  EXTRAORDINARY [PART III—SEC. 4]
+
+It shall also conform to the following requirements,—
+
+S. No. Characteristics Requirements
+
+1. Moisture, per cent by weight (not more than) 4.5
+2. Total milk protein, per cent by weight (not less than) and 13.5
+
+(not more than) 24.75
+3. Total fat, per cent by weight (not less than) and 18.0
+
+(not more than) 27.0
+Linoleate per 100 gm (not less than) 1.398
+
+4. Total ash, per cent by weight (not more than) 8.5
+5. Ash insoluble in dilute Hydrochloric acid, per cent by weight (not more than) 0.1
+6. Solubility:
+
+Solubility Index maximum 2.0 ml.
+Solubility per cent by weight (not less than) 98.5
+
+7. Vitamin A (as retinol) μg per 100 g. (not less than) 350 μg
+8. Added Vitamin D (expressed as Cholecalciferol or Ergocalciferol)
+
+μg per 100 g. (not less than) 4.5 μg
+9. Vitamin C, mg per 100 g. (not less than) 36 mg
+10. Thiamin, mcg per 100 g. (not less than) 180 μg
+11. Riboflavin, μg per 100 g. (not less than) 270 μg
+12. Niacin, μg per 100 g. (not less than) 1125μg
+13. Pyridoxine μg per 100 g. (not less than) 202.50 μg
+14. Folic acid, μg per 100 g. (not less than) 20.0 μg
+15. Pantothenic acid, mg per 100 g. (not less than) 1.35 mg
+16. Vitamin B12, μg per 100 g. (not less than) 0.675μg
+17. Choline, mg per 100 g. (not less than) 32 mg
+18. Vitamin K μg per 100 g. (not less than) 18μg
+19. Biotin, μg per 100 g. (not less than) 6.75μg
+20. Vitamin E (as a- tocopherol compounds) I.U. per 100g (not less than) 3.15 IU
+21. Sodium, mg per 100 g. (not less than) 90 mg
+22. Potassium, mg per 100 g. (not less than) 360 mg
+23. Chloride, mg per 100 g. (not less than) 247.50 mg
+24. Calcium, mg per 100 g. (not less than) 405 mg
+25. Phosphorous, mg per 100 g. (not less than) 270 mg
+26. Magnesium, mg per 100 g. (not less than) 27 mg
+27. Iron, mg per 100 g. (not less than) 5 mg
+28. Iodine, μg per 100 g. (not less than) 22.50μg
+29. Copper, μg per 100 g. (not less than) 280μg
+30. Zinc, mg per 100 g. (not less than) and 2.5 mg
+
+(not more than) 5.0 mg
+31. Manganese, μg per 100 g. (not less than) 20μg
+32. Selenium, μg per 100 g. (not less than) 14μg
+33. Bacterial count, per g. (not more than) 10,000
+34. Coliform count absent in 0.1gram
+35. Yeast and mould count absent in 0.1gram
+36. Salmonella and Shigella absent in 25 gram
+37. E. coli absent in 0.1gram
+38. Staphylococcus aureas absent in 0.1gram
+
+
+
+¹Hkkx III—[k.M 4º Hkkjr dk jkti=k % vlk/kj.k 313
+
+It shall be packed in hermetically sealed, clean and sound containers or in flexible pack made from film or
+combination or any of the substrate made of Board paper, polyethylene, polyester metallised film or in such a way
+to protect from deterioration. It shall be packed in nitrogen or a mixture of nitrogen and carbon dioxide.
+
+2.1.10: BUTTER, GHEE & MILK FATS
+1. Butter means the fatty product derived exclusively from milk of Cow and/or Buffalo or its products principally
+
+in the form of an emulsion of the type water-in-oil. The product may be with or without added common salt and
+starter cultures of harmless lactic acid and / or flavour producing bacteria. Table butter shall be obtained from
+pasteurised milk and/ or other milk products which have undergone adequate heat treatment to ensure microbial
+safety. It shall be free from animal, body fat, vegetable oil and fat, mineral oil and added flavour. It shall have pleasant
+taste and flavour free from off flavour and rancidity. It may contain food additives permitted in these Regulations
+including Appendix A. It shall conform to the microbiological requirements prescribed in Appendix B.
+
+Provided that where butter is sold or offered for sale without any indication as to whether it is table or desi
+butter, the standards of table butter shall apply.
+
+It shall conform to the following requirements:
+
+Product Moisture Milk Fat Milk solids not Fat Commonsalt
+
+Table Not more than Not less than Not more than 1.5 Not more than 3.0
+Butter 16.0 percent m/m 80.0 percent m/m percent m/m percent m/m
+Desi - Not less than
+Cooking
+Butter 76.0 percent m/m - —
+
+2. Ghee means the pure clarified fat derived solely from milk or curd or from desi (cooking) butter or from cream
+to which no colouring matter or preservative has been added. The standards of quality of ghee produced in a State
+or Union Territory specified in column 2 of the Table below shall be as specified against the said State or Union
+Territory in the corresponding Columns 3,4,5 and 6 of the said Table.
+
+S. Name of the State/ Butyro Minimum Percentage of
+No. Union Territory Refractometer Reichert FFA as oleic Moisture (Max.)
+
+reading at 400C  Value acid (max.)
+
+(1) (2) (3) (4) (5) (6)
+
+1. Andhra Pradesh 40.0 to 43.0 24 3 0.5
+2. Andaman & Nicobar Islands 41.0 to 44.0 24 3 0.5
+3. Arunachal Pradesh 40.0 to 43.0 26 3 0.5
+4. Assam 40.0 to 43.0 26 3 0.5
+5. Bihar 40.0 to 43.0 28 3 0.5
+6. Chandigarh 40.0 to 43.0 28 3 0.5
+7. Chattisgarh 40.0 to 44.0 26 3 0.5
+8. Dadra and Nagar haveli 40.0 to 43.0 24 3 0.5
+9. Delhi 40.0 to 43.0 28 3 0.5
+10. Goa 40.0 to 43.0 26 3 0.5
+11. Daman & Diu 40.0 to 43.5 24 3 0.5
+12. Gujarat
+
+a)  Areas other than cotton 40.0 to 43.5 24 3 0.5
+tract areas
+
+b) Cotton tract areas 41.5 to 45.0 21 3 0.5
+
+
+
+314 THE  GAZETTE  OF  INDIA  :  EXTRAORDINARY [PART III—SEC. 4]
+
+13. Haryana
+a) Areas other than cotton 40.0 to 43.0 28 3 0.5
+
+tract areas
+b) Cotton tract areas 40.0 to 43.0 26 3 0.5
+
+14. Himachal Pradesh 40.0 to 43.0 26 3 0.5
+15. Jammu & Kashmir 40.0 to 43.0 26 3 0.5
+16. Jharkhand 40.0 to 43.0 28 3 0.5
+17. Karnataka
+
+a) Areas other than Belgaum district 40.0 to 43.0 24 3 0.5
+b) Belgaum district 40.0 to 44.0 26 3 0.5
+
+18. Kerela 40.0 to 43.0 26 3 0.5
+19. Lakshwadeep 40.0 to 43.0 26 3 0.5
+20. Madhya Pradesh
+
+a) Areas other than cotton 40.0 to 44.0 26 3 0.5
+tract areas
+
+b) Cotton tract areas 41.5 to 45.0 21 3 0.5
+21. Maharashtra
+
+a) Areas other than cotton 40.0 to 43.0 26 3 0.5
+tract areas
+
+b) Cotton tract areas 41.5 to 45.0 21 3 0.5
+22. Manipur 40.0 to 43.0 26 3 0.5
+23. Meghalya 40.0 to 43.0 26 3 0.5
+24. Mizoram 40.0 to 43.0 26 3 0.5
+25. Nagaland 40.0 to 43.0 26 3 0.5
+26. Orisssa 40.0 to 43.0 26 3 0.5
+27. Pondicherry 40.0 to 44.0 26 3 0.5
+28. Punjab 40.0 to 43.0 28 3 0.5
+29. Rajasthan
+
+a) Areas other than 40.0 to 43.0 26 3 0.5
+Jodhpur District
+
+b) Jodhpur district 41.5 to 45.0 21 3 0.5
+30. Tamil Nadu 41.0 to 44.0 24 3 0.5
+31. Tripura 40.0 to 43.0 26 3 0.5
+32. Uttar Pradesh 40.0 to 43.0 26 3 0.5
+33. Uttarakhand 40.0 to 43.0 26 3 0.5
+34. West Bengal
+
+a) Areas other than Bishnupur 40.0 to 43.0 28 3 0.5
+sub division
+
+b) Bishnupur sub division 41.5 to 45.0 21 3 0.5
+34. Sikkim 40.0 to 43.0 28 3 0.5
+
+(Baudouin test shall be negative)
+Explanation.-By cotton tract is meant the areas in the States where cotton seed is extensively fed to the cattle
+
+and so notified by the State Government concerned.
+
+(1) (2) (3) (4) (5) (6)
+
+
+
+¹Hkkx III—[k.M 4º Hkkjr dk jkti=k % vlk/kj.k 315
+
+3. Milkfat / Butter oil and Anhydrous Milk fat / Anhydrous Butter oil means the fatty products derived
+exclusively from milk and/ or products obtained from milk by means of process which result in almost total removal
+of water and milk solids not fat. It shall have pleasant taste and flavour free from off odour and rancidity. It shall be
+free from vegetable oil/ fat, animal body fat, mineral oil, added flavour and any other substance foreign to milk. It may
+contain food additives permitted in these regulations including Appendix A. It shall conform to the microbiological
+requirements prescribed in Appendix B. It shall conform to the following requirements:—
+
+Requirements Milk fat/Butter Oil Anhydrous milk fat/ Anhydrous Butter Oil
+
+(i) B.R reading at 40°C 40-44 40-44
+(ii) Moisture m/m Not more than 0.4 percent Not more than 0.1 percent
+(iii) Milk Fat m/m Not less than 99.6 percent Not less than 99.8 percent
+(iv) Reichert Value Not less than 24 Not less than 24
+(v) F.F.A as oleic acid Not more than 0.4 percent Not more than 0.3 percent
+(vi) Peroxide Value (milli eqvt of Not more than 0.6 percent Not more than 0.3 percent
+
+Oxygen/ Kg fat)
+(vii) Boudouins Test Negative Negative
+
+2.1.11: CHAKKA AND SHRIKHAND
+1. Chakka-means a white to pale yellow semi-solid product of good texture and uniform consistency obtained
+
+by draining off the whey from the Yoghurt obtained by the lactic fermentation of cow's milk, buffalo's milk, skimmed
+milk and recombined or standardised milk which has been subjected to minimum heat treatment equivalent to that of
+pasteurisation. It shall have pleasant Yoghurt/Dahi like flavour. It shall not contain any ingredient foreign to milk. It
+shall be free from mouldness and free from signs of fat or water seepage or both. It shall be smooth and it shall not
+appear dry. It shall not contain extraneous colour and flavours. It shall conform to the following requirements,
+namely :—
+
+Requirements Chakka Skimmed Milk Full Cream
+Chakka Chakka
+
+1. Total solids, per cent by weight Min. 30 Min.20 Min.28
+2. Milk fat (on dry basis) per cent by weight Min.33 Max. 5 Min. 38
+3. Milk protein ( on dry basis) per cent by weight Min.30 Min.60 Min.30
+4. Titrable acidity ( as lactic acid) percent by Weight Max.2.5 Max.2.5 Max.2.5
+5. Total Ash ( on dry basis) percent by weight Max.3.5 Max.5.0 Max. 3.5;
+
+Chakka when sold without any indication shall conform to the standards of Chakka.
+2. Shrikhand-means the product obtained from chakka or Skimmed Milk Chakka to which milk fat is added. It
+
+may contain fruits, nuts, sugar, cardamom, saffron and other spices. It shall not contain any added colouring and
+artificial flavouring substances. It shall conform to the following specifications, namely:—
+
+Requirements Shrikhand Full Cream Shrikhand
+
+1. Total solids, per cent by weight Not less than…58 Not less than…58
+2. Milk fat (on dry basis) per cent by weight Not less than…8.5 Not less than…10
+3. Milk protein ( on dry basis) per cent by weight Not less than…9 Not less than…7
+
+(for Fruit Shrikhand- Not less than……6.0)
+4. Titrable acidity ( as lactic acid) percent by weight Not more than ….1.4 Not more than ….1.4
+5. Sugar (sucrose)( on dry basis) per cent by weight Not more than… 72.5 Not more than… 72.5
+6. Total Ash ( on dry basis) percent by
+
+weight Not more than ….0.9 Not more than ….0.9.
+
+
+
+316 THE  GAZETTE  OF  INDIA  :  EXTRAORDINARY [PART III—SEC. 4]
+
+In case of Fruits Shrikhand it shall contain Milk fat (on dry basis) per cent by weight... Not less than 7.0 and
+Milk Protein (on dry basis) per cent by weight... Not less than 9.0.
+
+2.1.12: FERMENTED MILK PRODUCTS
+
+1.Yoghurt means a coagulated product obtained from pasteurised or boiled milk or concentrated milk, pasteurised
+skimmed milk and /or pasteurised cream or a mixture of two or more of these products by lactic acid fermentation
+through the action of Lactobacillus bulgaricus and Steptococcus thermophilus. It may also contain cultures of
+Bifidobacterium bifidus and Lactobacillus acidophilus and other cultures of suitable lactic acid producing harmless
+bacteria and if added a declaration to this effect shall be made on the label. The microorganisms in the final product
+must be viable and abundant. It may contain milk powder, skimmed milk powder, unfermented buttermilk, concentrated
+whey, whey powder, whey protein, whey protein concentrate, water soluble milk proteins, edible casein, and caseinates
+manufactured from pasteurised products. It may also contain sugar, corn syrup or glucose syrup in sweetened,
+flavoured and fruit  yoghurt or fruits in fruits yoghurt. It shall have smooth surface and thick consistency without
+separation of whey. It shall be free from vegetable oil/ fat, animal body fat, mineral oil and any other substance
+foreign to milk. The product may contain food additives permitted in these regulation including Appendix A. It shall
+conform to the microbiological requirements prescribed in Appendix B. It shall conform to the following
+requirements:—
+
+Product Milk Fat Milk solids not fat Milk protein Sugar
+
+(i) Yoghurt Not less than 3.0 Not less than 8.5 Not less than 3.2 -
+percent m/m percent m/m percent m/m
+
+(ii) Partly Not less than 0.5 Not less than 8.5 Not less than 3.2 -
+skimmed percent m/m & percent m/m percent m/m
+Yoghurt Not more than
+
+3.0 percent m/m
+
+(iii) Skimmed Not more than Not less than 8.5 Not less than 3.2 -
+Yoghurt 0.5 percent m/m percent m/m percent m/m
+
+(iv) Sweetened Not less than 3.0 Not less than 8.5 Not less than 3.2 Not less than 6.0
+Flavoured percent m/m percent m/m percent m/m percent m/m
+Yoghurt
+
+(v) Fruit Not less than 1.5 Not less than 8.5 Not less than 2.6 Not less than 6.0
+Yoghurt percent m/m percent m/m percent m/m percent m/m
+
+Provided that Titrable acidity as lactic acid shall not be less than 0.85 percent and not more than 1.2 percent.
+The specific lactic acid producing bacterial count per gram shall not be less than 10,00,000. Provided further that the
+type of Yoghurt shall be clearly indicated on the label otherwise standards of plain Yoghurt shall apply. The Yoghurt
+subjected to heat treatment after fermentation at temperature not less than 65 degree C shall be labelled as Thermised
+or Heat Treated Yoghurt and shall conform to the above parameters except the minimum requirement of specific
+lactic acid producing count per gram.
+
+2.1.13: WHEY PRODUCTS
+
+1. Whey Powder means the product obtained by spray or roller drying sweet whey or acid whey from which
+major portion of milk fat has been removed. Sweet Whey means the fluid separated from the curd after the coagulation
+of milk, cream, skimmed milk or buttermilk in the manufacture of cheese, casein or similar products, principally with
+non-animal rennet type enzymes.
+
+Acid Whey is obtained after coagulation of milk, cream, skimmed milk or buttermilk, principally with acids of
+the types used for manufacture of edible acid casein, chhana, paneer, or fresh cheese. It shall be of uniform colour
+with pleasant taste and flavour free from off flavour and rancidity. It may contain food additives permitted in these
+regulation including Appendix A. It shall conform to the microbiological requirements prescribed in Appendix B. It
+shall conform to the following requirements:—
+
+
+
+¹Hkkx III—[k.M 4º Hkkjr dk jkti=k % vlk/kj.k 317
+
+Requirements Whey Powder Acid Whey Powder
+
+(i) Moisture Not more than 5.0 percent Not more than 4.5 percent
+(ii) Milk Fat Not more than 2.0 percent m/m Not more than 2.0 percent m/m
+(iii) Milk Protein (N x 6.38) Not less than 10.0 percent m/m Not less than 7.0 percent m/m
+(iv) Total Ash Not more than 9.5 percent m/m Not more than 15.0 percent m/m
+(v) pH (in 10.0% solution) Not less than 5.1 Not more than 5.1
+(vi) Lactose content Not less than 61.0 percent m/m Not less than 61.0 percent m/m
+
+expressed as anhydrous
+Lactose
+
+Note: (i) Although the powders may contain both anhydrous lactose and lactose monohydrates, the lactose
+content is expressed as anhydrous lactose.
+
+(ii) 100 parts of lactose monohydrate contain 95 parts of anhydrous lactose.
+
+2.1.14: EDIBLE CASEIN PRODUCTS
+1. Edible Casein Products mean the products obtained by separating, washing and drying the coagulum of
+
+skimmed milk.
+2. Edible acid casein means the product obtained by separating, washing and drying the acid precipitated
+
+coagulum of skimmed milk.
+3. Edible non-animal rennet casein means the product obtained after washing and drying the coagulum
+
+remaining after separating the whey from the skimmed milk which has been coagulated by non-animal rennet or by
+other coagulating enzymes
+
+4. Edible caseinate means the dry product obtained by reaction of edible casein or fresh casein curd with food
+grade neutralising agents and which have been subjected to an appropriate heat treatment. It shall be qualified by
+the name of the cation and the drying process used (Spray or Roller dried).
+
+The products shall be white to pale cream or have greenish tinge; free from lumps and any unpleasant foreign
+flavour, it may contain food additives permitted in these regulations including Appendix A. It shall conform to the
+microbiological requirements prescribed in Appendix B. It shall conform to the following requirements:—
+
+Requirements Non-animal rennet Casein Acid Casein Caseinate
+
+(i) Moisture Not more than 12.0 percent m/m Not more than 12.0 percent m/m Not more than 8.0 percent m/m
+(ii) Milk Fat Not more than 2.0 percent m/m Not more than 2.0 percent m/m Not more than 2.0 percent m/m
+
+(iii) Milk Protein Not less than 84.0 percent m/m Not less than 90.0 percent m/m Not less than 88.0 percent mm
+(Nx6.38) on dry
+weight basis
+
+(iv) Casein in Protein Not less than 95.0 percent m/m Not less than 95.0 percent m/m Not less than 95.0 percent m/m
+(v) Ash including P2O5 Not less than 7.5 percent m/m Not more than 2.5 percent m/m —
+
+(vi) Lactose Not more than 1.0 percent m/m Not more than 1.0 percent m/m Not more than 1.0 percent m/m
+
+(vii) Free fatty Acid - Not more than 0.27 percent -
+ml/0.1N NaOH/gm
+
+(viii) pH Value in 10% - - Not more than 8.0
+solution
+
+2.2: FATS, OILS AND FAT EMULSIONS
+
+2.2.1 OILS:
+1. Coconut oil (naryal ka tel) means the oil expressed from copra obtained from the kernel of Cocos mucifera
+
+nuts. It shall be clear and free from rancidity, suspended or other foreign matter, separated water, added colouring or
+flavouring substances, or mineral oil. It shall conform to the following standards:—
+
+
+
+318 THE  GAZETTE  OF  INDIA  :  EXTRAORDINARY [PART III—SEC. 4]
+
+Butyro-refractometer
+reading at 40oC. 34.0 to 35.5
+
+OR
+Refractive Index at 40oC 1.4481-1.4491
+Saponification value Not less than 250
+Iodine value 7.5 to 10.
+Polenske Value Not less than 13
+Unsaponifiable matter Not more than 1.0 per cent.
+Acid value Not more than 6.0.
+Test for argemone oil shall be negative.
+However, it may contain food additives permitted in these regulations and appendices
+Further, if the oil is obtained by the method of solvent extraction and the oil imported into India whether
+
+obtained by solvent extraction or otherwise, it shall be supplied for human consumption only after refining and shall
+conform to the standards laid down under regulation 2.2.1 (16). The oil so refined shall not contain Hexane more than
+5.00 ppm.
+
+2. Cotton seed oil (binola ka tel) means the oil extracted from clean, sound delinted and decorticated cotton
+seeds (genus Gossypium). It shall be refined. It shall be clear, free from rancidity, suspended or other foreign matter,
+separated water, added colouring or flavouring substances or mineral oil. It shall conform to the following standards:—
+
+Butyro-refractometer
+reading at 40oC.   55.6 to 60.2
+
+OR
+Refractive Index at 40oC 1.4630-1.4660
+Saponification value 190 to 198
+Iodine value 98 to 112.
+Unsaponifiable matter Not more than 1.5 per cent.
+Acid value Not more than 0.50
+There shall be no turbidity after keeping the filtered   sample at 30oC for 24 hours
+Bellier Test (Turbidity temperature- 19.0 oC -21.0 oC
+Acetic acid method)
+Test for Argemone oil shall be negative
+However, it may contain food additives permitted in these regulations and appendices
+Further, if the oil is obtained by the method of solvent extraction and the oil imported into India whether
+
+obtained by solvent extraction or otherwise, it shall be supplied for human consumption only after refining and shall
+conform to the standards laid down under regulation 2.2.1 (16). the oil so refined shall not contain hexane more than
+5.00 ppm.
+
+3. Groundnut oil (moongh-phali-ka tel) means the oil expressed from clean and sound groundnuts (Arachis
+hypogoes). It shall be clear, free from rancidity, suspended or other foreign matter, separated water added colouring
+or flavouring substances or mineral oil. It shall conform to the following standards:—
+
+Butyro-refractometer
+reading at 40oC 54.0 to 57.1
+
+Or
+Refractive Index at 40oC 1.4620-1.4640
+Saponification value 188 to 196
+Iodine value 85 to 99.
+
+
+
+¹Hkkx III—[k.M 4º Hkkjr dk jkti=k % vlk/kj.k 319
+
+Unsaponifiable matter Not more than 1.0 per cent.
+Acid value Not more than 6.0
+Bellier test (Turbidity temperature
+Acetic acid method) 39oC to 41oC
+Test for argemone oil shall be negative.
+However, it may contain food additives permitted in these Regulations and Appendices
+Further, if the oil is obtained by the method of solvent extraction and the oil imported into India whether
+
+obtained by solvent extraction or otherwise, it shall be supplied for human consumption only after refining and shall
+conform to the standards laid down under regulation 2.2.1 (16). The oil so refined shall not contain Hexane more than
+5.00 ppm.
+
+4. Linseed oil (tili ka tel) means the oil obtained by process of expressing clean and sound linseed (linum
+usitatissimum). it shall be clear, free from rancidity, suspended or other foreign matter, separated water, added
+colouring or flavouring substance, or mineral oil. It shall conform to the following standards:—
+
+Butyro-refractometer
+reading at 40 oC 69.5-74.3
+
+Or
+Refractive Index at 40oC 1.4720-1.4750
+Saponification value 188 to 195
+Iodine value Not less than 170
+Unsaponifiable matter Not more than 1.5 per cent.
+Acid value Not more than 4.0
+Test for argemone oil shall be negative.
+However, it may contain food additives permitted in these Regulations and Appendices
+Further, if the oil is obtained by the method of solvent extraction and the oil imported into India whether
+
+obtained by solvent extraction or otherwise, it shall be supplied for human consumption only after refining and shall
+conform to the standards laid down under regulation 2.2.1 (16). the oil so refined shall not contain hexane more than
+5.00 ppm.
+
+5. Mahua oil means the oil expressed from clean and sound seeds or nuts of Madhuca (Bassi latifolia or B.
+longifolia or a mixture of both). It shall be clear and shall be free from rancidity, suspended or other foreign matter,
+separated water, added colouring or flavouring substances, or mineral oil. It shall be refined and shall conform to the
+following standards:—
+
+Butyro-refractometer
+ reading at 40oC 49.5 to 52.7
+
+Or
+Refractive Index at 40oC 1.4590 - 1.4611
+Saponification value 187 to 196
+Iodine value 58 to 70
+Unsaponifiable matter Not more than 2.0 per cent
+Acid value Not more than 0.50
+Test for argemone oil shall be negative
+However, it may contain food additives permitted in these Regulations and Appendices
+Further, if the oil is obtained by the method of solvent extraction and the oil imported into India whether
+
+obtained by solvent extraction or otherwise, it shall be supplied for human consumption only after refining and shall
+conform to the standards laid down under regulation 2.2.1 (16). The oil so refined shall not contain Hexane more than
+5.00 ppm.
+
+
+
+320 THE  GAZETTE  OF  INDIA  :  EXTRAORDINARY [PART III—SEC. 4]
+
+6. Rape-seed oil (toria oil) mustard oil (sarson ka tel) means the oil expressed from clean and sound mustard
+seeds, belonging to the compestris, juncea or napus varieties of Brassica. It shall be clear free from rancidity,
+suspended or foreign matter, separated water, added colouring or flavouring substances or mineral oil. It shall
+conform to the following standards:—
+
+Butyro-refractometer reading at 40oC                   58.0 to 60.5
+OR
+
+Refractive index at 40oC  1.4646 to 1.4662
+Saponification value 168 to 177
+Iodine value 96-112 :
+
+Polybromide test shall be Negative
+Un

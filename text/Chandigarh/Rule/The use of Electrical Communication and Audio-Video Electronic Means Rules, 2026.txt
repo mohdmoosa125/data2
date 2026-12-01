@@ -1,0 +1,1506 @@
+
+- 
+
+HIGH COURT OF PUNJAB AND HARYANA AT CHANDIGARH 
+
+CORRECTION SLIP 
+
+No. 262  Rules/ILD4 dated 10 + 4. 2026 
+
+The existing Video Conferencing Rules contained in Chapter-1, Part-H of the 
+
+Punjab and Haryana High Court Rules and Orders, Volume-V are substituted with the 
+
+following: 
+
+“Pursuant to the ‘Model Rules on Video Conferencing (Nyaya Shruti)’ 
+
+forwarded by the Government of India, the High Court of Punjab and Haryana, 
+
+hereby, makes the following Rules:- 
+
+OBJECT AND REASONS 
+
+Whereas, in order to avoid delay in judicial proceedings due to non-availability 
+
+of parlies, advocates, witnesses and accused physically, it is expedient to formalise 
+
+and enable use of electronic communication and other audio-video elecironic means 
+
+for the purpose of conducting trial, inquiry and proceeding under the Bharatiya 
+
+Nagarik Suraksha Sanhita, 2023 (No. 46 of 2023), 
+
+Whereas, the Bharatiya Nagarik Suraksha Sanhita, 2023 (BNSS) under Section 
+
+54, 63, 64, 70, 71, 94, 154, 183, 187, 193, 209, 227, 230, 231, 251, 254, 262, 265, 
+
+266, 308, 310, 316, 336, 355, 356, 392 and 530 recognizes use of audio-video 
+
+electronic means and other forms of electronic communication for different 
+
+proceedings, 
+
+Whereas, Section 530 of the Bharatiya Nagarik Suraksha Sanhita, 2023 (BNSS) 
+
+provides that all trials, inquiries and proceedings under this Sanhita, including 
+
+examination of complainant and witnesses, recording of evidence in inquiries and 
+
+trials and all appellate proceedings or any other proceeding, may be held in electronic 
+
+mode, by use of electronic communication or use of audio-video electronic means. 
+
+Whereas, there is no restriction on civil courts in using video conferencing 
+
+facilities in conducting trial. 
+
+Whereas, the High Court of Punjab and Haryana and the District Judiciary in the 
+concerned States of Punjab, Haryana and U.T. Chandigarh, have been using video 
+conferencing facilities under the ‘Rules for Video Conferencing for Courts’ for 
+conducting inquiries and trials in civil as well as criminal proceedings. 
+
+In exercise of the powers conferred by Articles 225 & 227 of the Constitution of 
+
+India and all other enabling sections of the Bharatiya Nagarik Suraksha Sanhita, 2023 
+(No. 46 of 2023), the High Court of Punjab and Haryana makes the “The Use of 
+Electronic Communication and Audio-Video Electronic Means Rules’ as under; -
+
+
+
+1. 
+
+Y 
+
+CHAPTER -1 
+
+PRELIMINARY 
+
+Short title, Application and Commencement 
+
+a) These Rules shall be called “The Use of Electronic Communication and Audio- 
+
+Video Electronic Means Rules, 2026.™ 
+
+कफ) They shall apply to all judicial, departmental and mediation proceedings in 
+
+pending cases in the High Court of Punjab and Haryana High Court as well as 
+
+Courts and Tribunals over which the High Court has jurisdiction. 
+
+¢) They shall come into force from the date of their publication in the Official 
+
+Gazette. 
+
+Definitions 
+
+(i) Tn these Rules, unless the context otherwise requires, - 
+
+) "Advocate” means and includes an advocate entered in any roll maintained 
+
+under the provisions of the Advocates Act, 1961 and shall for the purpose of 
+
+these rules, include prosecuting officers and government pleaders; 
+
+b) "Advocate's remote point" means a place from where an advocate or 
+
+advocates may appear through a live link and shall include adyocate's chamber 
+
+or office for video conferencing, It shall not include any public place, open arca 
+
+including corridors, vehicles, waiting area or parking space where decorum of 
+
+proceedings cannot be ensured; 
+
+¢) "Commissioner” means a person appointed as commissioner under the 
+
+provisions of the Code of Civil Procedure, 1908, Bharatiya Nagarik Suraksha 
+
+Sanhita, 2023 (46 एव 2023) or any other law for the time being in force; 
+
+मैं) "Coordinator" means a person nominated as coordinator under Rule है; 
+
+हो "Court" includes a physical court and a virtual court or a tribunal. 
+
+f) "Court point" means the courtroom or the place where the court is physically 
+
+convened, or the place where a commissioner or an inquiry officer holds 
+
+proceedings pursuant to the directions of the court; 
+
+g) "Court room" means the place or room or enclosed space in which court 
+
+proceedings are held; 
+h) "Designated Place” means any one or more places notified by the State 
+
+Governments of Punjab, Haryana and U.T. Chandigarh, where the facilities are 
+
+made available for use of clectronic communication or use of audio-video 
+clectronic means with courts points and shall include Vulnerable Witness 
+
+Deposition Centre from where evidence of such witnesses may be recorded; 
+
+i) "Designated Video Conferencing Software" means a software approved by 
+
+the High Court for the use of video conferencing or other audio-video 
+
+electronic communication. 
+
+दी "High Court" means the High Court एव Punjab and Haryana at Chandigarh. 
+
+k) "Live link™ means and includes a live link for audio-video electronic 
+
+communication or other arrangements whereby a witness, an accused, party, 
+
+advocate or any other person is required by Court to remain present virtually in 
+
+the court room by use of electronic communication or use of audio-video 
+
+electronic means; 
+
+1) "Remote Point" means a place where any person is required to be present or 
+
+appear through a live link and includes Designated Place, but does not include 
+
+Advocate’s remote point;
+
+
+
+3 
+
+m)"Remote User" means a user participating in court proceedings throug
+h video 
+
+conferencing at a remote point; 
+
+n) "Required Person" includes: 
+
+1. a person who is to be examined as a witness, complainant or othe
+rwise; or 
+
+ii. any person including an accused in whose presence certain procee
+dings are 
+
+to be recorded or conducted; or 
+
+पा. an advocate or 8 party in person; or 
+
+iv. any person including a victim who is required to make s
+ubmissions before 
+
+the Court, or 
+
+v. any other person who is permitied by the Court to appear throu
+gh video- 
+
+conferencing or other modes of audio-visual electronic co
+mmunication 
+
+device; 
+
+0) "Rules" shall mean these rules and any reference 1o a rule or sub-ru
+le shall be 
+
+a reference to a rule or sub-rule of these rules; 
+
+(i) The words and phrases used but not defined herein shall bear the same 
+
+meaning 85 assigned to them in the Punjab and Haryana High Court Rules and 
+
+Orders; Bharatiya Nagarik Suraksha Sanhita, 2023 (BNSS) Bharatiya 
+
+Salshya Adhiniyam, 2023 (BSA); The Code of Civil Procedure, 1908; 
+
+Information Technology Act, 2000(IT Act) and the General Clauses Act, 
+
+1897, 
+
+3. Construction of references 
+
+Unless the context otherwise requires, any reference to Bharatiya Nagarik 
+
+Suraksha Sanhita, 2023 in these Rules shall include reference to the Code of Crimin
+al 
+
+Procedure, 1973, and any reference to Bharatiya Sakshya Adhiniyam, 2023,
+ in these 
+
+rules shall include reference to Indian Evidence Act, 1872 under the corresponding 
+
+provisions. 
+
+CHAPTER-II 
+
+GENERAL PRINCIPLES 
+
+4. General Principles Governing Video Conferencing and other modes of Audio- 
+
+video electronic communication 
+
+Subject to the provisions hercinafier contained, video conferencing and other 
+
+modes of audio-visual electronic communication may be used at all stages of judicial 
+
+proceedings and proceedings conducted by the Court, where a person required to be 
+
+present or appear is not physically present in court room: 
+
+(1) All proceedings conducted by a Court via video conferencing and other modes of 
+
+audio-visual electronic communication shall be judicial proceedings and all 
+
+practices, decorum and protocols shall apply to these proceedings; 
+
+(2) All relevant statutory provisions applicable to judicial proceedings including 
+
+provisions of BNSS, CPC, Contempt of Courts Act, 1971, BSA and IT Act, shall 
+
+apply to proceedings conducted by video conferencing; 
+
+(3) Subject to maintaining independence, impartiality and credibility of judicial 
+
+proceedings, and subject to such directions as the High Court may issue, Courts 
+
+may adopt such technological advances which may become available from time to 
+
+times
+
+
+
+e 
+
+(4) Courts shall use only High Court/Govermnment approved and secure video 
+
+conferencing platforms equipped with end-to-end encryption to
+ protect data and 
+
+privacy; 
+(5) Any unauthorized access, hacking atlempts, or security breaches mu
+
+st be reported 
+
+immediately and addressed in accordance with the law; 
+
+(6) The Rules as applicable to a Court shall mutatis mutandis apply to a 
+
+Commissioner appointed by the Court to record evidence and to an inquiry off
+icer 
+
+conducting an inquiry; 
+
+(7) Unless expressly permitted by the Court, no person, either at Court P
+oint or at 
+
+Designated Place or at Remote Point or Advocate's Remote Point,
+ shall record or 
+
+publish the proceedings or any part thereof, conducted through video conferencin
+g 
+
+or other modes of audio-visual electronic communication; 
+
+5, Identification of person appearing through video conferencing or other modes 
+
+of audio-visual electronic communication 
+
+The person defined in rule 2(i} (n) shall provide an identity proof, as recognize
+d by 
+
+the Government of India or State Government or Union Territory, to the court point 
+
+coordinator by electronic communication, In case, identity proof is not readily 
+
+available, the Court may, upon satisfaction, allow such person to participate in 
+
+proceedings without production of identity proof. The same must be reflected in the 
+
+order sheet of the Court. 
+
+6. Facilities recommended for Video Conferencing 
+
+The following equipments and facilities are recommended for condueting 
+
+proceedings by video conferencing at the Court Point and the Remote Point: 
+
+“यम न
+ Desktop and Laptop 
+
+Network and | Connection (Minimum 50 Mbps)- 
+
+High-Speed Internet to ensure seamless video transmission without lag; 
+
+internet Connectivity Backup Internet Connection - है. secondary 
+
+connection to prevent disruptions; 
+
+Dedicated LAN/Wi-Fi Setup- To ensure stable 4{51“1 secure 
+
+connectivity; 
+
+Video High-Resolution Cameras (Full HD/K)- To capture clear video 
+
+Equipment feeds of participants; 
+Adjustable and Multiple Camera Anjgles- To enable focusing on the 
+
+judge, lawyers, accused, or witnesses; 
+
+Audio Noise-Canceling Microphones- To reduce background noise and 
+
+Equipment ensures clear audio transmission; 
+
+High-Quality Speakers- To provide clear sound output for 
+
+participants; 
+
+Echo-Cancellation and Acoustic Treatment — To enhance audio 
+
+| clarity by minimizing reverberation; 
+
+Display  and | Large Display Sereens (LED/Projectars) - For clear visibility of 
+
+Projection remote participants; 
+
+equipments Multiple Screen Setup (Optional)- To allow simultaneous viewing 
+
+of different participants; 
+
+Software and | End-to-End Encrypted Video Conferencing Software - 
+
+Encryption To ensure secure communication; | 
+
+
+
+& 
+
+लि Firewall and VPN Protection -[0 mnj unauthorized access; 
+
+Multi-Factor Authentication (MFA) for Users ~To ensure identity 
+
+verification; 
+
+| Secure- Login Credentials for Each Session —To limit access to 
+
+authorized personnel 
+
+Recording and Coufl-hppro'ved Recording Mechanism —For secure documentation 
+
+| Documentation | of hearings; 
+
+Transcription Services- Automated/manual न of court 
+
+proceedings; 
+
+Cloud or Local Storage Options —To secure storage for recorded 
+
+| sessions; 
+
+न Support and | On-Site Technical Team - For quick resolution of technical issues; 
+
+Maintenance | 24/7 Remote IT Support- To provide assistance for 
+
+troubleshooting; 
+
+Regular Equipment Maintenance- To ensure  uninterrupted 
+
+iijfmcfimfl]ity 
+
+|:cwer Backup | Uninterruptible Power Supply (UPS) System — To prevent power 
+
+outages from disrupting proceedings; 
+
+Backup Generators for prolonged power failures,ete. | 
+
+7. The designated video conferencing software fo be procured by the High Court 
+
+shall facilitate following minimum requirements: 
+
+(1) an onling, real-time collaboration software with features like video, voice, screen 
+
+sharing, document sharing, presentation, recording eic. 
+
+(2) the software shall have a whiteboard for flashing messages and recording meetings 
+
+or sessions. 
+
+(3) the complete access log of the different users with extended reports, including 
+
+IP/Device details/Application details, should फिट provided with each meeting room. 
+
+(व) the platform shall be hosted on an India-based data centre with a 100% Disaster 
+
+recovery site. 
+
+(5) the software shall offer cross-platform functionality, ensuring seamless operation 
+
+across various operating systems, including Windows, Linux, macOS, 108 ete., to 
+
+accommodate diverse technology ecosystems of all participants and guarantee a 
+
+consistent user experience regardless of the operating system used. 
+
+(6) the platform shall be scalable to multi point connectivity with 500 user logins at a 
+
+time. 
+
+(7) the platform shall provide private and confidential breakout rooms between 
+
+multiple users. 
+
+(8) the platform shall be capable of synchronizing and scheduling with cause list of 
+
+cases by advocates with waiting lobby and automatic pulling according to the 
+
+cause list. 
+
+(9) the platform shall provide master control facility at Court's énd, recording and 
+
+archiving facility at Court Point, server or cloud. 
+
+(10) the platform must provide audit trail facility एव the proceedings and also provision 
+
+of a firewall. 
+
+8. Appeintment of Coordinators. 
+
+(1) There shall be a Ceordinator both at the Court Point and at the designated place 
+
+from where any required person is to be examined or heard ot वि directed to
+
+
+
+-6- 
+
+remain present. However, the coordinator may be required at the remote point 
+
+only when a witness or a persan accused ए an offence is to be examined. 
+
+(2) In all the Courts, one or more persons nominated by the High Court or the 
+
+Principal District and Sessions Judge/District and Sessions Judge concerned 
+
+within whose jurisdiction फिट respective Court is situated, ghall perform the 
+
+functions of the coordinator(s) at the Court Point/Designated Place. 
+
+(3) The Court may appoint any court official as a coordinator at the Court Point. 
+
+(4) The coordinator at the designated place may be any of the following: 
+
+Sub Rule Where the Advocate or 
+
+Reguired Person is at 
+
+the following point:- 
+
+The remote point Conrdi—‘nnmr 
+
+Shall be:- 
+
+84.1 Overseas An official of the relevant Indian 
+Consulate/Indian Embassy /High 
+
+Commission; 
+
+842 Court of another State ar 
+Union Territory of India 
+
+Any authorized official nominated 
+by the concerned Principal District 
+
+& Sessions Judge/District and 
+Sessions Judge; 
+
+843 Mediation Centre or office 
+of District Legal Services 
+Authority (including 
+Taluka Legal Services 
+Committee 
+
+Any authorized person/official 
+nominated by the Chairperson or 
+Secretary of the concerned District 
+Legal Services Authority; 
+
+844 Tail or prison The concerned Jail Superintendent 
+or Officer-in-charge of the prison; 
+
+or an official authorized by him; 
+
+8.4.5 Hospitals administered by 
+the Central Government, 
+the State Government or 
+local bodies 
+
+Medical Superintendent or an 
+
+official authorized by them or the 
+
+person in charge of the said 
+hospital; 
+
+846 Observation 
+Special 
+लि Children's Home, 
+Shelter Home, or any 
+institution referred to as 8 
+Child Care Institution and 
+where  the  Required 
+Person is a child in 
+conflict with law or a 
+
+child or person who is an 
+inmate of such Child Care 
+Institution. 
+
+Home, The Superintendent or Officer-in- 
+charge of that Institution or 81 
+official authorized by them; 
+
+847 Women's Rescue Homes, | 
+Protection Homes, Shelter 
+
+Homes, Nari Niketans or 
+any institution referred to 
+as a women's facility 
+(collectively referred to as 
+women's facilities), 
+
+The Superintendent or Officer-in- 
+charge of the women's facility or 
+an official authorized by them; 
+
+8.4.8 In custody, care or 
+
+employment of any other 
+The Superintendent or Officer-in- 
+charge of the institutional facility or 
+
+
+
+E, 3 
+
+}—EA“—/*@UMWL office, | an official authorized by ही 
+
+organization or instifutien 
+
+(collectively referred to as 
+| institutional facilities). | हि 
+
+हल Forensic Science Lab | The Administrative Officer-in- 
+
+charge or any other person 
+nominated by the Director/Head of 
+
+| the Laboratory; b 
+
+£4.10 In case of any other | The concerned Court may nominate 
+
+location any public servant or public official 
+
+of the concerned department to 
+
+render services as a Coordinator to 
+ensure that the proceedings are | 
+अप. in 8 fair, impartial and 
+independent manner and according 
+to the directions issued by the 
+
+| Court in that behalf. 
+
+(5) When 8 Required Person is at any of the Remote Points mentioned in Sub Rule 
+
+8(4) and video conferencing facilities are not available at any of these places the 
+
+concerned Court may formally request the Principal District and Sessions 
+
+Judge/District and Sessions Judge, in whose jurisdiction the Remote Point is 
+
+situated, to appoint a Coordinator for and fo provide a video conferencing facility 
+
+from proximate and suitable Court premises. 
+
+(6) The Coordinators at both the Court Point and Remote Point shall ensure that the 
+
+recommended requirements set out in Rule 6 and 7 are complied with, so that the 
+
+proceedings are conducted seamlessly. 
+
+(7) Notwithstanding the provisions of Clause 8.4.1, where witness examination is to 
+
+take place in a criminal case of a person located outside the country, the 
+
+provisions ए the BNSS 2023 (Section 110 & Chapter है) and "Comprehensive 
+
+Guidelines for investigation abroad and issue of Letters Rogatory (LRs) Mutual 
+
+Legal Assistance (MLA) Request and Service of Summons/Notices/Judicial 
+
+documents in respect of Criminal Matters prevailing at that time" will be followed 
+
+10 the extent they are in conformity with the provisions of the BNSS and BSA. 
+
+9. Preparatory arrangements 
+
+(1) The coordinator at the designated place/remote point shall ensure that; 
+
+(न) फिर required persons scheduled to appear in 8 particular proceeding are ready at 
+
+the remote point/designated place for video conferencing well before the 
+
+scheduled time; 
+(b) no unauthorized recording device is used; 
+
+{c) no unauthorized person enters the remote point or designated place when the 
+
+video conference is in progress; 
+
+(d) the person being examined is not prompted, tutored, coaxed, induced or 
+
+coerced in any manner by any person and that the person being examined does 
+
+not refer to any document, seript or device without the permission of the Court 
+
+concemned during the course of examination, 
+
+(2) Where the witness to be examined through video conferencing or other audio- 
+
+visual electronic communication requires or if it is otherwise expedient to do so, 
+
+the Court shall give sufficient notice in advance, setting out the schedule of video 
+
+conferencing and in appropriate cases may provide the copies of all or any part of
+
+
+
+' 
+
+the relevant documents in electronic form to the coordinator of the concerned 
+
+remote point. 
+
+(3) Before the scheduled video conferencing, the Court shall ensure that the 
+
+coordinator at the designated place or remote point receives in electronic form, 
+
+copies of all or any part of the documents which may be required for recording of 
+
+evidence, or for reference of the witness. However, coordinator shall allow such 
+
+documents in electronic form to be used by the required person only with the 
+
+permission ए फिट Court. 
+
+(व) Whenever required, the Court shall order the coordinator at the Remote Point or at 
+
+the Court Point to provide- 
+
+(8) a translator in case the person 10 be examined is not conversant with the official 
+
+language of the court; 
+
+(b) an expert in sign languages in case the person to be examined is impaired in 
+
+speech and’or hearing; 
+
+(¢) an interpreter or a special educator, 85 the case may be, in case a person to be 
+
+examined 15 differently abled, either temporarily or permanently; 
+
+(d) a person for reading of documents in case the person to be examined is visually 
+
+challenged. 
+
+CHAPTER-III 
+PROCEDURE FOR VIDEO CONFERENCING 
+
+10. Appearance through video conferencing and other modes of audio-visual 
+electronic communication 
+
+(1) In criminal cases, any party to the proceedings or witness, save and except where 
+
+proceedings are initiated at फिट instance of the Court or on request of public 
+
+prosecutor, may move a request in फिट form provided in Schedule-II for presence 
+and proceedings through video conferencing or other modes of audio-visual 
+electronic communication. 
+
+Provided that the Court, as far as possible, may examine public servant or 
+expert through audio-video electronic means: 
+
+Provided further that the prosecution while submitting trial programme. 
+shall indicate the wimesses who are to be examined through audio-video 
+electronic means and the details of designated place or remote point for 
+examination of such witnesses: 
+
+Provided also that the defence while submitting the list of defence 
+witnesses shall indicate the witnesses who are to be examined through audio- 
+video electronic means and the details of designated place or remote point for 
+examination of such witnesses: 
+
+Provided further that the decision of the Court with regard to presence of 
+party or examination of the witness through audio-video electronic means at the 
+designated place or remote point shall be final and binding. 
+
+(2) In civil cases, फिट court may, at its discretion, or on the request of any of the 
+parties in the form provided in Schedule-TI initiate process for hearing of any case 
+through video conferencing and other modes of audio-visual electronic 
+communication.
+
+
+
+G- 
+
+Provided that the parties while submitting the list of witnesses shall indicate 
+
+the witnesses who are to be examined through audio-video electronic means and 
+
+the details of designated place or remote point for examination of such witnesses: 
+
+Provided further that the decision of the Court with regard to presence of party 
+
+or examination एवं the witmess through audio-video electronic means and the 
+
+designated place or remote point shall be final and binding. 
+
+(3) While allowing a request for video conferencing the Court may also fix the 
+
+schedule for hearing through the video conferencing or other modes of audio- 
+
+visual electronic communication. 
+
+{4) An advocate may appear from advocate's remote point for making submissions or 
+
+for examination of witnesses present before the Court, 
+
+(5) Where video conferencing proceedings are conducted for making oral 
+
+submissions, the order may require the advocate or party in person to submit 
+
+written arguments and precedents, if any, in advance on फिट official email 1D of 
+
+the concerned Court. 
+
+11. Service of processes 
+
+(1) Process issued to a witness who is fo एड examined through video conferencing, 
+
+shall mention the date, time and venue of the concerned designated place and shall 
+
+direct the witness to attend in person along with proof of identity. 
+
+(2) Ifa person is examined with reference to a particular document पिला the process to 
+
+witness shall be accompanicd by a copy of such document, 
+
+(3) The existing rules regarding service of summons and the consequences for non- 
+
+attendance, as provided in CPC and BNSS shall apply with respect to service of 
+
+summons for proceedings conducted by video conferencing. 
+
+12. Examination of persons and witnesses through video conferencing and other 
+modes of audio-visual electronic communication 
+(1) The person being examined through video conferencing and other modes of 
+
+audio-visual electronic communication shall ordinarily be examined during the 
+
+working hours of the court concerned or at such time as the court may deem fit. 
+The oath will be administered to the person being examined by the Coordinator at 
+
+the Court Point. 
+
+(2) Where the person being examined is an accused in custody, the court shall provide 
+him adequate opportunity to consult in privacy with his advocate before, during 
+and after the hearing through the video conferencing or other modes of audio- 
+visual electronie communication. 
+
+(3) Subject to the provisions for examination of witnesses contained in the Bharatiya 
+Sakshya Adhiniyam, before the examination of the witness, the documents, if any, 
+sought to be relied upon shall be transmitted by the required person to the witness, 
+so that the witness acquires familiarity with the said documents. The required 
+person will file an acknowledgement with the Court in this behalf. 
+
+(4) If a person is examined with reference to a particular document then the summons 
+lo witness must be accompanied by a copy of the document. The original 
+document should be exhibited at फिर Court Point in accordance with the deposition 
+of the concerned person being cxamined, 
+
+(5) The Court would be at liberty to record the demeancur of the person being 
+examined. 
+
+(6) The Court will note the objections raised during the deposition of the person being 
+examined and rule on them.
+
+
+
+-10- 
+
+(7) The Court shall read over and explain the evidence recorded to the witness and 
+
+obtain the signature of the person being examined on the transeript immediately 
+
+after the examination is concluded. The signed transcript shall form part of the 
+
+record of the judicial proceedings. The signature on the transcript of the person 
+
+being examined shall be obtained in either of the following ways:- 
+
+(a) If digital signatures are available at both the concerned Court Point and 
+
+Remote Point, the copy of the transcript digitally signed by फिट presiding 
+
+officer at the Court Point shall be sent by the designated video conferencing 
+
+software on official e-mail of the coordinator at remote point where & printout 
+
+of the same shall be taken and signed by the person being examined. A 
+
+scanned copy of the transcript digitally signed by the coordinator हां the remote 
+
+point shall be transmitted by the designated video conferencing software to 
+
+the official e-mail of the Court Point, where a printout of the same shall be 
+
+taken and made part of the judicial record. 
+
+(b) Tf digital signatures are not available, the printout of the transcript shall be 
+
+signed by the presiding Judge at the Court Point and shall be sent in non- 
+
+editable scanned format by the designated video conferencing software on 
+
+official e-mail of the coordinator at remote point where a printout of the same 
+
+shall be taken and signed by the person examined and countersigned by the 
+
+coordinator at the remote point. A non-editable scanned format of the 
+
+transcript so signed shall be sent by the coordinator at the remote point by the 
+
+designated video conferencing software or official e-mail to the Court Point 
+
+where a printout of the same shall be taken and made part of the judicial 
+
+record. 
+
+The hard copy of the evidence signed by the witness and the coordinator 
+at the Remote Point shall also be dispatched to the Court Point in both फिट 
+
+above cases. 
+
+(8) The court may, at the request ए a person to be examined, or छा its own motion, 
+
+taking into account the best interest of the person to be examined, direct 
+
+appropriale measures 10 proteet the privacy of the person examined bearing in 
+mind aspects such as age, gender, physical condition and recogmz'ed customs and 
+
+practices. 
+
+(9) The coordinator at the designated place shall ensure that no person is present at the 
+
+remote point, save and except the person being examined and those whose 
+
+presence is deemed administratively necessary by the coordinator for the 
+
+proceedings. 
+
+(10) The court may also impose such other conditions as are necessary for effective 
+hearing of cases through video conferencing and other modes of audio-video 
+electronic communication. 
+
+(11) The examination shall, as far 85 practicable, proceed without interruption or the 
+grant of unnecessary adjournments. However, the Court or the Commissioner as 
+the casc may फट, will be at liberty to determine whether an adjournment should be 
+granted, and if so, on what terms, 
+
+(12) Evidence of a witness shall be recorded only from the designated place. 
+
+Provided that if the Court thinks fit, the required person may be permitted for 
+recording of his evidence or to comnect for hearing of cases through video 
+conferencing or other modes of audio-visual electronic communication from the place 
+of his residence and work in the situation(s) hereinafter provided:
+
+
+
+-11- 
+
+(व Where a required person is not capable of reaching the Court Point or the 
+
+designated place due to sickness or physical infirmity, or whose presence at the 
+
+remote point cannot be secured without undue delay or expense, the Court may 
+
+authorize conduct of video conferencing from the place of पिंड residence or work. 
+
+(b) Where one of the parties to a petition under Section 13-B of Hindu Marriage 
+
+Act, 1955 is residing outside India, Court may dispense with फिट requirement of 
+
+presence of such party before Indian Consulate/Indian Embassy/High 
+
+Commission and may permit the recording of statement from any other remote 
+
+point including the residence of the party subject to satisfaction of Court 
+
+regarding identity of party and voluntariness of the statement and consent of 
+
+other party. 
+
+(13) Where the court is of opinion, for the reasons recorded in writing that, evidence of 
+
+the witness cannot be effectively recorded, it may decline हि examine such witness 
+
+through video conferencing. 
+
+13, Exhibiting or showing documents to witness or aceused at a remote point 
+
+If during the course of examination of a person at a remote point by video 
+
+conferencing, it is necessary to show a document to the person, the Court may 
+
+permit the document to be shown in the following manner: 
+
+(४) if the document is at Court Point, by transmitting फिट document through 
+
+document visualizer; 
+
+{b) if the document is at Court Point, but document visualizer is not available, by 
+
+fransmitting a copy or image of the document to the remote point 
+
+electronically through the designated video conferencing software or official 
+
+e-mail; 
+
+(c) if the document is at the remote point, by transmifting 8 copy or image of the 
+
+document to the Court Point electronically through फिट designated video 
+
+conferencing software or official e-mail. The hard copy of the document 
+
+countersigned by the witness and the coordinator at the designated place shall 
+
+also be dispatched to the Court Paint. 
+
+14. Ensuring seamless video conferencing 
+
+(1) The coordinator at Court Point shall provide the live link of the hearing through 
+
+video conferencing or other modes of andio-visual electronic communication. 
+
+(2) If the proceedings are carried out from any place other than a designated place, the 
+
+coordinator, if any, at such remote point shall ensure compliance of all technical 
+
+requirements. 
+
+(3) The coordinator at the Court Point shall be in contact with the required person(s) 
+
+and guide them with regard 10 the fulfillment of technical and other requirements 
+
+for executing a successful hearing through video conferencing. Any problem 
+
+faced by such required person shall be resolved by the coordinator at Court Point. 
+
+(4) The coordinator at the Court Point shall ensure that any document or audio-visual 
+
+files, emailed by the required person, are duly received at the Court Point and 
+placed on file. 
+
+(5)The Court shall also record its satisfaction as to clarity, sound and connectivity for 
+
+both Court Users and Remote Users.
+
+
+
+-12- 
+
+15. Remand 
+
+The court may, as per the provisions of Section 187 BNSS, authorize detention in 
+
+judicial custody of any person accused of an offence, by video conferencing or other 
+
+modes of audio-visual ¢lectronic communication: 
+
+Provided that if the accused is already in judicial custody, whether of the same 
+
+Court or some other Court or is undergoing sentence, the Court may further remand 
+
+him during inquiry or trial under Section 346(2) of BNSS through video conferencing 
+
+or other modes of audio-visual electronic communication. 
+
+16. Plea bargaining 
+
+The Court may also use the modes of audio-visual electronic communication for 
+
+the purpose of plea bargaining under Chapter XXIII of BNSS. 
+
+17, Record of proceedings through audio-visual electronic communication 
+
+Wherever any proceeding is carried out by the Court under these rules by taking 
+
+recourse to फिट modes of audio-visual electronic communication, the Court shall 
+
+mention in the order sheet that the hearing has been conducted through video 
+
+conferencing, 
+
+CHAPTER-IV 
+
+GENERAL PROCEDURE 
+
+18. Conduct of Proceedings 
+
+(1) The procedure sct out hereinafier in this chapter is without prejudice to the 
+
+procedure indicated clsewhere in these rules where proceedings are conducted 
+
+through video conferencing or other modes of audio-visual electronic 
+
+communication. 
+
+(2) The coordinator at the Court Point shall ensure that video conferencing is 
+
+conducted only through a designated video conferencing sofrware: 
+
+Provided that in the event of a technical fault or for any other sufficient cause, the 
+
+Court may for reasons to be recorded in writing, permit the use of a software other 
+
+than the designated video conferencing software for video conferencing in that 
+
+particular proceeding: 
+
+Provided further that nothing contained in these rules shall prevent a Court, 
+
+after recording its reasons in writing, from using any software other than the 
+
+designated video conferencing software or other modes of audio visual electronic 
+
+communication, to facilitate the hearing एव cases in electronic mode, 
+
+(3) In case फिट person to be examined is an accused, the prosecution will confirm the 
+
+location of the accused at the Remote Point. 
+
+(4) If the accused is in custody and not present at the Court Point, the Court shall 
+
+order a multi-point video conference between Court Point, the witness and the 
+accused in custody to facilitate recording of the statement of the witness inchuding 
+medical or other experts. 
+
+19. Third parties to the case 
+
+(1) Third parties may be allowed to remain present during video conferencing only 
+upon a specific order of the Court. However, they shall be passive participants and 
+shall not be allowed to make any submission without permission of the Court. 
+
+(2) Where, for any reason, a person unconnected with the case 15 present at the remote 
+
+point, that person shall be identified by the coordinator at the remote point at the
+
+
+
+-13- 
+
+beginning of the proceedings and the purpose of the presence एव that person shall 
+
+be conveyed 10 the Court. Such person shall continue to remain present only with 
+
+the permission of the Court. 
+
+20. Costs of Video Conferencing 
+
+In the absence of rules prescribed by the concerned Court, the Court may take into 
+
+consideration the following circumstances while determining and/or apportioning the 
+
+costs of video conferencing: 
+
+(1) In criminal cases, the expenses of the video conferencing facility including 
+
+expenses involved in preparing soft copies/certified copies of the Court record and 
+
+transmitting the same to the Coordinator at the Remote Point, and the fee payable 
+
+to the translator/interpreter/special educator, as the case may be, as also फिर fee 
+
+payable to the Coordinator at the Remote Point, shall be borne by such party as 
+
+directed by the Court. 
+
+(2) In civil cases, generally, the party making the request for recording evidence 
+
+through video conferencing shall bear the expenses. 
+
+(3) Besides the above, the Court may also make an order as to expenses as it 
+
+considers appropriate, taking into account the rules/instructions regarding 
+
+payment of expenses to the complainant and witnesses, as may be prevalent from 
+
+time to time, 
+(व) It shall be open to the Court to waive the costs as warranted in a given situation. 
+
+21. Conduet of Proceedings 
+(1) The required persons shall have their presence recorded. However, in case they are 
+
+desirous that their face or name be masked, information to that effect shall be 
+
+furnished to the Court Point coordinator prior to the commencement of 
+
+proceedings for the approval of the court. 
+
+(2) The required persons shall abide by the requirements set out in Schedule L. 
+
+(3) The Court Point coordinator shall send the live link on mobile number furnished 
+
+by the required persons permitted to be virtually present in the Court. Once फिट 
+
+proceedings have commenced, no other person shall be permitted to participate in 
+the virtual hearing except with the permission of Court. 
+
+(व) The required persons, afier joining the hearing shall remain in the virtual lobby if 
+available, until they are admitted to virtual hearing by the Coordinator at the Court 
+
+Point, 
+
+(5) Participation in the proceedings through video conferencing shall constitute 
+consent by the required persons to the proceedings being recorded. 
+
+(6) Establishment and disconnection of links between the Court Point and the Remote 
+Point shall be regulated by orders of the Court. 
+
+(7) The court shall satisfy itself that the required person can be seen and heard clearly 
+and can clearly see and hear the court, 
+
+(8) To ensure that video conferencing is conducted seamlessly, the difficulties, if any, 
+experienced in conneclivity must be brought to the notice of the Court at the 
+earliest on the mobile number of the Court Point coordinator which has been 
+furnished to the required person before the commencement of the video 
+conferencing. No complaint shall be entertained subsequently.
+
+
+
+14~ 
+
+22. Access to Legal Aid Clinics/Camps/Lok Adalat/Tail Adalats 
+(1) In conformity with the provisions of the Legal Services Authorities Act, 1987 and 
+
+the laws in force, in proceedings related to Legal Aid Clinics, Camps, Lok Adalats 
+
+or Jail Adalats, any person who at the Remote Point 15 in Jail or Prison shall be 
+
+examined by the Chairman/Secretary of the District Legal Service Authority or 
+
+Members of Lok Adalats before passing any award or orders as per law. 
+
+(2) Such award or order shall have the same force as if it was passed by the regular 
+
+Lok Adalat or Jail Adalat. 
+(3) Copy of the award or order and the record of proceedings shall be sent to the 
+
+Remote Point. 
+
+CHAPTER-V 
+
+MISCELLANEOUS 
+
+13, Power to Relax 
+
+The High Court may, if satisfied that the operation of any Rule is causing undue 
+
+hardship, by order dispense with or relax the requirements of that Rule to such extent 
+
+and subjeet to such conditions, as may be stipulated to deal with the case In a just and 
+
+equitable manner. 
+
+24. Residual Provisions 
+
+(i) Matters concerning which no express provision has been made in these Rules 
+shall be decided by the Court consistent with the principle of furthering the 
+interests of justice, 
+
+(i) If audio-video electronic communication is sufficient for seamless video- 
+conferencing. the non-availability of any recommended equipments or 
+infrastructure shall not, by itself, render the proceedings invalid. 
+
+25, Repeal and Savings 
+(i) ‘Rules for Video Conferencing for Courts’ contained in Chapter 1, Part-H of 
+
+Punjab and Haryama High Court Rules and Orders, Volume-V, are hereby 
+repealed, 
+
+(ii) Notwithstanding the repeal, provisions of ‘Rules for Video Conferencing for 
+Courts’ Rules shall apply to: - 
+(8) Actions and proceedings commenced before these rules came into force, 
+(b)All notifications/orders published/issued under the ‘Rules for Video 
+
+Conferencing for Courts’ contained in Chapter-1, Part-H of Punjab and 
+Haryana High Court Rules and Orders, Volume-V, to the extent they are not 
+repugnant 10 these rules, shall be deemed to have been made ता issued under 
+these rules.
+
+
+
+<15~ 
+
+SCHEDULEL 
+
+1. All required persons shall wear sober attire consistent with the dignity of the 
+
+proceedings. Advocates shall be appropriately dressed in professional attire 
+
+prescribed under the Advocates Act, 1961. Police officials shall appear in the 
+
+uniform prescribed for police officials under the relevant statute or orders. The 
+
+attire for judicial officers and court staff will be as specified in the relevant rules 
+
+prescribed in that behalf by the High Court. The decision of the Presiding Judge or 
+officer as to the dress code will be final, 
+
+2. Proceedings shall be conducted at फिर appointed date and time. Punctuality shall be 
+
+scrupulously observed. 
+
+3. The case will be called out and appearances shall be recorded on the direction of 
+the Court. 
+
+4. Every required person shall adhere to the courtesies and protocol that are followed 
+
+in a physical Court. Judges will be addressed as "Madam/Sir" or "Your Honour". 
+
+Officers will be addressed by their designation such as "Bench Officer/Court 
+
+Master". Advocates will be addressed as "Learned Counsel/Senior Counsel”. 
+
+5. Required Persons shall keep their microphones muted till they are called upon to 
+
+make submissions. 
+
+6. Remote Users shall ensure that their devices are free from malware, 
+
+7. Advocates appearing through video conferencing before a Court/Tribunal shall join 
+
+from the Advocate’s remote point. Advocates shall not be permitted to join from 
+
+mobile phones or any public place, open area including corridors, vehicles, waiting 
+
+area or parking space. 
+
+8. Remote Users and the Coordinator at the Remote Point shall ensure that the Remote 
+
+Point is situated in a quiet location, is properly secured and has sufficient internet 
+
+coverage. Any unwarranted disturbance caused during video conferencing may, if 
+
+the Presiding Judge, 50 directs render the proceedings non-est. 
+
+9. The cell phones of all required persons shall remain switched off or in airplane 
+
+mode during the proceedings. 
+
+10. Required persons should endeavor to look into the camera, remain attentive and not 
+engage in any other activity during the proceedings. 
+
+11. Background noise, unnecessary movements, and interruptions must be minimized 
+to maintain the decorum of judicial proceedings. 
+
+12. The use of offensive language, disrespectful behavior, or non-compliance with 
+judicial instructions may lead to immediate removal from the session and potential 
+legal consequences. 
+
+13. Court now have the discretion to mute or remove any required person violating 
+these conduct rules.
+
+
+
+-16- 
+
+SCHEDULE I 
+
+Request Form for Video Conference 
+
+1. Case Number /CNR Number (if any) 
+
+2. Cause Title 
+
+3. Proposed Date of conference (DD/MM/YYYY): 
+
+4. Location of the Court Point(s): 
+
+5. Location of the Remote Point(s): 
+
+6. Names & Designation of the Participants at the Remote Point: 
+
+7. Reasons for Video Conferencing: 
+
+In the matter of: 
+
+8, Nature of Proceedings: 
+
+Final Hearing ==} 
+
+Motion Hearing [ 
+
+Others =1 
+
+I have read and understood the provisions of “The Use of Electronic 
+Communication and Audio-Video Electronic Means Rules, 20267 (hyperlink). I 
+undertake to remain bound by the same to the extent applicable to me. I agree 0 
+pay video conferencing charges if so directed by the Court. 
+
+Signature of the applicant/authorized signatory: 
+
+Date: 
+
+For use of the Registry/Court Point Coordinator 
+
+A) Bench assigned: 
+B) Hearing: 
+Held का (DD/IMM/YYYY): 
+Commencement Time: 
+End time: 
+
+Number of hours: 
+C) Costs: 
+
+Overseas transmission charges if any: 
+To be Incurred by Applicant/Respondent; 
+To be shared equally: 
+‘Waived; as ordered by फिट Court: 
+
+Signature of the authorized officer: 
+Date: 
+
+कं के के कं ऊँ कँ के 
+
+BY ORDER OF HON'BLE THE CHIEF JUSTICE की लए JUDGE 
+
+(Smriti Dhir) 
+Registrar (Rules) 
+
+for Registrar General
+
+
+
+A7- 
+
+Endst. No._ 8043 Rules/ILD4 dated 10-.201€ 
+
+A copy of the Correction Slip is forwarded to the Legal Remembrancer and 
+Secretary to Government of Punjab, Department of Legal and Legislative Affairs, 
+
+Chandigarh, with the request that the correction slip be got published in the Punjab 
+Government Gazette (Extraordinary), Two spare copies of the printed Correction Slip be 
+sent for the use of this Court. दा 9 
+
+15.०५ i 
+
+riti Dhir) 
+Registrar (Rules) 
+
+for Registrar General 
+
+Endst. No. 204" RulesTLD4 dated 10 +4.20%6 
+
+A copy of the Correction Slip is forwarded to फिट Legal Remembrancer and 
+Administrative Secretary to Government of Harvana, Department of Law and Legislative 
+Affairs, Chandigarh, with फिट request that the correction slip be got published in the 
+
+Haryana Government Gazette (Extraordinary). Two spare copies of the printed 
+Correction Slip be sent लि the use एव this Court. 
+
+Registrar (Rules) 
+
+for Registrar General 
+
+Endst. No. 9045 Rules/ILD4 dated _| 0-५. 2016 
+
+A copy of Comrection Slip हि uploaded on the portal i.c. hitp:f/egazetie.chd.gov.in 
+in terms of letter dated 23.09.2019 of Printing and Stationery Department, U.T, 
+Chandigarh. M— mb'-l'lb} 6 
+
+(s Dhir) 
+
+Registrar (Rules) 
+for Registrar General 
+
+Endst.No._€0 16 Rules/ILD4 dated 10-4.2028 
+
+Copy of the Correction आफ is forwarded to the following लि information:- 
+
+l. The Secretary to Government of Punjab, Department of Home Affairs, 
+Chandigarh. 
+
+2. The Secretary to Govemment of Punjab, Department of Justice (Judicial 
+Department), Chandigarh. 
+
+3. The Financial Commissioner and Secretary to Government of Harvana, 
+Administration of Justice Department, Chandigarh. 
+The Home Secretary, Chandigarh Administration, Chandigarh, 
+The Secretary General, Supreme Court of India, New Delhi. 
+The Registrar General, High Court of Delhi, New Delhi. 
+The Registrar General, High Court of Himachal Pradesh, Shimla. 
+The Chairman, Bar Council of Punjab and Haryana, Chandigarh. 
+The President, Punjab and Haryana High Court Bar Association, Chandigarh. 
+
+0. All the District and Sessions Judges in the States of Punjab, Haryana and Union 
+Territory, Chandigarh. 
+
+11, The Advocate General, Punjab, Chandigarh, 
+12. The Advocate General, Haryana, Chandigarh. 
+
+S
+e
+m
+ 
+N
+t
+ 
+
+जी
+
+
+
+18- 
+
+13. The Registrar (Grouping) and Principal Secretary (Administration) to Hon'ble 
+the Chief Justice, Punjab and Haryana High Court. 
+
+14. All the Special Secretaries/Court Secretaries/Private Secretaries/Readers to 
+Hon'ble the Chief Justice and Hon'ble Judges. 
+
+15, The Registrar General, Punjab and Haryana High Court through his Secretary/ 
+
+Private Secretary. 
+
+16, The Co-ordinator, Chandigarh Arbitration Centre, Sec.-17, Chandigarh, 
+17. The Director, Chandigarh Judicial Academy, Sector 43, Chandigarh 
+
+18. All the Registrars, 
+
+19. All the OSDs. Note:- As per circular 
+20. All the Joint Registrars. dated  10.082018 & 
+
+21. All the Deputy Registrars. 10.07.2019, it  be 
+22, All the Assistant Registrars, downloaded for 
+23. The Librarian, immediate  necessary 
+
+complinnee, if any, by 24, All the § i dents. the Superintendents all eoncerned. 25, The Reporter, ILR Section. 
+26. Incharge ASD Lab High Court. 
+
+PUNJAB AND HARYANA HIGH COURT AT CHANDIGARH. 
+
+हि 
+(Sthriti Dhir) 
+
+Registrar (Rules) 
+for Registrar General
+
+

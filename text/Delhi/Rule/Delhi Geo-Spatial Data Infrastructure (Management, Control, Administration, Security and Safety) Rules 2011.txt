@@ -1,0 +1,871 @@
+
+PARIIVJ DEU U GAZI;TIE: EX1RAORD/NARY
+
+DEPARTMENT OF INFORMATION TECHNOLOGY
+
+NOTIFICATION
+
+Delhi, the 15th December, 2011
+
+"
+
+•
+
+No. F. 6(14)/GSDUIT/2010/9300-12._ln exercise of the powers conferred
+
+by Section 25 of the Delhi Geo-Spatial Data Infrastructure (Managemenl, Control,
+
+Administration, Security and Safety)Act, 2011 (Delhi Act 6 of 2011), the Govemment
+
+of National Capital Territory of Delhi hereby makes the following rules, to carry out the
+
+provisions of the Act, namely ._
+
+1. Short title and commencement. - (1) These rules may be called the
+
+Delhi Geo Spatial Data Infrastructure (Management, Control,
+
+Administration, Security and Safety) RUles, 2011.
+/
+
+(2) They shall come into force on the date of their pUblication in the Delhi
+
+Gazette.
+
+2. Definition. - (1) In these rUles, unless the context otherwise requires:-
+
+(a) "Act" means the 'Delhi Geo Spatial Data Infrastructure
+
+(Management, Control, Administration, Security and Safety) Act,
+
+2011 (Delhi Act 06 of 2011)';
+
+(b) "Rules" means 'Delhi Geo Spatial Data Infrastructure
+
+(Management, Control, Administration, Security and Safety),
+
+Rules 2011' as notified by the Government in the otncia(gazette.
+
+
+
+12
+
+(2)
+
+DELHI GAZETIE:EXTRAORDINARY jPtUlllV
+
+All words and expressions used and not defined in these rules but
+
+defined in the Act shall have the meanings respectively assigned
+
+to them in the Act.
+
+3. Amendment and notification of the schedule. - The government may,
+
+at the first instance. provide and notify the Schedule of list of various
+
+services as duly annexed with these rules pertaining to the line
+
+departments, local bodies, public authorities and public or private
+
+agencies etc. for disseminating the geo-spatial data, geo-spatial map,
+
+geo-spatiai system, geo-spatial application, geo-spatial portal of Delhi,
+
+duly made available under the public domain:
+
+I
+
+Provided that the Government may, as per the recommendation
+
+of the Regulatory Authority as appointed under the said Act, amend the
+
+said Schedule from time to time as and when deemed necessary.
+
+4. Application by department to access and share the data, - (1) The
+
+line departments, local bodies, public authorities, public or private
+
+agencies may share and access the geo- spatial data, geo- spatial map
+
+and geo- spatial application, by applying in the format prescribed in
+
+Form No.1 annexed to these rules.
+
+(2) While applying for permission to access the data as per rule 4(1), the
+
+line departments, local bodies, public authorities and public or private
+
+agencies shall pay such charges, fees and cost etc. as fixed and notified
+
+from time to time.
+
+
+
+PART IV] DEI j II GAZETffi: E.X'IRAORDlNARY 13
+
+5. Application by private individual, public or private agency to obtain
+
+unclassified data. - (1) Any individual, public or private agency may
+
+obtain copy of any non-classified and/or un-restricted geo-spatial data
+
+and gee-spatial map for non-commercial purposes by applying in Form
+
+No.2 annexed to these rules subject to payment of such charges, cost
+
+and/or fee, prescribed from time to time and notified:
+
+Provided that any such copy of information may be permitted to
+
+be obtained for commercial purposes also by applying online in Form
+
+No.3 annexed to these rules subject to payment of such charges, cost
+
+and/or fee, prescribed from time to time and notified :
+
+I
+
+Provided further that the government may authorize Gee Spatial
+
+Delhi Limited, a Government Enterprise, authorized under the Act to
+
+administer the geo-spatial data, to scrutinize the applications seeking
+
+information or copy thereof, to manage and administer all such
+
+applications, to charge and collect fee/cost as prescribed from time to
+
+time and supply the information or copy thereof to the applicants as per
+
+the provisions of these rules in accordance w~h the provisions of the Act
+
+and the rules framed therefor.
+
+
+
+14 DEU-U GAZETTE: EXTRAORDINARY !pMlIIV
+
+6. Safety and security measures by the authorized officers. - (1) The
+
+line departments, local bodies, public authorities, public or private
+
+agencies rendering services of public utility shall designate Authorized
+
+Officers having authority to access, use, update the geo- spatial data,
+
+geo- spatial map, geo- spatial portal, and their attribute data. The spatial
+
+data shall be mandatorily updated by the line departments, local bodies,
+
+public authorities, public or private agencies, as per the provisions of the
+
+Act, in consultation with the Geo-Spatial Delhi Limited.
+
+(2) Authorized Officers so appointed shall access the data as authorized
+
+and provided in clause (1) with secured password and other security
+
+measures as assigned and decided by the Geo Spatial Delhi Limited
+
+from time to time.
+I
+
+(3) Authorized Officers in possession of password and/or other security
+
+features shall maintain its secrecy and in case of any such breach, shall
+
+inform the Geo Spatial Delhi Limited immediately who shall take
+
+necessary action for the safety and security of the data to rule out any
+
+unauthorized access of the data.
+
+(4) In the event of the disengagement of services of Authorized Officers
+
+for any reason, working in a particular line department, local body, public
+
+authority, public or private agency rendering services of public utility,
+.
+
+Geo Spatial Delhi Lim~ed shall be informed in advance to facilitate the
+
+the data 110m any "nauthorized access.
+
+,----------------<
+
+
+
+PART IV/ DEUII Gi\ZE1TI: EXTRAORDINARY
+
+(5) The line departments, local bodies, public authorities, public or
+
+private agencies rendering service of public utility shall also take steps
+
+directing their respective Authorized Officers to use digital signature
+
+wherever feasible and possible for accessing, downloading, using,
+
+updating and administrating the gee-spatial data.
+
+15
+
+•
+
+7. Formulation of scheme and application for the use of data. - The
+
+Government shall formulate such schemes and applications for the use
+
+of geo-spatial data, for ~s maximum usage, such as -
+
+(a) to provide navigation and other information through Internet
+
+Protocol Camera, Portal or any other photographic or other
+/
+
+medium for the facilitation of various organizations including
+
+Police, Fire Brigade, Municipal Authority, Civil Administration,
+
+Disaster Management Authority etc. in the event of any natural or
+
+manmade disaster in Delhi;
+
+(b) to establish, manage and maintain helpline services for the public
+
+to seek and/or provide information pertaining to any development
+
+activity including excavation work in any area or locality w~hin the
+
+territory of the Delhi along-with similar information on the web-
+
+portal w~h facility to update the information in consonance with
+
+the periodical progress of such development work from time to
+
+time;
+
+/
+
+
+
+------,------------------~------ -
+
+16 DEUU GAZEITE:EXI'RAORDINARY II'AlU IV
+
+(c) to provide any other services based upon the applications of the
+
+geo spatial data as deemed necessary by the Government:
+
+Provided that the Government may after establishing the above
+
+said services, direct the Geo Spatial Delhi Limited to further
+
+manage, administer and maintain the above said services.
+
+8. Application by contractor and payment of fee etc. - (1) Any
+
+contractor authorized by any line department, local body, public authority
+
+or public or private agency to undertake any development activity in
+
+accordance with the contract, shall apply to Geo Spatial Delhi Limited
+
+online through its portal before starting any such development activity in
+
+the format prescribed in Form No.4 annexed to t~ese rules.
+
+(2) On receiving such request form, Geo Spatial Delhi Limited shall allot
+
+unique identification number to be used by the contractor in all future
+
+references pertaining to the said contract.
+
+(3) The contractor shall through the line department or public/private
+
+agency, as the case may be on whose behalf, the development activity
+
+is to be carried out. shall keep on updating the development activities on
+
+the portal. The contractor shall display the name of the contract, the
+
+dates of starting and completion of development activity, nature of the
+
+development activity and other relevant particulars governing the
+
+development activity.
+
+•
+
+---------------~
+
+
+
+Delhi GSDI (Management. Control, Administration, Security & Safety) Rules
+2011
+
+Application by Department/Agency seeking permission to access and
+share Geo Spatial Data/Geo Spatial Map/Geo Spatial Application
+
+17
+
+/
+
+Classified/U n-classified
+
+Yes/No
+
+Yes/No
+
+Certified that I .
+5/0 .
+R/o .. ..
+working as ..
+in .
+..................... (name of
+neptt I,....p~ \
+LJ ~.lvl';;J.1
+
+Posted at .
+
+By Order and in the Name of the Lt. Governor
+
+of the National Capital Territory of Delhi,
+
+DEEPAK VIRMANI, Add!. Secy. (IT)
+
+Form no.1
+
+(See rule 4)
+
+DELIlI GAZEHE: EXTRAORl)rNARY
+
+(4) The contractor shall be liable to pay such charges, application fee as
+
+notified under sub-section (3) of section (10) of the Act.
+
+1. Name of the Department/Agency
+
+2. Name, Address and other personal
+information of the Nodal/Authorised
+Officer authorize to access the data
+
+3. Particulars of such authorization
+
+4. Nature of data to be accessed
+
+5. Whether digital signatures obtained
+
+6. Whether secured password obtained
+
+7. Date of expiry of tenure if any in the
+present department/organization
+
+8. Date of appointment and retirement
+
+9. Undertaking
+
+P,wrlV/
+
+
+
+18 DEI.J II GAZETTE; EXlRAORDINARY [PhlITIV
+
+10. Signature
+
+is duly authorized .
+vide authorization letter
+bearing no .
+dated issued
+by to
+access, disseminate,
+use. download and
+updateladminister the
+Geo Spatial Datal Geo
+Spatial Mapl
+
+Geo Spatial Applications
+etc.
+
+I further undertake
+that I shali maintain
+safety and security of the
+password provided to me
+and other security
+measures to safeguard
+the data as prescribed
+from time to time. In
+case any breach of such
+security comes to my
+knowledge I shali
+
+I
+immediateiy bring the
+same, to the notice of
+Geo Spatial Delhi ltd.
+
+I further undertake
+not to conduct in any
+manner while acting as
+authorized officer to
+access the data, so as to
+endanger the safety and
+security of the data or
+any unauthorized access
+of the data.
+
+Place: .
+
+Dated: .
+
+_._--------------~
+
+
+
+PAIlI'IVI DBJ-II GAZETTE: F.xTRAORDINARY
+
+Form no.2
+
+(See rule 5)
+
+19
+
+Delhi GSDI (Management, Control, Administration, Security & Safety) Rules
+2011
+
+Application by individual/public or private agency seeking permission to
+download and copy the unrestricted/unclassified data or information for
+
+non-commercial purposes
+
+1. Name & Address of the individual!
+public or private agency
+
+2. Telephone Number
+
+3. Email address of the applicant
+
+4. Particulars of the I.D. of the applicant UID Card No .
+or
+
+Voter IAl. Card No .
+or
+
+Passport No .
+or
+
+Ration Card No .
+or
+
+~£--_ ......
+or
+
+I.D. Card Number issued
+by any Gov!. or Private
+Agency
+
+or
+any other similar
+identification .
+
+5. Particulars of the information required
+to be downloaded or copied
+
+6. Purpose for which the downloaded
+information or copy is required
+
+7. Undertaking I undertake that the
+information sought to be
+downloaded or copy
+shall be used for private
+and non-commercial
+purposes.
+
+
+
+20 DEU U GAlElTE: EXTRAORDINARY IP-'\RIIV
+
+I further undertake
+to abide by any other
+terms and conditions as
+subjected from time to
+time by the government
+or any of its undertakingl
+authority delegated
+authority or agency
+including Geo Spatial
+Delhi ltd. governing the
+access or downloadl
+copy of the
+data/information
+available on the geo
+portal under the domain.
+
+I further undertake
+to pay the requisite
+charges, cost and fee as
+applicable from time to
+time.
+
+8. Signature
+
+I
+
+. ........•••............•••......
+
+Place :
+
+Dated:
+
+-'- .-oiiiiiiii......... -,
+
+•
+
+
+
+PAKrIVj DELHI GAZE'ITE: EXTRAORDINARY
+
+Form nO.3
+
+(See rule 5)
+
+21
+
+Delhi GSDI (Management. Control, Administration, Security & Safety) Rules
+2011
+
+Application by individual/public or private agency seeking permission to
+download and copy the unrestricted/unclassified data or information for
+
+commercial purpose
+
+1. Name & Address of the individual/
+public or private agency
+
+2. Telephone Number
+
+3. Email address of the applicant
+
+4. Particulars of the 1.0. of the applicant UID Card No .
+or
+
+Voter rD. Card No.
+or
+
+Passport No ..
+or
+
+Ration Card No .
+or
+
+Driving License No.......
+or
+
+1.0. Card Number issued
+by any Gov!. or Private
+Agency
+
+or
+any other similar
+identification .
+
+5. Particulars of the information required
+to be downloaded or copied
+
+6. Purpose for which the downloaded
+information or copy is required
+
+•
+
+7. Undertaking I undertake that the
+information sought to be
+downloaded or copy
+shall be used only for the
+purpose as mentioned in
+myapplicationr
+
+
+
+Z2 DELI II GA7..ETTE:EXlR.AORDlNARY
+
+I further undertake
+to abide by any other
+terms and conditions as
+subjected from time to
+time by the government
+or any of its undertaking!
+authority delegated
+authority or agency
+including Geo Spatial
+Delhi Ltd. governing the
+access or downloadl
+copy of the
+dataflnformation
+available on the geo
+portal under the domain.
+
+I further undertake
+to pay the requisite
+charges, cost and fee as
+applicable from time to
+time.
+
+8. Signature
+
+I
+
+Place:
+
+Dated:
+
+• -
+---------------~
+
+•
+
+
+
+PARTIVJ DEU II GA7.EITE: EXffiAORDINARY
+
+Form nO.4
+
+(See rule 8)
+
+Delhi GSDI (Management. Control. Administration, Security & Safety) Rules
+2011
+
+Application by the contractor seeking permission for
+development/construction/excavation activity
+
+1. Name & Address of the
+contractor/agency
+
+2. Telephone Number
+
+3. Email address of the contractor
+
+2J
+
+4. Particulars of the 1.0. of the contractor
+or the designated executing officer
+conducting or supervising the constnuction
+activity at the site
+
+UID Card No ..
+I or
+
+Voter 1.0. Card No........
+or
+
+Passport No .
+or
+
+Ration Card No ..
+or
+
+Driving License No.
+or
+
+1.0. 'card Number issued
+by any Gov!. or Private
+Agency
+
+or
+any other similar
+identification ..
+
+5. License number and other particulars
+if any of the contractor/agency
+
+6. Particulars of Place/Area/Address
+of such construction activity
+
+7. Nature of construction activity
+
+8. Particulars of award of contract
+
+
+
+,
+
+DEL'O GAZEfTe: EXTRAORDINARY
+
+g. Name of the departmenVagency
+awarding the contract
+
+10. Duration of completion of construction
+activity etc. as per the award
+
+11. Date of commencement of the
+proposed activity
+
+12. Date of the completion of the proposed
+Activity
+
+13. Number of approximate workers
+proposed to be stationed at the
+construction site
+
+14. Nature of machinenes to be put in
+place at the site
+
+15. Nature of sanitation facilities to be
+provided at the construction site for
+the workers
+
+I
+
+16. Nature of medical facilities to be
+provided at the site
+
+17. Type and nature of safety measures
+to be put at site
+
+18. Provisions/measures to cope up with
+any emergency situation at the site
+
+19. Registration number of the contractor
+if any, with the Govt. of NCT of Delhi
+or any of ijs department, including
+department of labour
+
+[PMrIV
+
+20. Undertaking I .
+S/o .
+Rio .
+working as .
+In .
+......................... (name
+of Organization having
+been awarded the
+contract), under1ake that
+the contractor shall
+maintain safe,ty, {'security
+
+---===~~iiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii """
+
+
+
+PARTlY]
+
+21. Signature
+
+DEUII GAZErrE: EXTRAORDINARY
+
+and sanitation at the
+construction site so as to
+rule out any
+inconvenience or danger
+to the pUblic in general.
+
+The contractor
+further undertake to
+complete the
+construction activity
+within the fixed period or
+extended period if any
+duly sanctioned in
+advance in that behalf.
+The contractor
+undertakes to update
+periodically the progress
+of the activity at the site
+from time to time as
+directed by the
+concerned department
+having awarded the
+contract or update the
+progrelis on the portal as
+per the extent of the
+Content Management
+System (CMS), if any,
+authorized in that behalf.
+
+Place: .
+
+Dated: ..
+
+
+
+•
+
+DEun GAZETfE: EXTRAORDINARY
+
+SCHEDULE OF SERVICES ACCESSIBLE UNDER PUBLIC DOMAIN
+
+(See rule 3)
+
+IVNtfJV
+
+S.NO. CATEGORY LAYER NAME
+
+1. Boundarv
+. 1 Delhi State
+
+2 District
+3 Localilv
+4 Sub-Iocalitv
+5 Parliamentary ConstituencY
+6 Assemblv Constituencv
+7 Sub Division
+
+2. -Buildino
+1 Art Auditorium
+2 Art Galleries
+3 ATM
+4 Banks
+5 Guest Hou~es
+6 Religious places
+7 Fire stations
+8 Government Offices
+9 Hospitals
+
+10 Hotels
+11 Medical Shops
+12 Monuments
+13 Police Stations
+14 Restaurants
+15 Shoppina places
+16 Tourism information centres
+17 Cinema halls
+
+3. Transnortation
+1 Metro Stations
+2 Metro Stations buildinn, network
+3 Railwav stations
+
+4. Road
+1 Road Centre Line
+2 Road network
+3 Bus stoos of GNCTD
+4 DTC Bus route
+
+5. Hvdronranhv
+Storm water Drain Surface Centerline -1
+
+2 Storm water Drain Surface Edae
+
+[\
+
+
+
+TlDELI fJ GAZETIE· EXffiAORDINARY.
+
+6. Landuse/Landcover
+1 Cultivated Area
+2 Garden/Parks
+3 Soorls complexes
+4 Markets
+5 MCD/DDA Markets
+6 Wildlife Sanctuaries, forest area
+
+I
+
+Pnnled by the Manager, Govc:mmrnl of Indl. Press. Rill:; Road. ~brllpun.~'" lklhl-llfltlh.
+llIld Pl.lbh)h~d b) the Controller 0' PublicatIOns. DelhI-I lOllS..
+
+• \
+14
+
+

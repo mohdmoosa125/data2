@@ -1,0 +1,735 @@
+
+Office of the 
+Commissioner of State Tax. 
+Maharashtra State, 8t" Floor. 
+GST Bhavan. Mazgaon, 
+Mumbai-400 010. 
+
+TRADE CIRCULAR 
+
+tQS GST 2022 ADM-S dated 22o7. 2022. 
+rade C'ircular No.oST of 2022. 
+
+Subject: Preseribing manner of re-credit in electronic credit ledger using FORM GST PMT-A 
+
+Ret Circular no. 174 06 2022-GST dt 6-Jul-2022 issued by the CBIC 
+Cenmral Board of Indireet Taxes and Customs (CBIC) has issued the above referred circular. For the unitormity, iu has been decided that the said circular issued by the CBIC is being made 
+
+ayliable. m2ia7is muiandis. in implementation of the MGST Act, 2017. Copy of the referred CBIC 
+irular is attachei herewith. 
+
+This Trade Cireular is clariticatory in nature. Difficulty if any, in the implementation of this 
+Cincular may be brought to the notice of the office of the Commissioner of State Tax, Maharashtra. 
+
+Yours faithfully, 
+
+(RAJAEVKUMÁR MITAL) 
+Commissioner of State Tax, 
+Maharashtra State, Mumbai. 
+
+No. JC HQ)-5 GST 2022 ADM-8 dated 22l07,2022. 
+
+Trade Circular No. 0.ST of 2022. 
+Copy forwarded to the Joint Commissioner of State Tax (Mahavikas) with a request to upload this 
+
+Trade Cireular on the Departments Web-site. 
+
+Copy submitted w ith compliments to,-
+
+(a) The Depury Secretary, Finance Department, Mantralaya, Mumbai-21 for information. 
+(b) Accounts Officer. Sales Tas Revenue Audit, Mumbai and Nagpur. 
+
+ona 
+(VISHAKHA BORSE)) 
+
+Joint Commissioner of State Tax-HQ-5, 
+Maharashtra State, Mumbai. 
+
+Office of the 
+Commissioner of State Tax, 
+Maharashtra State, 8" Floor, 
+GST Bhavan, Mazgaon, 
+Mumbai-400 010. 
+
+TRADE CIRCULAR 
+
+No tO (UQ)S GST 2022/ADM-8 dated 9 2)o# , 2022, 
+
+Urade Clrenlar Noa ST? of 2022. 
+
+Subject: Prescribing manner of r it i i i 
+jek : gm: of re-credit in electronic er r usi a 
+
+a ¢ credit ledger using FORM GST PMT 
+
+2A CVn lan vy yu 4 ws yor ‘ . Ref} Cireular no. 17406 /2022-GST dt 6-Jul-2022 issued by the CBIC 
+Sani) Ravan Yn inn. vee « ie * = 1 
+
+i 
+Cental Board of Indirect Taxes and Customs (CBIC) has issued the above referred circular. 
+
+ves ese envernudg. th Aas been decided that the said circular issued by the CBIC is being made 
+ADP. Peay peadanais, in implementation of the MGST Act, 2017. Copy of the referred CBIC 
+eueular is atlached herewith, 
+
+This Tyridk Olmsplar ic Alactiecines ¢ fff j i i i i 
+us Trade Circular is clarificatory in nature. Difficulty if any, in the implementation of this 
+
+warmay be brought to the notice of the office of the Commissioner of State Tax, Maharashtra. 
+
+Yours faithfully, 
+
+(RAJKEV) KUMAR MITAL) 
+
+Commissioner of State Tax, 
+
+Maharashtra State, Mumbai. 
+
+No. IC GHQ)-S GST 2022/ADM-8 dated 2241047 , 2022. 
+
+Trade Circular No.0S5T of 2022. 
+
+Cop, forwarded to the Joint Commissioner of State Tax (Mahavikas) with a request to upload this 
+
+lar on the Departments Web-site. . sn 
+irade Cireuk 
+
+Copy submitted with compliments to,- 
+
+(a) The Deputy Secretary, Finance Department, Mantralaya, Mumbai-21 for information. 
+
+(b) Accounts Officer, Sales Tax Revenue Audit, Mumbai and Nagpur. 
+
+“eone 
+
+(VISHAKHA BORSE) 
+Joint Commissioner of State Tax-HQ-S, 
+
+Maharashtra State, Mumbai.
+
+
+
+Circular No. 174/06/2022-GST  
+
+Page 1 of 5 
+ 
+
+F. No. CBIC-20001/2/2022-GST 
+
+Government of India 
+
+Ministry of Finance 
+
+Department of Revenue 
+
+Central Board of Indirect Taxes and Customs 
+
+GST Policy Wing 
+
+**** 
+
+New Delhi, Dated the 6th July, 2022 
+
+ 
+
+To,  
+
+ 
+
+The Principal Chief Commissioners / Chief Commissioners / Principal Commissioners / 
+
+Commissioners of Central Tax (All)  
+
+The Principal Directors General / Directors General (All) 
+
+ 
+
+Madam/Sir,   
+
+ 
+
+Subject: Prescribing manner of re-credit in electronic credit ledger using FORM GST 
+
+PMT-03A – regarding 
+
+ 
+
+ Difficulties were being faced by the taxpayers in taking re-credit of the amount in the 
+
+electronic credit ledger in cases where any excess or erroneous refund sanctioned to them had 
+
+been paid back by them either on their own or on being pointed by the tax officer. In order to 
+
+resolve this issue, GSTN has recently developed a new functionality of FORM GST PMT-
+
+03A which allows proper officer to re-credit the amount in the electronic credit ledger of the 
+
+taxpayer. Further, sub-rule (4B) in rule 86 of the Central Goods and Services Tax Rules, 2017 
+
+(hereinafter referred to as “CGST Rules”) has been inserted vide Notification No. 14/2022-CT 
+
+dated 05.07.2022 to provide for re-credit in the electronic credit ledger where the taxpayer 
+
+deposits the erroneous refund sanctioned to him. 
+
+ 
+
+2. In order to ensure uniformity in the implementation of the above provisions of the law 
+
+across field formations, the Board, in exercise of its powers conferred by section 168(1) of the 
+
+Central Goods and Services Tax Act, 2017 (hereinafter referred to as “CGST Act”), hereby 
+
+clarifies the following: 
+
+ 
+
+3. Categories of refunds where re-credit can be done using FORM GST PMT-03 A: 
+
+ 
+
+3.1 Reference is invited to sub-rule (4B) of rule 86 of the CGST Rules, which is reproduced 
+
+as under: 
+
+ 
+
+(4B) Where a registered person deposits the amount of erroneous refund sanctioned to 
+
+him – 
+
+a. under sub-section (3) of section 54 of the Act, or 
+
+b. under sub-rule (3) of rule 96, in contravention of sub-rule (10) of rule 96, 
+
+Circular No. 174/06/2022-GST 
+
+F. No. CBIC-20001/2/2022-GST 
+
+Government of India 
+
+Ministry of Finance 
+
+Department of Revenue 
+
+Central Board of Indirect Taxes and Customs 
+
+GST Policy Wing 
+KEKE 
+
+New Delhi, Dated the 6" July, 2022 
+
+To, 
+
+The Principal Chief Commissioners / Chief Commissioners / Principal Commissioners / 
+
+Commissioners of Central Tax (All) 
+
+The Principal Directors General / Directors General (All) 
+
+Madam /Sir, 
+
+Subject: Prescribing manner of re-credit in electronic credit ledger using FORM GST 
+
+PMT-03A — regarding 
+
+Difficulties were being faced by the taxpayers in taking re-credit of the amount in the 
+
+electronic credit ledger in cases where any excess or erroneous refund sanctioned to them had 
+
+been paid back by them either on their own or on being pointed by the tax officer. In order to 
+
+resolve this issue, GSTN has recently developed a new functionality of FORM GST PMT- 
+
+03A which allows proper officer to re-credit the amount in the electronic credit ledger of the 
+
+taxpayer. Further, sub-rule (4B) in rule 86 of the Central Goods and Services Tax Rules, 2017 
+
+(hereinafter referred to as “CGST Rules”) has been inserted vide Notification No. 14/2022-CT 
+
+dated 05.07.2022 to provide for re-credit in the electronic credit ledger where the taxpayer 
+
+deposits the erroneous refund sanctioned to him. 
+
+2. In order to ensure uniformity in the implementation of the above provisions of the law 
+
+across field formations, the Board, in exercise of its powers conferred by section 168(1) of the 
+
+Central Goods and Services Tax Act, 2017 (hereinafter referred to as “CGST Act’), hereby 
+
+clarifies the following: 
+
+3. Categories of refunds where re-credit can be done using FORM GST PMT-03 A: 
+
+3.1 Reference is invited to sub-rule (4B) of rule 86 of the CGST Rules, which is reproduced 
+
+as under: 
+
+(4B) Where a registered person deposits the amount of erroneous refund sanctioned to 
+
+him — 
+
+a. under sub-section (3) of section 54 of the Act, or 
+
+b. under sub-rule (3) of rule 96, in contravention of sub-rule (10) of rule 96, 
+
+Page 1of5
+
+
+
+Circular No. 174/06/2022-GST  
+
+Page 2 of 5 
+ 
+
+ along with interest and penalty, wherever applicable, through FORM GST DRC-03, 
+
+in cash, on his own or on being pointed out, an amount equivalent to the amount of 
+
+erroneous refund deposited by the registered person shall be re-credited to the 
+
+electronic credit ledger by the proper officer by an order made in FORM GST PMT-
+
+03A. 
+
+. 
+
+3.2 From the above, it can be stated that in respect of the following categories of refund 
+
+sanctioned erroneously, re-credit of amount in the electronic credit ledger can be done through 
+
+FORM GST PMT-03A, on deposit of such erroneous refund along with interest and penalty, 
+
+wherever applicable, by the taxpayer: 
+
+ 
+
+a. Refund of IGST obtained in contravention of sub-rule (10) of rule 96. 
+
+b. Refund of unutilised ITC on account of export of goods/services without payment 
+
+of tax. 
+
+c. Refund of unutilised ITC on account of zero-rated supply of goods/services to SEZ 
+
+developer/Unit without payment of tax. 
+
+d. Refund of unutilised ITC due to inverted tax structure. 
+
+ 
+
+4. Procedure for re-credit of amount in electronic credit ledger: 
+
+ 
+
+4.1 The taxpayer shall deposit the amount of erroneous refund along with applicable interest 
+
+and penalty, wherever applicable, through FORM GST DRC-03 by debit of amount from 
+
+electronic cash ledger. While making the payment through FORM GST DRC-03, the taxpayer 
+
+shall clearly mention the reason for making payment in the text box as the deposit of erroneous 
+
+refund of unutilised ITC, or the deposit of erroneous refund of IGST obtained in contravention 
+
+of sub-rule (10) of rule 96 of the CGST Rules. 
+
+ 
+
+4.2 Till the time an automated functionality for handling such cases is developed on the 
+
+portal, the taxpayer shall make a written request, in format enclosed as Annexure-A, to 
+
+jurisdictional proper officer to re-credit the amount equivalent to the amount of refund thus 
+
+paid back through FORM GST DRC-03, to electronic credit ledger. 
+
+ 
+
+4.3 The proper officer, on being satisfied that the full amount of erroneous refund along with 
+
+applicable interest, as per the provisions of section 50 of the CGST Act, and penalty, wherever 
+
+applicable, has been paid by the said registered person in FORM GST DRC-03 by way  of 
+
+debit in electronic cash ledger, he shall re-credit an amount in electronic credit ledger, 
+
+equivalent to the amount of erroneous refund so deposited by the registered person, by passing 
+
+an order in FORM GST PMT-03A, preferably within a period of 30 days from the date of 
+
+receipt of request for re-credit of erroneous refund amount so deposited or from the date of 
+
+payment of full amount of erroneous refund along with applicable interest, and penalty, 
+
+wherever applicable, whichever is later. 
+
+ 
+
+5. It is requested that suitable trade notices may be issued to publicize the contents of this 
+
+Circular.  
+
+Circular No. 174/06/2022-GST 
+
+along with interest and penalty, wherever applicable, through FORM GST DRC-03, 
+
+in cash, on his own or on being pointed out, an amount equivalent to the amount of 
+
+erroneous refund deposited by the registered person shall be re-credited to the 
+
+electronic credit ledger by the proper officer by an order made in FORM GST PMT- 
+
+03A. 
+
+3.2 From the above, it can be stated that in respect of the following categories of refund 
+
+sanctioned erroneously, re-credit of amount in the electronic credit ledger can be done through 
+
+FORM GST PMT-03A, on deposit of such erroneous refund along with interest and penalty, 
+
+wherever applicable, by the taxpayer: 
+
+a. Refund of IGST obtained in contravention of sub-rule (10) of rule 96. 
+
+b. Refund of unutilised ITC on account of export of goods/services without payment 
+
+of tax. 
+
+c. Refund of unutilised ITC on account of zero-rated supply of goods/services to SEZ 
+
+developer/Unit without payment of tax. 
+
+d. Refund of unutilised ITC due to inverted tax structure. 
+
+4. Procedure for re-credit of amount in electronic credit ledger: 
+
+4.1 The taxpayer shall deposit the amount of erroneous refund along with applicable interest 
+
+and penalty, wherever applicable, through FORM GST DRC-03 by debit of amount from 
+
+electronic cash ledger. While making the payment through FORM GST DRC-03, the taxpayer 
+
+shall clearly mention the reason for making payment in the text box as the deposit of erroneous 
+
+refund of unutilised ITC, or the deposit of erroneous refund of IGST obtained in contravention 
+
+of sub-rule (10) of rule 96 of the CGST Rules. 
+
+4.2 Till the time an automated functionality for handling such cases is developed on the 
+
+portal, the taxpayer shall make a written request, in format enclosed as Annexure-A, to 
+
+jurisdictional proper officer to re-credit the amount equivalent to the amount of refund thus 
+
+paid back through FORM GST DRC-03, to electronic credit ledger. 
+
+4.3. The proper officer, on being satisfied that the full amount of erroneous refund along with 
+
+applicable interest, as per the provisions of section 50 of the CGST Act, and penalty, wherever 
+
+applicable, has been paid by the said registered person in FORM GST DRC-03 by way of 
+
+debit in electronic cash ledger, he shall re-credit an amount in electronic credit ledger, 
+
+equivalent to the amount of erroneous refund so deposited by the registered person, by passing 
+
+an order in FORM GST PMT-03A, preferably within a period of 30 days from the date of 
+
+receipt of request for re-credit of erroneous refund amount so deposited or from the date of 
+
+payment of full amount of erroneous refund along with applicable interest, and penalty, 
+
+wherever applicable, whichever is later. 
+
+5. It is requested that suitable trade notices may be issued to publicize the contents of this 
+
+Circular. 
+
+Page 2 of 5
+
+
+
+Circular No. 174/06/2022-GST  
+
+Page 3 of 5 
+ 
+
+ 
+
+6. Difficulty, if any, in the implementation of this Circular may be brought to the notice of 
+
+the Board. Hindi version will follow.  
+
+ 
+
+ 
+
+  (Sanjay Mangal) 
+
+Principal Commissioner (GST) 
+
+ 
+
+  
+
+Circular No. 174/06/2022-GST 
+
+6. Difficulty, if any, in the implementation of this Circular may be brought to the notice of 
+
+the Board. Hindi version will follow. 
+
+(Sanjay Mangal) 
+
+Principal Commissioner (GST) 
+
+Page 3 of 5
+
+
+
+Circular No. 174/06/2022-GST  
+
+Page 4 of 5 
+ 
+
+ Annexure-A  
+
+ 
+
+From, 
+
+ 
+
+GSTIN - ___________ 
+
+Legal Name- _________ 
+
+Trade Name- __________ 
+
+ 
+
+To, 
+
+ 
+
+Jurisdictional Proper officer, 
+
+Address __________ 
+
+ 
+
+Subject:  Request for re-credit of amount in Electronic Credit Ledger 
+
+ 
+
+ I/We have been granted refund under the following category (please tick the relevant 
+
+category): 
+
+ 
+
+a. Refund of IGST, obtained in contravention of sub-rule (10) of rule 96 of the CGST 
+
+Rules, 2017. 
+
+b. Refund of unutilised ITC on account of export of goods/services without payment 
+
+of tax. 
+
+c. Refund of unutilised ITC on account of zero-rated supply of goods/services to SEZ 
+
+developer/Unit without payment of tax. 
+
+d. Refund of unutilised ITC due to inverted tax structure. 
+
+ 
+
+2. The details of refund sanction order are as under: 
+
+ 
+
+(a) In case of refund of IGST, obtained in contravention of sub-rule (10) of rule 96 of the 
+
+CGST Rules, 2017: 
+
+ 
+
+1. Shipping Bill/ Bill of Export No. & Date ____________ 
+
+2. Amount of IGST paid on export of goods __________ 
+
+3. Details of Exemption/Concessional Rate Notification used for procuring inputs 
+
+__________ 
+
+4. Amount of refund sanctioned ___________ 
+
+5. Date of credit of refund in Bank Account ________ 
+
+ 
+
+(b) In other cases of refund: 
+
+1. Category of refund & relevant period of refund__________ 
+
+2. GST RFD-01/01A ARN & Date _________ 
+
+3. GST RFD-06 Order No. & Date ________ 
+
+4. Amount of refund claimed __________ 
+
+5. Amount of refund sanctioned __________ 
+
+Circular No. 174/06/2022-GST 
+
+Annexure-A 
+
+From, 
+
+GSTIN - 
+
+Legal Name- 
+
+Trade Name- 
+
+To, 
+
+Jurisdictional Proper officer, 
+
+Address 
+
+Subject: Request for re-credit of amount in Electronic Credit Ledger 
+
+I/We have been granted refund under the following category (please tick the relevant 
+
+category): 
+
+a. Refund of IGST, obtained in contravention of sub-rule (10) of rule 96 of the CGST 
+
+Rules, 2017. 
+
+b. Refund of unutilised ITC on account of export of goods/services without payment 
+
+of tax. 
+
+c. Refund of unutilised ITC on account of zero-rated supply of goods/services to SEZ 
+
+developer/Unit without payment of tax. 
+
+d. Refund of unutilised ITC due to inverted tax structure. 
+
+2. The details of refund sanction order are as under: 
+
+(a) In case of refund of IGST, obtained in contravention of sub-rule (10) of rule 96 of the 
+
+CGST Rules, 2017: 
+
+1. Shipping Bill/ Bill of Export No. & Date 
+
+2. Amount of IGST paid on export of goods 
+
+3. Details of Exemption/Concessional Rate Notification used for procuring inputs 
+
+4. Amount of refund sanctioned 
+
+5. Date of credit of refund in Bank Account 
+
+(b) In other cases of refund: 
+
+Category of refund & relevant period of refund 
+
+GST RFD-01/01A ARN & Date 
+
+GST RFD-06 Order No. & Date 
+
+Amount of refund claimed 
+
+Amount of refund sanctioned W
+P
+ 
+
+Y
+e
+n
+ 
+
+> 
+
+Page 4of 5
+
+
+
+Circular No. 174/06/2022-GST  
+
+Page 5 of 5 
+ 
+
+6. Date of credit of refund in Bank Account ____________ 
+
+ 
+
+3. I/We have deposited the erroneous refund amount of Rs. ________ along with interest 
+
+of Rs. _________ and penalty of Rs. ________ (wherever applicable) vide FORM GST DRC 
+
+-03 Ref/ARN _________ dated________ voluntarily on my own ascertainment/ against a 
+
+notice/order/letter No. _____ dated _______ issued by (details of the tax authority). It is now 
+
+requested to re-credit an amount equivalent to the amount of erroneous refund, so deposited, 
+
+in the Electronic Credit Ledger. 
+
+ 
+
+4. I hereby solemnly affirm and declare that the information given hereinabove is true 
+
+and correct to the best of my knowledge and belief and nothing has been concealed therefrom.  
+
+ 
+
+ 
+
+Date: 
+
+ 
+
+Signature of Authorized Signatory  
+
+Name  
+
+Designation / Status  
+
+ 
+
+Circular No. 174/06/2022-GST 
+
+6. Date of credit of refund in Bank Account 
+
+3. I/We have deposited the erroneous refund amount of Rs. along with interest 
+
+of Rs. and penalty of Rs. (wherever applicable) vide FORM GST DRC 
+
+-03 Ref/ARN dated voluntarily on my own ascertainment/ against a 
+
+notice/order/letter No. __—_ dated issued by (details of the tax authority). It is now 
+
+requested to re-credit an amount equivalent to the amount of erroneous refund, so deposited, 
+
+in the Electronic Credit Ledger. 
+
+4. I hereby solemnly affirm and declare that the information given hereinabove is true 
+
+and correct to the best of my knowledge and belief and nothing has been concealed therefrom. 
+
+Date: 
+
+Signature of Authorized Signatory 
+
+Name 
+
+Designation / Status 
+
+Page 50f 5
+
+

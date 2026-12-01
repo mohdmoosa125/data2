@@ -1,0 +1,147 @@
+
+{ o v%%,gfi— 2524012 
+fyais - 0¥/eB)202 
+
+Office of the Commissioner, 
+
+State Tax, Uttar Pradesh 
+
+(GST Section) 
+
+Letter No. GST/2023-24/ é\‘l /State Tax 
+
+Lucknow: Dated: O_}) August, 2023 
+To, 
+
+All Zonal Additional Commissioner Grade -1, 
+
+Additional Commissioner Grade -2 (S.LB.) 
+Joint Commissioner (Executive/Corporate Circle/ S.I.B) 
+State Tax, Uttar Pradesh. 
+
+Subject: Clarification on TCS liability under Sec 52 of the UPGST Act, 2017 in case of 
+multiple E-commerce Operators in one transaction. 
+
+Reference has been received secking clarification regarding TCS liability under 
+section 52 of the Uttar Pradesh Goods and Services Tax Act, 2017 (hereinafter referred to as 
+“UPGST Act”), in case of multiple E-commerce Operators (ECOs) in one transaction, in the 
+context of Open Network for Digital Commerce (ONDC). 
+
+2.1 In the current platform-centric model of e-commerce, the buyer interface and seller 
+interface are operated by the same ECO. This ECO collects the consideration from the buyer, 
+deducts the TCS under Sec 52 of the UPGST Act, credits the deducted TCS amount to the 
+GST cash ledger of the seller and passes on the balance of the consideration to the seller after 
+deducting their service charges. 
+
+2.2 In the case of the ONDC Network or similar other arrangements, there can be 
+multiple ECOs in a single transaction - one providing an interface to the buyer and the other 
+providing an interface to the seller. In this setup, buyer-side ECO could collect consideration, 
+deduct their commission and pass on the consideration to the seller-side ECO. In this context, 
+clarity has been sought as to which ECO should deduct TCS and make other compliances 
+under section 52 of UPGST Act in such situations, as in such models having multiple ECOs 
+in a single transaction, both the Buyer-side ECO and the Seller-side ECO qualify as ECOs as 
+per Section 2(45) of the UPGST Act. 
+
+3. In order to clarify the issuc and to ensure uniformity in the implementation of 
+the provisions of law across the field formations, the Commissioner, in exercise of its powers 
+conferred by section 168 of the UPGST Act, hereby clarifies the issues as under: 
+
+Issue 1: In a situation where multiple ECOs are involved in a single transaction of 
+supply of goods or services or both through ECO platform and where the supplier-side 
+ECO himself is not the supplier in the said supply, who is liable for compliances under 
+section 52 including collection of TCS? 
+
+Page 1 of 3
+
+
+
+Buyer-side Supplier-side 
+ECO Buyer ECO 
+
+Supplier 
+
+Clarification: In such a situation where multiple ECOs are involved in a single transaction of 
+
+supply of goods or services or both through ECO platform and where the suppli'cr-sidc ECO 
+
+himself is not the supplier of the said goods or services, the compliances under section 52 of 
+
+UPGST Act, including collection of TCS, is to be done by the supplier-side ECO who finally 
+
+releases the payment to the supplier for a particular supply made by the said supplier through 
+
+him. 
+
+e.g.: Buyer-side ECO collects payment from the buyer, deducts its fees/commissions and 
+
+remits the balance to Seller-side ECO. Here, the Seller-side ECO will release the payment to 
+
+the supplier after deduction of his fees/commissions and therefore will also be required to 
+
+collect TCS, as applicable and pay the same to the Government in accordance with section 52 
+
+of UPGST Act and also make other compliances under section 52 of UPGST Act. 
+
+In this case, the Buyer-side ECO will neither be required to collect TCS nor will be required 
+
+{o make other compliances in accordance with section 52 of UPGST Act with respect to this 
+
+particular supply. 
+
+Issue 2: In a situation where multiple ECOs are involved in a single transaction of 
+
+supply of goods or services or both through ECO platform and the Supplier-side ECO 
+
+is himself the supplier of the said supply, who is liable for compliances under section 52 
+
+including collection of TCS? 
+
+y Buyer-side Supplier (also 
+
+Buyer ECO an ECO) 
+
+Clarification: In such a situation, TCS is to be collected by the Buyer-side ECO while 
+
+making payment to the supplier for the particular supply being made through it. 
+
+¢.g. Buyer-side ECO collects payment from the buyer, deducts its fees and remits the balance 
+
+to the supplier (who is itself an ECO as per the definition in Scc 2(45) of the UPGST Act). In 
+
+this scenario, the Buyer-side ECO will also be required to collect TCS, as applicable, pay the 
+
+same to the Government in accordance with section 52 of UPGST Act and also make other 
+
+compliances under section 52 of UPGST Act. 
+
+4. It is requested that suitable trade notices may be issued to publicize the contents of 
+
+this Circular. 
+
+5. Difficulty, if any, in implementation of this Circular may please be brought to the 
+
+notice of the Undersigned. . 
+By Order, 
+
+(Ministhy S.) 
+
+Commissioner, State Tax, U.P. 
+
+page 2 of 3
+
+
+
+Copy To: 
+
+1. Joint Commissioner (I.T.), State Tax HQ, Lucknow for uploading the Circular on the 
+
+Departmental Website. 
+
+Joint Cow%sioncr (GST) 
+
+State Tax HQ, Lucknow. 
+. 
+
+Page 3 of 3
+
+

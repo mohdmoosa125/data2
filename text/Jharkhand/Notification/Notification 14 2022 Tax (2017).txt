@@ -1,0 +1,1706 @@
+
+ 
+ 
+
+ 
+ 
+
+THE 
+JHARKHAND GAZETTE 
+
+EXTRAORDINARY 
+PUBLISHED BY AUTHORITY 
+
+8 AASHWIN, 1944 (S) 
+
+RANCHI, FRIDAY  30th SEPTEMBER, 2022 
+
+COMMERCIAL TAXES DEPARTMENT 
+ 
+
+-------- 
+NOTIFICATION 
+
+                                                               30th September, 2022 
+ 
+ 
+
+Notification No.- 14/2022 – State Tax 
+ 
+ 
+
+ 
+
+S.O. No. 38, Dated 30th September, 2022--In exercise of the powers conferred by section 164 
+of the Jharkhand Goods and Services Tax Act, 2017 (12 of 2017), the Government of Jharkhand, on 
+the recommendations of the Council, hereby makes the following rules further to amend the 
+Jharkhand Goods and Services Tax Rules, 2017, namely: — 
+1. Short title and commencement. -(1) These rules may be called the Jharkhand Goods and Services 
+Tax (Amendment) Rules, 2022. 
+(2) Save as otherwise provided in these rules, they shall be deemed to be effective from 5th July, 
+2022. 
+2.  In the Jharkhand Goods and Services Tax Rules, 2017 (hereinafter referred to as the said rules), in 
+rule 21A, in sub-rule (4), after the proviso, the following proviso shall be inserted, namely: - 
+
+“Provided further that where the registration has been suspended under sub-rule (2A) for 
+contravention of the provisions contained in clause (b) or clause (c) of sub-section (2) of section 
+29 and the registration has not already been cancelled by the proper officer under rule 22, the 
+suspension of registration shall be deemed to be revoked upon furnishing of all the pending 
+returns.”; 
+
+No. 491 
+
+
+
+ 2 Jharkhand Gazette (Extraordinary), Friday, 30th September, 2022 
+ 
+
+ 
+3.  In the said rules, in Explanation 1 to rule 43, after clause (c), the following clause shall be inserted, 
+namely: – 
+
+“(d) the value of supply of Duty Credit Scrips specified in the notification of the Government of 
+Jharkhand, Commercial Taxes Department, 35/2017- State Tax (Rate), dated the 18th October, 
+2017, published in the Gazette of Jharkhand, Extraordinary, vide S.O. No. 100, dated the 18th 
+
+October, 2017.”; 
+4.  In the said rules, in rule 46, after clause (r), the following clause shall be inserted, namely: - 
+
+‘(s) a declaration as below, that invoice is not required to be iss ued in the manner specified 
+under sub-rule (4) of rule 48, in all cases where an invoice is issued, other than in the manner 
+so specified under the said sub-rule (4) of rule 48, by the taxpayer having aggregate turnover in 
+any preceding financial year from 2017-18 onwards more than the aggregate turnover as 
+notified under the said sub-rule (4) of rule 48- 
+
+“I/We hereby declare that though our aggregate turnover in any preceding financial year from 
+2017-18 onwards is more than the aggregate turnover notified under sub-rule (4) of rule 48, we 
+are not required to prepare an invoice in terms of the provisions of the said sub-rule.”:’; 
+
+5. In the said rules, in rule 86, after sub-rule (4A), the following sub-rule shall be inserted, namely: - 
+“(4B) Where a registered person deposits the amount of erroneous refund sanctioned to him, 
+– 
+
+(a) under sub-section (3) of section 54 of the Act, or 
+(b) under sub-rule (3) of rule 96, in contravention of sub-rule (10) of rule 96, 
+
+along with interest and penalty, wherever applicable, through FORM GST DRC-03, by 
+debiting the electronic cash ledger, on his own or on being pointed out, an amount equivalent to 
+the amount of erroneous refund deposited by the registered person shall be re-credited to the 
+electronic credit ledger by the proper officer by an order made in FORM GST PMT-03A.”; 
+ 
+
+6. In the said rules, in rule 87, – 
+ 
+
+(a) in sub-rule (3), after clause (i), the following clauses shall be inserted, namely: - 
+“(ia) Unified Payment Interface (UPI) from any bank; 
+
+     (ib) Immediate Payment Services (IMPS) from any bank;”; 
+(b) in sub-rule (5), after the words “Real Time Gross Settlement”, the words “or Immediate 
+
+Payment Service” shall be inserted; 
+ 
+
+(c) after sub-rule (13), the following sub-rule shall be inserted, namely: - 
+ 
+“(14) A registered person may, on the common portal, transfer any amount of tax, 
+interest, penalty, fee or any other amount available in the electronic cash ledger under 
+the Act to the electronic cash ledger for state tax or integrated tax of a distinct person 
+as specified in sub-section (4) or, as the case may be, sub-section (5) of section 25, in 
+FORM GST PMT-09:    
+
+Provided that no such transfer shall be allowed if the said registered person has 
+any unpaid liability in his electronic liability register.”; 
+
+ 
+
+
+
+ Jharkhand Gazette (Extraordinary),  Friday, 30th September, 2022           3 
+
+ 
+ 7.  In the said rules, with effect from the 1st July, 2017, after rule 88A, the following rule shall be 
+deemed to have been inserted, namely: - 
+ 
+
+ “88B. Manner of calculating interest on delayed payment of tax.-(1) In case, where 
+the supplies made during a tax period are declared by the registered person in the 
+return for the said period and the said return is furnished after the due date in 
+accordance with provisions of section 39, except where such return is furnished after 
+commencement of any proceedings under section 73 or section 74 in respect of the 
+said period, the interest on tax payable in respect of such supplies shall be calculated 
+on the portion of tax which is paid by debiting the electronic cash ledger, for the 
+period of delay in filing the said return beyond the due date, at such rate as may be 
+notified under sub-section (1) of section 50. 
+
+ 
+(2) In all other cases, where interest is payable in accordance with sub section (1) of 
+section 50, the interest shall be calculated on the amount of tax which remains unpaid, 
+for the period starting from the date on which such tax was due to be paid till the date 
+such tax is paid, at such rate as may be notified under sub-section (1) of section 50. 
+ 
+(3) In case, where interest is payable on the amount of input tax credit wrongly availed 
+and utilised in accordance with sub-section (3) of section 50, the interest shall be 
+calculated on the amount of input tax credit wrongly availed and utilised, for the 
+period starting from the date of utilisation of such wrongly availed input tax credit till 
+the date of reversal of such credit or payment of tax in respect of such amount, at such 
+rate as may be notified under said sub-section (3) of section 50. 
+ 
+
+Explanation. —For the purposes of this sub-rule, — 
+ 
+
+(1) input tax credit wrongly availed shall be construed to have been utilised, when the balance in 
+the electronic credit ledger falls below the amount of input tax credit wrongly availed, and the 
+extent of such utilisation of input tax credit shall be the amount by which the balance in the 
+electronic credit ledger falls below the amount of input tax credit wrongly availed. 
+
+(2) the date of utilisation of such input tax credit shall be taken to be, — 
+(a) the date, on which the return is due to be furnished under section 39 or the actual date of filing 
+
+of the said return, whichever is earlier, if the balance in the electronic credit ledger falls below 
+the amount of input tax credit wrongly availed, on account of payment of tax through the said 
+return; or 
+
+(b) the date of debit in the electronic credit ledger when the balance in the 
+electronic credit ledger falls below the amount of input tax credit wrongly 
+availed, in all other cases.”; 
+
+ 
+8.  In the said rules, in rule 89, – 
+
+ 
+(a) in sub-rule (1), after the fourth proviso, the following Explanation shall be inserted, 
+
+namely: - 
+ 
+
+
+
+ 4 Jharkhand Gazette (Extraordinary), Friday, 30th September, 2022 
+ 
+
+‘Explanation. — For the purposes of this sub-rule, “specified officer” means a 
+“specified officer” or an “authorised officer” as defined under rule 2 of the Special 
+Economic Zone Rules, 2006.’; 
+
+(b) in sub-rule (2), – 
+ 
+
+(i) in clause (b), after the words “on account of export of goods”, the words 
+ “, other than electricity” shall be inserted; 
+
+ 
+ (ii) after clause (b), the following clause shall be inserted, namely: - 
+
+“(ba) a statement containing the number and date of the export invoices, 
+details of energy exported, tariff per unit for export of electricity as per 
+agreement, along with the copy of statement of scheduled energy for 
+exported electricity by Generation Plants issued by the Regional Power 
+Committee Secretariat as a part of the Regional Energy Account (REA) under 
+clause (nnn) of sub-regulation 1 of Regulation 2 of the Central Electricity 
+Regulatory Commission (Indian Electricity Grid Code) Regulations, 2010 and 
+the copy of agreement detailing the tariff per unit, in case where refund is on 
+account of export of electricity;”; 
+
+ 
+(c) in sub-rule (4), the following Explanation shall be inserted, namely: - 
+
+“Explanation. – For the purposes of this sub-rule, the value of goods exported out of 
+India shall be taken as – 
+
+(i) the Free on Board (FOB) value declared in the Shipping Bill or Bill of Export 
+form, as the case may be, as per the Shipping Bill and Bill of Export (Forms) 
+Regulations, 2017; or 
+(ii) the value declared in tax invoice or bill of supply, 
+
+whichever is less.”; 
+(d) in sub-rule (5), for the words “tax payable on such inverted rated supply of goods 
+
+and services”, the brackets, words and letters “{tax payable on such inverted rated 
+supply of goods and services x (Net ITC÷ ITC availed on inputs and input 
+services)}.” shall be substituted; 
+ 
+
+9.  In the said rules, rule 95A shall be deemed to have been omitted with effect from the 1st July, 2019; 
+ 
+
+10. In the said rules, with effect from the 1st day of July, 2017, in rule 96, – 
+(a) in sub-rule (1), for clause (b), the following clause shall be deemed to have been 
+
+substituted, namely: - 
+ 
+
+“(b) the applicant has furnished a valid return in FORM GSTR-3B: 
+Provided that if there is any mismatch between the data furnished by the exporter of 
+goods in Shipping Bill and those furnished in statement of outward supplies in 
+FORM GSTR-1, such application for refund of integrated tax paid on the goods 
+exported out of India shall be deemed to have been filed on such date when such 
+mismatch in respect of the said shipping bill is rectified by the exporter;”; 
+
+(b) in sub-rule (4),  
+(i) in clause (b), for the figures “1962” the figures and word “1962; or” shall be 
+
+deemed to have been substituted; 
+
+
+
+ Jharkhand Gazette (Extraordinary),  Friday, 30th September, 2022           5 
+
+ 
+(ii) after clause (b), the following clause shall be deemed to have been inserted, 
+
+namely: - 
+ 
+
+“(c) the Commissioner or an officer authorised by the Commissioner, on the basis 
+of data analysis and risk parameters, is of the opinion that verification of 
+credentials of the exporter, including the availment of ITC by the exporter, is 
+considered essential before grant of refund, in order to safeguard the interest of 
+revenue.”; 
+
+ 
+(c) sub-rule (5) shall be deemed to have been omitted; 
+ 
+(d) after sub-rule (5), the following sub-rules shall be deemed to have been inserted, 
+
+namely: - 
+ 
+
+“(5A)Where refund is withheld in accordance with the provisions of clause (a) or 
+clause (c) of sub-rule (4), such claim shall be transmitted to the proper officer of 
+Central tax, State tax or Union territory tax, as the case may be, electronically 
+through the common portal in a system generated FORM GST RFD-01 and the 
+intimation of such transmission shall also be sent to the exporter electronically 
+through the common portal, and notwithstanding anything to the contrary contained 
+in any other rule, the said system generated form shall be deemed to be the 
+application for refund in such cases and shall be deemed to have been filed on the 
+date of such transmission. 
+
+ 
+(5B) Where refund is withheld in accordance with the provisions of clause (b) of 
+sub-rule (4) and the proper officer of the Customs passes an order that the goods 
+have been exported in violation of the provisions of the Customs Act, 1962 (52 of 
+1962),  then, such claim shall be transmitted to the proper officer of Central tax, 
+State tax or Union territory tax, as the case may be, electronically through the 
+common portal in a system generated FORM GST RFD-01 and the intimation of 
+such transmission shall also be sent to the exporter electronically through the 
+common portal, and notwithstanding anything to the contrary contained in any 
+other rule, the said system generated form shall be deemed to be the application 
+for refund in such cases and shall be deemed to have been filed on the date of 
+such transmission. 
+
+ 
+(5C) The application for refund in FORM GST RFD-01 transmitted electronically 
+through the common portal in terms of sub-rules (5A) and (5B) shall be dealt in 
+accordance with the provisions of rule 89.”; 
+
+ 
+(e) sub-rule (6) and sub-rule (7) shall be deemed to have been omitted; 
+
+ 
+ 
+
+11. In the said rules, in FORM GSTR-3B, - 
+ (a) in paragraph 3.1, in the heading, after the words “liable to reverse charge”, the brackets, 
+
+words and figures “(other than those covered in 3.1.1)” shall be inserted; 
+ 
+ (b) after paragraph 3.1, the following paragraph shall be inserted, namely: - 
+ 
+
+
+
+ 6 Jharkhand Gazette (Extraordinary), Friday, 30th September, 2022 
+ 
+
+“3.1.1 Details of supplies notified under sub-section (5) of section 9 of the Central Goods and 
+Services Tax Act, 2017 and corresponding provisions in Integrated Goods and Services 
+Tax/Union Territory Goods and Services Tax/State Goods and Services Tax Acts. 
+
+Nature of Supplies Total Taxable 
+value 
+
+Integrated 
+Tax 
+
+Central 
+Tax 
+
+State/UT 
+Tax Cess 
+
+1 2 3 4 5 6 
+(i) Taxable supplies on which electronic 
+commerce operator pays tax under sub-
+section (5) of section 9 
+[to be furnished by the electronic commerce 
+operator] 
+
+     
+
+(ii) Taxable supplies made by the registered 
+person through electronic commerce 
+operator, on which electronic commerce 
+operator is required to pay tax under sub-
+section (5) of section 9 
+ 
+[to be furnished by the registered person 
+making supplies through electronic commerce 
+operator].”; 
+
+    
+
+ 
+(c) in paragraph 3.2, in the heading, after the words, figures, brackets and letter “supplies shown 
+in 3.1(a)”, the word, figures, brackets and letter “and 3.1.1(i)” shall be inserted; 
+(d) in the table, under paragraph 4, in column (1), -  
+ (i) in item (B), for the entries against sub-item (1), the following entries shall be substituted, 
+
+namely: - 
+“As per rules 38, 42 and 43 of JGST Rules and sub-section (5) of section 17”; 
+(ii) in item (D), - 
+  (A) for the heading, the following heading shall be substituted, namely: - 
+  “Other Details”; 
+
+ (B) for the entries against sub-item (1), the following entries shall be substituted, 
+namely: - 
+“ITC reclaimed which was reversed under Table 4(B)(2) in earlier tax period”; 
+(C) for the entries against sub-item (2), the following entries shall be substituted, 
+namely: - 
+“Ineligible ITC under section 16(4) and ITC restricted due to PoS provisions”; 
+
+ 
+(e) Under the heading the Instructions, after paragraph 3, following paragraphs shall be inserted, 
+namely: - 
+ 
+
+“(4) An Electronic Commerce Operator (ECO) shall not include in 3.1(a) above, the supplies on 
+which the ECO is required to pay tax under sub-section (5) of section 9 of the Jharkhand Goods 
+and Services Tax Act, 2017 and shall report such supplies in 3.1.1(i) above. 
+(5) A registered person making supplies through an Electronic Commerce Operator (ECO) shall 
+not include in 3.1(a) above, the supplies on which the ECO is required to pay tax under sub-
+section (5) of section 9 of the Jharkhand Goods and Services Tax Act, 2017 and shall report such 
+supplies in 3.1.1(ii) above.”; 
+ 
+
+12. In the said rules, in FORM GSTR-9, under the heading Instructions, - 
+(a) in paragraph 4, - 
+
+ 
+(A) after the word, letters and figures “or FY 2020-21”, the word, letters and figures “or FY 
+
+2021-22” shall be inserted; 
+
+
+
+ Jharkhand Gazette (Extraordinary),  Friday, 30th September, 2022           7 
+
+ 
+(B) in the Table, in second column, - 
+
+ 
+(I) against serial numbers 5D, 5E and 5F, the following entries shall be inserted 
+at the end, namely: – 
+
+ 
+‘For FY 2021-22, the registered person shall report Non-GST supply (5F) 
+separately and shall have an option to either separately report his supplies as 
+exempted and nil rated supply or report consolidated information for these 
+two heads in the “exempted” row only.’; 
+
+ 
+(II)  against serial numbers 5H, 5I, 5J and 5K, for the figures and word “2019-20 
+and 2020-21”, the figures and word “2019-20, 2020-21 and 2021-22” shall 
+respectively be substituted; 
+
+ 
+(b) in paragraph 5, in the Table, in second column, - 
+
+ 
+(A) against serial numbers 6B, 6C, 6D and 6E, for the letters and figures “FY 2019-20 and 
+
+2020-21”, the letters, figures and word “FY 2019-20, 2020-21 and 2021-22” shall 
+respectively be substituted; 
+ 
+
+(B) against serial numbers 7A, 7B, 7C, 7D, 7E, 7F, 7G and 7H, for the figures and word 
+“2019-20 and 2020-21”, the figures and word “2019-20, 2020-21 and 2021-22” shall 
+be substituted; 
+
+ 
+(c) in paragraph 7, - 
+
+ 
+(A) after the words and figures “April 2021 to September 2021.”, the following shall be 
+
+inserted, namely: - 
+ 
+“For FY 2021-22, Part V consists of particulars of transactions for the previous 
+financial year but paid in the FORM GSTR-3B between April, 2022 to September, 
+2022.”; 
+
+ 
+(B) in the Table, in second column, - 
+
+ 
+(I) against serial numbers 10 & 11, the following entries shall be inserted at the 
+
+end, namely: - 
+ 
+“For FY 2021-22, details of additions or amendments to any of the supplies 
+already declared in the returns of the previous financial year but such 
+amendments were furnished in Table 9A, Table 9B and Table 9C of FORM 
+GSTR-1 of April, 2022 to September, 2022 shall be declared here.”; 
+
+ 
+(II) against serial number 12, - 
+
+ 
+(1) after the words, letters, figures and brackets “September, 2021 shall be 
+
+declared here. Table 4(B) of FORM GSTR-3B may be used for filling up 
+these details.”, the following entries shall be inserted, namely: - 
+
+ 
+“For FY 2021-22, aggregate value of reversal of ITC which was availed in 
+the previous financial year but reversed in returns filed for the months of 
+April 2022 to September 2022 shall be declared here. Table 4(B) of 
+FORM GSTR-3B may be used for filling up these details.”; 
+
+(2) for the figures and word “2019-20 and 2020-21”, the figures and word 
+“2019-20, 2020-21 and 2021-22” shall be substituted; 
+
+
+
+ 8 Jharkhand Gazette (Extraordinary), Friday, 30th September, 2022 
+ 
+
+ 
+(III) against serial number 13, - 
+
+ 
+(1) after the words, letters and figures “reclaimed in FY 2021-22, the details of 
+
+such ITC reclaimed shall be furnished in the annual return for FY 2021-
+22,”, the following entries shall be inserted, namely: - 
+
+ 
+“For FY 2021-22, details of ITC for goods or services received in the 
+previous financial year but ITC for the same was availed in returns filed 
+for the months of April 2022 to September 2022 shall be declared here. 
+Table 4(A) of FORM GSTR-3B may be used for filling up these details. 
+However, any ITC which was reversed in the FY 2021-22 as per second 
+proviso to sub-section (2) of section 16 but was reclaimed in FY 2022-23, 
+the details of such ITC reclaimed shall be furnished in the annual return 
+for FY 2022-23.”; 
+
+(2) for the figures and word “2019-20 and 2020-21”, the figures and word 
+“2019-20, 2020-21 and 2021-22” shall be substituted; 
+ 
+
+(d) in paragraph 8, in the Table, in second column, - 
+ 
+
+(A) against serial numbers, - 
+(I) 15A, 15B, 15C and 15D, 
+(II)15E, 15F and 15G,  
+
+for the figures and word “2019-20 and 2020-21” wherever they occur, the letters, figures 
+and word “2019-20, 2020-21 and 2021-22” shall respectively, be substituted.”; 
+ 
+
+(B) against serial numbers 16A, 16B and 16C for the figures and word “2019-20 and 2020-
+21” wherever they occur, the figures and word “2019-20, 2020-21 and 2021-22” shall 
+respectively be substituted.”; 
+ 
+
+(C) against serial numbers 17 and 18, - 
+(I) after the words, letters and figures “for taxpayers having annual turnover above 
+₹ 5.00 Cr.”, the words, letters and figures “From FY 2021-22 onwards, it shall be 
+mandatory to report HSN code at six digits level for taxpayers having annual 
+turnover in the preceding year above ₹ 5.00 Cr and at four digits level for all B2B 
+supplies for taxpayers having annual turnover in the preceding year upto ₹ 5.00 
+Cr.” shall be inserted; 
+
+ 
+(II) the following paragraph shall be inserted at the end, namely: - 
+“For FY 2021-22, the registered person shall have an option to not fill Table 18.”; 
+
+ 
+13. In the said rules, in FORM GSTR-9C, under the heading Instructions, - 
+
+(a) in paragraph 4, in the Table, in second column, for the figures and word “2019-20 
+and 2020-21”, wherever they occur, the figures and word “2019-20, 2020-21 and 
+2021-22” shall be substituted; 
+(b) in paragraph 6, in the Table, in second column, against serial number 14, for the 
+figures and word “2019-20 and 2020-21”, the figures and word “2019-20, 2020-21 and 
+2021-22” shall be substituted; 
+ 
+ 
+ 
+ 
+ 
+ 
+
+  
+
+
+
+ Jharkhand Gazette (Extraordinary),  Friday, 30th September, 2022           9 
+
+ 
+14. In the said rules, after FORM GST PMT-03, the following form shall be inserted, namely: - 
+
+“FORM GST PMT –03A 
+[See rule 86(4B)] 
+
+Order for re-credit of the amount to electronic credit ledger 
+Reference No:           Date: 
+1. GSTIN – 
+2. Name (Legal) – 
+3. Trade name, if any 
+4. Address – 
+5. Ledger from which debit entry was made-       Cash / credit ledger 
+6. Debit entry no. and date – 
+7. Payment Reference Number (DRC 03):  ___________ dated ________ 
+8. Details of Payment: - 
+
+Cause of Payment (Deposit of erroneous refund of unutilised ITC or Deposit 
+of erroneous refund of IGST) 
+ 
+
+Details of Refund Sanction order 1. Shipping 
+Bill/ Bill of Export No. and Date ____________ 
+
+2. Amount of 
+IGST paid on export of goods __________ 
+
+3. Details of 
+Exemption/Concessional Rate Notification used 
+for procuring inputs __________ 
+
+4. Amount of 
+refund sanctioned ___________ 
+
+5. Date of 
+credit of refund in Bank Account ________ 
+
+ 
+(or) 
+
+1. Category of 
+refund and relevant period of refund__________ 
+
+2. GST RFD-
+01/01A ARN and Date _________ 
+
+3. GST RFD-06 
+Order No. and Date ________ 
+
+4. Amount of 
+refund claimed __________ 
+
+5. Amount of 
+refund sanctioned __________ 
+
+ 
+10. No. and date of order giving rise to recredit, if any -  
+11. Amount of credit - 
+
+ 
+Signature 
+
+Name 
+Designation of the officer 
+
+ 
+Note: ‘Central Tax’ stands for Central Goods and Services Tax; ‘State Tax’ stands for State Goods 
+and Services Tax; ‘UT Tax’ stands for Union territory Goods and Services Tax; ‘Integrated Tax’ stands 
+for Integrated Goods and Services Tax and ‘Cess’ stands for Goods and Services Tax (Compensation 
+to States)”; 
+
+S.No. Act (Central 
+Tax/ State tax/ 
+
+UT Tax/ 
+Integrated Tax/ 
+
+CESS) 
+
+Amount of credit (Rs.) 
+Tax Interest Penalty Fee Other Total 
+
+1 2 3 4 5 6 7 8 
+                
+
+ 
+ 
+
+
+
+ 10 Jharkhand Gazette (Extraordinary), Friday, 30th September, 2022 
+ 
+
+ 
+15. In the said rules, in FORM GST PMT-06, - 
+
+ 
+(a) Under the heading Mode of Payment (relevant part will become active when the particular 
+
+mode is selected) for the portion starting with  
+ 
+ 
+ 
+ 
+ 
+
+and ending with “Note: Charges to be separately paid by the person making 
+payment.”, the following shall be substituted, namely: - 
+
+Note: Bank Charges, if any, shall be paid separately to the bank by the person making payment. 
+ 
+
+� IMPS 
+
+Remitting bank  
+Beneficiary name GST 
+
+Beneficiary Account Number (CPIN) <CPIN> 
+
+Name of beneficiary bank   <Selected Authorized Bank> 
+
+Beneficiary Bank’s Indian Financial System Code (IFSC) <IFSC of selected Authorized Bank > 
+Amount  
+
+   Note: Bank Charges, if any, shall be paid separately to the bank by the person making payment. 
+ 
+(b) in the Table under the heading Paid Challan Information, for the words, letters and brackets 
+“Bank Reference No. (BRN)/UTR”, words, letters and brackets “Bank Reference No. 
+(BRN)/UTR/RRN” shall be substituted; 
+ 
+
+16. In the said rules, in FORM GST PMT-07, in the Table, 
+ 
+(a) against serial number 6, in the third column, for  the following, shall be 
+inserted, namely: -  
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+“� e-Payment 
+(This will include all 
+modes of e-payment such 
+as CC/DC and net 
+banking. Taxpayer will 
+choose one of this)” 
+
+“� e-Payment 
+(This will include all modes of 
+e-payment such as CC/DC, net 
+banking and UPI. Taxpayer will 
+choose one of this) 
+
+� Over the Counter (OTC) �IMPS 
+
+Bank (Where cash or 
+instrument is proposed 
+to be deposited) 
+
+ 
+
+ Details of Instrument 
+� Cash � Cheque � Demand Draft 
+
+� NEFT/RTGS 
+
+Remitting bank  
+Beneficiary name GST 
+
+Beneficiary Account Number (CPIN) <CPIN> 
+
+Name of beneficiary bank Reserve Bank of India 
+
+Beneficiary Bank’s Indian Financial System Code (IFSC) IFSC of RBI 
+Amount  
+
+“NEFT/RTGS  
+              �”  
+
+ 
+“NEFT/RTGS                                     
+             � 
+
+ 
+
+IMPS 
+       �” 
+
+ 
+
+
+
+ Jharkhand Gazette (Extraordinary),  Friday, 30th September, 2022           11 
+
+ 
+(b) after serial number 10 the following serial number and entries shall be inserted, namely: - 
+
+ 
+“10A. Retrieval 
+
+Reference 
+Number (RRN) – 
+IMPS.”; 
+
+ 
+
+ 
+17. In the said rules, in FORM GST PMT-09, - 
+
+ 
+(a) for the brackets, words and figures “[See rule 87(13)]”, the brackets, words and figures 
+
+“[See rule 87(13) and 87(14)]” shall be substituted; 
+ 
+
+(b) in the Table, after serial No. 4, following serial number and entries shall be inserted, 
+namely: - 
+“4A. GSTIN of transferee on the same 
+
+PAN”; 
+ 
+
+  
+(c)      Under the heading Instructions, after paragraph 5, following paragraphs shall be inserted, 
+
+namely: - 
+ 
+“(6) Amount available in cash ledger under JGST / IGST head can be transferred to any 
+other taxpayer registered on the same PAN under JGST/IGST head, if required. 
+(7) Amount shall not be allowed to be transferred if unpaid liability exists in the Electronic 
+Liability Register of the transferor.”; 
+
+ 
+18. In the said rules, in FORM-GST-RFD-01, - 
+
+(a) in Statement-3, in the Table, under the heading Shipping bill/Bill of export, after column 9, the 
+following column shall be inserted, namely: - 
+“FOB 
+value 
+
+9A”; 
+ 
+
+ 
+(b)  after Statement-3A, the following statement shall be inserted, namely: - 
+
+ 
+“Statement-3B [rule 89 (2) (ba)] 
+
+Refund Type: Export of electricity without payment of tax (accumulated ITC) 
+Sl. No. Invoice/Document Details REA Details Tariff per 
+
+Unit in Rs. 
+(As per 
+agreement) 
+
+Units 
+exported 
+(Lower of 
+cl. No 5 and 
+10) 
+
+Value of 
+electricity 
+exported 
+in Rs. 
+(11 x 12) 
+
+Type of 
+Document 
+
+No. Date Energy 
+exported 
+(Units) 
+
+Generating 
+Station 
+
+Period  Ref. 
+No. 
+
+Date Scheduled 
+Energy 
+Exported 
+(Units) 
+
+1 2 3 4 5 6 7 8 9 10 11 12 13 
+            ”; 
+
+ 
+ 
+ 
+ 
+19. In the said rules, FORM GST RFD-10 B shall be deemed to have been omitted with effect from the 
+1stday of July, 2019. 
+ 
+ 
+ 
+ 
+
+
+
+ 12 Jharkhand Gazette (Extraordinary), Friday, 30th September, 2022 
+ 
+
+[File. No. VaKar/GST/01/2020] 
+By the order of the Governor of Jharkhand, 
+
+ 
+Aradhana Patnaik, 
+
+Secretary, 
+Commercial taxes Department 
+
+ 
+Note: The principal rules were published in the Gazette of Jharkhand, Extraordinary, vide S.O. No. 28-
+State Tax, dated the 20th June, 2017, published, and last amended, vide notification No.40/2021 - 
+State Tax, dated the 10th Febuary, 2022, vide S.O. No. 04, dated the 10th Febuary, 2022. 
+ 
+ 
+
+ 
+
+वािणǛ-कर िवभाग 
+-------- 
+
+अͬधसूचना सoं.14/2022- राÏ य कर 
+ 
+
+एस. ओ. सं. 38, Ǒदनांक 30 ͧसतàबर, 2022--झारखÖड सरकार, पǐरषद कȧ ͧसफाǐरशɉ पर, 
+झारखÖड माल और सेवा कर अͬधǓनयम, 2017 (2017 का 12) कȧ धारा 164 ɮवारा Ĥद×त शिÈतयɉ 
+का Ĥयोग करते हु ए झारखÖड माल और सेवा कर Ǔनयमावलȣ, 2017 का और संशोधन करने के ͧलए 
+Ǔनàनͧलͨखत Ǔनयम बनाती है, अथा[त:् -  
+ 
+1. संͯ¢Üत नाम और Ĥारंभ. – (1) इन Ǔनयमɉ का संͯ¢Üत नाम झारखÖड माल और सेवा कर 
+(संशोधन) Ǔनयमावलȣ, 2022 है ।  
+(2) इन Ǔनयमɉ मɅ जैसा अÛयथा उपबंͬधत है, उसके ͧसवाय, ये Ǔनयमावलȣ 5 जुलाई, 2022 से लागू 
+माने जाएगɅ।  
+ 2. झारखÖड माल और सेवा कर Ǔनयमावलȣ, 2017 (िजÛहɅ इसमɅ इसके पæचात ्  उÈत Ǔनयम कहा 
+गया है) मɅ,  Ǔनयम 21क मɅ, उपǓनयम (4) के परंतुक के पæचात ्  Ǔनàनͧलͨखत परंतुक अंत:èथाͪपत 
+ͩकया जाएगा, अथा[त ्  :-  
+“परंतु यह और ͩक जहां रिजèĚȣकरण, धारा 29 कȧ उपधारा (2) के खंड (ख) या खंड (ग) मɅ 
+अंतͪव[çट उपबंधɉ के उãलंघन के ͧलए उपǓनयम (2क) के अधीन Ǔनलंǒबत ͩकया गया है और 
+रिजèĚȣकरण, Ǔनयम 22 के अधीन समुͬचत अͬधकारȣ ɮवारा पहले से हȣ रƧ नहȣं ͩकया गया है, वहां 
+रिजèĚȣकरण का Ǔनलंबन सभी लंǒबत ͪववरͨणयɉ के Ĥèतुत ͩकए जाने पर वापस ͧलया गया समझा 
+जाएगा;”;  
+
+3. उÈत Ǔनयम मɅ, Ǔनयम 43 के èपçटȣकरण 1 मɅ, खंड (ग) के पæचात ्  Ǔनàनͧलͨखत खडं 
+अंत:èथाͪपत ͩकया जाएगा, अथा[त ्  :- 
+
+“(घ) झारखÖड के राजपğ असाधारण मɅ एस. ओ. सं. 100, तारȣख 18 अÈतूबर, 2017 ɮवारा 
+Ĥकाͧशत झारखÖड सरकार, वाͨणÏय-कर ͪवभाग कȧ अͬधसूचना स.ं 35/2017 राÏय कर (दर) मɅ 
+ͪवǓनǑद[çट शुãक Ĥ×यय पावती पğ के Ĥदाय का मूãय; ”; 
+
+
+
+ Jharkhand Gazette (Extraordinary),  Friday, 30th September, 2022           13 
+
+ 
+4. उÈत ्  Ǔनयम मɅ, Ǔनयम 46 मɅ, खंड (द) के पæचात ्  Ǔनàनͧलͨखत खंड अंत:èथाͪपत ͩकया जाएगा, 
+अथा[त ्  :-  
+
+‘(ध) नीचे दȣ गई एक घोषणा ͩक, उन सभी मामलɉ मɅ, जहां ऐसे करदाता, िजसका 2017-18 से 
+आगे ͩकसी पूव[वतȸ ͪव×तीय वष[ मɅ, Ǔनयम 48 के उप Ǔनयम (4) के अधीन यथा अͬधसूͬचत 
+समĒ आवत[ से अͬधक समĒ आवत[ है, के ɮवारा Ǔनयम 48 के उÈत ्  उप Ǔनयम (4) के अधीन 
+इस Ĥकार ͪवǓनǑद[çट रȣǓत से ͧभÛन रȣǓत मɅ बीजक जारȣ ͩकया गया है, वहां Ǔनयम 48 के उÈत ्  
+उप Ǔनयम (4) के अधीन ͪवǓनǑद[çट रȣǓत मɅ बीजक जारȣ ͩकया जाना आवæयक नहȣं है ।  
+
+‘‘मɇ/हम एतɮववारा घोषणा करता हू/ँकरते हɇ, ͩक यɮयͪप 2017-18 से ͩकसी भी पूव[वतȸ ͪव×तीय वष[ 
+मɅ हमारा कुल कारोबार Ǔनयम 48 के उप-Ǔनयम (4) के तहत अͬधसूͬचत कुल कारोबार से अͬधक है, 
+ͩफर भी हमɅ उÈत उपǓनयम के Ĥावधानɉ के अनुसार बीजक तैयार करने कȧ आवæयकता नहȣं है।’’:’; 
+
+5. उÈत Ǔनयम मɅ, Ǔनयम 86 मɅ, उपǓनयम (4क) के पæचात,् Ǔनàनͧलͨखत उपǓनयम अंत:èथाͪपत 
+ͩकया जाएगा, अथा[त ्  :- 
+
+“(4ख) जहां रिजèĚȣकृत åयिÈत, उसको,  
+
+(क) अͬधǓनयम कȧ धारा 54 कȧ उपधारा (3)  के अधीन; या  
+(ख) Ǔनयम 96 के उपǓनयम (3) के अधीन, Ǔनयम 96 के उपǓनयम (10) के उãलंघन मɅ,गलती 
+से मंजूर कȧ गई ĤǓतदाय कȧ रकम को, Ĥǽप जीएसटȣ डीआरसी-03 के माÚयम से èवĤेरणा से या 
+बताए जाने पर Þयाज और शािèत सǑहत, जहां कहȣं लागू हो, इलैÈĚाǓनक नकद खाते से ͪवकͧलत 
+करके जमा करता है, वहां रिजèĚȣकृत åयिÈत ɮवारा जमा कȧ गई, गलती से मंजूर ĤǓतदाय कȧ 
+रकम के समतुãय रकम, समुͬचत अͬधकारȣ ɮवारा Ĥǽप जीएसटȣ पीएमटȣ-03ए मɅ ͩकए गए 
+आदेश ɮवारा इलैÈĚाǓनक Ĥ×यय खाते मɅ पुन: जमा कर दȣ जाएगी;” 
+
+6. उÈत ्  Ǔनयम मɅ, Ǔनयम 87 मɅ,  
+
+(क) उप Ǔनयम (3) मɅ, खंड (i) के पæचात ्  Ǔनàनͧलͨखत खंड अंत:èथाͪपत ͩकए जाएंगे, अथा[त ्  :-  
+
+“(iक) ͩकसी बɇक से एकȧकृत संदाय अंतरापृ çठ (यूपीआई); 
+
+(iख) ͩकसी बɇक से त×काल संदाय सेवा (आई एमपीएस);”; 
+
+(ख) उप Ǔनयम (5) मɅ, “वाèतͪवक समय Ǔनपटान” शÞदɉ के पæचात ्  “या त×काल संदाय सेवा” शÞद 
+अंत:èथाͪपत ͩकए जांएगे; 
+
+(ग) उपǓनयम (13) के पæचात ्  Ǔनàनͧलͨखत उपǓनयम अंत:èथाͪपत ͩकया जाएगा, अथा[त ्  :-  
+
+“(14) कोई रिजèĚȣकृत åयिÈत, सामाÛय पोट[ल पर, अͬधǓनयम के अधीन इलैÈĚाǓनक नकद खाते 
+मɅ, उपलÞध कर कȧ ͩकसी रकम, Þयाज, शािèत, फȧस या ͩकसी अÛय रकम को Ĥǽप जीएसटȣ 
+पीएमटȣ-09 मɅ, धारा 25 कȧ उपधारा (4) या उपधारा (5), जैसी िèथǓत हो, मɅ यथाͪवǓनǑद[çट 
+सुͧभÛन åयिÈत के राÏय कर या एकȧकृत कर के ͧलए इलैÈĚाǓनक नकद खाते मɅ अंतǐरत कर 
+सकेगा  
+
+
+
+ 14 Jharkhand Gazette (Extraordinary), Friday, 30th September, 2022 
+ 
+
+परंतु ऐसा कोई अंतरण तब अनु£ात नहȣं ͩकया जाएगा जब उÈत ् रिजèĚȣकृत åयिÈत अपने 
+इलैÈĚाǓनक दाǓय×व रिजèटर मɅ कोई असंद×त दाǓय×व रखता है;” 
+
+7. उÈत Ǔनयम मɅ, Ǔनयम 88क के पæचात,् 1 जुलाई, 2017  से Ǔनàनͧलͨखत Ǔनयम अंत:èथाͪपत 
+ͩकया गया समझा जाएगा, अथा[त ्   :-  
+
+“88ख. कर के ͪवलंǒबत संदाय पर Þयाज संगͨणत करने कȧ रȣǓत. – (1) यǑद, जहां एक कर 
+अवͬध के दौरान ͩकए गए Ĥदाय, रिजèĚȣकृत åयिÈत ɮवारा उÈत अवͬध के ͧलए ͪववरणी मɅ 
+घोͪषत ͩकए जाते हɇ, और उÈत ्  ͪववरणी धारा 39 के उपबंधɉ के अनुसार देय तारȣख के पæचात ्  
+Ĥèतुत कȧ जाती है, ͧसवाय वहां के जहां ऐसी ͪववरणी उÈत अवͬध के संबंध मɅ धारा 73 या 
+धारा 74 के अधीन ͩकसी काय[वाहȣ के Ĥारंभ के पæचात ्  Ĥèतुत कȧ जाती है, वहां ऐसे Ĥदायɉ के 
+संबंध मɅ संदेय कर पर Þयाज कȧ संगणना, धारा 50 कȧ उपधारा (1) के अधीन यथाअͬधसूͬचत 
+दर पर, उÈत ्  ͪववरणी फाइल करने मɅ देय तारȣख के पæचात ्  ͪवलंब कȧ अवͬध के ͧलए, कर के 
+ऐसे भाग पर कȧ जाएगी िजसका संदाय इलैÈĚाǓनक नकद खाते से ͪवकͧलत करके ͩकया जाता 
+है । 
+
+(2) अÛय सभी मामलɉ मɅ, जहां धारा 50 कȧ उपधारा (1) के अनुसार Þयाज संदेय है, वहां 
+Þयाज कȧ संगणना, धारा 50 कȧ उपधारा (1) के अधीन यथाअͬधसूͬचत दर पर,  उस तारȣख से 
+आरंभ होने वालȣ अवͬध के ͧलए िजसको ऐसा कर संदाय ͩकए जाने के ͧलए देय था से ऐसे कर 
+का संदाय ͩकए जाने कȧ तारȣख तक, कर कȧ उस रकम पर, जो असंद×त रहती है, कȧ जाएगी । 
+
+(3) उस दशा मɅ, जहां गलती से ͧलए गए और उपयोग ͩकए गए इनपुट कर Ĥ×यय कȧ रकम 
+पर Þयाज, धारा 50 कȧ उपधारा (3) के अनुसार संदेय है, वहां Þयाज कȧ संगणना, ऐसे गलती 
+से ͧलए गए और उपयोग ͩकए गए इनपुट कर Ĥ×यय कȧ रकम पर इनपुट कर Ĥ×यय के 
+उपयोग कȧ तारȣख से आरंभ होकर ऐसे Ĥ×यय के उ×Đमण या कर के संदाय कȧ तारȣख तक कȧ 
+अवͬध के ͧलए, धारा 50 कȧ उÈत उपधारा (3) के अधीन यथाअͬधसूͬचत दर पर, कȧ जाएगी । 
+
+èपçटȣकरण. — इस उपǓनयम के Ĥयोजनɉ के ͧलए, —  
+
+(1) गलती से ͧलए गए इनपुट कर Ĥ×यय के बारे मɅ यह समझा जाएगा ͩक उसका उपयोग उस 
+समय कर ͧलया गया है जब इलैÈĚाǓनक Ĥ×यय खाते मɅ अǓतशेष गलती से ͧलए गए इनपुट 
+कर Ĥ×यय कȧ रकम से कम आता है और इनपुट कर Ĥ×यय के ऐसे उपयोग का पǐरमाण वह 
+रकम होगी िजतना इलैÈĚाǓनक Ĥ×यय खाते मɅ अǓतशेष गलती से ͧलए गए इनपुट कर Ĥ×यय 
+कȧ रकम से  कम आता है । 
+
+(2) ऐसे इनपुट कर Ĥ×यय के उपयोग कȧ तारȣख :- 
+
+(क) वह तारȣख मानी जाएगी िजसको धारा 39 के अधीन Ĥèतुत ͩकए जाने के ͧलए 
+ͪववरणी देय है या उÈत ͪववरणी के फाइल ͩकए जाने कȧ वाèतͪवक तारȣख, जो भी 
+पहले हो, यǑद इलैÈĚाǓनक Ĥ×यय खाते मɅ अǓतशेष उÈत ͪववरणी के माÚयम से कर के 
+संदाय के कारण, गलती से ͧलए गए इनपुट कर Ĥ×यय कȧ रकम से कम होता है; या  
+
+
+
+ Jharkhand Gazette (Extraordinary),  Friday, 30th September, 2022           15 
+
+ 
+(ख) सभी अÛय मामलɉ मɅ, इलैÈĚाǓनक Ĥ×यय खाते मɅ ͪवकलन कȧ वह तारȣख मानी 
+
+जाएगी जब इलैÈĚाǓनक Ĥ×यय खाते मɅ अǓतशेष गलती से लाभ उठाए गए इनपुट कर 
+Ĥ×यय कȧ रकम से कम होता है;”; 
+
+8. उÈत Ǔनयम मɅ, Ǔनयम 89 मɅ, -  
+
+(क) उपǓनयम (1) मɅ, चौथे परंतुक के पæचात,् Ǔनàनͧलͨखत èपçटȣकरण अंत:èथाͪपत ͩकया 
+जाएगा, अथा[त ्  :- 
+
+‘èपçटȣकरण. – इन उपǓनयम के Ĥयोजनɉ के ͧलए, “ͪवǓनǑद[çट अͬधकारȣ” से ͪवशेष आͬथ[क जोन 
+Ǔनयम 2006 के Ǔनयम 2 के अधीन यथापǐरभाͪषत कोई “ͪवǓनǑद[çट अͬधकारȣ” या कोई “Ĥाͬधकृत 
+अͬधकारȣ” अͧभĤेत है ।’;  
+
+(ख)  उपǓनयम (2) मɅ, - 
+
+(i) खंड (ख) मɅ, “माल के Ǔनया[त” शÞदɉ के पæचात ्  “, ͪवɮयुत से ͧभÛन,” शÞद अंत:èथाͪपत 
+ͩकए जाएंगे; 
+
+(ii) खंड (ख) के पæचात ्  Ǔनàनͧलͨखत खंड अंत:èथाͪपत ͩकया जाएगा, अथा[त ्  :-  
+
+“(खक) उस दशा मɅ, जहां ĤǓतदाय ͪवɮयतु के Ǔनया[त के कारण होता है, वहा,ं Ǔनया[त 
+बीजकɉ कȧ संÉया और तारȣख अंतͪव[çट करने वाला ͪववरण, Ǔनया[Ǔतत ऊजा[ के Þयौरे, करार 
+के अनुसार ͪवɮयुत के Ǔनया[त के ͧलए ĤǓतयूǓनट टैǐरफ के साथ कɅ ġȣय ͪवɮयुत ͪवǓनयामक 
+आयोग (भारतीय ͪवɮयुत ͬĒड कोड) ͪवǓनयम, 2010 के ͪवǓनयम 2 के उपͪवǓनयम 1 के 
+खंड (ढढढ) के अधीन ¢ेğीय उजा[ लेखा (आरईए)  के भाग के ǽप मɅ ¢ेğीय ͪवɮयुत सͧमǓत 
+सͬचवालय ɮवारा जारȣ उ×पादन संयंğɉ ɮवारा Ǔनया[Ǔतत ͪवɮयुत के ͧलए अनुसूͬचत ऊजा[ के 
+ͪववरण कȧ ĤǓत तथा Ǔनया[Ǔतत ऊजा[ के Þयौरे ĤǓत यूǓनट टैǐरफ का उãलेख करने वाले 
+करार कȧ ĤǓत;”;  
+
+(ग) उपǓनयम (4) मɅ, Ǔनàनͧलͨखत èपçटȣकरण अंत:èथाͪपत ͩकया जाएगा, अथा[त ्  :- 
+
+“èपçटȣकरण. – इस उपǓनयम के Ĥयोजनɉ के ͧलए, भारत से बाहर Ǔनया[त ͩकए गए माल का 
+मूãय Ǔनàनͧलͨखत के ǽप मɅ माना जाएगा – 
+
+(i) पोत पǐरवहन पğ और Ǔनया[त पğ (Ĥǽप) ͪवǓनयम 2017 के अनुसार, यथािèथǓत, पोत 
+पǐरवहन पğ या Ǔनया[त पğ Ĥǽप मɅ घोͪषत ĥȧ ऑन बोड[ मूãय; या  
+(ii) कर बीजक या Ĥदाय पğ मɅ घोͪषत मूãय,  
+
+इनमɅ से जो भी कम हो.”; 
+
+(घ) उप Ǔनयम (5) मɅ, “ऐसे åयुतĐͧमत दर के माल और सेवाओं के Ĥदाय पर संदेय कर” शÞदɉ के 
+èथान पर  “{ऐसे åयुतĐͧमत दर के माल और सेवाओं के Ĥदाय पर संदेय कर X (शुƨ 
+आईटȣसी ÷ इनपुटɉ और इनपुट सेवाओं पर ͧलए गए आईटȣसी)}.” कोçठक, शÞद व अ¢र 
+ĤǓतèथाͪपत ͩकये जाएंगे;  
+
+
+
+ 16 Jharkhand Gazette (Extraordinary), Friday, 30th September, 2022 
+ 
+
+9. उÈत ्  Ǔनयम मɅ, Ǔनयम 95क का 1 जुलाई, 2019 से लोप ͩकया गया समझा जाएगा;  
+
+10. उÈत ्  Ǔनयम मɅ, 1 जुलाई, 2017 से, Ǔनयम 96 मɅ,- 
+
+(क) उप Ǔनयम (1) मɅ, खंड (ख) के èथान पर, Ǔनàनͧलͨखत खंड ĤǓतèथाͪपत ͩकया गया समझा 
+जाएगा, अथा[त ्  :-  
+
+“(ख) आवेदक ने Ĥǽप जीएसटȣआर-3ख मɅ ͪवͬधमाÛय ͪववरणी Ĥèतुत कȧ है: 
+
+परंतु यǑद पोत पǐरवहन पğ माल के Ǔनया[तकता[ ɮवारा Ĥèतुत आंकड़े और Ĥǽप जीएसटȣआर-। 
+मɅ जावक Ĥदायɉ के ͪववरण मɅ Ĥèतुत आंकड़ɉ के बीच कोई अंतर है, तब, भारत से बाहर 
+Ǔनया[त ͩकए गए माल पर संद×त एकȧकृत कर के ĤǓतदाय के ͧलए ऐसे आवेदन को उस 
+तारȣख को फाइल ͩकया हुआ समझा जाएगा जब उÈत ्  पोत पǐरवहन पğ कȧ बाबत ऐसा अंतर 
+Ǔनया[तकता[ ɮवारा ठȤक कर Ǒदया जाता है;”;  
+
+(ख)  उपǓनयम (4) मɅ,  
+
+(i) खंड (ख) मɅ, “1962” अंकɉ के èथान पर, “1962 या” अंक और शÞद ĤǓतèथाͪपत ͩकये 
+गए समझे जाएंगे;  
+
+   (ii) खंड (ख) के पæचात,् Ǔनàनͧलͨखत खंड अंत:èथाͪपत ͩकया गया समझा जाएगा, अथा[त ्  :-  
+
+“(ग) आयुÈत या आयुÈत ɮवारा Ĥाͬधकृत अͬधकारȣ कȧ, डाटा ͪवæलेषण और जोͨखम 
+पैरामीटरɉ के आधार पर, यह राय है ͩक Ǔनया[तकता[ के Ĥ×यय पğ का स×यापन, िजसमɅ 
+Ǔनया[तकता[ ɮवारा आईटȣसी का ͧलया जाना भी है, राजèव के Ǒहत को सुरͯ¢त रखने के 
+ͧलए ĤǓतदाय कȧ मंजूरȣ से पूव[ आवæयक समझा जाता है.”; 
+
+(ग) उप Ǔनयम (5) का लोप ͩकया गया समझा जाएगा । 
+
+(घ) उप Ǔनयम (5) के पæचात,् Ǔनàनͧलͨखत उपǓनयम अंत:èथाͪपत ͩकए गए समझे जाएंगे, 
+अथा[त ्  :-  
+
+“(5क) जहां ĤǓतदाय उपǓनयम (4) के खंड (क) या खंड (ग) के उपबंधɉ के अनुसार रोका गया 
+है, वहां ऐसा दावा Ĥणालȣ सृ िजत Ĥǽप जीएसटȣ आरएफडी-01 मɅ सामाÛय पोट[ल के माÚयम 
+से इलैÈĚाǓनक ǽप से, यथािèथǓत, कɅ ġȣय कर, राÏय कर या संघ राÏय¢ेğ कर के समुͬचत 
+अͬधकारȣ को पारेͪषत ͩकया जाएगा और ऐसे पारेषण कȧ सूचना सामाÛय पोट[ल के माÚयम से 
+इलैÈĚाǓनक ǽप से Ǔनया[तकता[ को भी भेजी जाएगी और ͩकसी अÛय Ǔनयम मɅ अंतͪव[çट 
+त×ĤǓतकूल बात के होते हु ए भी , उÈत ्  Ĥणालȣ सृ िजत Ĥǽप ऐसे मामलɉ मɅ ĤǓतदाय के ͧलए 
+आवेदन समझा जाएगा और ऐसे पारेषण कȧ तारȣख को फाइल ͩकया गया समझा जाएगा । 
+
+(5ख) जहां ĤǓतदाय उपधारा (4) के खंड (ख) के उपबंधɉ के अनुसार रोका गया है और 
+सीमाशुãक का समुͬचत अͬधकारȣ ऐसा कोई आदेश पाǐरत करता है ͩक माल, सीमाशुãक 
+अͬधǓनयम 1962 (1962 का 52) के उपबंधɉ का उãलंघन करते हु ए Ǔनया[त ͩकया गया है वहां 
+ऐसा दावा Ĥणालȣ सृ िजत Ĥǽप जीएसटȣ आरएफडी-01 मɅ सामाÛय पोट[ल के माÚयम से 
+
+
+
+ Jharkhand Gazette (Extraordinary),  Friday, 30th September, 2022           17 
+
+ 
+इलैÈĚाǓनक ǽप से, यथािèथǓत, कɅ ġȣय कर, राÏय कर या संघ राÏय¢ेğ कर के समुͬचत 
+अͬधकारȣ को पारेͪषत ͩकया जाएगा और ऐसे पारेषण कȧ सूचना सामाÛय पोट[ल के माÚयम से 
+इलैÈĚाǓनक ǽप से Ǔनया[तकता[ को भी भेजी जाएगी और ͩकसी अÛय Ǔनयम मɅ अंतͪव[çट 
+त×ĤǓतकूल बात के होते हु ए भी , उÈत ्  Ĥणालȣ सृ िजत Ĥǽप ऐसे मामलɉ मɅ ĤǓतदाय के ͧलए 
+आवेदन समझा जाएगा और ऐसे पारेषण कȧ तारȣख को फाइल ͩकया गया समझा जाएगा । 
+
+ (5ग) उपǓनयम (5क) और उपǓनयम (5ख) के के अनुसार सामाÛय पोट[ल के माÚयम से 
+इलैÈĚाǓनक ǽप से पारेͪषत Ĥǽप जीएसटȣ आरएफडी-01 मɅ ĤǓतदाय के ͧलए आवेदन पर 
+Ǔनयम 89 के उपबंधɉ के अनुसार कार[वाई कȧ जाएगी;”; 
+
+(ड.) उपǓनयम (6) और उपǓनयम(7) का लोप ͩकया गया समझा जाएगा; 
+
+11. उÈत ्  Ǔनयम मɅ, Ĥǽप जीएसटȣआर-3ख मɅ,  
+
+(क) पैरा 3.1 के शीष[ मɅ “ͪवपय[य Ĥभारɉ के ĤǓत दायी” शÞदɉ के पæचात ्  “, उनसे ͧभÛन जो 
+3.1.1 के अंतग[त आते हɇ,” कोçठक, शÞद और अंक अंत:èथाͪपत ͩकए जाएंगे;  
+
+(ख) पैरा 3.1 के पæचात,् Ǔनàनͧलͨखत पैरा अंत:èथाͪपत ͩकया जाएगा, अथा[त:् -  
+“3.1.1 कɅ ġȣय माल और सेवा कर अͬधǓनयम 2017 कȧ धारा 9 कȧ उपधारा (5) और एकȧकृत माल 
+और सेवाकर/संघ राÏय¢ेğ माल और सेवाकर /राÏय माल और सेवाकर अͬधǓनयमɉ मɅ त×èथानी 
+उपबंधɉ के अधीन अͬधसूͬचत Ĥदायɉ के Þयौरे। 
+
+Ĥदायɉ कȧ ĤकृǓत कुल 
+कराधेय 
+मूãय 
+
+एकȧकृत 
+कर 
+
+कɅ ġȣय 
+कर 
+
+राÏय/संघ 
+राÏय ¢ेğ कर 
+
+उपकर 
+
+1 2 3 4 5 6 
+
+(i) ऐसे कराधेय Ĥदाय 
+िजन पर धारा 9 कȧ 
+उपधारा (5) के अधीन 
+इलैÈĚाǓनक वाͨणÏय 
+Ĥचालक कर का संदाय 
+करता है (इलैÈĚाǓनक 
+वाͨणÏय Ĥचालक ɮवारा 
+Ĥèतुत ͩकया जाए) 
+
+     
+
+(ii) इलैÈĚाǓनक वाͨणÏय 
+Ĥचालक के माÚयम से 
+रिजèĚȣकृत åयिÈत ɮवारा 
+ͩकए गए कराधेय Ĥदाय 
+िजन पर धारा 9 कȧ 
+
+     
+
+
+
+ 18 Jharkhand Gazette (Extraordinary), Friday, 30th September, 2022 
+ 
+
+उपधारा (5) के अधीन 
+इलैÈĚाǓनक वाͨणÏय 
+Ĥचालक को कर का संदाय 
+करने कȧ आवæयकता है 
+(इलैÈĚाǓनक वाͨणÏय 
+Ĥचालक के माÚयम  से 
+Ĥदाय करने वाले 
+रिजèĚȣकृत åयिÈत ɮवारा 
+Ĥèतुत ͩकया जाए) ।”; 
+
+ 
+
+ 
+
+(ग)  पैरा 3.2 मɅ, शीष[क मɅ, "3.1(क)" शÞदɉ, अंकɉ, कोçठकɉ और अ¢र के पæचात, Ǔनàनͧलͨखत 
+शÞद, अंक और अ¢र "और 3.1.1(i)"को अंत:èथाͪपत ͩकया जाएगा; 
+
+(घ) पैरा 4 के अधीन सारणी मɅ, èतंभ (1) मɅ, - 
+
+   (i) मद (आ) मɅ, उप-मद (1) के सामने Ĥͪविçटयɉ के èथान पर, Ǔनàनͧलͨखत Ĥͪविçटया ं
+ĤǓतèथाͪपत कȧ जाएंगी, अथा[त:् - 
+
+    " जेजीएसटȣ Ǔनयम के Ǔनयम 38, 42 और 43 और धारा 17 कȧ उप-धारा (5) के अनुसार "; 
+
+    (ii) मद (ई) मɅ, - 
+
+(क) शीष[क के èथान पर Ǔनàनͧलͨखत शीष[क रखा जाएगा, अथा[त:् -  
+        "अÛय ͪववरण"; 
+
+      (ख) उप-मद (1) के सामने Ĥͪविçटयɉ के èथान पर, Ǔनàनͧलͨखत Ĥͪविçटयां ĤǓतèथाͪपत 
+कȧ जाएंगी, अथा[त:् -  
+
+ " पुनः ĤाÜत ͩकया गया आईटȣसी िजसे पहले कȧ कर अवͬध मɅ सारणी 4(आ)(2) के 
+अधीन वापस कर Ǒदया गया था"; 
+
+ 
+
+      (ग) उप-मद (2) के सामने Ĥͪविçटयɉ के èथान पर, Ǔनàनͧलͨखत Ĥͪविçटयां ĤǓतèथाͪपत 
+कȧ जाएंगी, अथा[त:् - 
+
+     "धारा 16(4) के अधीन अपाğ आईटȣसी और पीओएस उपबंधɉ के कारण ĤǓतबंͬधत 
+आईटȣसी"; 
+
+(ङ) अनुदेश शीष[क के अधीन, पैरा 3 के पæचात, Ǔनàनͧलͨखत पैरा को अंत:èथाͪपत ͩकया जाएगा, 
+अथा[त:् - 
+
+
+
+ Jharkhand Gazette (Extraordinary),  Friday, 30th September, 2022           19 
+
+ 
+"(4) एक इलेÈĚॉǓनक वाͨणÏय Ĥचालक (ईसीओ), िजस आपूǓत [ पर ईसीओ को झारखÖड माल और 
+सेवा कर अͬधǓनयम, 2017 कȧ धारा 9 कȧ उप-धारा (5) के अधीन कर का भुगतान करने कȧ 
+आवæयकता है को ऊपर 3.1(क) मɅ सिàमͧलत नहȣं करेगा और ऊपर 3.1.1(i) मɅ ऐसी आपूǓत [ को 
+ǐरपोट[ करेगा । 
+(5) इलेÈĚॉǓनक वाͨणÏय Ĥचालक (ईसीओ) के माÚयम से आपूǓत [ करने वाला एक रिजèĚȣकृत 
+åयिÈत, िजन आपूǓत [यɉ पर झारखÖड माल और सेवा कर अͬधǓनयम, 2017 कȧ धारा 9 कȧ उप-
+धारा (5) के अधीन ईसीओ को कर का भुगतान करने कȧ आवæयकता है को उपरोÈत 3.1(क) मɅ 
+सिàमͧलत नहȣं करेगा और उपरोÈत 3.1.1(ii) मɅ ऐसी आपूǓत [ को ǐरपोट[ करेगा।"; 
+
+12. उÈत Ǔनयम मɅ, ĤǾप जीएसटȣआर-9 मɅ, शीष[क अनुदेश के अधीन, - 
+(क) पैरा 4 मɅ, - 
+
+(अ) "या ͪव×तीय वष[ 2020-21" शÞद, अ¢र और अंक के पæचात, "या ͪव×तीय वष[ 2021-22" 
+शÞद, अ¢र और अंक को अंत:èथाͪपत ͩकया जाएगा; 
+(आ) सारणी के, दूसरे èतंभ मɅ, - 
+
+(I) Đम संÉयांक 5घ, 5ङ और 5च के सामने, अंत मɅ Ǔनàनͧलͨखत Ĥͪविçटयां अंत:èथाͪपत 
+कȧ जाएंगी, अथा[त:् - 
+
+`ͪव×तीय वष[ 2021-22 के ͧलए, रिजèĚȣकृत åयिÈत को पृथक Ǿप से गैर-जीएसटȣ Ĥदाय 
+(5च) ǐरपोट[ करनी होगी और उसके पास अपनी आपूǓत [ को पृथक Ǿप से छूट- ĤाÜत और 
+शूÛय रेटेड ǐरपोट[ करने या केवल पंिÈत "छूट- ĤाÜत " मɅ इन दो छूट- ĤाÜत और शूÛय 
+रेटेड शीषɟ के ͧलए समेͩकत जानकारȣ कȧ आपूǓत [ ǐरपोट[ करने का ͪवकãप होगा ।';  
+
+(II) Đम संÉयांक 5ज, 5झ, 5ञ और 5ट के सामने, "2019¬20 और 2020-21" अंक और 
+शÞद के èथान पर, Đमशः "2019-20, 2020-21 और 2021-22" अंक और शÞद को रखा 
+जाएगा; 
+
+(ख) पैरा 5 मɅ, सारणी मɅ, दूसरे èतंभ मɅ, - 
+ 
+
+       (अ) Đम संÉयांक 6ख, 6ग, 6घ और 6ङ के सामने, "ͪव×तीय वष[ 2019-20 और 2020-21" 
+अ¢रɉ और अंकɉ के èथान पर, "ͪव×तीय वष[ 2019-20, 2020-21 और 2021-22" अ¢र, 
+आंकड़े और शÞद Đमशः रखा जाएगा; 
+
+ 
+       (आ) Đम संÉयांक 7क, 7ख, 7ग, 7घ, 7ङ, 7च, 7छ और 7ज के सामने "2019-20 और 
+
+2020-21" अंक और शÞद के èथान पर "2019-20, 2020-21 और 2021¬22" अंक और 
+शÞद को रखा जाएगा; 
+
+(ग) पैरा 7 मɅ, - 
+(अ)"अĤैल, 2021 से ͧसतंबर, 2021" शÞदɉ और अंकɉ के पæचात, Ǔनàनͧलͨखत अंत:èथाͪपत 
+ͩकया जाएगा, अथा[त:्- 
+
+    "ͪव×तीय वष[ 2021-22 के ͧलए, भाग 5 पूव[वतȸ ͪव×तीय वष[ के संåयवहारो िजनको अĤैल, 
+2022 से ͧसतंबर, 2022 के बीच ĤǾप जीएसटȣआर-3ख मɅ संद×त ͩकया गया है, कȧ ͪवͧशिçटयɉ 
+से ͧमल कर बना है।"; 
+
+
+
+ 20 Jharkhand Gazette (Extraordinary), Friday, 30th September, 2022 
+ 
+
+(आ) सारणी मɅ, दूसरे èतंभ मɅ, - 
+(I) Đम संÉया 10 और 11 के सामने, अंत मɅ Ǔनàनͧलͨखत Ĥͪविçटयां अंत:èथाͪपत कȧ 
+
+जाएंगी अथा[त:् - 
+"ͪव×तीय वष[ 2021-22 के ͧलए, पूव[वतȸ ͪव×तीय वष[ कȧ ͪववरणी मɅ पहले से घोͪषत ͩकसी 
+भी आपूǓत [ मɅ पǐरवध[न या संशोधन के Þयौरे, ͩकंतु ऐसे संशोधन अĤैल, 2022 ͧसतंबर, 2022 
+के ĤǾप जीएसटȣआर -1 कȧ सारणी 9क, सारणी 9ख और सारणी 9ग मɅ Ĥèतुत ͩकए गए थे, 
+यहां घोͪषत ͩकया जाएगा।"; 
+
+(II) Đम संÉया 12 के सामने, - 
+(1) " ͧसतंबर 2021 के महȣनɉ के ͧलए फाइल कȧ गई ͪववरणी मɅ Ĥ×यागͧमत कर Ǒदया 
+गया था, यहां घोͪषत ͩकया जाएगा। ĤǾप जीएसटȣआर-3ख कȧ सारणी 4(ख) इन Þयोरɋ को 
+भरने के ͧलए उपयोग कȧ जा सकेगी।", शÞदɉ, अ¢रɉ, अंकɉ और कोçठकɉ के पशच्ात,् 
+Ǔनàनͧलͨखत Ĥͪविçटया ंअंत:सथ्ाͪपत कȧ जाएगी, अथा[त ्:- 
+“ͪवतत्ीय वष[ 2021-22 के ͧलए, आईटȣसी के Ĥ×यागम का कुल मूãय जो पूव[वतȸ ͪव×तीय 
+वष[ मɅ ͧलया गया था, ͩकÛत ुअĤैल 2022 से ͧसतंबर 2022 के महȣनɉ के ͧलए फाइल कȧ 
+गई ͪववरणी मɅ Ĥ×यागͧमत कर Ǒदया गया था, यहा ं घोͪषत ͩकया जाएगा। ĤǾप 
+जीएसटȣआर-3ख कȧ सारणी 4(ख) इन Þयोरɋ को भरने के ͧलए उपयोग कȧ जा सकेगी।”; 
+(2) "2019-20 और 2020-21" अंक और शÞद के èथान पर "2019-20, 2020-21 और 
+
+2021-22"  अंक और शÞद ĤǓतèथाͪपत ͩकये जाएंगे; 
+(III) Đम संÉया 13 के सामने, - 
+
+(1) “ͪवतत्ीय वष[ 2021-22 मɅ पुनः दावा ͩकया गया, ऐसी पुनः दावा कȧ गई आईटȣसी के 
+ͪववरण ͪव×तीय वष[ 2021-22 के ͧलए वाͪष[क ͪववरणी मɅ Ĥèतुत ͩकए जाएंगे।” शÞदɉ, अंकɉ 
+और अ¢रɉ के पशच्ात,् Ǔनàनͧलͨखत Ĥͪविçटया ंअंत:सथ्ाͪपत कȧ जाएगी, अथा[त ्:-  
+“ͪवतत्ीय वष[ 2021-22 के ͧलए, पूव[वतȸ ͪव×तीय वष[ मɅ ĤाÜत माल और सेवाओ ंके ͧलए 
+आईटȣसी के बय्ौरे, ͩकÛत ु िजनके ͧलए आईटȣसी अĤैल 2022 से ͧसतंबर 2022 के महȣनɉ 
+के ͧलए फाइल कȧ गई ͪववरणी मɅ ͧलया गया था, यहाँ घोͪषत ͩकए जाएंगे। ĤǾप  
+जीएसटȣआर-3ख कȧ सारणी 4(क) का इन Þयोरɋ को भरने के ͧलए उपयोग ͩकया जा सकेगा। 
+तथाͪप, कोई आईटȣसी िजसका Ĥ×यागम  धारा 16 कȧ उप-धारा (2) के दूसरे परंतुक के 
+अनुसार ͪवतत्ीय वष[ 2021-22 मɅ ͩकया गया था ͩकÛत ु िजसे ͪवतत्ीय वष[ 2022-23 मɅ 
+पुनः दावा ͩकया गया, ऐसी पुनः दावा कȧ गई आईटȣसी के ͪववरण ͪव×तीय वष[ 2022-23 
+के ͧलए वाͪष[क ͪववरणी मɅ Ĥèतुत ͩकए जाएंगे।”; 
+(2) "2019-20 और 2020-21" अंक और शÞद के èथान पर "2019-20, 2020-21 और 
+2021-22" अंक और शÞद ĤǓतèथाͪपत ͩकये जाएंगे; 
+
+(घ) पैरा 8 मɅ, सारणी मɅ, दूसरे èतंभ मɅ, - 
+
+ (अ) Đम संÉया  
+
+(I) 15क, 15ख, 15ग और 15घ, 
+
+(II) 15ङ, 15च और 15छ, 
+
+
+
+ Jharkhand Gazette (Extraordinary),  Friday, 30th September, 2022           21 
+
+ 
+के सामने, - 
+
+   "2019-20 और 2020-21" अंक और शÞद के èथान पर, जहां कहȣं भी वे आते हɇ, "2019-20, 
+2020-21 और 2021-22" अ¢र, अंक और शÞद को Đमशः ĤǓतèथाͪपत ͩकया जाएगा ।"; 
+
+(आ) Đम संÉया 16क, 16ख और 16ग के सामने "2019-20 और 2020-21" अंक और शÞद के 
+èथान पर, "2019-20, 2020-21 और 2021-22" अंक और शÞद को ĤǓतèथाͪपत ͩकया जाएगा । 
+"; 
+
+(इ) Đम संÉयांक 17 और 18 के सामने, - 
+
+(I) " िजनका वाͪष[क आवत[ 5.00 करोड़ ǽपए से अͬधक है।" शÞदɉ, अ¢रɉ और अंकɉ के 
+पæचात "ͪव×तीय वष[ 2021-22 से, पूव[वतȸ वष[ मɅ 5.00 करोड़ ǽपए से अͬधक वाͪष[क 
+आवत[ वाले करदाताओं के ͧलए छह अंकɉ के èतर और पूव[वतȸ वष[ मɅ 5.00 करोड़ ǽपए 
+तक वाͪष[क आवत[ वाले करदाताओं के ͧलए सभी बी 2 बी आपूǓत [ के ͧलए चार अंकɉ के 
+èतर पर एचएसएन कोड कȧ ǐरपोट[ करना अǓनवाय[ होगा" शÞद, अ¢र और अंक 
+अंत:èथाͪपत ͩकये जायɅगे; 
+
+(II)  अंत मɅ Ǔनàनͧलͨखत पैरा अंत:èथाͪपत ͩकया जाएगा, अथा[त:् - 
+"ͪव×तीय वष[ 2021-22 के ͧलए, रिजèĚȣकृत åयिÈत के पास सारणी 18 न भरने का 
+ͪवकãप होगा।"; 
+
+13. उÈत Ǔनयम मɅ, शीष[ अनुदेश के अधीन ĤǾप जीएसटȣआर -9ग मɅ,- 
+
+(क) पैरा 4 मɅ, सारणी मɅ, दूसरे èतंभ मɅ, "2019¬20 और 2020-21" अंक और शÞद के 
+èथान पर, जहां भी वे आते हɇ, "2019-20, 2020-21 और 2021-22 " अंक और शÞद 
+ĤǓतèथाͪपत ͩकए जाएंगे; 
+
+(ख) पैरा 6 मɅ, सारणी मɅ, दूसरे èतंभ मɅ, Đम संÉया 14 के सामने, "2019-20 और 2020-
+21" अंक और शÞद के èथान पर, "2019-20, 2020-21 और 2021- 22" अंक और शÞद 
+ĤǓतèथाͪपत ͩकये जाएंगे; 
+
+14. उÈत Ǔनयम मɅ, ĤǾप जीएसटȣ पीएमटȣ-03 के पæचात, Ǔनàनͧलͨखत ĤǾप अंत:èथाͪपत ͩकया 
+जाएगा, अथा[त:्- 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+
+ 22 Jharkhand Gazette (Extraordinary), Friday, 30th September, 2022 
+ 
+
+" ĤǾप जीएसटȣ पीएमटȣ-03क 
+[देखɅ Ǔनयम 86(4ख)] 
+
+इलेÈĚॉǓनक Ĥ×यय खाता मɅ राͧश का पुनः Đेͫडट करने का आदेश 
+संदभ[ संÉया:                                                      तारȣख:                                                             
+1. जीएसटȣएन- 
+2. नाम (ͪवͬधक) - 
+3. åयापार का नाम, यǑद कोई हो 
+4. पता - 
+5. खाता िजसके ͪवकलन से Ĥͪविçट दावा ĤǓतदाय के ͧलए ͩकया गया था - नकद/ Ĥ×यय खाता 
+6. ͪवकलन Ĥͪविçट स.ं और तारȣख - 
+7. भुगतान संदभ[ संÉया (डीआरसी 03):............ तारȣख......................... 
+8. भुगतान का ͪववरण:- 
+
+भुगतान का कारण (अĤयुÈत आईटȣसी के गलत ĤǓतदाय या 
+आईजीएसटȣ के गलत ĤǓतदाय कȧ राͧश के ͧलए 
+जमा) 
+
+ĤǓतदाय मंजूरȣ आदेश का ͪववरण 
+ 
+
+1. ͧशͪप ंग ǒबल/ Ǔनया[त ǒबल संÉया और तारȣख 
+2. माल के Ǔनया[त पर भुगतान कȧ गई आईजीएसटȣ 
+कȧ राͧश 
+3. छूट/ǐरयायती दर अͬधसूचना का ͪववरण 
+आदानɉ कȧ खरȣद 
+4. èवीकृत ĤǓतदाय कȧ राͧश 
+5. बɇक खाते मɅ धनवापसी जमा करने कȧ तारȣख 
+
+(या) 
+1. ĤǓतदाय कȧ Įेणी और ĤǓतदाय कȧ सुसंगत 
+अवͬध 
+2. जीएसटȣ आरएफडी-01/01ए एआरएन और तारȣख 
+- 
+3. जीएसटȣ आरएफडी -06 आदेश संÉया और तारȣख 
+4. दावा कȧ गई ĤǓतदाय कȧ राͧश 
+5. èवीकृत ĤǓतदाय कȧ राͧश 
+
+10. पुनः Đेͫडट करने के आदेश कȧ संÉया और तारȣख, यǑद कोई - 
+11. Đेͫडट राͧश – 
+Đ.सं. अͬधǓनयम (कɅ ġȣय कर/राÏय कर/संघ राÏय      ¢ेğ 
+
+कर/एकȧकृत कर/कम) 
+Đेͫडट कȧ राͧश (ǽ.) 
+कर  Þयाज दंड शुãक अÛय कुल 
+
+1. 2.  3. 4. 5. 6. 7. 8. 
+
+हèता¢र 
+नाम 
+
+अͬधकारȣ का पदनाम 
+ 
+ǑटÜपण: 'कɅ ġȣय कर' का अथ[ कɅ ġȣय माल और सेवा कर है; 'राÏय कर' का अथ[ राÏय माल और सेवा कर  है; 
+'संघराÏय¢ेğ कर' का अथ[ संघराÏय¢ेğ माल और सेवा कर है; 'एकȧकृत कर' का अथ[ है एकȧकृत माल और सेवा कर 
+और ‘उपकर ' का अथ[ है माल और सेवा कर (राÏयɉ को ĤǓतकर)"; 
+
+ 
+
+
+
+ Jharkhand Gazette (Extraordinary),  Friday, 30th September, 2022           23 
+
+ 
+15. उÈ त Ǔनयमɉ मɅ, ĤǾप जीएसटȣ पीएमटȣ-06 मɅ,- 
+
+(क) संदाय का ढंग (सुसंगत भाग सͩĐय होगा जब ͪवͧशç ट Ǿप मɅ चयन ͩकया जाए) शीष[क के 
+अधीन,  
+
+ 
+
+� ई-संदाय (यह ई-
+संदाय के सभी ढंग 
+सिà मͧलत होगा जैसे 
+सीसी/डीसी और नेट 
+बɇͩकंग । करदाता 
+इसमɅ एक का चयन 
+करɅ ।)  
+
+ 
+
+से Ĥारंभ होने वाले और "ǑटÜ पण: संदाय करते समय å यिÈ त ɮवारा संद× त Ĥभारɉ के ͧलए पृथक Ǿप 
+से हो ।," से अंत होने वाले भाग के è थान पर ĤǓतèथाͪपत ͩकया जाएगा, अथा[त:्- 
+
+ 
+
+    ǑटÜ पण: बɇक Ĥभार, यǑद कोई हो, संदाय करते समय å यिÈ त ɮवारा बɇक को पृथक Ǿप से संद× त 
+ͩकए जाएंगे । 
+
+ 
+
+“� ई-संदाय (इसमɅ ई-संदाय 
+के सभी ढंग सिà मͧलत हɉगे 
+जैसे सीसी/डीसी, नेट बɇͩकंग 
+और यूपीआई । करदाता इसमɅ 
+एक का चयन करɅ ।) 
+
+� अǓतरेक पटल (ओटȣसी) � आईएमपीएस 
+बɇक (जहां नकद या 
+ͧलखत Ǔन¢ेप ͩकये 
+जानेके ͧलए Ĥè ताͪवत 
+हɇ ) 
+
+ 
+
+  ͧलखत के Þ यौरे 
+� नगद � चैक � मांग ĜाÝट 
+
+�     एनईएफटȣ/आरटȣजीएस                                                   
+Ĥेषण बɇक  
+
+लाभाथȸ का नाम जीएसटȣ 
+लाभाथȸ लेखा संÉ या (सीपीआईएन) < सीपीआईएन> 
+लाभाथȸ के बɇक का नाम भारतीय ǐरजव[ बɇक 
+लाभाथȸ के बɇक का भारतीय ͪव× तीय Ĥणालȣ कोड 
+(आईएफएससी) 
+
+आरबीआई का आईएफएससी 
+
+रकम  
+
+
+
+ 24 Jharkhand Gazette (Extraordinary), Friday, 30th September, 2022 
+ 
+
+ 
+
+�आईएमपीएस   
+Ĥेषण बɇक  
+लाभाथȸ का नाम जीएसटȣ 
+लाभाथȸ लेखा संÉ या (सीपीआईएन) < सीपीआईएन> 
+लाभाथȸ के बɇक का नाम < चयǓनत Ĥाͬधकृत बɇक> 
+लाभाथȸ के बɇक का भारतीय ͪव× तीय 
+Ĥणालȣ कोड (आईएफएससी) 
+
+< चयǓनत Ĥाͬधकृत बɇक का आईएफएससी> 
+
+रकम  
+ǑटÜ पण: बɇक Ĥभार, यǑद कोई हो, संदाय करते समय å यिÈ त ɮवारा बɇक को पृथक Ǿप से संद× त ͩकए 
+जाएंगे । ”; 
+ 
+
+(ख) संद× त चालान सूचना शीष[क के अधीन सारणी मɅ "संदभ[ बɇक स.ं (बीआरएन)/यूटȣआर" शÞ दɉ, 
+अ¢रɉ और कोç ठकɉ के è थान पर "संदभ[ बɇक स.ं(बीआरएन)/यूटȣआर/आरआरएन" शÞ द, अ¢र 
+और कोç ठक ĤǓतèथाͪपत ͩकया जाएगा; 
+ 
+
+16. उÈ त Ǔनयमɉ मɅ, ĤǾप जीएसटȣपीएमटȣ-07 मɅ, सारणी मɅ, 
+ 
+ 
+
+ (क) Đम संÉ याकं 6 के सामने तीसरे è तंभ मɅ  
+ 
+ 
+ के è थान पर Ǔनà नͧलͨखत अंत:èथाͪपत ͩकया जाएगा, 
+
+अथा[त:्- 
+ 
+
+“एनईएफटȣ/आरटȣजीएस 
+              � 
+ 
+
+आईएमपीएस 
+      �” 
+
+ 
+(ख) Đम संÉ याकं 10 के पæ चात ्  Ǔनà नͧलͨखत Đम संÉ याकं और Ĥͪविç टयां अंत:è थाͪपत कȧ जाएंगी, 
+अथा[त:्- 
+ 
+"10क पुन: ĤाÜ य संदभ[ संÉ याकं 
+
+(आर आर एन)- आई एम 
+पीएस ।" 
+
+ 
+
+ 
+ 
+
+“एनईएफटȣ/आरटȣजीएस 
+              �” 
+ 
+
+
+
+ Jharkhand Gazette (Extraordinary),  Friday, 30th September, 2022           25 
+
+ 
+ 
+17. उÈ त Ǔनयमɉ मɅ, ĤǾप जीएसटȣपीएमटȣ-09 मɅ, -  
+(क) " [Ǔनयम 87 (13) देखɅ]" कोç ठकɉ, शÞ दɉ और अंकɉ के è थान पर " [Ǔनयम 87 (13) देखɅ और 
+Ǔनयम 87(14) देखɅ]" कोç ठक, शÞ द, अंक अंत:è थाͪपत ͩकए जाएंगे ; 
+ 
+(ख) सारणी मɅ, Đम संÉ याकं 4 के पæ चात ्  Ǔनà नͧलͨखत Đम संÉ याकं और Ĥͪविç टयां अंत:è थाͪपत 
+कȧ जाएंगी, अथा[त:्- 
+"4क उसी पीएएन पर अंतǐरती 
+
+का जीएसटȣआईएन"; 
+ 
+
+ 
+(ग) अनुदेश शीष[क के अधीन, पैरा 5 के पæ चात ्  Ǔनà नͧलͨखत पैरा अंत:è थाͪपत ͩकया जाएगा, 
+अथा[त:्- 
+
+"(6) जेजीएसटȣ/आईजीएसटȣ शीष[ के अधीन नकद खाता मɅ उपलÞ ध रकम, यǑद आवæयकता हो, 
+उसी पैन पर रिजè Ěȣकृत ͩकसी अÛ य करदाता को जेजीएसटȣ/आईजीएसटȣ शीष[ के अधीन अंतǐरत 
+कȧ जा सकती है । 
+(7) यǑद अंतरक के इलैÈ ĚाǓनक दाǓय× व रिजè टर मɅ असंद× त देयता ͪवɮयमान है तो रकम को 
+अंतǐरत करने कȧ अनुमǓत नहȣ ंहोगी ।"; 
+
+ 
+18. उÈ त Ǔनयमɉ मɅ, ĤǾप –जीएसटȣ-आईएफडी-01 मɅ, - 
+(क) कथन 3 मɅ, सारणी मɅ, लदान ǒबल /Ǔनया[त का ǒबल शीष[क के अधीन, è तंभ 9 के पæ चात ्  
+Ǔनà नͧलͨखत è तंभ अंत:è थाͪपत ͩकया जाएगा, अथा[त:्- 
+ 
+ 
+"एफओबी 
+मूã य 
+ 
+ 
+9क"; 
+ 
+
+(ग) कथन-3क के पæ चात,् Ǔनà नͧलͨखत कथन अंत:è थाͪपत ͩकया जाएगा, अथा[त:्- 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+
+ 26 Jharkhand Gazette (Extraordinary), Friday, 30th September, 2022 
+ 
+
+ 
+"कथन-3ख [Ǔनयम 89(2) (खक)] 
+
+ĤǓतदाय का Ĥकार: कर के संदाय के ǒबना ͪवɮयुत का Ǔनया[त (संͬचत आईटȣसी) 
+
+ 
+Đ.सं. बीजक/दè तावेज के Þ यौरे आरईएÞ यौरे ĤǓत टैǐरफ 
+
+ǽ. मɅ इकाई 
+(करार के 
+अनुसार) 
+
+ 
+
+Ǔनया[Ǔतत 
+इकाई) 
+
+(वग[ सं. 
+5 और 
+10 मɅ से 
+Ǔनà नतर) 
+
+ǽ. मɅ 
+Ǔनया[Ǔतत 
+ͪवɮयुत का 
+मूल ्   य 
+(11X12) 
+
+दè तावेज 
+का 
+Ĥकार 
+
+सं. तारȣ
+ख 
+
+Ǔनया[Ǔतत 
+ऊजा[ 
+(इकाइयां) 
+
+सृ िजत 
+कɅ ġ 
+
+अवͬध संदभ[ 
+सं. 
+
+तारȣख Ǔनया[Ǔतत 
+ऊजा[ 
+अनुसूची 
+(इकायां) 
+
+1 2 3 4 5 6 7 8 9 10 11 12 13 
+
+            ”; 
+
+ 
+
+19. उÈ त Ǔनयमɉ मɅ, ĤǾप जीएसटȣआरएफडी-10 ख, 1 जुलाई, 2019 के Ǒदन से लोप ͩकया गया 
+समझा जाएगा । 
+
+[सं.सं.वा०कर/जी०एस०टȣ०/01/2020] 
+झारखंड राÏयपाल के आदेश से, 
+
+ 
+आराधना पटनायक, 
+
+सͬचव, 
+वाͨणÏय-कर ͪवभाग । 
+
+ǑटÜ पण: मूल Ǔनयम झारखÖड के राजपğ, असाधारण, एस. ओ. सं. 28- राÏय कर, तारȣख 20 जून, 
+2017 मɅ Ĥकाͧशत ͩकए गए थे और अͬधसूचना सं. 40/2021- राÏय कर, तारȣख 10 फरवरȣ, 2022, 
+एस. ओ. सं. 4- तारȣख 10 फरवरȣ, 2022 ɮवारा अंǓतम बार संशोͬधत ͩकए गए थे । 
+
+------- 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+झारखÖड राजकȧय मुġणालयझारखÖड राजकȧय मुġणालय,,  राँची ɮवारा Ĥकाͧशत एवं मुǑġतराँची ɮवारा Ĥकाͧशत एवं मुǑġत,,  
+झारखÖड गजट झारखÖड गजट ((असाधारणअसाधारण) ) 449911  ----  5500 
+
+

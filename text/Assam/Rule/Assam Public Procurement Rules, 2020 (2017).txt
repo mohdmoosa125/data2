@@ -1,0 +1,3082 @@
+
+1 
+ 
+
+ 
+
+GOVERNMENT OF ASSAM 
+
+ORDERS BY THE GOVERNOR 
+
+FINANCE DEPARTMENT 
+
+ 
+
+NOTIFICATION 
+
+Dated 2nd September 2020 
+
+No.FEB.366/2016/Pt-III(A)/146 : In exercise of the powers conferred by section 55 of the Assam 
+
+Public Procurement Act, 2017 (Assam Act No XXIV of 2017), the Governor of Assam is hereby 
+
+pleased to make the following rules, namely:- 
+
+1. Short title and commencement:- 
+
+ (1) These rules may be called the Assam Public Procurement Rules, 2020. 
+
+ (2) It shall come into force on such date as the State Government may, by notification in 
+
+the Official Gazette, appoint: Provided that different dates may be appointed for 
+
+different provisions of these rules and any reference in any such provision to the 
+
+commencement of these rules shall be construed as a reference to the coming into 
+
+force of that provision. 
+
+2. Definitions:- 
+
+ (1) In these rules, unless the context otherwise requires:- 
+
+  (a) “Act” means the Assam Public Procurement Act, 2017 (Assam Act No.  
+
+XXIV of 2017); 
+
+  (b) “administrative approval” has the same meaning as in the Assam 
+
+Financial Rules,1939 and indicates authority to incur expenditure; 
+
+  (c) “administrative department” means an Administrative Department of the 
+
+Government of Assam; 
+
+  (d) “bid” has the same meaning as given in the Act and “Notice Inviting Bids 
+
+(NIB)” shall have the same meaning as “Notice Inviting Tender (NIT)”; 
+
+  (e) “bid security” has the same meaning as in the Act; 
+
+  (f) “competent authority” means the authority or officer as mentioned in the 
+
+Act; 
+
+  (g) “Construction Committee” means any quasi-governmental committee, 
+
+comprising inter-alia at least two Government officials of Grade III level or 
+
+
+
+2 
+ 
+
+above, constituted by an authorized district officer for implementation of 
+
+various schemes that are predominantly of local nature and which require 
+
+local monitoring, provided they are recognized under the relevant scheme 
+
+guidelines; 
+
+  (h) “Delegation of Financial Power Rules” means the Delegation of Financial 
+
+Power Rules,1999 of the Government of Assam as amended from time to 
+
+time in respect of procuring entities specified in clause (a) to (f)  of sub-
+
+section (2) of section 3 of the Act; 
+
+  (i) “emergency procurement” means procurement of Goods, Services or 
+
+works that need to be taken up in response to recent or imminent, natural or 
+
+man-made disasters and calamities to restore public facilities or services 
+
+which are crucial for reinstating normal public life; 
+
+  (j) “Form” means form appended to these rules; 
+
+  (k) “Financial Advisor” means the senior most officer responsible for financial 
+
+and / or accounts management in a procuring entity, or an administrative 
+
+department; 
+
+  (l) “Finance Department” means the Finance Department of the Government 
+
+of Assam; 
+
+  (m) “International Competitive bidding” (ICB) means a bidding process in 
+
+which qualified bidders from all over the world, except those having 
+
+nationality of a country declared ineligible by the Central Government, are 
+
+allowed to participate; 
+
+  (n) “National Competitive Bidding” (NCB) means a bidding process in which 
+
+qualified bidders within India only are allowed to participate; 
+
+  (o) “sanction” means financial sanction and has the same meaning as in the 
+
+Assam Financial Rules, 1939, as amended time to time; 
+
+  (p) “section” means section of the Assam Public Procurement Act, 2017; 
+
+  (q) “State Government” means the Government of Assam; 
+
+  (r) “Technical Sanction” (TS) has the same meaning as in the Assam 
+
+Financial Rules, 1939; 
+
+  (s) “urgent works” as distinct from emergency works, means works which 
+
+require immediate commencement for completion within a very short, 
+
+compressed time schedule or which need to be taken up on priority basis in 
+
+the public interest to ensure the safety and security of life or prevention of 
+
+loss of public assets; 
+
+
+
+3 
+ 
+
+  (t) “start-up” means any entity recognized as a start-up by the Government of 
+
+Assam or the Government of India. 
+
+ (2) The words and expressions used in these rules but not defined shall have the same 
+
+meaning as assigned to them in the Act. 
+
+3. Determination of need of Procurement :- 
+
+ While determining the need for any public procurement as prescribed in sub-section (1) of 
+
+section 5 of the Act, procuring entities shall consider and assess its essentiality on the matters 
+
+as follows :- 
+
+ (1) The Public Procurement is essential for public services. It shall be the obligation and 
+
+primary responsibility of the concerned procuring entity to ensure that no 
+
+procurement that is not clearly essential to public services is made by it. 
+
+ (2) The quality, including the technical, performance and qualitative characteristics, the 
+
+specific quantum and the extent or scope of the subject matter of procurement 
+
+relating to the need so determined shall be clearly spelt out by the procuring entity to 
+
+avoid unwarranted expenditure or idle inventories. The procuring entity shall not 
+
+include superfluous and non-essential quantum or features of the subject matter of 
+
+procurement or exceed scale, consumption or usage limits of requirements as laid 
+
+down in its extent or scope and shall ensure that:- 
+
+  (a) the purpose or solution sought to be obtained by the proposed procurement 
+
+is  sustainable; 
+
+  (b) the maintenance costs, where applicable, are reasonable and justified; 
+
+  (c) the proposed subject matter of procurement is compatible and interoperable 
+
+with existing infrastructure or system. 
+
+ (3) The technical specifications, detailed project report, terms of reference shall be so 
+
+developed as to ensure value for money, a level playing field and wider competition 
+
+in procurement, where applicable. The technical specifications shall to the extent 
+
+practicable:- 
+
+  (a) be based on the national technical regulations or recognized national 
+
+standards, wherever such standards exist, or engineering, building codes and 
+
+in their absence, be based on the relevant international standards: 
+
+      Provided that a procuring entity may, for reasons to be recorded in 
+
+writing, adopt any other technical specification; 
+
+  (b) shall emphasize sustainability criteria such as efficiency, optimum fuel or 
+
+power consumption, low maintenance cost and environment criteria such as 
+
+reduced pollution, emission, noise levels, etc. and shall comply with 
+
+
+
+4 
+ 
+
+applicable legal and statutory regulations. 
+
+ (4) The procuring entities shall work out the estimated costs in a realistic and objective 
+
+manner with due diligence, this being a vital element in procurement processes like 
+
+approvals, establishing reasonableness of prices at the time of evaluation of the bids, 
+
+etc. 
+
+ (5) The procuring entities shall consider the appropriateness of procurement of common 
+
+use and other replacement goods, machinery equipment, etc. on buy-back or with 
+
+exchange value by trading old, unusable items for new ones to avoid dead stock and 
+
+useless inventories. 
+
+ (6) All procurement entities shall maintain and preserve documents relating to such 
+
+assessment and determination of the public need for procurement indicating the 
+
+nature of the essentiality for public services as Class “B” records as prescribed in the 
+
+Assam RecordRules. 
+
+4. Matters to be included in Procurement Plan :- 
+
+ (1) The procurement plan shall, in addition to the provisions contained in sub-clause  
+
+(vi) of clause (b) of sub-section (4) of section 5 of the Act, also set forth and clearly 
+
+indicate the following:- 
+
+  (a) Nature of Procurement – Goods, Works or Services; 
+
+  (b) Purpose and objective of the Procurement; 
+
+  (c) Its essentiality for public purposes; 
+
+  (d) Major Specifications– Quantity, Type, Quality, configuration, scope, etc.; 
+
+  (e) Estimated value; 
+
+  (f) Details of source of Funds; 
+
+  (g) Procurement method, with specific reasons, if other than Open Competitive 
+
+Bidding; 
+
+  (h) The specific limitation on participation of bidder, if Limited Bidding is 
+
+proposed; 
+
+  (i) The time-frame for Bid Process; and 
+
+  (j) In case of works (including software development), the time-frame for 
+
+completion to assess requirement of fund in subsequent financial years or, in 
+
+case of goods or services, the time-frame for delivery. 
+
+ (2) The concerned procuring entity shall update its procurement plan as per the approved 
+
+budget allocations and submit it to the concerned Administrative Department 
+
+
+
+5 
+ 
+
+immediately on receipt of Budget Communication from Finance Department as per 
+
+the clause (a) of sub-section (4) of section 5 of the Act. The plan, after approval of 
+
+the Administrative Department, shall be uploaded in the State Public Procurement 
+
+Portal and the Departmental website by the procuring entity within seven days from 
+
+the date of such approval. The Finance Department may, however, relax this  
+
+condition, if deemed necessary, in case of lack of capacity at the level of procuring 
+
+entities: 
+
+             Provided that the Finance Department may issue guidelines regarding the 
+
+institutional mechanism for preparation and approval of procurement plans at various 
+
+levels from time to time. 
+
+ (3) The Budget Communication of Finance Department shall be deemed to have been 
+
+received on the day on which it is uploaded in the website of Finance Department, if 
+
+not received earlier otherwise. 
+
+ (4) Any further update of the procurement plan, made with the approval of the 
+
+Administrative Department pursuant to sub-clause (c) of sub-section (4) of section 5 
+
+of the Act, shall also be uploaded in the State Public Procurement Portal and the 
+
+Departmental portal within seven days from the date of such approval by the 
+
+Administrative Department. 
+
+ (5) Notwithstanding anything contained in these rules, approvals of procurement plans 
+
+by the other competent authorities like Governing Bodies, Boards, etc. shall be 
+
+obtained as due under existing rules, Articles, Bye laws, due procedure, etc. in cases 
+
+of procurement entities under clauses (b) to (f) of sub-section (2) of section 3 of the 
+
+Act. 
+
+5. Eligibility of Bidders :- 
+
+ The procuring entity may lay down, in the bidding documents, specific eligibility conditions 
+
+for participating bidders. In general, the eligibility conditions shall be as follows :- 
+
+ (1) The bidder shall not havebeen debarred by the State Government as per provisions 
+
+under section 46 of the Act. 
+
+ (2) Where specifically permitted in the bidding documents, any bidders having formal 
+
+intent and legal competency to enter into an agreement or contract or participate 
+
+under an existing agreement or contract in the form of a Joint Venture. 
+
+ (3) In the case of a Joint Venture:- 
+
+  (a) no partner of the Joint Venture shall submit an independent bid for the same 
+
+package for which the Joint Venture submits a bid as this shall constitute 
+
+conflict of interest; 
+
+  (b) all partners of the Joint Venture shall be jointly and severally liable for the 
+
+bid and for the execution of the Contract in accordance with the terms of the 
+
+
+
+6 
+ 
+
+contract and a relevant statement to this effect shall be submitted by them in 
+
+evidence thereof; 
+
+  (c) in the event of the bid of Joint Venture being accepted, they shall either 
+
+form a registered Joint Venture Company or a Limited Liability Partnership, 
+
+or a Partnership Firm or else the contract documents and the Joint Venture 
+
+Agreement, etc. shall be duly signed and executed in such a manner as may 
+
+be required for making it legally binding on all partners and clearly 
+
+indicating, amongst other things, the proposed distribution of 
+
+responsibilities, both financial as well as technical, for execution of the 
+
+work amongst them; and 
+
+  (d) the Joint Venture shall nominate a Lead Partner who shall have the authority 
+
+to conduct all business for and on behalf of any or all the parties of the Joint 
+
+Venture during the bidding process and during execution of the contract. 
+
+This authorization shall be evidenced by submitting a power of attorney 
+
+signed by the legally authorized signatories of all the partners or, otherwise, 
+
+all the parties in Joint Venture shall sign the Agreement. 
+
+ (4) In addition to the eligibility conditions prescribed in sub-section (5) of section 6 of 
+
+the Act, a bidder to be eligible shall not have a conflict of interest in the procurement 
+
+in question as laid down in the Act, these rules and the pre-qualification documents 
+
+or bidding documents or bidder registration documents. Any bidder found to have a 
+
+conflict of interest shall be disqualified and its bid or other security shall forfeited 
+
+and also be  liable to  other   appropriate  measures  prescribed  in  sub-section (3)  of 
+
+section 11 of the Act: 
+
+  Provided that such bidders shall be given a reasonable opportunity of being heard 
+
+before such disqualification. 
+
+6. Conflict of interest :- 
+
+ (1) Conflict of interest for a procuring entity or its personnel and bidders is considered to 
+
+be a situation in which a party has interests that may improperly influence 
+
+performance of its duties or responsibilities, contractual obligations, or compliance 
+
+with applicable laws and regulations. 
+
+ (2) The situations in which a procuring entity or its personnel may be considered to be in 
+
+conflict of interest include, but are not limited to the following:- 
+
+  (a) a conflict of interest occurs when the private interests of a procuring entity 
+
+or its personnel, such as personal, non-official, extra- professional or other 
+
+relationships or personal financial assets, interfere or appear to interfere 
+
+with the proper performance of its professional functions or obligations as a 
+
+procurement official; 
+
+
+
+7 
+ 
+
+  (b) within the procurement environment, a conflict of interest may arise in 
+
+connection with such private interests as personal investments and assets, 
+
+political or other social activities and affiliations while in the service of the 
+
+procuring entity, employment after retirement from service or employment 
+
+of relatives or the receipt of a gift that may place the procuring entity or its 
+
+personnel in a position of obligation; 
+
+  (c) a conflict of interest also includes the use of assets of the procuring entity 
+
+including human, financial and material assets, or the use of the office of the 
+
+procuring entity or knowledge gained from official functions for private 
+
+gain or to prejudice the position of someone the procuring entity or its 
+
+personnel does not favour; 
+
+  (d) a conflict of interest may also arise in situations where the procuring entity 
+
+or any of its personnel is seen to benefit directly or indirectly or allow a 
+
+third party, including family, friends or someone they favour, to benefit 
+
+directly or indirectly from the decision or action of the procurement entity. 
+
+ (3) The situations in which bidders participating in a procurement process or their 
+
+representatives may be considered to be in conflict of interest include, but are not 
+
+limited to the following:- 
+
+  (a) if they or their personnel or representatives or agents have any relationship 
+
+or financial or business transactions with any official of the procuring entity 
+
+that are directly or indirectly involved in or related to the procurement 
+
+process or execution of contract; 
+
+  (b) if they receive or have received any direct or indirect subsidy from any 
+
+other bidder; 
+
+  (c) if they have the same legal representative, as any of the other bidders, for 
+
+purposes of the bid; 
+
+  (d) if they have a relationship with each other, directly or through common 
+
+third party that puts them in a position to have access to information about 
+
+or influence on the bid of another; 
+
+  (e) if they participate in more than one bid in the same bidding process; 
+
+  (f) if they have controlling partners in common; 
+
+  (g) if a bidder or any of its affiliates participated as a consultant in the 
+
+preparation of the design or technical specifications of the subject matter of 
+
+procurement of the bidding process or  were involved in such preparation in 
+
+any way. 
+
+ (4) In the qualification criteria and bidding forms, all bidders shall provide a signed 
+
+statement that the bidder neither is associated nor has been associated directly or 
+
+
+
+8 
+ 
+
+indirectly with the consultant or any other entity that has prepared the design, 
+
+specifications and other documents for the subject matter of procurement or is being 
+
+proposed as Project Manager for the contract. 
+
+ (5) (a) in case of a holding company having more than one independently 
+
+manufacturing unit or more than one unit having common business 
+
+ownership or management, only one unit shall be allowed to submit bid or 
+
+quote to prevent any conflict of interest. Similar restrictions shall apply to 
+
+closely related sister or subsidiary companies. Such bidders must 
+
+proactively declare such sister or subsidiary company or common business 
+
+or management units in similar lines of business; 
+
+  (b) in cases of agents quoting in offshore procurements on behalf of their 
+
+principal manufacturers, one agent shall not represent two manufacturers or 
+
+quote on their behalf in a particular bid enquiry to prevent any conflict of 
+
+interest. 
+
+ (6) Any situation, where any personnel of a procuring entity is found to be in conflict of 
+
+interest, shall be construed as breach of the code of integrity as specified under 
+
+clause (1) of section 11 of the Act and rule 12. In such case, disciplinary action shall 
+
+be initiated as per the relevant service rules applicable to the personnel concerned. 
+
+ (7) Any situation, where a bidder is found to be in conflict of interest, shall be construed 
+
+as breach of the code of integrity as specified under clause (v) of sub-section (2) of 
+
+section 11 of the Act and shall be treated in the manner prescribed under sub-section 
+
+(3) of the section 11 of the Act. 
+
+7. Qualification of bidders:- 
+
+ (1) The procuring entity shall clearly specify the qualifications required for bidders to 
+
+participate in a procurement process in the relevant bidding documents or the bidder 
+
+registration  documents or  pre-qualification  bidding  documents  etc., in  terms of 
+
+sub-section (2) of  section 7 of the Act. 
+
+ (2) A bidder shall be deemed to have qualified on fulfilling the eligibility conditions laid 
+
+down as well as the qualifications specified in accordance with sub-rule (1) above 
+
+respectively but subject to the conditions that the procuring entity shall disqualify a 
+
+bidder if it finds at any time that:- 
+
+  (i) the information submitted, concerning the qualifications of the bidder, was 
+
+false or  constituted a misrepresentation; or 
+
+  (ii) the information submitted, concerning the qualifications of the bidder, was 
+
+materially inaccurate or incomplete. 
+
+ (3) The procuring entity may also require a bidder who was pre-qualified to demonstrate 
+
+its qualifications again in accordance with the same criteria used to pre-qualify such 
+
+
+
+9 
+ 
+
+bidders. The procuring entity shall disqualify any bidder that fails to demonstrate its 
+
+qualifications again, if requested to do so. The procuring entity shall promptly notify 
+
+each bidder requested to demonstrate its qualifications again specifically informing 
+
+as to whether or not the bidder has so demonstrated to the satisfaction of the 
+
+procuring entity and thereby qualified. 
+
+ 
+
+8. Obligations of procuring entities relating procurement and value thereof:- 
+
+ (1) It shall be obligatory for every procurement entity to obtain all the required approvals 
+
+and sanctions as prescribed in the Assam Financial Rules, 1939, Delegation of 
+
+Financial Power Rules, 1999 or other relevant Acts, rules and orders as amended up 
+
+to date before initiating any procurement. In case of procurement of works, this shall, 
+
+inter alia, include due administrative approval and technical sanction. In case of 
+
+goods and services, these shall, inter alia, include due approval of rates through due 
+
+process. 
+
+ (2) No authority or official shall initiate any procurement unless such authority or 
+
+official has been delegated with the necessary financial powers for the particular 
+
+subject matter of procurement and the value or cost thereof under the relevant 
+
+Delegation of Financial Powers Rules, by whatever name called, and budget 
+
+provision or funds for the purpose is clearly available for the purpose. 
+
+ (3) In case of procurement of works, no work order or letter of acceptance of bid shall be 
+
+issued before Administrative Approval for such procurement has been duly accorded 
+
+in compliance with the existing rules, and orders that may be issued from time to 
+
+time as laid down in the Assam Fiscal Responsibility and Budget Management Act 
+
+2005, (Act No XXVII of 2005). 
+
+Explanation: Bids for works may be invited only after  Administrative Approval 
+
+(A/A) for the work based on plan and estimates duly prepared as per duly notified 
+
+Schedule of Rates and market analysis as applicable as well as the Technical 
+
+Sanction (TS) thereon has been duly accorded by the competent authorities. 
+
+ (4) In case of procurement of goods and services, no supply order or letter of acceptance 
+
+of bid shall be issued before financial sanction for such procurement has been duly 
+
+accorded in compliance with existing rules and orders that may be issued from time 
+
+to time as laid down in the said Act of 2005. Bids may be accepted only after such 
+
+financial sanction has been duly accorded. 
+
+ (5) (a) Any advance action for procurement for works by any procuring entity in 
+
+terms of clause (b) of sub-section (1) of section 8 of the Act, shall be strictly 
+
+limited to feasibility studies, design, soil testing, deciding quality control 
+
+measures, framing of plan and estimates or detailed project report, 
+
+preparation of specific bidding documents and other necessary preparatory 
+
+
+
+10 
+ 
+
+work but bids shall be invited as prescribed only after obtaining approval of 
+
+the next higher authority. Further, the bids shall be opened only after 
+
+Administrative Approval has been duly accorded for such procurement by 
+
+the competent authority; 
+
+  (b) Any such advance action for procurement of goods and services by any 
+
+procuring entity in terms of clause (b), of sub-section (1), of section 8 of the 
+
+Act shall be strictly limited to all preparatory work like identification of 
+
+quality and other relevant specifications or terms and conditions, 
+
+preparation of specific bidding documents and finalisation of rates by 
+
+inviting appropriate bids thereof as per due process but no bid shall be 
+
+accepted or supply order issued before sanction has been duly accorded for 
+
+such procurement by the competent authority. 
+
+ (6) Subject to the provisions in this rule, the Head of the concerned Administrative 
+
+Department, with the views of the concerned Financial Advisor and the Head of the 
+
+concerned Department, with the views of the concerned Finance and Accounts 
+
+Officer shall be the designated Authority up to their respective financial powers 
+
+specified in the relevant Delegation of Financial Power Rules,1999 as amended from 
+
+time to time for approving such advance action in terms of clause (b) of sub-section 
+
+(1) of section 8 of the Act, in respect of procurement entities specified in clause (a) 
+
+of sub-section (2) of section 3 of the Act. In respect of the procurement entities 
+
+specified in clauses (b) to (f) of sub-section (2) of section 3 of the Act, the Head of 
+
+the concerned Body with the concurrence of the Head of the Finance of that Body 
+
+shall be such designated Authority: 
+
+Provided that the State Government may, by Notification, designate any other 
+
+Authority or Authorities for approval of such advance actions or prescribe further 
+
+conditions or guidelines for such advance action. 
+
+ (7) In terms of the proviso of sub-section (2) of section 8 of the Act, the Finance 
+
+Department, having regard to the position of State finances and matters incidental 
+
+thereto or for prudent fiscal management, may prescribe specific limits of 
+
+outstanding liabilities for the different procuring Departments or the different 
+
+procuring entities under them beyond which no new procurement shall be taken up or 
+
+administratively approved or sanctioned by them. 
+
+ (8) No procurement entity shall divide or bulk its procurement after bids have been 
+
+invited for the purpose under any circumstances and violation thereof shall be 
+
+deemed as wilful dereliction of duty constituting grave misconduct under the relevant 
+
+conduct rules. 
+
+9. Maintenance of register or database:- 
+
+ (1) Every procuring entity shall maintain registers or databases related to procurement 
+
+for the following electronic or physical format as official records and ensure their 
+
+
+
+11 
+ 
+
+safe custody as per provision of sub-section (2), of section 8 of the Act :- 
+
+  (i) ‘Subject Matters of Procurement’ containing data about all subject matters 
+
+of procurement handled or likely to be handled; 
+
+  (ii) ‘Vendor and Contractor Register’ containing data about registered vendors or 
+
+contractors; 
+
+  (iii) ‘Procurement Register’ containing key information of progress at various 
+
+stages of procurement operations, from receipt of indents till issue of the 
+
+contract; 
+
+  (iv) ‘Purchase Order Guard Register’ which shall be an indexed register where 
+
+one ink-signed copy of all orders issued by the Procuring Entity shall be 
+
+compulsorily pasted in chronological order to be used as ultimate reference 
+
+for indicating the authenticity of purchase orders as a check against 
+
+tampering or fraud; 
+
+  (v) ‘Purchase Order Progress Register’ containing data of progress of supplies 
+
+and control of payments against all purchase orders issued; 
+
+  (vi) ‘Stock Register’ where receipts of all procured goods delivered in good 
+
+condition are recorded before certifying stock receipts on invoices or bills as 
+
+required for audit purposes; 
+
+  (vii) ‘Asset registers’ where assets created on completion of works, whether 
+
+building or other asset, shall be recorded with value and other details 
+
+thereof; 
+
+  (viii) ‘Liability Register’ where the financial liabilities relating to procurement of 
+
+goods, works or services are recorded and updated regularly to indicate the 
+
+balance liability remaining thereof at the end of every quarter; 
+
+  (ix) Any other register or database that may be specified by the Finance 
+
+Department or the concerned Administrative Department from time to time: 
+
+Provided that, if necessary, separate registers or databases may be 
+
+maintained for (i) works (ii) goods and (iii) services. 
+
+ (2) (i) The total number of pages with page numbers contained in every register 
+
+specified in sub-rule (1) shall be duly certified before entering records 
+
+therein and all such records shall be duly authenticated by the competent 
+
+authority. The procurement register, the stock register and the Asset register 
+
+shall be verified by the competent authority every quarter and after the end 
+
+of every financial year; 
+
+  (ii) The registers of the procurement entities, as specified above, shall be 
+
+subject to audit and made available to audit by the procuring entities as 
+
+
+
+12 
+ 
+
+required accordingly. 
+
+10. Time frame for procurement process:- 
+
+ (1) The timeframe for completion of various stages of the process of procurement as per 
+
+section 9 of the Act shall be as specified in the Schedules which shall be notified by 
+
+the Finance Department subsequent to the notification of these rules: 
+
+Provided that, in appropriate cases, the Head of the concerned Administrative 
+
+Department may, in consultation with the concerned financial advisor, relax the 
+
+prescribed time frame in respect of a particular procurement by a procuring entity 
+
+under it after recording the reasons thereof in writing. 
+
+ (2) The time frame for making decisions on bids by the competent sanctioning 
+
+authorities shall be as specified in the Schedules which shall be notified by the 
+
+Finance Department subsequent to the notification of these rules . A decision on 
+
+acceptance or rejection of bids invited in a procurement process must be taken by the 
+
+competent sanctioning authority well within the period of original validity of the bids 
+
+and within the time frame specified in the Schedules which shall be notified by the 
+
+Finance Department subsequent to the notification of these rules counted from the 
+
+date of opening of technical bids in cases of two envelope system or from the date of 
+
+opening of financial bid in cases of single envelop system. 
+
+ (3) In exceptional circumstances, the State Government may relax the period prescribed 
+
+in the Schedules for Administrative Departments, Finance Committees, Boards, 
+
+Societies, Empowered Committee, Authorities and Autonomous Councils. 
+
+ (4) If a procuring entity or sanctioning authority has not been able to take a decision on 
+
+bids within the time period specified in the Schedules or as has been relaxed in terms 
+
+of sub-rule (3) above, it shall forthwith, within the second working day of the expiry 
+
+of such time period, report the matter to the Head of the concerned Administrative 
+
+Department with intimation to the State Procurement Facilitation Cell indicating the 
+
+specific reason for the delay and also publish the reason thereof in the State Public 
+
+Procurement Portal. The Head of the concerned Administrative Department shall 
+
+consider such report and reason for the delay and take appropriate action in 
+
+accordance with the relevant law framed under Article 309 of the Constitution of 
+
+India or direct such action to be taken. 
+
+11. Documentary Records of procurement proceedings and Communication:- 
+
+ (1) Subject to the provisions of section 10 of the Act, all procuring entities shall, inaddition to 
+
+the records specified in clause (a) to (h) of sub-section (1) of the saidsection, maintain and 
+
+preserve in safe custody, the following records for a period as laid down in the Assam 
+
+Record Rules and the Assam Public RecordsAct, 2002 and the rules made thereunder :- 
+
+  (a) the names and addresses of all bidders with bid prices and conditions of bid 
+
+
+
+13 
+ 
+
+if bid, is conditional; 
+
+  (b) the name and address of the successful bidder and  price at which 
+
+procurement is made; 
+
+  (c) in case of rate contract method, the names and addresses of the bidders with 
+
+whom the rate contracts are concluded; 
+
+  (d) a summary of modification, if any, made in the bidding documents; 
+
+  (e) details of qualifications required, the bidders having such qualifications, 
+
+with details thereof, and details of bidders disqualified with reasons thereof; 
+
+  (f) comparative statements and a summary of the evaluation and comparison of 
+
+bids, including the application of any margin of preference, reasons for 
+
+rejection or non-consideration of a bid, if any, and recommendations of the 
+
+bid evaluation committee; 
+
+  (g) copy of all supply and work orders and the written procurement contract 
+
+executed including rate contracts; 
+
+  (h) the terms and conditions of empanelment and a copy of the agreement in the 
+
+case of empanelment; 
+
+  (i) if the procurement process is cancelled, the reasons for the cancellation. 
+
+12. Code of Integrity for procurement entity and bidders:- 
+
+ (1) The procuring entity and all officers or employees of the procuring entity, whether 
+
+involved in the procurement process or otherwise or other persons involved, directly 
+
+or indirectly, in any way in a procurement process, shall maintain an unimpeachable 
+
+standard of integrity both inside and outside their office as prescribed under sub-
+
+sections (1) and (2) of section 11 of the Act, Central Civil Services (Conduct) Rules, 
+
+1964, All India Services (Conduct) Rules, 1968 or the Assam Civil Service 
+
+(Conduct) Rules, 1965 or the relevant conduct rules by whatever name called or any 
+
+other law or code as applicable to them and also shall:- 
+
+  (i) act strictly in accordance with the provisions of the Act, these rules or 
+
+instructions and guidelines issued under the Act and these rules; 
+
+  (ii) not allow and prevent any bidder to have access to information on a 
+
+particular procurement, before such information is available to the public at 
+
+large; 
+
+  (iii) not use or include unnecessarily restrictive or “tailored” specifications, 
+
+terms of reference, statements of work, limitations or terms and conditions 
+
+that may discourage wide competition or unnecessarily exclude certain 
+
+categories of prospective bidders from participation; 
+
+
+
+14 
+ 
+
+  (iv) not solicit or accept any bribe, reward, gift or any material benefit or solicit 
+
+promise of any future employment, whether direct or indirect, from anyone 
+
+who has sought or is seeking or likely to seek procurement from the 
+
+procuring entity or, correspondingly, offer or give bribe, reward, gift or any 
+
+material benefit or promise any future employment to any procuring entity 
+
+from whom procurement is sought or is being sought or is likely to be 
+
+sought; 
+
+  (v) not have a financial interest in any bidder responding to a bidding process of 
+
+the procuring entity and any such  person having financial or other interest 
+
+in any bidder shall not participate or be involved in that procurement 
+
+process in any way; 
+
+  (vi) not disclose proprietary and source selection information, directly or 
+
+indirectly, to any person other than a person authorised to receive such 
+
+information; 
+
+  (vii) treat all bidders in a fair and equitable manner in line with the principle of 
+
+fairness, integrity and transparency in the procurement process; 
+
+  (viii) provide all bidders identical information together, that is ,at the same time, 
+
+during the bidding process; 
+
+  (ix) apply the same criteria of evaluation as specified in the bidding documents, 
+
+bidder registration documents or pre-qualification documents and under no 
+
+circumstances introduce or apply new evaluation criteria during the 
+
+evaluation process; 
+
+  (x) not entertain any favour, recreation, presents, services, etc. from the bidders 
+
+or prospective bidders; 
+
+  (xi) protect the interests of the procuring entity and the State Government under 
+
+all circumstances while dealing with information and information sources; 
+
+  (xii) maintain the confidentially of all bids; 
+
+  (xiii) ensure that the selection of bidder is as per the bidding documents and is not 
+
+influenced by personal or private reasons attributable to the officials in any 
+
+manner; 
+
+  (xiv) disclose conflict of interest, if any forthwith; and 
+
+  (xv) not  to act in contravention of the code of integrity laid down in section 11 
+
+of the Act  and prescribed herein. 
+
+ (2) The bidders and their representatives or consultants or service providers participating 
+
+in a procurement process shall maintain an unimpeachable standard of integrity as 
+
+prescribed under sub-section (2) of section 11 of the Act, failing which the procuring 
+
+
+
+15 
+ 
+
+entity or the State Government may take appropriate measures as prescribed under 
+
+clause (3) sub-section (2) of section 11 of the Act. 
+
+13. Description of subject matter of procurement:- 
+
+ (1) The description of the subject matter of procurement shall be set out in the pre-
+
+qualification documents, bidder registration documents or the bidding documents as 
+
+prescribed in section 12 of the Act and the procurement entities shall ensure that such 
+
+description of the subject matter is well defined, clear, specific, free from ambiguity 
+
+and is in conformity with any guidelines issued by the State Government. 
+
+ (2) In the description of the subject matter of the procurement as prescribed in           
+
+sub-rule (1), the procuring entity shall specify the technical, qualitative and 
+
+performance characteristics of the subject matter and include all specifications, 
+
+standards, plans, drawings, designs, trials, sample testing and test methods, 
+
+packaging, marking, labelling, conformity certification or symbols and terminology, 
+
+etc. as necessary and applicable. 
+
+ (3) Except in cases of procurement from a selected single source or single manufacture 
+
+or single service provider, reference to brand names, catalogue numbers or other 
+
+details that limit any material or items to specific manufacturer(s) shall be avoided 
+
+and not be made.  Where absolutely unavoidable, such item descriptions shall always 
+
+be followed by the words “or substantially equivalent. 
+
+14. Single envelop and two envelop bids:- 
+
+ A procuring entity may choose to invite bids in single envelop or two envelops, as specified 
+
+under in section13 of the Act, depending on the content, nature, or type of the subject matter 
+
+of procurement or the availability of the appropriate design or the appropriate and most 
+
+suitable technical specifications or technical capacity to define the qualitative standards and 
+
+technical specifications for the subject matter of procurement. The procedure and basis for so 
+
+choosing shall be as prescribed herein below:- 
+
+ (i) The single envelop system shall be adopted by procuring entities where the subject 
+
+matter of procurement is well defined with clearly set qualitative standards and 
+
+technical specifications that are not complex in nature. 
+
+ (ii) The two envelop system shall be adopted by the procurement entities in cases where 
+
+the qualitative standards of the subject matter of procurement are not clearly set or 
+
+the technical specifications and requirements for it are complex or where, in 
+
+particular cases, the most appropriate design or technology at the best price is not 
+
+available with the procuring entity. 
+
+ (iii) In case of single envelop bids, the lowest responsive priced bid that meets the 
+
+eligibility criteria as well as the technical and commercial requirements laid down in 
+
+the bid documents shall be the  successful bid. 
+
+
+
+16 
+ 
+
+ (iv) In case of two envelop bids, bid security shall be submitted in or along with the first 
+
+envelope containing the technical bid. The technical bids shall be opened first and 
+
+evaluated. The Bid Evaluation Committee shall not be allowed access to the financial 
+
+bids by the procuring entity which shall ensure the integrity and safe-keeping of the 
+
+sealed financial bids till the completion of evaluation of technical bids. 
+
+ (v) The evaluation of technical bids, in case of two envelop bids, shall be based solely on 
+
+the criteria as specified in the bid documents and these shall not be waived even in 
+
+cases where none of the bidders meet such criteria. If none of the bids are technically 
+
+acceptable or none meet the criteria, the procurement process shall be cancelled and 
+
+fresh bids invited without opening the financial bids. After completion of the 
+
+technical evaluation, the financial bids of only the technically accepted bids shall be 
+
+opened and evaluated. The lowest priced most advantageous bid among the 
+
+technically accepted bids shall be the successful bid. 
+
+15. Criteria for evaluation:- 
+
+ (1) The criteria, or set of criteria for evaluation of bids shall be prudently chosen by 
+
+procuring entities in accordance with section 14 of the Act, with a view to meet the 
+
+determined public need appropriately and satisfactorily as well as to ensure value for 
+
+money, transparency, fair and wide competition in procurement. Any criterion that 
+
+cannot be verified or assessed shall not be included in the evaluation criteria by the 
+
+procuring entities. 
+
+ (2) The criteria so chosen shall be clearly specified in the bidding documents and all bids 
+
+shall be evaluated solely on the basis of the criteria for evaluation specified therein. 
+
+ (3) Except in cases of procurement of Consultancy Services, price shall be the main 
+
+criteria of evaluation and bid prices shall be evaluated by the Bid Evaluation 
+
+Committee only among the bids that meet the eligibility, qualification and techno-
+
+commercial criteria specified in the bidding documents. 
+
+ (4) Trials or sample testing, if chosen, when considered actually necessary, shall be 
+
+done, in an open and transparent manner in the presence of and in association with 
+
+the different bidders who shall be given the opportunity to point out any of the 
+
+technical issues involved therein. Failed bidders shall be provided reports indicating 
+
+values of the various parameters obtained in trials or testing. 
+
+ (5) In case samples had been called for and a particular sample selected during 
+
+evaluation with reference to characteristics like shade, tone, make-up, feel, finish, 
+
+design, workmanship, etc., the supply must be in conformity with the selected 
+
+sample in such respects only. The other remaining characteristics shall be in 
+
+conformity with drawings, specifications, etc., as laid down in the bidding 
+
+documents. 
+
+ (6) In addition to the criteria for evaluation of bids set out in section 14, the evaluation 
+
+
+
+17 
+ 
+
+criteria may include discounted cash flow techniques, etc., where relevant, provided 
+
+that such criteria has been mentioned in the bidding document. 
+
+16. Negotiation of price:- 
+
+ (1) Save as otherwise provided for in section 31 and section 35A of the Act for  
+
+procurement by the methods of single source procurement or competitive 
+
+negotiations, no negotiations shall be conducted after the pre-bid stage till the 
+
+completion of the evaluation of bids by any procuring entity. 
+
+ (2) Negotiations may however be undertaken as per section 15 of the Act, if so approved 
+
+by the competent authority, only with the lowest or most advantageous responsive 
+
+bidder, and with no other bidder, under the following circumstances :- 
+
+  (a) when ring, pool or cartel  prices have been quoted or are suspected to have 
+
+been quoted by the bidders for a subject matter of procurement; 
+
+  (b) when the rates quoted vary considerably or are unreasonable or higher than 
+
+the prevailing market rates. 
+
+ (3) The competent authority having previously approved the holding of negotiations, the 
+
+bid evaluation committee shall have full powers to undertake such negotiations, 
+
+provided that the reasons and results of negotiations shall be recorded in detail. 
+
+ (4) The lowest or most advantageous responsive bidder shall be informed of the 
+
+proposed negotiations in writing either by email or through dak-messenger or by 
+
+registered letter in such a way so as to not render the original offer of the bidder 
+
+inoperative. A minimum time of seven working days from the date of delivery of 
+
+such communication to that bidder shall be given for calling negotiations. In case of 
+
+urgency, the Bid Evaluation Committee, after recording reasons thereof, may reduce 
+
+such time to not less than three working days, provided that the lowest or most 
+
+advantageous bidder has received the intimation in time and consented to 
+
+negotiations. 
+
+ (5) At the end of negotiation, revised bids shall be obtained in writing from the selected 
+
+bidder in a format that commits him to keep both the revised and original bids valid 
+
+for 45 days. The revised bid so obtained shall be read out to the bidder or its 
+
+representatives present. In case the selected bidder prefers to send a revised bid 
+
+instead of being present at the negotiation, the offer shall be taken into account. In 
+
+case a bidder does not submit the revised bid, its original bid shall stand unrevised. 
+
+ (6) In case the rates are considered unreasonable or high or are higher than prevailing 
+
+wholesale market rates even after the negotiations, bids shall be rejected and fresh 
+
+bids shall be invited. 
+
+17. State Public Procurement Portal (SPPP):- 
+
+
+
+18 
+ 
+
+ In addition to the information specified in clause (a) to (g) of sub-section (3) of section 17 of 
+
+the Act, State Public Procurement Portal shall provide access to such other information as 
+
+may be specified by the State Government from time to time as follows:- 
+
+ (1) Every procuring entity shall e- publish the specified information by uploading it in 
+
+State Public Procurement Portal. All decisions relating to a particular procurement 
+
+including extension of time, award of contract, closing of procurement process, 
+
+commencement of works or services or delivery of goods procured shall be 
+
+published in the Portal by the concerned procurement entity. 
+
+ (2) Subject to any other law for the time being in force, the Head of the concerned 
+
+Administrative Department, in consultation with the Financial Adviser, shall, after 
+
+recording the reasons thereof, exempt the procuring entity from the prescribed 
+
+mandatory e-publishing of information in cases where confidentiality is required to 
+
+be maintained in terms of section 49 of the Act. In the case of procurement entities 
+
+referred to in clauses (b) to (f) of sub-section (2) of section 3 of the Act, the Head of 
+
+the concerned Office/Establishment, in consultation with the Head of the Finance 
+
+section of that Office/Establishmentshall so exempt the procuring entities under 
+
+them: 
+
+Provided that statistical information, like the number of cases in which such 
+
+exemptions were granted, the value of the related procurement etc., as may be 
+
+required, shall be intimated to the State Procurement Facilitation Cell  by the 
+
+concerned Department or Office/Establishmenton a quarterly basis. 
+
+ (3) The information published in the State Public Procurement Portal shall be treated as 
+
+records and shall be classified, maintained and preserved in accordance with the 
+
+Assam Public RecordsAct, 2002 and rules framed thereunder for the time-period 
+
+specified therein. 
+
+ (4) The Finance Department shall allocate pages, codes, user identities, passwords, etc. 
+
+and other user and security tools, etc., as necessary to every procurement entity and 
+
+may prescribe guidelines and standard operating procedures for use of the State 
+
+Public Procurement Portal. 
+
+ (5) All publications uploaded in the Portal shall be either digitally signed or clear and 
+
+legible scanned copies of documents duly signed by the procuring entity or the 
+
+competent authority. 
+
+ (6) The State Public Procurement Portal shall contain the necessary links to all the 
+
+websites relating to public procurement by the State Government including the sites 
+
+for e-procurement, electronic reverse auction and district websites. 
+
+ (7) The provisions of this rule shall apply to all bid enquiries, requests for expressions of 
+
+interest, requests for proposals, notice inviting bids for pre-qualification or 
+
+registration or any other notice inviting bids or proposals in any form, whether they 
+
+
+
+19 
+ 
+
+are openly advertised, issued to limited number of parties or to a single party. 
+
+ (8) The provisions of these rules shall not apply to procurements made by way of 
+
+Request for Quotations, Spot Purchase, Government e Market-place (GeM), 
+
+Community Procurement, e-Commerce websites, and execution of works through 
+
+Construction Committees. 
+
+ (9) The State Government may fix rates and issue guidelines, from time to time, for 
+
+charging reasonable processing fee or user charges from bidders for using the State 
+
+Public Procurement Portal and e-procurement facility. 
+
+18. Pre-qualification of bidders:- 
+
+ (1) Subject  to  the  provisions  of  section 18 of the Act, and in  addition thereto, 
+
+procuring entities may engage in a pre-qualification process in cases where:- 
+
+  (a) there is a need for procurement in bulk or in large quantities; 
+
+  (b) besides the complex techno-commercial suitability of offers, the capability 
+
+of the source of supply is also essential or vital for the successful 
+
+performance of the contract, as in cases of procurement of complex 
+
+machinery or equipment systems or works, making it necessary to ensure 
+
+that competition is only among bidders having the requisite capabilities so 
+
+as to avoid vitiation of evaluation by low value offerings from inadequately 
+
+qualified bidders; 
+
+  (c) the procurement is based on complex performance specifications, turnkey 
+
+Engineering Procurement and Construction (EPC) contracts, or terms of 
+
+reference as in procurement of consultancy, etc. or where the offered 
+
+solutions are likely to vary widely from one another making it difficult to 
+
+equitably evaluate all offers on a common footing. 
+
+ (2) The procedure for pre-qualification of bidders as per sub-section (5) of section 18 of 
+
+the Act, shall be as follows, namely :-  
+
+  (a) Pre-qualification procedures shall meet the norms of transparency, fairness 
+
+and open wide competition; 
+
+  (b) The Notice Inviting Bids for such pre-qualification, wherein the complete 
+
+description of the subject matter of procurement, the terms and conditions of 
+
+the pre-qualification including the period of validity and the eligibility or 
+
+pre-qualification and evaluation criteria shall be clearly specified, shall be 
+
+published in exactly the same manner as prescribed for Open Competitive 
+
+Bidding to ensure widest possible competition; 
+
+  (c) The pre-qualification results shall be valid as specified in the pre-
+
+qualification documents which shall usually be for one financial year and 
+
+may further be extended for another one such year after recording reasons 
+
+
+
+20 
+ 
+
+thereof. The period of validity shall be clearly specified in the pre-
+
+qualification documents: 
+
+Provided that, in case of registration of bidders through prequalification, the 
+
+validity period shall be as stated under rule 19 below; 
+
+  (d) In the pre-qualification bid stage, competent qualified bidders shall be 
+
+shortlisted by using measureable pre-qualification criteria like past 
+
+experience of similar contracts, performance capability, financial soundness, 
+
+or any other criterion relevant to the procurement; 
+
+  (e) The pre-qualification and the evaluation criteria shall be notified clearly in 
+
+the pre-qualification bidding documents without any ambiguity, and 
+
+specifically clarifying that bidders have to submit authenticated documents 
+
+relating to the prequalification criteria and eligibility criteria  in support of 
+
+their bids; 
+
+  (f) The pre-qualification bidding documents shall indicate the complete 
+
+schedule of requirements for which the prequalification is being done and 
+
+include the likely quantum or extent or scope of the requirements for the 
+
+procurement; 
+
+  (g) The procuring entity shall evaluate the qualifications of bidders only in 
+
+accordance with the pre-qualification criteria set out in the bidding 
+
+documents. Verification of documents submitted by the bidders, where 
+
+required, shall be done with due diligence by the procuring entity; 
+
+  (h) The procuring entity shall promptly notify each bidder presenting an 
+
+application to pre-qualify whether or not it has been pre-qualified and also 
+
+publish the result of pre-qualification proceedings on the Departmental 
+
+Website. The procuring entity shall also promptly inform each unqualified 
+
+bidder that it has not been pre-qualified stating the reasons thereof; 
+
+  (i) During the period of validity of the pre-qualification, the procuring entity 
+
+shall invite bids for procurement from the pre-qualified bidders and only 
+
+those bidders who have pre-qualified shall be entitled to continue in the 
+
+procurement proceedings; 
+
+  (j) In case bids are not invited within the period of such validity, fresh pre-
+
+qualification shall be done; 
+
+  (k) Except as otherwise provided herein, all other provisions of these rules, 
+
+pertaining to General Principles and Open Competitive Bidding respectively 
+
+shall, mutatis mutandis, apply to pre-qualification proceedings. 
+
+   Explanation: Prescribing eligibility or qualification criteria for bidders 
+
+which would be evaluated along with Technical Bids, and not prior to it, 
+
+
+
+21 
+ 
+
+shall not amount to pre-qualification and the provisions for pre-qualification 
+
+of bidders shall not apply thereto. 
+
+19. Registration of Bidders:- 
+
+ (1) The procuring entity may prepare a registered panel of eligible bidders of good 
+
+conduct on the basis of duly set criteria for subject matters of procurement that are 
+
+essential and required frequently to fulfil public needs but other details like quantity, 
+
+time and place of delivery are not definitely known in advance. Such registration or 
+
+empanelment shall be for a period of three calendar years from the date of 
+
+registration, subject to submission of updated documents on annual basis, with 
+
+provision for renewal, subject to sub-rule (7) below of this rule, and the bidders so 
+
+empanelled shall be listed with the procuring entity as registered bidders. 
+
+ (2) The procuring entity may prepare separate panels for different subject matters of 
+
+procurement or for different categories of procurement like goods, works, services; 
+
+also registration may be done for different classes of contractors or suppliers based 
+
+on their capability for executing contract orders of different monetary limits in the 
+
+relevant category of requirements, financial soundness, facilities and resources 
+
+available with them, etc. The monetary limits shall be carefully assessed and fixed 
+
+keeping in view the banker reports, capacity and capability of the firm or contractor 
+
+and other financial information indicated in the balance sheets, profit and loss 
+
+statements, etc. 
+
+ (3) The provisions for pre-qualification of bidders contained in section 18 of the Act 
+
+shall apply to such registration of bidders. 
+
+ (4) The procedure for registration of bidders shall be the same as prescribed for pre-
+
+qualification proceedings under sub-rule (2) of rule 18 of these rules. The procuring 
+
+entity shall invite applications for registration of bidders in the same manner as 
+
+prescribed for Open Competitive Bidding through Notice Inviting Bids ensuring the 
+
+widest possible competition. 
+
+ (5) The procurement of a subject matter shall be done by the procuring entity from 
+
+amongst the registered bidders within the limit of delegation of financial powers by 
+
+sending request for proposals and financial bids to all of them and uploading these in 
+
+the State Public Procurement Portal. They shall also be eligible to participate in other 
+
+methods of procurement if they meet the eligibility, qualification and other criteria of 
+
+that procurement. 
+
+ (6) New bidders and contractors shall be considered for registration at any time if they 
+
+fulfil the required criteria and conditions and apply for such registration. The 
+
+procuring entity shall upload the details of the criteria, conditions, time frames and 
+
+procedure for registration of new bidders, firms and contractors in the State Public 
+
+Procurement Portal and the Departmental website. 
+
+
+
+22 
+ 
+
+ (7) The registration of bidders may be renewed after expiry of the three years subject to 
+
+the fulfilment of the conditions thereof, the prescribed eligibility and other criteria as 
+
+well as satisfactory performance during the previous registration period. 
+
+ (8) The concerned procurement entity shall upload the list of registered bidders and 
+
+contractors in the State Public Procurement Portal and update it regularly. 
+
+ (9) Subject to the provisions in the Act and these rules, the registration of the bidders by 
+
+concerned procuring entities shall be done in accordance with the criteria that may be 
+
+prescribed by the State Government in the respective Administrative Departments 
+
+from time to time: 
+
+Provided that the existing register of bidders or contractors under the Public Works 
+
+and other Departments or Bodies or Agencies shall be continued, as already 
+
+prescribed, in the meantime, on condition that the lists of such registered bidders and 
+
+contractors shall be uploaded in the State Public Procurement Portal within 30 days 
+
+of the enforcement of these rules. 
+
+20. Removal from list of Registered bidders or Contractors:- 
+
+ (1) A registered or empanelled bidder, after giving reasonable opportunity of being 
+
+heard, may be de-registered and removed from the list by the concerned procuring 
+
+entity for violation of the provisions of the Act or for any other valid reasons as in 
+
+the following cases which are only indicative and not exhaustive:- 
+
+  (a) The contractor fails to abide by the terms and conditions of registration or to 
+
+maintain the required technical or operational staff or equipment or there is 
+
+change in its production or service line affecting its performance adversely 
+
+or fails to cooperate or qualify in the review for registration; 
+
+  (b) If the firm ceases to exist or is acquired by or merged with another firm, or 
+
+ceases to operate in the category of requirements for which it is registered; 
+
+  (c) Bankruptcy or insolvency on the part of the contractor as declared by a 
+
+court of law; 
+
+  (d) Debarment by the Central Government, State Governments, concerned 
+
+Administrative Department or Head of Department or any other 
+
+Government Agency or Body or procuring entity under them; 
+
+  (e) Other than in situations of force majeure, after opening of financial bids, the 
+
+contractor withdraws from the procurement process or after being declared 
+
+as successful bidder, withdraws from the process or fails to enter into a 
+
+procurement contract or  fails to provide performance security or any other 
+
+document or security required in terms of the bidding documents; 
+
+  (f) If a Court of law or the Comptroller and Auditor General or the Central 
+
+Bureau of Investigation or State Vigilance and Anti-Corruption Department 
+
+
+
+23 
+ 
+
+or Vigilance Commissioner or any other such competent authority or other 
+
+investigating agency in respect of a case under investigation recommends 
+
+such a course; 
+
+  (g) Employs a government servant within two years of retirement of that 
+
+government servant, who has had business dealings with the registered 
+
+bidder in an official capacity before retirement; 
+
+  (h) Makes any false declaration to any Department or Agency of the 
+
+Government; 
+
+  (i) Or any other ground, based on which the registering authority considers, 
+
+that continuation of registration is not in the public interest. 
+
+ (2) Whenever a firm or contractor or supplier is removed from the list of registered 
+
+contractors, its registration shall automatically stand cancelled. The firms, 
+
+contractors or suppliers removed from the list of registered contractors shall neither 
+
+be invited to bid nor shall their bids be considered for evaluation but the firm or 
+
+contractor or supplier data relating to them shall not be deleted from the portals or 
+
+the computer system. 
+
+ (3) Firms or contractors or suppliers removed from the list of registered contractors or 
+
+their related entities shall be allowed to apply afresh for registration after the expiry 
+
+of the period of removal. 
+
+ (4) The procuring entities shall have the right to reassess, at any date, firms or 
+
+contractors  or suppliers already registered to satisfy themselves about their current 
+
+financial soundness, credit worthiness, facilities and resources  available with them 
+
+and take appropriate action thereon in accordance with the Act and these rules. 
+
+ (5) Notwithstanding anything contained in sub-rule (1) above, a registered bidder, who 
+
+already holds a previous contract or award for works or supply of goods which is in 
+
+progress, is found to have adopted fraudulent means or has otherwise violated the 
+
+provision of the Act while submitting bids for or undertaking a different work or 
+
+supply shall be debarred from participating in that bid and in all bids for future works 
+
+for a period up to three years after being given a reasonable opportunity of being 
+
+heard but may, if the procuring entity so decides in the public interest, not be 
+
+deregistered till the completion or cancellation of such previous contracts or awards 
+
+for works or supply already held. 
+
+21. Contents of bidding documents:- 
+
+ (1) All essential information which a bidder needs for submitting a responsive bid shall 
+
+be clearly specified in the bidding document so as to enable all prospective bidders to 
+
+participate with their responsive competitive bids as per sub-section (3) of section 20 
+
+of the Act. The bidding documents shall have the following parts or sections:- 
+
+
+
+24 
+ 
+
+  (a) Notice Inviting Bids; 
+
+  (b) Instructions to Bidders; 
+
+  (c) Bid Data Sheet; 
+
+  (d) Qualification and Evaluation criteria; 
+
+  (e) Bidding Forms; 
+
+  (f) Conditions of contract and contract forms; 
+
+  (g) Any other document or part that may be necessary. 
+
+ (2) The bidding documents shall include the following, namely:- 
+
+  (a) instructions for preparing bids; 
+
+  (b) the criteria and procedures that shall be applied for ascertaining the 
+
+qualifications of bidders; 
+
+  (c) the requirements as to documentary evidence or other information that must 
+
+be submitted by bidder as  proof of its qualifications, tax clearances, 
+
+registrations, etc.; 
+
+  (d) a detailed description of the subject matter of the procurement including, but 
+
+not limited to, technical specifications, plans, drawings and designs if 
+
+relevant, the quantity of the goods, any incidental services required to be 
+
+performed like installation, maintenance, training, the location where the 
+
+goods are to be delivered, the work is to be executed or the services are to 
+
+be provided and the required time- schedules thereof, if any; 
+
+  (e) the detailed procedure for presentation, opening, examination and 
+
+evaluation of bids, minimum requirement in respect of the technical, quality 
+
+and performance characteristics that bids must meet in order to be 
+
+considered responsive, and the criteria to be used by the procuring entity in 
+
+evaluation of bids for determining the successful bid including any 
+
+provision for preference due or any criteria other than price that shall be 
+
+used indicating the relative weight of such criteria; 
+
+  (f) the terms and conditions of the procurement contract or the rate contract, to 
+
+the extent they are already known to the procuring entity, and the contract or 
+
+agreement form, if any, to be signed by the parties; 
+
+  (g) if alternatives to the characteristics of the goods, works or services, 
+
+contractual terms and conditions or other requirements set forth in the 
+
+bidding documents are permitted, a statement to that effect, and a 
+
+description of the manner in which alternative bids are to be evaluated and 
+
+
+
+25 
+ 
+
+compared; 
+
+  (h) if bidders are permitted to submit bids for only a portion of the goods, 
+
+works or services to be procured, a clear description of the portion or 
+
+portions for which bids may be submitted; 
+
+  (i) the manner in which the bid price is to be formulated and expressed, 
+
+including a statement as to whether the price is to cover elements other than 
+
+the cost of the goods, works or services themselves, such as any applicable 
+
+transportation and  insurance charges, customs duties and taxes, etc; 
+
+  (j) the price for the bidding documents, pre-qualification documents or 
+
+registration documents shall be fixed keeping in view the value of the bid 
+
+and considering its preparation, publicity and delivery costs; 
+
+  (k) all requirements of the procuring entity with respect to the issuer, the nature, 
+
+form, amount and other terms and conditions of bid security to be provided 
+
+by bidders submitting bids as well as the required securities such as labour 
+
+and material bonds and the  amount of  performance security for the 
+
+performance of the procurement contract or the rate contracts, if any, that is 
+
+to be provided or deposited by the bidder who enters into the procurement 
+
+contract, including securities such as labour or materials bonds; 
+
+  (l) the manner, place and deadline for the submission of bids; 
+
+  (m) the means by which, bidders may seek clarifications of the bidding 
+
+documents and a statement as to whether the procuring entity intends to 
+
+convene a meeting of bidders; 
+
+  (n) the period of time during which bids shall remain valid; 
+
+  (o) the place, time and date for the opening of bids;  
+
+  (p) references to the Act, these rules and other laws and regulations directly 
+
+pertinent to the procurement proceedings where felt required by the 
+
+procuring entity, provided that the omission of any such reference shall not 
+
+constitute any ground for appeal or liability on the part of the procuring 
+
+entity;  
+
+  (q) the name, designation, address and e-mail of one or more officers of the 
+
+procuring entity, who are authorized to communicate directly with and to 
+
+receive communications directly from bidders in connection with the 
+
+procurement proceedings without the intervention of any intermediary;  
+
+  (r) all commitments required to be made by the bidder beyond the procurement 
+
+contract, such as commitments relating to the transfer of technology, 
+
+knowhow, maintenance or maintenance training, etc;  
+
+
+
+26 
+ 
+
+  (s) reference to the right provided to appeal against an unlawful act or decision  
+
+or procedure followed by the procuring entity in relation to the procurement 
+
+proceedings;  
+
+  (t) a statement to the effect that the procuring entity reserves the right to cancel 
+
+bid proceedings and reject all bids at any time;  
+
+  (u) formalities that shall be required to be completed once a bid has been 
+
+accepted before a procurement contract or rate contract is entered into 
+
+including, where applicable, that of execution of a written procurement  
+
+contract or requirement of approval by a higher authority or the State 
+
+Government; and  
+
+  (v) Any other requirement laid down by the procuring entity in conformity with 
+
+the Act and these rules relating to the preparation and submission of bids 
+
+and other aspects of the procurement proceedings like detailed project 
+
+report, concession agreement, design, plans, etc. 
+
+ (3) When it is decided with the approval of the competent authority to replace an 
+
+existing old item with a new and better version on a ‘buy back’ or similar procedure 
+
+the procuring entity may trade the existing old item while purchasing the new one 
+
+provided the procuring entity shall incorporate a suitable clause for the purpose so 
+
+that the prospective and interested bidders can formulate their bids accordingly. The 
+
+procuring entity shall also decide the time as well as the mode of handing over the 
+
+old item to the successful bidder depending on the value, type and condition of the 
+
+old item to be traded and incorporate suitable provisions thereof in the bidding 
+
+document. Further, provision shall also be kept in the bidding document to enable the 
+
+procuring entity either to trade or not to trade the item while purchasing the new one. 
+
+ (4) Subject to these rules and the payment of price for the bidding documents if any, the 
+
+procuring entity shall provide the bidding documents to every bidder who responds 
+
+to the invitation to bids in accordance with the procedures and requirements specified 
+
+therein. If pre-qualification, empanelment or registration proceedings had been 
+
+previously engaged in and completed, the procuring entity shall make available a set 
+
+of bidding documents to every bidder that has been pre-qualified or empanelled on 
+
+payment of the price charged for the document. 
+
+ (5) Standard Bidding Documents (SBDs) :- 
+
+  (i) In terms of sub-section (4) of section 20 of the Act, the State Government 
+
+shall, from time to time, notify Standard Bidding Documents as model 
+
+bidding documents for the various procuring entities including Departments, 
+
+Autonomous Councils, Authorities, Boards, Undertakings, Agencies, 
+
+Corporations, etc., for the different kinds of procurement like works, goods 
+
+and services or for different types or value ranges of procurement by the 
+
+
+
+27 
+ 
+
+various procurement methods prescribed in the Act as may be required. 
+
+  (ii) The procuring entities shall, for the procurement under its consideration, 
+
+prepare specific bidding document based on the notified Standard Bid 
+
+Document for the kind, type, value range and procurement method. The 
+
+standard provisions in the SBD shall be used without any alteration. Any 
+
+modification to suit a unique requirement of the specific procurement in 
+
+these documents may be done through variable sections such as Special 
+
+Instructions to Bidders or Special Conditions of Contract or any such 
+
+section, named otherwise. 
+
+  (iii) In case a notified SBD needs modification to suit special circumstances of a 
+
+specific procurement, the procuring entity, before making any such 
+
+modification, shall obtain the approval of the Head of the concerned 
+
+Administrative Department which may be accorded with the prior 
+
+concurrence of the Finance Department but no such approval shall be 
+
+accorded ex post facto: 
+
+Provided, where a relevant SBD has not yet been notified by the State 
+
+Government, procuring entity may either use an existing SBD or,  under 
+
+intimation to the State Procurement Facilitation Cell, develop its own SBD 
+
+and after obtaining the approval from the Head of the Administrative 
+
+Department which may be accorded with the  concurrence of the Financial 
+
+Advisor. 
+
+  (iv) Before issuing a Notice Inviting Bids, the procuring entity shall ensure that 
+
+the relevant bidding documents specific to the procurement in question are 
+
+prepared as prescribed herein and are kept ready for distribution on the date 
+
+of issue of such notice inviting the bids. 
+
+  (v) Notice Inviting Bids (NIB):- 
+
+   (a) 
+
+ 
+
+A procuring entity shall invite bids in Open Competitive Bidding and 
+
+two stage bidding, or pre-qualification or registration of bidders by 
+
+issuing a Notice Inviting Bids (NIB) to be published in the State 
+
+Public Procurement Portal. In case of Open Competitive Bidding and 
+
+two-stage bidding with value below the mandatory e-procurement 
+
+threshold, if the NIB is not published on the SPPP, an abridged notice 
+
+shall be published in newspapers of wide and adequate circulation 
+
+wherein the address where details and bidding documents shall be 
+
+made available must be mentioned. 
+
+   (b) An invitation to bid published on the State Public Procurement Portal 
+
+shall contain, at least, the following information, namely:-  
+
+    (i) the name and address of the procuring entity including e-mail 
+
+
+
+28 
+ 
+
+address; 
+
+    (ii) a summary of the terms and conditions of the procurement or 
+
+rate  contract to be entered into  including the nature, quantity, 
+
+time and place of delivery of the goods to be supplied, the 
+
+works to be executed, or the services to be provided;  
+
+    (iii) description of the subject matter of procurement; 
+
+    (iv) whether the bid procedure shall be conducted in a single stage  
+
+ 
+
+or two stages and whether it is to be presented in one 
+
+envelopor in two envelopes; 
+
+    (v) the criteria and procedure that shall be adopted for evaluating 
+
+qualification of bidders; 
+
+    (vi) the place from where the bidding documents can be obtained 
+
+or downloaded and the procedure thereof;  
+
+    (vii) the price of the  bidding documents  and the mode of payment 
+
+for the exact amount of bid security and the forms in which the 
+
+bid security is to be furnished; 
+
+    (viii) the manner, place and deadline for the submission of bids; 
+
+    (ix) right of the procuring entity to cancel the bid process and reject 
+
+any or all the bids;  
+
+    (x) the time, date and place of opening of bids; 
+
+    (xi) items of procurement that are reserved for a specific category 
+
+of bidders, if any;  
+
+    (xii) any other important information relating to the procurement; 
+
+    (xiii) the price and /or purchase preference that shall be applicable, if 
+
+any. 
+
+   (c) The Notice Inviting Bids shall simultaneously be published in an 
+
+abridged form in at least two newspapers, one each in Vernacular and 
+
+English, of sufficiently wide circulation for ensuring maximum 
+
+competition and indicating therein at least the type and subject matter 
+
+of procurement in brief, the date and time for submission of bids and 
+
+the addresses of the websites, etc. where details shall be available. The 
+
+invitations for bids for more than one subject matter of procurement 
+
+
+
+29 
+ 
+
+may be published in one Notice. 
+
+   (d) To ensure competition, attention of all likely bidders like registered 
+
+bidders, past suppliers or contractors, may be invited through email 
+
+and SMS alerts, etc., and the State Public Procurement Portal shall be 
+
+programmed to generate such alerts automatically. 
+
+ (6) Time Frame for submission of bids and minimum modes of Publication:- 
+
+  (a) 
+
+ 
+
+The timeframe for submission of bids in response to the Notice Inviting 
+
+Bids and the minimum modes of publication of the Notice Inviting Bids for 
+
+procurement of goods and services shall be as specified in the Schedules 
+
+which shall be notified by the Finance Department subsequent to the 
+
+notification of these rules  : 
+
+Provided that, in appropriate cases, the procuring entity may, with the 
+
+approval of the  Head of the concerned Administrative Department relax the 
+
+period for  submission of bids specified therein. 
+
+  (b) 
+
+ 
+
+The time frame for submission of bids in response to the Notice Inviting 
+
+Bids and the minimum modes of publication of notice invitation of bids 
+
+forprocurement of Works shall beas specified in the Schedules which shall 
+
+be notified by the Finance Department subsequent to the notification of 
+
+these rules : 
+
+Provided that, in appropriate cases, the procuring entity may, with the 
+
+approval of the  Head of the concerned Administrative Department relax the 
+
+period  for  submission of bid specified therein. 
+
+  (c) 
+
+ 
+
+In case of International Competitive Bidding in which the bid notice is to be 
+
+addressed to international bidders, the Notice Inviting Bids shall 
+
+additionally be published by using suitable media that attract international 
+
+responses. This may include circulation of Notice Inviting Bids to the 
+
+Indian Embassies abroad, foreign Embassies in India, international trade 
+
+journals, etc. The period for submission of bid from the date of first 
+
+publication of Notice Inviting Bid shall be forty five days in case of 
+
+International Competitive Bidding. 
+
+  (d) 
+
+ 
+
+In emergent conditions, the procuring entity may, after duly recording the  
+
+reasons, grounds and nature of the emergency, reduce the period for 
+
+submission of bids from the date of the last publication of Notice Inviting 
+
+Bids, to not less than half of the period specified in the Schedules which 
+
+shall be notified by the Finance Department subsequent to the notification 
+
+of these rules . 
+
+22. Pre-bid clarification:- 
+
+
+
+30 
+ 
+
+ (1) Subject to the provisions contained in section 22 of the Act, the responses of the 
+
+procuring entities to bidders seeking clarifications on the bidding documents in terms 
+
+of section 22 of the Act shall be communicated to the bidders in writing and, at the 
+
+same time, such requests for clarification shall be uploaded along with the response 
+
+thereto in the State Public Procurement Portal. Communication to the bidders should 
+
+be done in writing or by e-mail. 
+
+ (2) In cases of turnkey contracts or facilities of a special nature or procurement of 
+
+sophisticated and costly equipment; large works and complex consultancy 
+
+assignments, a suitable provision shall be kept in the bidding documents for one or 
+
+more rounds of pre-bid conference for clarifying issues or doubts, if any, about the 
+
+specifications, technical or commercial details of the work, consultancy, plant, 
+
+equipment and machinery projected in the bidding document, etc. 
+
+ (3) The date, time and place of the pre-bid conference shall be indicated in the bidding 
+
+document. Bidders shall be asked to submit written queries in advance of the 
+
+conference. After the conference, the techno-commercial requirements may be 
+
+revised if considered, necessary by way of issue of a formal corrigendum and shared 
+
+with all the bidders who purchase or have purchased the bid documents. Such 
+
+corrigendum shall be published on the State Public Procurement Portal along with 
+
+the records or minutes of the pre-bid conference. 
+
+23. Procedure relating to Invitation,  Submission,  Opening and Evaluation of bids and  
+
+constitution of Committees:- 
+
+ The procedure of submission, opening and evaluation of bids including constitution of 
+
+Committee under section 24 shall be as follows:- 
+
+ (1) Constitution of Procurement Committee :- 
+
+  (i) Every procuring entity shall constitute and notify one or more Committees 
+
+for the following purposes, namely :- 
+
+   (a) Preparation of bidding documents;  
+
+   (b) Opening of bids;  
+
+   (c) Evaluation of technical and financial bids;  
+
+   (d) Monitoring of contract;  
+
+   (e) Spot Purchase;  
+
+   (f) Purchase Committee for Competitive negotiations;  
+
+   (g) Any other purpose relating to procurement like preparation or 
+
+evaluation of Detailed Project Report, etc. as may be decided by the 
+
+procuring entity: 
+
+
+
+31 
+ 
+
+Provided that no consultant or advisor, by whatever name called, shall 
+
+be a member of any such Committee. 
+
+  (ii) Each such Committee shall consist of three or more members, provided that, 
+
+in cases of e-procurement, the Bid Opening Committee may have a 
+
+minimum of two members. 
+
+  (iii) The concerned Financial Advisor or the Finance and Accounts Officer or 
+
+Senior-most Officer of the procuring entity dealing with finance as the case 
+
+may be a member in all the Committees. 
+
+  (iv) The procuring entity may nominate a Technical Official having the relevant 
+
+expertise as a member in any or all the Committees if deemed necessary. 
+
+  (v) The procuring entity may, with the prior approval of the concerned 
+
+Administrative Department and after recording reasons thereof, engage a 
+
+consultant having the requisite level of expertise as a subject matter 
+
+specialist to assist any or all the Committees but such consultant shall not be 
+
+part of the Committee or Committees. 
+
+  (vi) In complex projects, the work of preparation of project report or bidding 
+
+documents may be assigned to duly Engaged Consultants having the 
+
+requisite level of expertise with the prior approval of the concerned 
+
+Administrative Department. 
+
+  (vii) The Administrative Department may direct the procuring entities to include 
+
+an officer from the office of the next higher authority in any of these 
+
+committees, if so deemed necessary. 
+
+ (2) Procedure relating to invitation and preparation of bids in Open Competitive 
+
+Bidding :- 
+
+  (i) Subject to the provisions in the Act, all procuring entities shall invite bids in 
+
+the Open Competitive Bidding method giving the widest possible publicity 
+
+and providing sufficient time for submission of bids for ensuring adequate 
+
+competition. 
+
+  (ii) The procedure relating to the submission, opening and evaluation of bids to 
+
+be followed by all procuring entities for Open Competitive bidding shall be 
+
+as under these rules. 
+
+  (iii) Save as otherwise specifically provided in the Act and these rules, the     
+
+procedure for submission, opening and evaluation of bids to be followed by 
+
+all procurement entities in the methods of procurement other than open 
+
+competitive bidding, when chosen in terms of section 28 of the Act after 
+
+recording reasons thereof, shall, mutatis mutandis, also be as laid down 
+
+herein in these rules. 
+
+
+
+32 
+ 
+
+  (iv) Except in the case of e-procurement, the bidder shall prepare and submit 
+
+one original set of the bidding documents, called “Bid”, and clearly mark it 
+
+as “ORIGINAL” along with such number of additional copies thereof as 
+
+specified in the bidding documents, marking these additional copies as 
+
+“COPY” clearly. In the event of any discrepancy between the original bid 
+
+and its copies, the contents of the bid marked “ORIGINAL” shall prevail 
+
+and be taken into account to the exclusion of all copies. 
+
+  (v) The original and all additional copies of the bid shall be typed, with all 
+
+pages signed by the bidder or a person duly authorized to sign on behalf of 
+
+the bidder in token of acceptance of the terms and conditions of the bidding 
+
+documents. This authorization shall consist of a written confirmation as 
+
+specified in the bidding documents which shall be attached to the bid. 
+
+  (vi) Any corrections in the bid such as interlineations, erasures, or overwriting  
+
+ 
+
+shall be valid only if they are duly signed or initialled by the person signing 
+
+the bid. 
+
+  (vii) The same procedure shall be adopted for signing of Technical and Financial 
+
+bids in   case of two- part or two envelop bids. 
+
+  (viii) In case of e-procurement, the bidders shall prepare bids in the formats 
+
+provided in the bidding documents or, in absence of formats in the bidding 
+
+documents, in the formats published on the e-procurement portal, which 
+
+shall be signed digitally by way of digital signature certificates and 
+
+uploaded therein. Scanned copies of stipulated bid documents shall be 
+
+uploaded by the bidders along with their uploaded bids: 
+
+Provided that the procedure for e-procurement, as laid down by the State 
+
+Government by notification, or as provided for in the State Public 
+
+Procurement Portal or e-procurement portal, from time to time, shall be 
+
+followed. 
+
+ (3) Sealing, marking and submission of bids :- 
+
+  (i) Bidders may submit their bids by post or by hand or drop them in the box 
+
+earmarked for the purpose, provided that bidders shall submit their bids only 
+
+electronically if so specified in the bidding documents. Bidders submitting 
+
+bids electronically shall follow the electronic bid submission procedure as 
+
+specified on the State Public Procurement Portal or e-procurement portal. 
+
+  (ii) Bids submitted by post or by hand shall enclose the original and each copy 
+
+of the bid in separate sealed envelopes, duly marked as “ORIGINAL”, and 
+
+“COPY”. The envelopes containing the original and the copies shall then be 
+
+
+
+33 
+ 
+
+enclosed in one single sealed outer envelope. 
+
+  (iii) The inner and outer envelopes shall bear the :-  
+
+   (a) name and complete address along with mobile telephone number and 
+
+email address of the bidder;  
+
+   (b) complete postal  address of the procuring entity;  
+
+   (c) specific identification mark or code and any additional identification 
+
+marks as specified in the bidding documents; 
+
+   (d) a warning not to be opened before the time and date fixed for opening 
+
+of bids as indicated in the bidding documents;  
+
+   (e) if all envelopes are not sealed and marked as required, the procuring 
+
+entity shall assume no responsibility about its consequences; and 
+
+   (f) similar procedure for sealing, marking and submission of bids shall be 
+
+adopted for Technical and Financial bids, if two envelop bids are 
+
+invited.  
+
+ (4) Period of validity of bids :- 
+
+  (i) Bids submitted by the bidders shall have to remain valid during the period 
+
+specified in the bidding documents. This period should normally not be 
+
+more than One Hundred and Eighty days, but depending on the nature of the 
+
+procurement, a longer validity period may be specified in the bidding 
+
+documents by the procurement entity if required. A bid valid for a shorter 
+
+period than that which has been called for in the bidding documents shall be 
+
+rejected by the procuring entity as non-responsive. 
+
+  (ii) Prior to the expiry of the period of validity of bids, the procuring entity, in 
+
+exceptional circumstances, may request the bidders to extend the bid 
+
+validity period for a specified additional period of time. A bidder, by option,  
+
+may refuse the request and such refusal shall be treated as withdrawal of bid 
+
+but in such cases the bid security shall not be forfeited. 
+
+  (iii) Bidders who agree to the extension of the period of validity of bids so 
+
+requested for by the procurement entity shall also extend the period of 
+
+validity of bid securities submitted by them or submit new bid securities to 
+
+cover the extended period of validity of their bids. A bidder whose bid 
+
+security is not extended or new bid securities not submitted shall be 
+
+considered to have refused the request to extend the period of validity of its 
+
+bid and rejected accordingly.  
+
+ (5) Time deadline for the submission of bids :-  
+
+
+
+34 
+ 
+
+  (i) The date of submission and opening of bids shall be specified in the bidding 
+
+documents which shall not be extended except when:- 
+
+   (a) sufficient number of bids have not been received within the given time 
+
+and the procuring entity is of the opinion that further bids are likely  to 
+
+be submitted if time is extended; or 
+
+   (b) the bidding documents are required to be substantially modified as a 
+
+result of discussions in pre-bid conference or otherwise and the time 
+
+for preparation of bids by the prospective bidders appears to be 
+
+insufficient for which such extension is required. 
+
+  (ii) In cases where the time and date of submission of bids is extended due to 
+
+modification of bidding documents, the procuring entity shall :-  
+
+   (a) ensure that, after issue of addendum or corrigendum, reasonable time  
+
+ 
+
+remains available to the bidders for preparation and submission of 
+
+their bids; 
+
+   (b) publish such modifications as well as the extended date and time for 
+
+submission of modified bids in the same manner in which the Notice 
+
+Inviting Bids and initial bidding documents were published including 
+
+publication in the State Public Procurement Portal; 
+
+   (c) If the last date of submission or opening of bids is not a working day, 
+
+the bids shall be received and opened on the next working day. In case 
+
+of e-procurement, if the last date for submission and opening is a 
+
+holiday the opening date shall be the next working day and time. 
+
+ (6) Receipt and Custody of Bids:- 
+
+  (i) Except when bids are received through e-procurement or directly dropped in 
+
+the bid box, bids shall be received by hand, courier or post in the specified 
+
+format up to the specified time and date and at the specified place by the 
+
+officer duly authorised by the procuring entity in this respect. 
+
+  (ii) The officer so authorized to receive the bids shall forthwith, at the time of 
+
+receiving a bid, provide a signed receipt indicating therein the date and time 
+
+of the receipt of bid to the person who delivers the bid. 
+
+  (iii) All bids received unsealed or in torn or damaged condition through post or 
+
+by hand delivery shall be so marked and signed on the cover by the officer 
+
+receiving the same and, after obtaining the signature of the person 
+
+delivering the bid, put it in a fresh cover and reseal, if so warranted. All 
+
+
+
+35 
+ 
+
+such entries shall be attested by the receiving officer. 
+
+  (iv) Preferably, all bids received shall be put into a duly locked bid box placed 
+
+for receiving the bids. In the absence of a bid box, the bids received shall be 
+
+kept in safe custody under lock and key by the officer authorised to receive 
+
+the bids. 
+
+  (v) The location of the bid box shall be such that it facilitates easy access to 
+
+bidders. The bid box shall have two sealed locks. The key of one of the 
+
+locks shall remain with the procuring entity and the key of the other lock 
+
+shall remain with the officer authorised to receive the bids. 
+
+  (vi) All bids received by the officer authorised to receive bids on or before the 
+
+date and time fixed for receipt of bids shall be entered in the Bids Receipt 
+
+Register which shall be closed at the scheduled time and date after noting 
+
+the total number of bids received up to the last time and date for submission 
+
+of bids in words as well as figures and duly signed by that officer. 
+
+  (vii) The record of bids received late through post shall be marked as “Late” 
+
+noting the time thereon and entered in the bids receipt register as such by 
+
+such authorised officer after the closing of the register. 
+
+  (viii) In case of e-tendering, i.e. bid proposals submitted through electronic 
+
+methods, the same shall be submitted in accordance with the procedure 
+
+outlined on the State Public Procurement Portal or e-procurement portal.  
+
+ (7) Late bids :-  
+
+  The officer authorised to receive the bids shall not receive any bid that is submitted 
+
+personally by hand after the time and date fixed for submission of bids under any 
+
+circumstances. Any bid which arrives by post after the deadline for submission of 
+
+bids shall be declared and marked as “Late” and returned unopened to the bidder if 
+
+the bidder so requests. In case of e-procurement, the system shall not allow any bids 
+
+to be uploaded after the deadline for submission of bids. 
+
+ (8) Withdrawal, substitution and modification of bids :- 
+
+  (i) A bidder may withdraw, substitute, or modify its bid after it has been 
+
+submitted by sending a written notice, duly signed by the bidder or his 
+
+representative authorised in writing. The corresponding substitution or 
+
+modification of the bid contained in sealed envelopes as required must 
+
+accompany the written notice. Such written notice shall be :- 
+
+   (a) submitted in accordance with the bidding documents with the 
+
+envelope clearly marked as “Withdrawal,” “Substitution,” or 
+
+“Modification” as applicable; and 
+
+
+
+36 
+ 
+
+   (b) received by the officer authorised to receive the bids or directly 
+
+dropped in the bid box prior to the last time and date fixed for 
+
+receiving of bids.  
+
+  (ii) Bids requested to be withdrawn shall be returned unopened to the bidders. 
+
+  (iii)  No bid shall be withdrawn, substituted, or modified after the time and date 
+
+fixed for  receipt of bids. 
+
+  (iv) The provisions of this rule shall not apply in cases of e-procurement where 
+
+bidders may withdraw, substitute or  modify their bid online as per the 
+
+norms applicable for the e-procurement portal. 
+
+ (9) Opening of bids:-  
+
+  The sealed bid box shall be opened by the Bid Opening Committee constituted by the 
+
+procuring entity at the time, date and place specified in the bidding documents in the 
+
+presence of the bidders or their authorised representatives who choose to be 
+
+present,enabling them to watch the proceedings :- 
+
+  (i) The Bid Opening Committee may co-opt official persons in the Committee 
+
+to conduct the process of bid opening. 
+
+  (ii) If electronic bidding is adopted, specific electronic bid opening procedure as   
+
+specified on the State Public Procurement Portal shall be followed. The 
+
+bidders shall be enabled to witness the electronic bid opening and status of 
+
+the bid evaluation online. 
+
+  (iii) Each bid received shall be opened by the Bid Opening Committee in the 
+
+presence of the bidders or their authorised representatives who choose to be 
+
+present. All envelopes containing bids shall be signed, indicating date and 
+
+time, by the members of the Committee in token of verification of the fact 
+
+that they are sealed. The envelopes shall be numbered as ‘a/n’, where ‘a’ 
+
+denotes the serial number at which the bid envelop has been taken for 
+
+opening and ‘n’ denotes the total number of bids received by the specified 
+
+time. 
+
+  (iv) The Bid Opening Committee shall prepare a list of bidders or their 
+
+representatives attending the opening of bids and obtain their signatures on 
+
+the same. The list shall also contain, inter alia, the name, e-mail and mobile 
+
+telephone number of the representatives and the corresponding names and 
+
+addresses of the bidders they represent. The authority letters brought by the 
+
+representatives shall be attached to the list. The list shall be signed by all 
+
+members of Bid Opening Committee indicating the date and time of 
+
+opening of the bids. 
+
+  (v) First, envelopes marked “WITHDRAWAL” shall be opened, read out, and 
+
+
+
+37 
+ 
+
+recorded and the envelope containing the corresponding bid shall not be 
+
+opened, but returned to the concerned bidders. No bid shall be permitted to 
+
+be withdrawn unless the corresponding withdrawal notice contains a valid 
+
+authorisation to request the withdrawal which shall also be read out and 
+
+recorded. If the withdrawal notice is not accompanied by the valid 
+
+authorisation, the withdrawal shall not be permitted and the corresponding 
+
+bid shall be opened. 
+
+  (vi) Next, envelopes marked as “SUBSTITUTION” shall be opened, read out, 
+
+recorded and exchanged for the corresponding bid being substituted and the 
+
+substituted bid shall not be opened, but returned to the bidder. No bid shall 
+
+be substituted unless the corresponding substitution notice contains a valid 
+
+authorisation to request the substitution which shall also be read out and 
+
+recorded. Thereafter, envelopes marked as “MODIFICATION” shall be 
+
+opened, read out and recorded with the corresponding bid. No bid shall be 
+
+modified unless the corresponding modification notice contains a valid  
+
+authorisation to request the modification which shall be read out and 
+
+recorded. 
+
+  (vii) All other envelopes shall be opened one at a time and the following details 
+
+shall be read out and recorded :- 
+
+   (a) the name of the bidder and whether there is a substitution or 
+
+modification; 
+
+   (b) the bid prices (per lot if applicable); 
+
+   (c) the bid security deposited; and 
+
+   (d) any other details as the Committee may consider appropriate. 
+
+  (viii) After all the bids have been opened, these shall be initialled and dated on 
+
+the first page of each bid by the members of the Bid Opening Committee. 
+
+All the pages of the price schedule and letters, Bill of Quantities, etc. 
+
+attached shall be initialled and dated by the members of the Committee. Key 
+
+information such as prices, delivery period, etc. shall be encircled and 
+
+unfilled spaces in the bids shall be marked and signed with date by the 
+
+members of the Committee. The original and additional copies of the bid 
+
+shall be marked accordingly. Alterations, corrections, additions, overwriting 
+
+shall be initialled legibly to make it clear that such alterations, corrections, 
+
+additions, overwriting existed in the bid at the time of opening. 
+
+  (ix) No bid shall be rejected at the time of bid opening except the late bids, 
+
+alternative bids, if not permitted, and bids not accompanied with the proof 
+
+of payment or instrument of the required price of bidding documents, 
+
+
+
+38 
+ 
+
+processing fee or user charges, and bid security. 
+
+  (x) The Bid Opening Committee shall prepare a record of the proceedings of 
+
+the bid opening that shall, inter alia, include the name of the bidders and 
+
+whether there is a withdrawal, substitution, or modification, the bid price, 
+
+per lot, if applicable, any discounts and alternative offers if they were 
+
+permitted, any conditions put by bidder and the proof of the payment of 
+
+price of bidding documents, processing fee or user charges and bid security. 
+
+The bidders or their representatives, who are present, shall sign the record. 
+
+The omission of a bidder’s signature on the record shall not invalidate the 
+
+contents and effect of the record. The members of the Committee shall also 
+
+sign the record noting the date. 
+
+  (xi) In case of two envelop bids, only the outer envelopes and envelopes marked 
+
+as “Technical Bid” shall be opened in the sequence of the serial numbers 
+
+marked on them. The envelopes marked as “Financial Bid” shall be kept 
+
+intact and safe. After the completion of the technical evaluation, the 
+
+envelops marked “Financial Bid” of only those bidders who have qualified 
+
+in the evaluation of their Technical Bids shall be opened in the manner 
+
+prescribed in these rules on the date and time that is intimated to those 
+
+bidders. 
+
+  (xii) In case of two stage bids, the proposals received in response to invitation of 
+
+‘Expression of Interest’ or ‘Request for Qualification’ in the first stage shall 
+
+be opened as per the procedure prescribed hereinabove in clause (i) to (x) of 
+
+this sub-rule for opening of single envelop bids. The second-stage bids shall 
+
+be opened as per the procedure prescribed for opening of two envelop bids, 
+
+specified in clause (xi). In cases where the  Technical and Financial bids are 
+
+invited in single envelop in second stage, the procedure for opening of these 
+
+bids shall be as prescribed hereinabove in clauses (i) to (xi) of this sub- rule. 
+
+ (10) Preliminary examination of bids :-  
+
+  The Bid Evaluation Committee constituted by the procuring entity shall conduct a 
+
+preliminary scrutiny of the opened bids at the beginning to assess the prima-facie 
+
+responsiveness and record its findings thereof particularly in respect of the 
+
+following:- 
+
+  (a) that the bid is signed, as per the requirements listed in the bidding 
+
+documents; 
+
+  (b) that the bid has been sealed as per instructions in the bidding documents;  
+
+  (c) that the bid is valid for the period, specified in the bidding documents;  
+
+  (d) that the bid is accompanied by due bid security;  
+
+
+
+39 
+ 
+
+  (e) that the bid is unconditional and that the bidder has agreed to give the 
+
+required  performance security; and 
+
+  (f) whether any other conditions specified in the bidding documents are 
+
+fulfilled.  
+
+ (11) Tabulation of Technical bids :- 
+
+  (i) If Technical bids have been invited, these shall be tabulated by the Bid 
+
+Evaluation Committee in the form of a comparative statement to evaluate 
+
+the qualifications of the bidders against the criteria for qualification set out 
+
+in the bidding documents. The comparative statement so prepared shall be 
+
+signed by all members of the Committee. The table shall include the 
+
+following:- 
+
+   (a) Name and address of the bidder including e-mail address;  
+
+   (b) Reference of registration and empanelment, if any, with the 
+
+procuring entity or other procuring entities;  
+
+   (c) Whether there is any substitution or modification of the original bid;  
+
+   (d) Whether the bidder fulfils the eligibility criteria given in the bidding 
+
+documents;  
+
+   (e) Whether the bid has been signed by the bidder or an authorised 
+
+person and, if signed by authorised person, whether valid document 
+
+of authority is enclosed; 
+
+   (f) Whether proof of payment of price of bid documents is given; 
+
+   (g) Whether proof of payment of processing fee or user charges, if any, 
+
+bid  security or bid securing declaration are given;  
+
+   (h) Responses to the required qualification criteria and allotment of 
+
+marks for them, or whether the minimum standards fixed for each 
+
+criterion in the bidding documents are met in respect of the 
+
+following:- 
+
+    (i) availability of financial resources; 
+
+    (ii) past performance and experience; 
+
+    (iii) technical and professional competence including requirement 
+
+of technical, professional, specialist personnel and 
+
+availability of  required machinery and equipment;  
+
+    (iv) managerial resources and competence;  
+
+
+
+40 
+ 
+
+    (v) whether proof or declaration has been given as required 
+
+under section 7of the Act; 
+
+    (vi) whether any other qualification criteria, fixed in terms of the 
+
+provisions of section 7 of the Act, are met. 
+
+  (ii) The Result of evaluation of Technical bids, that is, whether qualified or not 
+
+and, if not, the reasons thereof. 
+
+  (iii) The members of the Bid Evaluation Committee shall record their 
+
+recommendations below the comparative statement table as to which of the 
+
+bidders have been found to be qualified in evaluation of Technical bids and 
+
+sign it indicating date. 
+
+  (iv) The format of the table given in clause (i) above, shall also be used, mutatis 
+
+mutandis, for evaluation of proposals received in response to Registration of 
+
+bidders, Empanelment of bidders, Request for Qualifications, Expression of 
+
+Interest in the first stage of Two-stage bidding process. This format shall 
+
+also be used, mutatis mutandis, for evaluation of Technical Bids in the  
+
+second stage of the Two Stage bidding, if Technical bids have been invited 
+
+separately.  
+
+ (12) Tabulation of Financ

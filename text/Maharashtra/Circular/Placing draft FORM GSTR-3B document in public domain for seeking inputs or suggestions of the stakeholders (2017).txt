@@ -1,0 +1,1812 @@
+
+O/o the Commissioner of State Tax.
+Maharashtra State,
+8th Floor, GST Bhavan, Mazgaon,
+Mumbai-400 010.
+
+TRADE CIRCULAR
+No.JC/HQ-s/GST/2022/AR-4/B-4)
+
+TradeCircular No. 08T of2022.
+dated 2-6// 2022.
+
+Subject: Placing draft FORM GSTR-3B document in public domain for seeking inputs or
+suggestions of the stakeholders
+
+Ref: OM no. 20/16/26/2019-GST/856 dated 15th July, 2022 issued by the CBIC.
+
+The GST Council in its 47th meeting at Chandigarh, in consideration of proposal for
+comprehensive changes in FORM GSTR-3B, has recommended that the said proposal may be placed
+in public domain for seeking inputs or suggestions of the stakeholders.
+
+As per recommendations of the Council, the draft FORM GSTR-3B document is attached
+herewith and also placed on the department's website in the section GST Trade Circulars for public
+consultation so that
+views/comments/suggestions on the same latest by 15th September 2022 on email id
+jcst.hq5mumbai@gmail.com so as to facilitate finalisation of the matter.
+
+of the trade and/or stakeholders may furnish their
+
+(RAJEEV KỤMARXITAL)
+CommissionerdrState Tax,
+Maharashtra State, Mumbai.
+
+No.JC(H)-5/GST/2022/AR-4/B- 4/
+Trade Circular No. o8T of2022.
+
+dated 2€/z/2022.
+
+Copy forwarded to the Joint Commissioner of State Tax (Mahavikas) with a request to upload this
+Trade Circular on the Departments Web-site.
+
+Copy submitted with compliments to,
+(a) The Deputy Secretary, Finance Department, Mantralaya, Mumbai-21 for information.
+(b) Accounts Officer, Sales Tax Revenue Audit, Mumbai and Nagpur.
+
+(VISHAKHA BORSE)
+Joint Commissioner of State Tax-HQ-5,
+
+Maharashtra State, Mumbai.
+
+1
+
+O/o the Commissioner of State Tax. 
+
+Maharashtra State, 
+
+8th Floor, GST Bhavan, Mazgaon, 
+
+Mumbai-400 010. 
+
+TRADE CIRCULAR 
+
+No. JC/HQ-5/GST/2022/AR-4/B- “/ dated 26/ 4% / 2022. 
+Trade Circular No.6%T of 2022. 
+
+Subject: Placing draft FORM GSTR-3B document in public domain for seeking inputs or 
+suggestions of the stakeholders 
+
+Ref: OM no. 20/16/26/2019-GST/856 dated 15" July, 2022 issued by the CBIC. 
+
+The GST Council in its 47" meeting at Chandigarh, in consideration of proposal for 
+comprehensive changes in FORM GSTR-3B, has recommended that the said proposal may be placed 
+
+in public domain for seeking inputs or suggestions of the stakeholders. 
+
+As per recommendations of the Council, the draft FORM GSTR-3B document is attached 
+
+herewith and also placed on the department’s website in the section GST Trade Circulars for public 
+
+consultation so that members of the trade and/or stakeholders may furnish their 
+
+views/comments/suggestions on the same latest by 15" September 2022 on email id 
+
+jest.hgsmumbaifaigmail.com so as to facilitate finalisation of the matter. 
+
+(RAJEEV 
+
+Cammissione 
+
+Maharashtra State, Mumbai. 
+
+No. JC (HQ)-5/GST/2022/AR-4/B- AV/ dated 2&/ F/2022. 
+Trade Circular No. O3T of 2022. 
+
+Copy forwarded to the Joint Commissioner of State Tax (Mahavikas) with a request to upload this’ 
+Trade Circular on the Departments Web-site. 
+
+Copy submitted with compliments to, 
+(a) The Deputy Secretary, Finance Department, Mantralaya, Mumbai-21 for information. 
+(b) Accounts Officer, Sales Tax Revenue Audit, Mumbai and Nagpur. 
+
+re 
+
+(VISHAKHA BORSE) 
+
+Joint Commissioner of State Tax-HQ-5, 
+Maharashtra State, Mumbai. 
+
+1 o 14 
+
+
+
+2 of I414 ane
+
+
+
+2|
+
+CONCDCPT PAPER
+
+Comprehensivechangesin FORM GSTR-3B
+
+A comprehensive study has been done in respect of the return required to be filed
+
+under section 39 of the CGST Act by considering inter alia various representations and
+
+suggestions received over a period of time. Brief history of return filing under GST,
+
+amendments made in the Finance Act, 2022 in respect of the provisions related to
+
+Returns and elaborate proposal for changes in FORM GSTR-3B are discussed below.
+
+The proposedchangesensurethat theGSTR1-GSTR2Blinkageremains intact and
+as far aspossible,theGSTR-3Bshould beauto-generatedconsequentto furnishing
+details in FORMGSTR-1,
+
+A.Bricf historyof return filingunderGST:
+
+The original design of return involved an elaborateprocess of filing of GSTR-1, 2
+
+&3 in asequence which also envisaged inter-linking with back and forth flow of
+
+invoices. However .GSTR-1-2-3 model were kept in abeyance. Instead, as an
+
+interim measure, a summary return in FORM GSTR-3B was introduced, along
+
+with the statement of outward supplies in FORM GSTR-1.
+
+Subsequently, a new return system was envisaged (ANX-/ ANX-II and RET-01).
+
+Section 43A was also inserted into the CGST Act vide CGST Amendment Act,
+
+2018. However, section 43A was not notified.
+
+In the 39"meeting of the GST Council, it was recommended that the transition to
+
+the new return system may be made in an incremental manner by:-
+
+1.
+
+2.
+
+3.
+
+the linking of the input tax credit in FORM GSTR-3B to the details of the
+
+supplies reflected in the FORM GSTR-2A;
+
+linking of the details of the statement of outward supplies in FORM
+
+GSTR-1 to the liability in FORM GSTR-3B.
+
+i.
+
+ii.
+
+In the 42d GST Council meeting, it was recommended that the present system of
+
+GSTR-1/3B return filing to be continued and the GST laws may be amended
+
+to make the GSTR-1/3B return filing system as the default return filing
+
+system.
+
+4.
+
+3 t4
+
+CONCEPT PAPER 
+
+Comprehensive changes in FORM GSTR-3B 
+
+A comprehensive study has been done in respect of the return required to be filed 
+
+under section 39 of the CGST Act by considering inter alia various representations and 
+
+suggestions received over a period of time. Brief history of return filing under GST, 
+
+amendments made in the Finance Act, 2022 in respect of the provisions related to 
+
+Returns and elaborate proposal for changes in FORM GSTR-3B are discussed below. 
+
+The proposed changes ensure that the GSTRI-GSTR2B linkage remains intact and 
+
+as far as possible, the GSTR-3B should be auto-generated consequent to furnishing 
+
+details in FORM GSTR-1. 
+
+A.Brief historv of return filing under GST: 
+
+1. The original design of return involved an elaborate process of filing of GSTR-1, 2 
+
+& 3 in a sequence which also envisaged inter-linking with back and forth flow of 
+
+invoices, However GSTR-1-2-3 model were kept in abeyance. Instead, as an 
+
+interim measure, a summary return in FORM GSTR-3B was introduced, along 
+
+with the statement of outward supplies in FORM GSTR-1. 
+
+2. Subsequently, a new return system was envisaged (ANX-1/ ANX-II and RET-01). 
+
+Section 43A was also inserted into the CGST Act vide CGST Amendment Act, 
+
+2018. However, section 43A was not notified. 
+
+3. In the 39""meeting of the GST Council, it was recommended that the transition to 
+
+the new return system may be made in an incremental manner by:- 
+
+i. the linking of the input tax credit in FORM GSTR-3B to the details of the 
+
+supplies reflected in the FORM GSTR-2A; 
+
+ii. linking of the details of the statement of outward supplies in FORM 
+
+GSTR-1 to the liability in FORM GSTR-3B, 
+
+4. In the 42" GST Council meeting, it was recommended that the present system of 
+
+GSTR-1/3B return filing to be continued and the GST laws may be amended 
+
+to make the GSTR-1/3B return filing system as the default return filing 
+
+system. 
+
+3 oF 14
+
+
+
+CONCEPT PAPER
+
+B. Amendmentrecommendedby the Councilin theprovisionsrelated to Returns:
+
+Amendments in CGST Act were recommended by the GST Council in its 43 meeting to
+
+align the GST Law with the GSTR-1/ 2B/ 3B return filing system. The salient features of
+
+proposed return filing are as below:
+
+i. Filing of FORM GSTR-1 to be mandatory before filing of return in FORM
+
+GSTR-3B;
+Filing of FORM GSTR-1 to be sequential;
+
+No two-way communication while filing return;
+
+Provision of furnishing of details of inward supplies to be removed, instead
+
+FORM GSTR-2B (static return) shall be made available to recipients;
+
+Restrictions in ITC to extend where details of the Input Tax Credit of such
+
+supplies which have not been communicated to the registered persons
+
+Provisions for Spike Rules to be incorporated in Section 37 & 38
+
+ii.
+
+ii.
+iv.
+
+V.
+
+vi.
+
+Accordingly, based on the recommendations of GST Council, amendments have been
+
+made in the return related provisions of the CGST Act, through the Finance Act, 2022
+
+and will come into effect once the said provisions of the Finance Act, 2022 are notified.
+
+C. MajordemandsbytaxpaversinGSTR-3B:
+
+It hasbeenalongpendingdemandoftradeandindustry to allowamendment
+in FORM GSTR-3B. Atpresent,anyomissionormistakemadewhile filing a
+GSTR-3B return, can be rectified in the return to be furnished for the month/
+
+tax period during which such omission or mistake are noticed.
+
+rectifications/ adjustments can be made upto due date of filing return for
+
+September of the next year, or the date of filing annual return, whichever is
+
+earlier.
+
+In exceptional circumstances, sometimes value of credit notes issued by a
+
+supplier exceeds value of invoices and debit notes issued by him during a tax
+
+period. This leads to net negative value of supplies for the taxpayer in the said
+
+tax period. Presently, negative values are not allowed to be reported in any
+
+table of GSTR-3B. Similarly, recipient may have to report negative values in
+
+ITC table due to receipt of credit notes in a month whose value is more than
+
+the total ITC available for the month. Trade and industry have beenasking the
+
+facility of reportingnegativevaluessincelong.
+
+i.
+
+Such
+
+ii.
+
+4 of 114
+
+lea dlat jatar 
+
+CONCEPT PAPER 
+
+B. Amendment recommended by the Council in the provisions related to Returns: 
+
+Amendments in CGST Act were recommended by the GST Council in its 43 meeting to 
+
+align the GST Law with the GSTR-I/ 2B/ 3B return filing system. The salient features of 
+
+proposed return filing are as below: 
+
+i. 
+
+ii. 
+
+iil. 
+
+Vi. 
+
+Filing of FORM GSTR-1 to be mandatory before filing of return in FORM 
+
+GSTR-3B; 
+
+Filing of FORM GSTR-1 to be sequential; 
+
+No two-way communication while filing return; 
+
+Provision of furnishing of details of inward supplies to be removed, instead 
+
+FORM GSTR-2B (static return) shall be made available to recipients; 
+
+Restrictions in ITC to extend where details of the Input Tax Credit of such 
+
+supplies which have not been communicated to the registered persons 
+
+Provisions for Spike Rules to be incorporated in Section 37 & 38 
+
+Accordingly, based on the recommendations of GST Council, amendments have been 
+
+made in the return related provisions of the CGST Act, through the Finance Act, 2022 
+
+and will come into effect once the said provisions of the Finance Act, 2022 are notified. 
+
+C. Major demands by taxpavers in GSTR-3B: 
+
+ii. 
+
+It has been a long pending demand of trade and industry to allow amendment 
+
+in FORM GSTR-3B. At present, any omission or mistake made while filing a 
+
+GSTR-3B return, can be rectified in the return to be furnished for the month/ 
+
+tax period during which such omission or mistake are noticed. Such 
+
+rectifications/ adjustments can be made upto due date of filing return for 
+
+September of the next year, or the date of filing annual return, whichever is 
+
+earlier. ‘ 
+
+In exceptional circumstances, sometimes value of credit notes issued by a 
+
+supplier exceeds value of invoices and debit notes issued by him during a tax 
+
+period. This leads to net negative value of supplies for the taxpayer in the said 
+
+tax period. Presently, negative values are not allowed to be reported in any 
+
+table of GSTR-3B. Similarly, recipient may have to report negative values in 
+
+ITC table due to receipt of credit notes in a month whose value is more than 
+
+the total ITC available for the month. Trade and industry have been asking the 
+
+facility of reporting negative values since long. 
+
+4 of 16
+
+
+
+23
+
+CONCEPTPAPER
+
+ii. There is currently no clarity with respect to reporting of various kind of
+reversals of ITC in specific rows of FORM GSTR-3B. Ineligible ITC asper
+section 17(5) has to be reported in Table 4(D). However, while some
+
+taxpayers report it in Table 4(D), others just take net ITC (after reducing
+
+ineligible credit) in Table 4(A).
+
+Taxpayers face difficulty in reconciling variousreversals andsubsequent
+reclaims of ITC. Reversal may be required due to conditions such as goods
+
+not received/ non-payment of consideration within 180 days. However, ITC
+
+reversed may be reclaimed later. Currently, no specific rows for such reversals
+
+and reclaims is provided which makes reconciliation difficult for the taxpayer.
+
+iv,
+
+D. Majordemandsfor bettertaxadministration:
+
+Auto-populationofvaluesfromGSTR-1intoGSTR-3Binspecificrows:This
+would establish one-to-one correspondence to a large extent between rows of
+
+GSTR-1 & GSTR-3B, thereby providing clarity to the taxpayer and tax
+
+officers.
+
+Restrictingediting_of valuesauto-populatedin GSRTR-3B from GSTR-1:
+FORM GSTR-3B may be designed such that going forward it may be
+
+feasible to put restriction on editing of specific rows in GSTR-3B in line with
+
+extant provisions of CGST Act.
+
+Streamlining theprocessof settlementof IGSTrevenues:The ITC reversed
+needs to be considered for Settlement of IGST. Further, amendments made by
+
+taxpayer in those details which are required for settlement purpose (viz. in
+
+Table-3.2 or section 17(5) reversals etc.) needs to be captured for ensuring
+
+accurate settlement of IGST revenues. Distinction must be made between:
+
+i.
+
+ii
+
+ii.
+
+a. the ITC reversed which need not be reclaimed in future; and
+
+b. the ITC which is reversed but may be claimed in future.
+
+Line-wise entry in FORM GSTR-3B will facilitate the process of scrutiny
+
+and audit by the tax administration due to availability of better quality of data.
+
+This will in turn help in revenue mobilization efforts of tax administration.
+
+iv.
+
+ill. 
+
+CONCEPT PAPER 
+
+There is currently no clarity with respect _to reporting of various kind of 
+
+reversals of ITC in specific rows of FORM GSTR-3B. Ineligible ITC as per 
+
+section 17(5) has to be reported in Table 4(D). However, while some 
+
+taxpayers report it in Table 4(D), others just take net ITC (after reducing 
+
+ineligible credit) in Table 4(A)., 
+
+Taxpayers face difficulty in reconciling various reversals and subsequent 
+
+reclaims of ITC. Reversal may be required due to conditions such as goods 
+
+not received/ non-payment of consideration within 180 days. However, ITC 
+
+reversed may be reclaimed later, Currently, no specific rows for such reversals 
+
+and reclaims is provided which makes reconciliation difficult for the taxpayer. 
+
+D. Major demands for better tax administration: 
+
+Auto-population of values from GSTR-1 into GSTR-3B in specific rows: This 
+
+would establish one-to-one correspondence to a large extent between rows of 
+
+GSTR-1 & GSTR-3B, thereby providing clarity to the taxpayer and tax 
+
+officers. 
+
+Restricting editing of values auto-populated in GSRTR-3B from GSTR-1: 
+
+FORM GSTR-3B may be designed such that going forward it may be 
+
+feasible to put restriction on editing of specific rows in GSTR-3B in line with 
+
+extant provisions of CGST Act. 
+
+Streamlining the process of settlement of IGST revenues: The ITC reversed 
+
+needs to be considered for Settlement of IGST, Further, amendments made by 
+
+taxpayer in those details which are required for settlement purpose (viz. in 
+
+Table-3.2 or section 17(5) reversals etc.) needs to be captured for ensuring 
+
+accurate settlement of IGST revenues. Distinction must be made between: 
+
+a. the ITC reversed which need not be reclaimed in future; and 
+
+b. the ITC which is reversed but may be claimed in future, 
+
+Line-wise entry in FORM GSTR-3B will facilitate the process of scrutiny 
+
+and audit by the tax administration due to availability of better quality of data. 
+
+This will in turn help in revenue mobilization efforts of tax administration. 
+
+5 % 
+
+2.3
+
+
+
+CONCEPTPAPER
+E. PresentFORMGSTR-3Bstructure:
+
+Auto drafted Input Tax Credit statement in FORM GSTR-2B has been made
+
+available to the taxpayer w.e.f. August 2020 containing all data regarding ITC
+
+available based on B2B supplies received from other persons, imports, ISD
+
+and RCM supplies
+
+Auto-population of ITC and liabilities in FORM GSTR-3B (Payment return)
+
+from FORM GSTR-2B (auto-generated inward supply statement) and
+
+FORM GSTR-1 (Outward supply statement) respectively has been started
+
+w.e.f. December 2020 which has simplified the return filing.
+
+i.
+
+ii.
+
+F. PROPOSALFORCHANGESINFORMGSTR-3B:
+Keeping in view the challenges of taxpayers as detailed above and the journey of
+
+return enhancements done till date, it is proposed to make changes in the format of
+
+GSTR-3B which would cover the following aspects:
+
+i. Auto-population of values from GTSR-1 into GSTR-3B in specific rows:
+
+This would establish one-to-one correspondence to a large extent between
+
+rows of GSTR-1 & GSTR-3B, thereby providing clarity to the taxpayer and
+
+tax officers. Further, it would minimize requirement of user input in GSTR-
+
+3B and ease GSTR-3B filing process.
+
+Provision for allowing amendment in GSTR-3B vide insertion of various
+
+amendment tables for outward supplies, input supplies liable to reverse
+charge and ITC: Since FORM GSTR-1 and FORM GSTR-2B have been
+
+linkedwith FORMGSTR-3B,it isrecommendedthatamendmentin FORM
+GSTR-3B,asfarasfeasible,should flow fromamendmentin FORM GSTR-
+
+1,as far as outward liabilities areconcerned.Even inthenewreturnsystem
+which was envisaged, the amendment in RET-1(RET-1A) was proposed
+
+ii.
+
+through amendment in details of outward supply (ANX-1/ANX-IA).
+Therefore, for giving more clarity to the taxpayers, separate amendment table
+
+(for liabilities) may be introduced in FORM GSTR-3B so that any
+
+amendment made in FORM GSTR-1 gets reflected in FORM GSTR-
+
+3Bclearly. Similarly, an amendment table may also be incorporated in FORM
+
+GSTR-3B to show any amendment in ITC portion. [The amendment tables
+
+may beactivatedonly ouselectionbytuxpayers]
+
+6 of 14
+
+CONCEPT-PAPER 
+
+E. Present FORM GSTR-3B structure: 
+
+Auto drafted Input Tax Credit statement in FORM GSTR-2B has been made 
+
+available to the taxpayer w.e.f. August 2020 containing all data regarding ITC 
+
+available based on B2B supplies received from other persons, imports, ISD 
+
+and RCM supplies 
+
+Auto-population of ITC and liabilities in FORM GSTR-3B (Payment return) 
+
+from FORM GSTR-2B (auto-generated inward supply statement) and 
+
+FORM GSTR-1 (Outward supply statement) respectively has been started 
+
+w.e.f. December 2020 which has simplified the return filing. 
+
+F, PROPOSAL FOR CHANGES IN FORM GSTR-3B: 
+
+Keeping in view the challenges of taxpayers as detailed above and the journey of 
+
+return enhancements done till date, it is proposed to make changes in the format of 
+
+GSTR-3B which would cover the following aspects: 
+
+i. 
+
+il. 
+
+Auto-population of values from GTSR-1 into GSTR-3B in specific rows: 
+
+This would establish one-to-one correspondence to a large extent between 
+
+rows of GSTR-1 & GSTR-3B, thereby providing clarity to the taxpayer and 
+
+tax officers. Further, it would minimize requirement of user input in GSTR- 
+
+3B and ease GSTR-3B filing process. 
+
+Provision for allowing amendment in GSTR-3B vide insertion of various 
+
+amendment tables for outward supplies, input supplies liable to reverse 
+
+charge and ITC: Since FORM GSTR-1 and FORM GSTR-2B have been 
+
+linked with FORM GSTR-3B, it is recommended that amendment in FORM 
+
+GSTR-3B, as far as feasible, should flow from amendment in FORM GSTR- 
+
+1, as far as outward liabilities are concerned. Even in the new return system 
+
+which was envisaged, the amendment in RET-I(RET-LA) was proposed 
+
+through amendment in details of outward supply (ANX-I/ANX-1A). 
+
+Therefore, for giving more clarity to the taxpayers, separate amendment table 
+
+(for liabilities) may be introduced in FORM GSTR-3B so that any 
+
+amendment made in FORM GSTR-1 gets reflected in FORM GSTR- 
+
+3Beclearly. Similarly, an amendment table may also be incorporated in FORM 
+
+GSTR-3B to show any amendment in ITC portion. [The amendment tables 
+
+may be activated only on selection by taxpayers| 
+
+6 of 14
+
+
+
+25
+
+CONCEPT PAPER
+
+iii. Allowing ncgative values in GSTR-3B & carrying forward the negative
+
+values of previous tax period to current tax period.
+
+Providing specific rows for showing various reversals and subsequent
+
+reclaims of ITC.
+Strcamlining the process of settlem ent of IGST revenues: The ITC
+
+reversed needs to be considered for Settlement of IGST. Further, amendments
+
+made by taxpayer in those details which are required for settlement (viz. in
+
+Table-3.2 or section 17(5) reversals etc.) need to be captured for ensuring
+
+accurate settlement of IGST revenues. Distinction must be made between:
+
+iv.
+
+V.
+
+a. the ITC reversed which need not be reclaimed in future; and
+
+b. the ITC which is reversed but may be claimed in future.
+
+Based on the above mentioned principles, GST Council in its 47h meeting held at3.
+
+Chandigarh on 28 and 29 June 2022 has recommended that proposal for
+
+comprehensive changes in FORM GSTR-3B to be placed in public domain for seeking
+
+inputs/ suggestions of the stakeholders. Accordingly, a draft FORM GSTR-3B return
+
+which is enclosed to this note as Annexure A and Explanatory instructions relating to the
+
+draft return are enclosed as Annexure B are placed for seeking inputs/suggestions of
+
+the stakeholders.
+
+*** * *
+
+iil. 
+
+iv. 
+
+3. 
+
+CONCEPT PAPER 
+
+Allowing negative values in GSTR-3B & carrying forward the negative 
+
+values of previous tax period to current tax period. 
+
+Providing specific rows for showing various reversals and subsequent 
+
+reclaims of ITC. 
+
+Streamlining the process of settlement of IGST revenues: The ITC 
+
+reversed needs to be considered for Settlement of IGST. Further, amendments 
+
+made by taxpayer in those details which are required for settlement (viz. in 
+
+Table-3.2 or section 17(5) reversals etc.) need to be captured for ensuring 
+
+accurate settlement of IGST revenues. Distinction must be made between; 
+
+a. the ITC reversed which need not be reclaimed in future; and 
+
+b. the ITC which is reversed but may be claimed in future. 
+
+Based on the above mentioned principles, GST Council in its 47" meeting held at 
+
+Chandigarh on 28" and 29" June 2022 has recommended that proposal for 
+
+comprehensive changes in FORM GSTR-3B to be placed in public domain for seeking 
+
+inputs/ suggestions of the stakeholders. Accordingly, a draft FORM GSTR-3B return 
+
+which is enclosed to this note as Annexure A and Explanatory instructions relating to the 
+
+draft return are enclosed as Annexure B are placed for seeking inputs/suggestions of 
+
+the stakeholders. 
+
+eee eS 
+
+#4 16 
+
+95°
+
+
+
+Annexure-A
+FORM GSTR-3B
+(See rule 61(1))
+
+Monthly / Quarterly Return
+
+Year
+
+Month/
+Quarter
+
+y y y
+
+GSTIN
+
+Legal name of the registered person
+
+Tradename, if any
+
+ARN
+
+Dateof filing
+
+I1
+
+2(a).
+
+2(b)
+
+<Auto >
+
+<Auto >
+
+<Auto >(alter tiling)
+
+<Auto >(after filing)
+
+2(c)
+2(d)
+
+3 Details of Outward Supplies and inward supplies liable to reverse charge
+
+Part A: Outward Supplics, inward supplics liableto reverse charge, supplies under scction 9(5) and advances
+received/adjusted
+
+Nature ofSupplies Total Taxable|Integrated CentralTax State/UT Cess
+value Tax Tax
+
+3 52KAuto> 6
+
+KAuto>
+4
+
+KAuto> KAuto> KAuto(a) Taxable outward supplies (other
+than zero rated, deemed export, reverse
+charge, nil rated, exempted)
+(b) Exports KAuto>
+
+KAuto
+
+KAuto>
+
+KNIL>
+
+KAuto> KAuto> KAuto>
+
+KAuto>
+
+KAuto>
+
+KNIL>
+
+KAuto>
+
+(c) Supplies made to SEZ unit or SEZ kAuto>
+developer
+(d) Deemed exports
+
+KAuto> KAuto>
+
+KAuto> KAuto> KAuto>
+
+KNILS KNIL>(e) Outward supplies attracting reverse <Auto>
+charge
+() Inward supplies (liable toreverse
+charge)
+
+Importofservices kManual> kManual>
+
+KAuto>
+
+kAuto >
+
+KManual>
+
+KAuto>
+
+kAuto >
+
+kManual>
+
+KAuto>
+
+<Auto >
+
+(1) kManual>
+
+(2) Others KAuto> KAuto>
+
+(g) Supplies on which ECO is required k Auto >
+to pay tax u/s 9(5)
+[To be furnishedby ECO)
+(h) Supplies made through ECO on
+which ECO is required to pay tax u/s
+9(5)
+(To be furmished by the supplier]
+(i) Other outward supplies (Nil rated, KAuto>
+exempted)
+(i) Non-GSToutwardsupplies
+
+Auto
+
+KAuto> NIL> KNIL> KNIL> KNIL>
+
+KNILS <NIL> KNIL> kNIL>
+
+KAuto> KNIL> KNIL> KNIL> KNIL>
+
+j4
+
+FORM GSTR-3B 
+[See rule 61(i)} 
+
+Monthly / Quarterly Return 
+
+Year 
+
+Month/ 
+
+Quarter 
+
+1. GSTIN 
+
+2(a). Legal name of the registered person <Auto > 
+
+2(b) Trade name, if any <Auto > 
+
+2(c) ARN <Auto >(atier tiling) 
+
+2(d) Date of filing <Auto >(after filing) 
+
+3. Details of Outward Supplies and inward supplics liable to reverse charge 
+
+Part A: Outward Supplies, inward supplies liableto reverse charge, supplies under section 9(5) and advances 
+
+received/adjusted 
+
+Nature of Supplies “Total Taxable| Integrated’ | Central Tax | © State/UT Cess 
+
+value: Tax Tax 
+
+enatebereeeniontco ited canine d bub eae | Roa ine ermine [see tact Sate | md Roves fecwureN SONG ay ames Ong ea 
+(a) Taxable outward supplies (other = KAuto> <Auto> K<Auto> KAuto> KAuto> 
+
+than zero rated, deemed export, reverse 
+
+charge, nil rated, exempted) 
+
+(b) Exports <Auto> KAuto> KAuto> <Aulo> KAulo> 
+
+(c) Supplies made to SEZ unit or SEZ }<Auto> Auto> ISAuto> Auto> sAulo> 
+
+developer 
+
+(d) Deemed exports <Auto> KAuto> I<Auto> KAuto> <Auto> 
+
+(e) Outward supplies attracting reverse <Auto> ISNIL> => JSNIL> 0 SNIL> 8) ENIL> 
+
+charge ist hd beer) RNS Tea HLA 
+
+(f) Inward supplies (liable to reverse 
+
+charge) 
+
+(1) Import of services Manual> < Manual> (<Manual> «KManual>  -K Manual> 
+
+(2) Others <Auto> <Auto> I<Auto> <Auto> <Auto> 
+
+(g) Supplies on which ECO is required |< Auto > < Auto > << Auto > < Auto > < Auto > 
+
+to pay tax u/s 9(5) 
+
+[To be furnished by ECO] 
+
+(h) Supplies made through ECO on — /<Auto> SNIL> oe = }<NIL> KNIL> <NIL> 
+
+which ECO is required to pay tax u/s ee ne : 
+
+9(5) 
+[To be furnished by the supplier} 
+
+(i) Other outward supplies (Nil rated, |<Auto> <NIL> I<NIL> KNIL> . INIL> 
+exempted) es 
+(j) Non-GST outward supplies <Auto> KNIL> <NIL> ” RNIL> 
+
+Z oF 14 
+
+Annexure-A 
+
+
+
+27
+
+kAuto> KAuto> kAuto> KAuto> KAuto>(k) Advances received/Advances
+adjusted in the current tax period
+
+Part B: Out of the supplies shown in Part-A above, details of inter-State supplies made to unregistered persons,
+composition taxable persons and UIN holders
+
+Place of
+Supply
+
+(State/UT)
+
+Total
+Taxable
+value
+
+Nature ofSupplies Amount of
+Integrated
+Tax
+
+(a)Supplics made to Auto> <Auto> <Auto>
+unregistered persons
+
+(b) Supplies imade to
+composition taxable persons
+
+<Auto> <Auto> <Auto>
+
+(c) Supplies made to UIN
+holders
+
+<Auto> <Auto> <Auto>
+
+Part C: Amendment Table
+
+Tax Period Differential| Differential Differential Differential Difierential
+to which it
+
+Placeof
+Supply
+
+Nature ofSupplies
+taxable
+value
+
+Integrated Central Tax State/UT Cess
+
+pertains Tax Tax
+
+3 5 6 7 8
+
+(a) Amendment made ín thekAuto,NE>KAuto, NE> KAuto,NE> KAuto,NE>KAuto, NE> KAuto,NE>
+statement of outward supplies
+relating to details furmished in
+Part-A in earlier tax period
+(b) Amendment to inward<Auto>
+supplies
+charge i.e. row () of Part-A
+furnished in earlier tax period
+(c) Amendments made in thekAuto, NE> kAuto, NE>KAuto, NE> KAuto NE KAutoNE> KAuto, NE>
+statement of outward supplies
+relating to details furnished in
+Part-B in earlier tax period
+|This being subset of (u), not lo
+he added in tux liabilinn: onlh
+requred
+Purposel
+
+KAuto> KAuto> KAuto> KAuto> KAuto>
+attracting reverse
+
+KAuto,NE>
+
+for settlemeni
+
+Part D: Negative value carried forward from previous tax period
+
+Nature ofSupplies Total Taxablevalue Integrated Central Tax State/UT Cess
+
+Tax Tax
+
+2<Auto,NE> 3 5 AR6
+KAuto,NE>KAuto, NE> KAuto,NE> Auto, NE(a) Negative value carried forward other
+
+than(b)
+(b) Negativevaluecarried forward in KAuto, NE> KAuto, NE> KAuto, NE>KAuto, NE> KAuto, NE>
+respect ofRCM supplies
+
+9 °b 14
+
+(k) Advances received Advances 
+
+adjusted mi the current tax period 
+
+Aw re Auto> eA uta Ao Auto 
+
+Part B: Out of the supplies shown in Part-A above, details of inter-State supplies made to unregistered persons, 
+composition taxable persons and UIN holders 
+
+Nature of Supplies Place of Total Amount of 
+
+Supply Taxable Integrated 
+
+(State/UT) value Tax 
+
+1 fbeeg e3a¢ les an @ 
+
+(a)Supplics made to <Auto> <Auto> <Aulo> 
+
+unregistered persons 
+
+(b) Supplies made to <Aulo> <Auto> <Auto> 
+
+composition taxable persons 
+
+(¢) Supplies made to UIN <Aulo> <Auto> <Aulo> 
+
+holders 
+
+Fart C: Amendment Table 
+
+Nature of Supplies Tax Period | Differential] Differential) Differential)” Differential) © Differential Place of © 
+
+to which it taxable Integrated | Central Tax}. State/UT Cess Supply 
+
+pertains value Tax Tax 
+
+oe aici rat begeaedeaaned | HnaNe ties | eee heels |r puke al Lae eee sake ae 
+(a) Amendment made in thesAuto,NE>_ Auto,NE> }<Auto,NE>. /eAuto,NE> feAuto,NE> feAuto.NE> | eet 
+
+statement of outward supplies’ : ie pail Pree : “ i 
+
+relating to details furnished a Mee be 
+
+Part-A in earlier tax period : ‘ el eceiien iy nese : hq 
+
+(b) Amendment to inward<Auto> Ke AO> eAULOS AU LOS <Aulo> <Auto> ns 
+
+supplies allracting reverse} 
+
+charge ic. row (f) of Part-A : 
+
+furnished in earlier lax period Bicitereteg 
+
+(c) Amendments made in the=Auto,NE>" Auto,NE>" sAuto,NE> = Auto,NE=~=Aute,NE> =Auto,NE> <Auto,NE> 
+stalement of oulward supplies, : ‘ 
+
+relating to details furnished in 
+
+Pan-B in earlier tax period 
+
+[dies bovine stebser ay fal, net te 
+
+be cededea! an ter diechelsre: aun 
+
+required = Jer seatfemeni: 
+purperse | H ¥4 
+
+Part D: Negative value carried forward from previous tax period 
+
+Nature of Supplies Total Taxable value] Integrated | Central Tax): State/UT Cess 
+Tax Tax, 
+
+pet eccbasl tater a eata. UN saaeinee aha ec fe? esd fea) be tea she] Abeer 
+
+(a) Negative value carnied forward other <Aulo, NE> Auto, NE> Auto, NE> Auto, NE> -Auto, NE> 
+
+than (b} 
+(b) Negative value carried forward in <Aulo; NE> Auto, NE> pAuto, NE> Auto, NE> Auto, NE 
+
+respect of RCM supplies 
+
+3 4 '4 
+
+i 
+
+
+
+4 Eligible and incligible ITC
+
+Description Integrated Tax Central Tax State/UT Tax Cess
+
+3 5
+
+KA) ITC Available
+
+(1) Import ofgoods
+(2) Import ofservices
+(3) Inward supplies liable to reverse
+
+<Auto>
+<Manual>
+
+<Auto>
+
+<Auto>
+
+<Auto>
+
+<Auto>
+<Manual>
+
+<Auto>
+
+'<Auto>
+
+<Auto>
+
+<Auto>
+<Manual>
+
+<Auto>
+
+<Auto>
+
+<Auto>
+
+<Auto>
+<Manual>
+
+<Auto>
+
+<Auto>
+
+<Auto>
+
+charge (other than 2 above)
+
+(4) InwardsuppliesfromISD
+(5) ITC on Domestic Inwards Supplies
+
+excludingl to4
+
+(a) 1TC which was reversed in
+
+(b) ITC which was reversed in
+
+(c) ITC which was reversed in
+
+(6) ITC reclaimed
+<Manual>
+
+<Manual>
+
+<Manual>
+
+<Manual> <Manual> <Manual>
+(B)(4)(a) in earlier tax period
+
+(B)X(4)(6) in earlier tax period
+
+(B)(4)(c) in earlier tax period
+
+<Manual> <Manual> <Manual>
+
+<Manual> <Manual> <Manual>
+
+(B) ITCReversed
+(1) As per rules 38,42 and 43
+(2) As per section 17(5)
+(3) On account of credit notes in respect
+
+<Manual>
+<Manual>
+
+<Auto>
+
+<Manual>
+<Manual>
+
+<Auto>
+
+<Manual>
+<Manual>
+
+<Auto>
+
+<Manual>
+<Manual>
+
+<Auto>
+of inwardsupplies
+
+(4) Others
+
+(a) On account of section 16(2)(b) <Manual> <Manual> <Manual> <Manual>
+i.e. goods/services not received
+in the current tax period
+On account of second proviso
+to section 16(2)
+
+<Manual> <Manual> <Manual> <Manual>
+
+<Manual>
+
+<Auto>
+
+(b)
+
+(c) Others <Manual> <Manual> <Manual>
+
+(C) Net ITCAvailable [(A)- (B)| <Auto> <Auto> Auto>
+
+4A. Amendments to details of ITC available and ITC reversed furnished in carlier tax periods
+
+Description Tax Period to whiclh it pertains Differential tax
+
+Taxpayer will be able
+to see the tax period
+to which the
+amendment pertains
+
+IGST CGST SGST/UT Cess
+GST
+
+3 6
+(A) Amendment to ITC available KManual> KManual> KManual>kManual>
+
+Taxpayer will be able to
+select the sub-category
+of ITC available to be
+amended from drop-
+down menu(B) Amendmentto ITCreversed
+
+(1) As per rules 38,42 and 43 KManual> KManual> KManual>KManual>
+
+(2) As per section 17(5) KManual> KManual> KManual> KManual>
+
+10 l4
+
+4. Eligible and ineligible ITC 
+
+Description Integrated Tax] Central Tax | State/UT Tax Cess 
+
+Stay ATL ae Piao AALS AA | PEMA SAY Pes eee ee ee eases oe) 
+
+(A) LTC Available 
+
+(1) Import of goods <Aulo> <Auto> <Aulo> <Auto> 
+
+(2) Import of services <Manual> <Manual> <Manual> <Manual> 
+
+(3) Inward supplies liable to reverse PT ene aha ere eAos 
+
+charge (other than 2 above) 
+
+(4) Inward supplies from ISD <Aulo> “<Auto> <Auto> <Aulo> 
+
+(5) ITC on Domestic Inwards Supplies es ieee aie hue 
+excluding | to 4 
+
+(6) ITC reclaimed 
+
+(a) ITC which was reversed in <Manual> <Manual> <Manual> <Manual> 
+
+(B)(4)(a) in earlier tax period 
+
+(b) ITC which was reversed in <Manual> <Manual> <Manual> <Manual> 
+
+(B)(4)(b) in earlier tax period 
+
+(c) ITC which was reversed in <Manual> <Manual> <Manual> <Manual> 
+
+(B)(4)(c) in earlier tax period 
+
+(B) ITC Reversed 
+
+(1) As per rules 38,42 and 43 <Manual> <Manual> <Manual> <Manual> 
+
+(2) As per section 17(5) <Manual> <Manual> <Manual> <Manual> 
+
+(3) On account of credit notes in respect res <hees hia eauios 
+
+of inward supplies 
+
+(4) Others 
+
+(a) On account of section 16(2)(b} <Manual> <Manual> <Manual> <Manual> 
+
+i.e. goods/services not received ' 
+
+in the current tax period 
+
+(b) On account of second proviso <Manual> <Manual> <Manual> <Manual> 
+
+to section 16(2) 
+
+(c) Others <Manual> <Manual> <Manual> <Manual> 
+
+(C) Net ITC Available [(A) -— (B)] <Aulo> <Auto> <Aulo> <Auto> 
+
+4A, Amendments to details of ITC available and ITC reversed furnished in earlier tax periods 
+
+Taxpayer will be able 
+
+to see the tax period 
+
+amendment pertains 
+
+Taxpayer will be able to 
+
+select the sub-category 
+
+of ITC available to be 
+
+ar ded from drep- 
+
+es 14 
+
+Description Tax Period to which it pertains Differential tax 
+
+IGST CGST | SGST/UT| Cess 
+
+GST to which the 
+
+Bae ES Bile Gens hs Uc nat sh ALiSh eis p Reborn] Mes ATLN A Whe oc bed cade bags hbcad tes | 72) «- S22 ; ! 
+
+(A) Amendment to ITC available KManual> ~ KManual> -Manual> /KManual> 
+
+(B) Amendment to ITC reversed down menu 
+
+(1) As per rules 38,42 and 43 Manual> © <Manual> ~ Manual> KManual> 
+
+(2) As per section 17(5) <Manual> /-Manual> «-Manual>  Manual> 
+
+
+
+29
+
+5. Payment of tax
+
+Description Paid through ITCTax
+payable
+
+Tax/Cess Interest Late FeeTax paid
+TDS/TCS paid in
+
+Integrate Central State/UT Cess cash
+dTax Tax Tax
+
+2 6 9 10
+
+Integrated
+Tax
+
+Central
+Tax
+
+State/UT
+Tax
+
+Cess
+
+1| 14
+
+5. Payment of tax 
+
+DBeseription | Tax Paid Urea TPO Tea paid | TaxiGess | Interest Lake Fee 
+
+payable TDS/TCS paid in 
+Integrate | Central | State/UT]  Cess cash 
+dTax- | Tax Tax 
+
+all Nb? Wis] eae Siney | Mus “ea: a aoe ah et fica ee 10 oe 
+
+Integrated re =H : ; —— 
+
+Tax 
+
+Central 
+
+Tax 
+
+State/UT 
+
+Tax 
+
+Cess 
+
+| ae
+
+
+
+Annexure-B
+
+Instructions –
+
+Terms used:
+a. Auto: Auto-populated
+b. NE: Non-editable
+c. POS: Place of Supply
+
+1.
+
+2. Table 3 will capture information related to outward supplies and inward supplies
+liable to reverse charge:
+a. Part-A will contain details of outward supplies, inward supplies liable to reverse
+
+charge, supplies under section 9(5) and advances receivedadjusted. Any
+debit/credit notes issued in the current tax period will not be declared here.
+Further, any amendment to an invoice, including amendment to debit/credit note,
+pertaining to earlier tax periods will not be reported here. Part-A will be auto-
+populated from Tables 4, 6, 8, 1l and proposed Table 14 of FORM GSTR-1
+other than row () which will be partly auto-populated from FORM GSTR-2B
+and partly user entry.
+
+b. Part-B will contain details of inter-state outward supplies made to unregistered
+persons, composition taxable persons and UIN holders out of the supplies
+declared in Part-A. It will be auto-populated from relevant entries of Table 4, 5
+and 7 of FORM GSTR-1.
+
+C. Part-C will contain amendment made to statement of outward supplies relating to
+details furnished in Part-A and Part-B in earlier tax period and amendment to
+inward supplies attracting reverse charge furnished in Part-A of earlier tax period.
+
+Row (a) will contain amendment made in the statement of outward
+supplies relating to details furnished in rows (a), (b), (c), (d), (e), (g), (h)
+and (k) of Part-A furnished in earlier tax period. It will be auto-populated
+from Tables 9, 10 & 1l of GSTR-1 and will be non-editable.This row will
+be displayed to the taxpayer only if he shows any amendment/debit
+note/credit note in FORM GSTR-1. PoS column of this row will be
+
+i.
+
+masked i.e no value will be entered in the PoS column of this row.
+Row (b) will contain amendment made to inward supplies attracting
+reversecharge i.e. row () of Part-A furnished in earlier tax period. It will
+be auto-populated from FORM GSTR-2B. However, it can be edited by
+the taxpayer. Further, taxpayer can select the time period to which such
+amendment pertains. This table will be activated either on selection by
+taxpayers or if the debit note, amendment to invoice or amendment to
+debit note is done by the supplier. PoS column of this row will be masked
+
+ii
+
+i.e no value will be entered in the PoS column of this row.
+Row (c) will contain amendment madein the statement of outward
+supplies relating to details furnished in Part-B furnished in earlier tax
+period. It will be auto-populated from Tables 9 & 10 of GSTR-1 and will
+be non-editable. Further, row (c) being a sub-set of row (a), it will not to
+be added in tax liability.This row will be displayed to the taxpayer only if
+he shows any amendment/debit note/credit note in FORM GSTR-1.
+
+ii.
+
+12 of 14
+
+Annexure-Lb 
+
+Instructions — 
+
+l. Terms used: 
+
+a. Auto: Auto-populated 
+b. NE: Non-editable 
+
+c, POS: Place of Supply 
+Table 3 will capture information related to outward supplies and inward supplies 
+liable to reverse charge: 
+a. Part-A will contain details of outward supplies, inward supplies liable to reverse 
+
+charge, supplies under section 9(5) and advances received/adjusted. Any 
+
+debit/credit notes issued in the current tax period will not be declared here. 
+
+Further, any amendment to an invoice, including amendment to debit/credit note, 
+
+pertaining to earlier tax periods will not be reported here, Part-A will be auto- 
+
+populated from Tables 4, 6, 8, 11 and proposed Table 14 of FORM GSTR-1 
+
+other than row (f) which will be partly auto-populated from FORM GSTR-2B 
+
+and partly user entry. 
+
+Part-B will contain details of inter-state outward supplies made to unregistered 
+
+persons, composition taxable persons and UIN holders out of the supplies 
+
+declared in Part-A. It will be auto-populated from relevant entries of Table 4, 5 
+
+and 7 of FORM GSTR-1. 
+Part-C will contain amendment made to statement of outward supplies relating to 
+
+details furnished in Part-A and Part-B in earlier tax period and amendment to 
+
+inward supplies attracting reverse charge furnished in Part-A of earlier tax period. 
+i. Row (a) will contain amendment made in the statement of outward 
+
+supplies relating to details furnished in rows (a), (b), (c), (d), (e), (2), (h) 
+
+and (k) of Part-A furnished in earlier tax period. It will be auto-populated 
+
+from Tables 9, 10 & 11 of GSTR-1 and will be non-editable.This row will 
+
+be displayed to the taxpayer only if he shows any amendment/debit 
+
+note/credit note in FORM GSTR-1. PoS column of this row will be 
+
+masked i.e no value will be entered in the PoS column of this row. 
+ii. Row (b) will contain amendment made to inward supplies attracting 
+
+reverse charge i.e. row (f) of Part-A furnished in earlier tax period. It will 
+
+be auto-populated from FORM GSTR-2B. However, it can be edited by 
+
+the taxpayer. Further, taxpayer can select the time period to which such 
+
+amendment pertains. This table will be activated either on selection by 
+
+taxpayers or if the debit note, amendment to invoice or amendment to 
+
+debit note is done by the supplier. PoS column of this row will be masked 
+i.e no value will be entered in the PoS column of this row, 
+
+iii. Row (c) will contain amendment madein the statement of outward 
+
+supplies relating to details furnished in Part-B furnished in earlier tax 
+
+period, It will be auto-populated from Tables 9 & 10 of GSTR-1| and will 
+
+be non-editable. Further, row (c) being a sub-set of row (a), it will not to 
+
+be added in tax liability.This row will be displayed to the taxpayer only if 
+
+he shows any amendment/debit note/credit note in FORM GSTR-1.
+
+
+
+31
+
+Column of Place of Supply of this row will be auto-populated from
+GSTR-1 and will be non-editable.
+
+d. Part-D will contain negative value carried forward from previous tax period. It
+will contain negative value carried forward from previous tax period in respect of
+RCM supplies and negative value carried forward from previous tax period in
+respect of non-RCM supplies. It will be non-editable.
+
+3. Unreported invoice i.e. invoice which has not been declared in FORM GSTR-1 will
+be declared in Table 3 Part-A and/or Table 3 Part-B as applicable and not in Table 3
+Part-C.
+
+4. Table 4 will capture information related to details of ITC. Al availment/reclaim in
+ITC are to be reported in 4(A) and all reversals in ITC are to be reported in 4(B).
+a. 4(A) will contain ITC available on account of import of goods, import of services,
+
+inward supplies liable to reverse charge (other than import of services), inward
+supplies from ISD, any other ITC on domestic inwards supplies and any reclaim
+of ITC. It is to be noted that row (6) i.e. "ITC reclaimed" will contain all reclaims
+other than the reclaims pertaining to rule 38, 42 & 43 and section 17(5). Details in
+4(A) will be auto-populated from FORM GSTR-2B other than ITC pertaining to
+import of services[4(A)(2)] and ITC reclaimed[4(A)(6)] which will both be
+entered manually by the taxpayer. Details in 4(A)(3) will be auto-populated from
+FORM GSTR-2B in respect of invoices pertaining to supplies received from
+registered person only and the taxpayer would be required to manually enter the
+ITC, if any, pertaining to tax paid on supplies received from unregistered person.
+
+b. 4(B) will contain ITC reversed on account of rule 38, 42 & 43, section 17(5),
+credit notes and other reversals. Other reversals will include such reversals which
+are not covered under section 17, viz where invoice is received but supply of
+corresponding goods/services is not yet received, where consideration has not
+been paid for the said supply within the time specified under second proviso to
+section l6(2), etc. Once the eligibility conditions for availing ITC are satisfied,
+the taxpayer can claim the ITC under “ITC reclaimed" category [Table 4(A)(6)].
+Entries in 4(B) will be made manually by the user. However, ITC reversed on
+account of credit notes[4(B)(3)] will beauto-populated from FORM GSTR-2B.
+
+C 4(C) i.e. Net ITC Available" will be calculated as difference of values reported
+in 4(A) and 4(B).
+
+Table 4A will contain amendments to details of ITC available and ITC reversed
+furnished in earlier tax periods. This table will be activated only on selection by
+taxpayers. Taxpayer will make the entries in this table tax period-wise. While filling
+
+5
+
+Table 4A the following must be ensured:
+a. Any amendment in ITC due to debit/credit notes will be reported in Table 4 and
+
+not in Table 4A.
+b. Further, it is to be noted that any downward/upward revision in reversal of ITC on
+
+account of rule 38, 42 & 43, section 17(5) will be reported in table 4A and not in
+Table 4.
+
+C. Any upward amendment/revision in reversal of ITC other than on account of rule
+38, 42 & 43, section 17(5) will be reported in row (B)(4) of Table 4 and any
+
+13 14
+
+Column of Place of Supply of this row will be auto-populated from 
+
+GSTR-1 and will be non-editable. 
+
+d. Part-D will contain negative value carried forward from previous tax period. It 
+
+will contain negative value carried forward from previous tax period in respect of 
+
+RCM supplies and negative value carried forward from previous tax period in 
+respect of non-RCM supplies. It will be non-editable. 
+
+Unreported invoice i.e. invoice which has not been declared in FORM GSTR-1 will 
+
+be declared in Table 3 Part-A and/or Table 3 Part-B as applicable and not in Table 3 
+
+Part-C, 
+
+Table 4 will capture information related to details of ITC. All availment/reclaim in 
+
+ITC are to be reported in 4(A) and all reversals in ITC are to be reported in 4(B). 
+
+a. 4(A) will contain ITC available on account of import of goods, import of services, 
+inward supplies liable to reverse charge (other than import of services), inward 
+
+supplies from ISD, any other ITC on domestic inwards supplies and any reclaim 
+
+of ITC. It is to be noted that row (6) i.e. “ITC reclaimed” will contain all reclaims 
+
+other than the reclaims pertaining to rule 38, 42 & 43 and section 17(5). Details in 
+
+4(A) will be auto-populated from FORM GSTR-2B other than ITC pertaining to 
+
+import of services[4(A)(2)] and ITC reclaimed[4(A)(6)] which will both be 
+
+entered manually by the taxpayer. Details in 4(A)(3) will be auto-populated from 
+
+FORM GSTR-2B in respect of invoices pertaining to supplies received from 
+
+registered person only and the taxpayer would be required to manually enter the 
+
+ITC, if any, pertaining to tax paid on supplies received from unregistered person. 
+
+b. 4(B) will contain ITC reversed on account of rule 38, 42 & 43, section 17(5), 
+
+credit notes and other reversals. Other reversals will include such reversals which 
+
+are not covered under section 17, viz where invoice is received but supply of 
+
+corresponding goods/services is not yet received, where consideration has not 
+
+been paid for the said supply within the time specified under second proviso to 
+
+section 16(2), etc. Once the eligibility conditions for availing ITC are satisfied, 
+
+the taxpayer can claim the ITC under “ITC reclaimed” category [Table 4(A)(6)]. 
+
+Entries in 4(B) will be made manually by the user. However, ITC reversed on 
+
+account of credit notes[4(B)(3)] will be auto-populated from FORM GSTR-2B. 
+
+ec. 4(C) ie. “Net ITC Available” will be calculated as difference of values reported 
+
+in 4(A) and 4(B). 
+
+Table 4A will contain amendments to details of ITC available and ITC reversed 
+
+furnished in earlier tax periods. This table will be activated only on selection by 
+
+taxpayers. Taxpayer will make the entries in this table tax period-wise, While filling 
+
+Table 4A the following must be ensured: 
+
+a. Any amendment in ITC due to debit/credit notes will be reported in Table 4 and 
+
+not in Table 4A. 
+
+b, Further, it is to be noted that any downward/upward revision in reversal of ITC on 
+
+account of rule 38, 42 & 43, section 17(5) will be reported in table 4A and not in 
+
+Table 4. 
+
+c. Any upward amendment/revision in reversal of ITC other than on account of rule 
+
+38, 42 & 43, section 17(5) will be reported in row (B)(4) of Table 4 and any 
+
+B 4 14 
+
+so}
+
+
+
+downward amendment/revision in reversal of such ITC will be reported in row
+(A)(6) of Table 4.
+
+d. Any upward amendment/revision in reclaim of ITC other than on account of rule
+38, 42 & 43, section 17(5) will reported in row (A)X(6) of Table 4 and any
+downward amendment/revision of such ITC will be reported in row (B)(4) of
+Table 4.
+
+6 Table 5 i.e. the payment table will be auto-populated from other tables in FORM
+GSTR-3B and will be non-editable.
+
+14 o4 14
+
+downward amendment/revision in reversal of such ITC will be reported in row 
+
+(A)(6) of Table 4. 
+
+d. Any upward amendment/revision in reclaim of ITC other than on account of rule 
+
+38, 42 & 43, section 17(5) will reported in row (A)(6) of Table 4 and any 
+
+downward amendment/revision of such ITC will be reported in row (B)(4) of 
+
+Table 4. 
+
+6. Table 5 i.e. the payment table will be auto-populated from other tables in FORM 
+
+GSTR-3B and will be non-editable. 
+
+14 of 14 
+
+

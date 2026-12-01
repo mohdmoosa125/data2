@@ -1,0 +1,2229 @@
+
+100  THE GAZETTE OF INDIA : EXTRAORDINARY    [PART III—SEC.4] 
+
+CENTRAL ELECTRICITY AUTHORITY 
+
+NOTIFICATION 
+
+New Delhi, the 8th June, 2023 
+
+No. CEA-PS-16/1/2021-CEI Division.—Whereas the draft of the Central Electricity Authority (Measures 
+
+relating to Safety and Electric Supply) Regulations, 2022 was published in six newspaper dailies, as required by sub-
+
+section (3) of section 177 of the Electricity Act, 2003 (36 of 2003) read with sub-rule (2) of rule 3 of the Electricity 
+
+(Procedure for Previous Publication) Rules, 2005 for inviting objections and suggestions from all persons likely to be 
+
+affected thereby, before the expiry of the period of forty-five days, from the date on which the copies of the 
+
+newspaper containing the said draft regulations were made available to the public;  
+
+ And whereas copies of the said newspapers containing the public notices and the said draft regulations on the 
+
+website of the Central Electricity Authority were made available to the public on 14
+th
+
+ June, 2022; 
+
+ And whereas the objections and suggestions received from the public on the said draft regulations were 
+
+considered by the Central Electricity Authority; 
+
+ Now, therefore, in exercise of the powers conferred by clause (b) of sub-section (2) of section 177 and read 
+
+with section 53 of the Electricity Act, 2003, and in suppression of the Central Electricity Authority (Measures relating 
+
+to Safety and Electric Supply) Regulations, 2010, except as respects things done or omitted to be done before such 
+
+suppressions, the Central Electricity Authority hereby makes the following regulations, namely: – 
+
+Chapter I 
+
+Preliminary  
+
+1. Short title and Commencement. – (1) These regulations may be called the Central Electricity Authority 
+
+(Measures relating to Safety and Electric Supply) Regulations, 2023. 
+
+      (2) These regulations shall come into force on the date of publication in the Official Gazette.  
+
+   (3) Scope and extent of application. – These regulations shall be applicable to electrical installation including 
+
+electrical plant and electric line, and the person engaged in the generation or transmission or distribution or 
+
+trading or supply or use of electricity. 
+
+2. Definitions. –  (1) In these regulations, unless the context otherwise requires, 
+
+(a)  “Act” means the Electricity Act, 2003 (36 of 2003); 
+
+(b)  “accessible” means within physical reach without the use of any appliance or special effort;  
+
+(c)  “aerial bunched cable” means polyethylene or cross linked polyethylene insulated cable having three or 
+
+four cores with aluminium conductors twisted over a central bare or insulated aluminium alloy or steel 
+
+messenger wire;  
+
+(d) “apparatus” means electrical apparatus and includes all machines, fittings, accessories and appliances in 
+
+which conductors are used; 
+
+(e) “bare” means not covered with insulating materials; 
+
+(f)  “bonding conductor” means the inter connecting conductors for the purpose of equipotential bonding with 
+
+the main earth; 
+
+(g) “cable” means a length of insulated single conductor, solid or stranded, or two or more such conductors 
+
+each provided with its own insulation, which are laid up together; 
+
+(h)  “chartered electrical safety engineer” means a person authorised by the Appropriate Government as 
+
+referred in regulation 6; 
+
+(i)   “circuit” means an arrangement of conductor or conductors for conveying electricity and forming a system 
+
+or a branch of a system and protected at the origin; 
+
+(j)  “circuit breaker” means a mechanical switching device, capable of making, carrying and breaking currents 
+
+under normal circuit conditions and also making, carrying for a specified duration and breaking currents 
+
+under specified abnormal circuit condition; 
+
+(k)   “concentric cable” means a composite cable comprising an inner conductor which is insulated and one or 
+
+more outer conductors which are insulated from one another and are disposed over the insulation of, and 
+
+more or less around, the inner conductor; 
+
+(l)   “conductor” means any wire, cable, bar, tube, rail or plate used for conducting electricity; 
+
+
+
+[भाग III—खण्‍ड 4] भारत‍का‍राजपत्र‍:‍असाधारण 101 
+
+(m)   “conduit” means rigid or flexible metallic tubing or mechanically strong and fire resisting non-metallic 
+
+tubing into which a cable or cables may be drawn for the purpose of affording it for mechanical protection; 
+
+(n)    “connected load" means the sum of the ratings in kilowatt or kilovolt-ampere of the apparatus connected to 
+
+the installation of the consumer which may be connected simultaneously to the source;  
+
+(o)   “contact potential” means electric potential difference across the junction of two different objects in the 
+
+absence of electric current; 
+
+(p)  “covered with insulating material” means adequately covered with insulating material of such quality and 
+
+thickness as to prevent danger; 
+
+(q)   “cut out” means any device for automatically interrupting the flow of electricity through the conductor 
+
+when the current increases above a pre-determined value, and shall also include fusible cut-out; 
+
+(r)   “danger” means risk to health or life or any part of body from electric shock, burn or other injuries to 
+
+person, or property, or from fire or explosion, attendant upon the generation, transmission, transformation, 
+
+conversion, distribution or use of electricity; 
+
+(s)   “dead” means at or about earth potential and disconnected from any live system and is used only with 
+
+reference to current carrying parts when these parts are not live; 
+
+(t)   “designated person” means a person whose name appears in the record maintained under sub-regulation (2) 
+
+of regulation 3 by the supplier or consumer, or the owner, agent or manager of all electrical installations 
+
+including mine, or the agent of any company operating in an oil-field or the owner of a drilled well in an 
+
+oil-field or a contractor; 
+
+(u)   “earthing” means connection of the exposed conductive and extraneous parts of an installation to the main 
+
+earthing terminal of that installation or connection of neutral of transformer or generator or equipment to 
+
+general mass of earth or earth bonded bar of that installation; 
+
+(v)   “earthing arrangement or earthing system” means all the electric connections and devices involved in the 
+
+earthing of a system, an installation or equipment;  
+
+(w)   “electric vehicle” means any vehicle propelled, partly or wholly, by an electric motor drawing current from 
+
+a rechargeable storage battery, or other portable energy storage devices or other self-generating electric 
+
+source;  
+
+(x)   “electric vehicle supply equipment” means an element in electric vehicle charging infrastructure that 
+
+supplies electric energy for recharging the battery of electric vehicles; 
+
+(y)   “enclosed substation” means any premises or enclosure or part thereof, being large enough to enable the 
+
+entry of a person after the apparatus therein is in position, containing apparatus for transforming or 
+
+converting electricity to or from a voltage at or exceeding six hundred fifty volt (other than transforming or 
+
+converting solely for the operation of switch gear or instruments) with or without any other apparatus for 
+
+switching, controlling or otherwise regulating the electricity, and includes the apparatus therein; 
+
+(z)   “enclosed switching station” means any premises or enclosure or part thereof, being large enough to enable 
+
+the entry of a person, after the apparatus therein is in position, containing apparatus for switching, 
+
+controlling or otherwise regulating electricity at or exceeding six hundred fifty volt but not for 
+
+transforming or converting electricity (other than for transforming or converting solely for the operation of 
+
+switchgear or instruments) and includes the apparatus therein;  
+
+(za)  “equipotential bonding” means an electrical connection putting various exposed conductive parts and 
+
+extraneous conductive parts at a substantially equal potential; 
+
+(zb)  “exposed conductive part” means a conductive part which can readily be touched and which is not 
+
+normally live, but which may become live under fault conditions; 
+
+(zc)  “extraneous conductive part” means a conductive part not forming part of the electrical installation and 
+
+liable to introduce an electric potential, generally the electric potential of a local earth;  
+
+(zd)  “flameproof enclosure” means an enclosure in which the parts which can ignite an explosive atmosphere 
+
+are placed and which can withstand the pressure developed during an internal explosion of an explosive 
+
+mixture and which prevents the spread of explosion to the explosive atmosphere surrounding the 
+
+enclosure; 
+
+(ze)  “flexible cable” means a cable consisting of one or more cores each formed of a group of wires, the 
+
+diameter and the physical properties of the wires and insulating material are to allow flexibility; 
+
+(zf)   “guarded” means covered, shielded, fenced or otherwise protected by means of suitable casings, barrier, 
+
+
+
+102  THE GAZETTE OF INDIA : EXTRAORDINARY    [PART III—SEC.4] 
+
+rails or metal screens to remove the possibility of dangerous contact or approach by persons or objects to a 
+
+point of danger; 
+
+(zg)  “hand-held portable apparatus” means an apparatus designed to be capable of being held in the hands and 
+
+moved while connected to a supply of electricity; 
+
+(zh)  “high voltage direct current” means direct current voltage one hundred kilovolt and above used for 
+
+transmission of power; 
+
+(zi)   “inspector of mines” means an inspector appointed under the mines Act, 1952 (35 of 1952); 
+
+(zj)  “installation” means any composite electrical unit used for the purpose of generating, transforming, 
+
+transmitting, converting, distributing or utilizing electricity;  
+
+(zk)  “Installation Manager” has the same meaning as defined in the Oil Mines Regulations, 2017; 
+
+(zl)   “intrinsically safe circuit” means any circuit in which any spark or any thermal effect produced in the 
+
+conditions specified in the relevant standards, which include normal operation and specified fault 
+
+conditions and not capable of causing ignition of a given explosive gas atmosphere; 
+
+(zm) “intrinsically safe apparatus” means an electrical apparatus in which all the circuits are intrinsically safe 
+
+circuits; 
+
+(zn)   “lightning arrester” means a device which has the property of diverting to earth any electrical surge of 
+
+excessively high amplitude applied to its terminals and is capable of interrupting follow on current, if 
+
+present, and restoring itself thereafter to its original operating conditions; 
+
+(zo) “linked switch” means a switch with all the poles mechanically linked to operate simultaneously; 
+
+(zp) “live” means electrically charged; 
+
+(zq)  “load despatcher” means the personnel engaged in operation of Load Despatch Centre; 
+
+(zr) “metallic covering” means mechanically strong metal covering surrounding   one or more conductors; 
+
+(zs) “mine” shall have the same meaning as defined in clause (j) sub-section (1) of section 2 of the Mines Act, 
+
+1952 (35 of 1952); 
+
+(zt) “neutral conductor” means that conductor of a multi-wire system, the voltage of which is normally 
+
+intermediate between the voltages of the other conductors of the system and shall also include return wire 
+
+of a single phase system; 
+
+(zu)  “notified voltage” means a voltage notified by the Appropriate Government under intimation to the 
+
+Authority for the purpose of specifying the voltage level up to which self-certification is to be carried out 
+
+under regulation 32 and regulation 45; 
+
+(zv) “occupier” means the owner or person in occupation of the premises where electricity is used or proposed 
+
+to be used; 
+
+(zw) “open sparking” means sparking which owing to the lack of adequate provisions for preventing the ignition 
+
+of inflammable gas external to the apparatus would ignite such inflammable gas; 
+
+(zx) “owner or agent or manager of a mine” have the same meanings as are assigned to them in the Mines Act, 
+
+1952 (35 of 1952); 
+
+(zy) “portable apparatus” means an apparatus which is so designed as to be capable of being moved while in 
+
+operation; 
+
+(zz) “portable hand lamp” means a portable light-fitting provided with suitable handle, guard and flexible cord 
+
+connected to a plug; 
+
+(zza)  “protective conductor” means a conductor used for protection against electric shock and intended for 
+
+connecting together which may include exposed conductive parts, extraneous conductive parts, the main 
+
+earthing terminal, and the earthed point of the source, or an artificial neutral;  
+
+(zzb)  “self-certification” means a certification by a supplier or owner or consumer in the prescribed format as 
+
+required under regulation 32 and regulation 45; 
+
+(zzc)  “socket outlet” means an electrical device that is for fixing at a point where fixed wiring terminates, and 
+
+provides a detachable connection with the pins of a plug, and has two or more contacts and includes a cord 
+
+extension socket attached to a flexible cord that is permanently connected to installation wiring; 
+
+(zzd) “span” means the horizontal distance between two adjacent supporting points of an overhead conductor; 
+
+
+
+[भाग III—खण्‍ड 4] भारत‍का‍राजपत्र‍:‍असाधारण 103 
+
+(zze) “standard” means Indian Standard and in absence of Indian Standard, International Electrotechnical 
+
+Commission Standard, Institute of Electrical and Electronic Engineers Standard, European Norms Standard in 
+
+the sequence of their appearance unless stated otherwise; 
+
+(zzf) “street box” means an enclosed structure, either above or below ground containing apparatus for 
+
+transforming, switching, controlling or otherwise regulating electricity; 
+
+(zzg)  “supplier” means any generating company or licensee from whose system electricity flows into the system 
+
+of another generating company or licensee or consumer; 
+
+(zzh)  “supply lead” means a piece of equipment used to establish the connection between the electric vehicle and 
+
+either a socket-outlet or a charging point; 
+
+(zzi) “switch” means a manually operated device for opening and closing or for changing the connection of a 
+
+circuit; 
+
+(zzj)  “switchboard” means an assembly including the switchgear for the control of electrical circuits, electric 
+
+connections and the supporting frame; 
+
+(zzk)  “switchgear” shall denote switches, circuit breakers, cut-outs and other apparatus used for the operation, 
+
+regulation and control of circuits; 
+
+(zzl) “system” means an electrical system in which all the conductors and apparatus are electrically connected to 
+
+a common source of electric supply; 
+
+(zzm) “telecommunication line” means any equipment, structure and cable designed or intended for use in 
+
+telecommunication;   
+
+(zzn) “transportable apparatus” means apparatus which is operated in a fixed position but which is so designed 
+
+as to be capable of being moved readily from one place to another; 
+
+(zzo) “watt” is a unit of active power; and  
+
+(zzp) “MW” means megawatt and is equal to 10
+6
+ watts. 
+
+(2) Words and expressions used herein and not defined in these regulations but defined in the Act shall have the 
+
+meanings respectively assigned to them in the Act. 
+
+Chapter II 
+
+Designated Person, Chartered Electrical Safety Engineer, Training and Certification 
+
+3.  Designated person to operate and carry out the work on electrical lines and apparatus. – (1) The supplier 
+
+or consumer, or owner of electrical installation, owner or agent or manager of a mine, or agent of any company 
+
+operating in an oil-field or owner of a drilled well in an oil-field or a contractor who has entered into a contract 
+
+with a supplier or a consumer, or owner of electrical installation, owner or agent or manager of a mine, or agent 
+
+of any company operating in an oil-field or owner of a drilled well in an oil-field to carry out duties incidental to 
+
+the generation, transformation, transmission, conversion, distribution or use of electricity shall designate person 
+
+for the purpose to operate and carry out the work on electrical lines and apparatus. 
+
+       (2) The supplier or consumer, or owner or agent or manager of a mine, or agent of any company operating in an 
+
+oil-field or the owner of a drilled well in an oil-field or a contractor referred to in sub-regulation (1) shall 
+
+maintain a record, in paper or electronic form, wherein the names of the designated person and the purpose for 
+
+which they are designated, shall be entered. 
+
+(3)  No person shall be designated under sub-regulation (1) unless,- 
+
+(i) he possesses a certificate of competency or electrical work permit, issued by the Appropriate 
+
+Government; and 
+
+(ii) his name is entered in the register referred to in sub-regulation (2).   
+
+4. Inspection of record of designated person. – (1) The record maintained under sub-regulation (2) of regulation 
+
+3 shall be produced before the Electrical Inspector as and when required. 
+
+(2) If on inspection, the Electrical Inspector finds that the designated person does not comply with sub-regulation 
+
+(3) of regulation 3, he shall recommend the removal of the name of such person from the record. 
+
+5. Electrical Safety Officer. – (1) All suppliers of electricity including generating companies, transmission 
+
+companies and distribution companies shall designate an Electrical Safety Officer for ensuring observance of 
+
+safety measures specified under these regulations in their organisation for construction, operation and 
+
+maintenance of electrical system of all generating stations, transmission lines, substations, distribution systems 
+
+and supply lines. 
+
+
+
+104  THE GAZETTE OF INDIA : EXTRAORDINARY    [PART III—SEC.4] 
+
+ (2) The Electrical Safety Officer shall possess a degree in Electrical Engineering with at least five years 
+
+experience in operation and maintenance of electrical installations or a Diploma in Electrical Engineering with at 
+
+least ten years experience in operation and maintenance of electrical installations: 
+
+   Provided that the Electrical Safety Officer designated for mines shall possess educational qualification as 
+
+mentioned in sub-regulation (2) with at least five years of experience in operation and maintenance of electrical 
+
+installations relevant to mines.  
+
+(3)  For every electrical installation  including factory registered  under the Factories  Act, 1948 (63 of 1952) with 
+
+more than 250 kW connected load and mines and oil-field as defined in the Mines Act, 1952 (35 of 1952), with 
+
+more than 2000 kW connected load, the owner of the installation or the management of the factory or mines, as the 
+
+case may be, shall designate Electrical Safety Officer under sub-regulation (1) and  having qualification and 
+
+experience specified in sub-regulation (2), for ensuring the compliance of the safety provisions laid under the Act and 
+
+the regulations made thereunder: 
+
+Provided that the Electrical Safety Officer shall carryout recommended periodic tests as per the relevant 
+
+standards, and inspect such installations at intervals not exceeding one year, and keep a record thereof in Form I or 
+
+Form II or Form III or Form IV, as the case may be, of Schedule II of these regulations; test reports and a register 
+
+of recommendations in regard with safety duly acknowledged  by owner; compliances  made thereafter; and such 
+
+records shall be made available to the Electrical Inspector, as and when required. 
+
+6.    Chartered Electrical Safety Engineer. – (1) The Appropriate Government shall authorise Chartered Electrical 
+
+Safety Engineer from amongst persons having the qualification and experience as per the guidelines issued by 
+
+the Authority to assist the owner or supplier or consumer of electrical installations for the purpose of self-
+
+certification under regulation 32 and regulation 45 of these regulations.  
+
+(2) The Appropriate Government shall upload the name of the Chartered Electrical Safety Engineer, as soon as 
+
+any person is authorised as Chartered Electrical Safety Engineer, on the web portal of the Government or the 
+
+Department dealing with matters of inspection of electrical installations for the information of the owner or 
+
+supplier or consumer. 
+
+7.    Safety measures for operation and maintenance of generating station. – (1) The Engineers and Supervisors 
+
+engaged or appointed to operate or undertake maintenance of any part or whole of a generating station shall hold 
+
+degree or diploma in Engineering relevant to the electrical installations from a recognised institute or university. 
+
+(2) The Engineers and Supervisors engaged or appointed for operation and maintenance of generating station 
+
+shall have successfully undergone the type of training as specified by the Authority in its guidelines issued under 
+
+sub-regulation (4) from time to time, within two years from the date of engagement or appointment. 
+
+(3) The Technicians to assist Engineers or Supervisors shall possess a certificate in appropriate trade, preferably 
+
+with a two years course from an Industrial Training Institute recognised by the Central Government or the State 
+
+Government and shall have  successfully undergone the type of training as specified in sub-regulation (4), within 
+
+two years from the date of engagement or appointment: 
+
+Provided that the existing employees, as on the date of notification of these regulations, who are 
+
+extending technical assistance to Engineers or Supervisors and do not  have requisite qualification as mentioned 
+
+in this regulation,  shall have to undergo the training either from Power Sector Skill Council or from training 
+
+institute recognised by the Authority for carrying out trade specific course as per the guidelines issued by the 
+
+Authority  and get certificate as mentioned above within two years from the date of notification of these 
+
+regulations. 
+
+(4) The Authority shall issue guidelines for the training for operation and maintenance of generating station 
+
+within six months of the notification of these regulations: 
+
+Provided that the duration and content of the training course shall be as specified in the guidelines. 
+
+(5) The owner of every generating station shall arrange for training of personnel engaged or appointed to operate 
+
+and undertake maintenance of the generating station from its own institute or any other institute recognised by 
+
+the Authority or State Government as per the guidelines and shall maintain records of the assessment of these 
+
+personnel issued by the training institute in the format prescribed in guidelines and such records shall be made 
+
+available to the Electrical Inspector, as and when required. 
+
+ (6) The certificate of recognition of the training institute under these regulations shall be displayed by the 
+
+Institute on its website at home page. 
+
+    (7) Notwithstanding anything contained in sub-regulation (4), the training syllabus may be customised by the 
+
+owner of the generating station of capacity below 100 MW owning the training institute for the purpose of 
+
+imparting training to its employees under intimation to the Authority. 
+
+
+
+[भाग III—खण्‍ड 4] भारत‍का‍राजपत्र‍:‍असाधारण 105 
+
+8. Safety measures for operation and maintenance of transmission and distribution systems. – (1) The 
+
+Engineers or Supervisors engaged or appointed to operate or undertake maintenance of transmission and 
+
+distribution systems shall hold degree or diploma in appropriate trade of Engineering from a recognised institute 
+
+or university. 
+
+(2) The Engineers and Supervisors engaged or appointed to operate or undertake maintenance of transmission 
+
+and distribution systems shall have successfully undergone the type of training specified in guidelines as per sub-
+
+regulation (4), within two years from the date of engagement or appointment. 
+
+(3) The Technicians to assist Engineers or Supervisors shall possess a certificate in appropriate trade, preferably 
+
+with a two years course from an Industrial Training Institute recognised by the Central Government or State 
+
+Government and should have successfully undergone the type of training as specified in guidelines as per sub-
+
+regulation (4), within two years from the date of engagement or appointment: 
+
+Provided that the existing employees, as on the date of notification of these regulations, who are 
+
+extending technical assistance to Engineers or Supervisors and do not  have requisite qualification as mentioned 
+
+in this regulation,  shall have to undergo the training either from Power Sector Skill Council or from training 
+
+institute recognised by the Authority for carrying out trade specific course as per the guidelines issued by the 
+
+Authroity  and get certificate as mentioned above within two years from the date of notification of these 
+
+regulations. 
+
+(4) The Authority shall issue guidelines for the training for operation and maintenance of transmission, 
+
+distribution systems within six months of the notification of these regulations: 
+
+Provided that the duration and content of the training course shall be as specified in the guidelines. 
+
+(5) Owner of every transmission or distribution system shall arrange for training of their personnel engaged or 
+
+appointed to operate and undertake maintenance of transmission and distribution system, in his own institute or 
+
+any other institute recognised by the Authority or State Government as per the guidelines and shall maintain 
+
+records of the assessment of these personnel issued by the training institute in the format prescribed in guidelines 
+
+and such records shall be made available to the Electrical Inspector, as and when required. 
+
+9.   Training and Certification of personnel engaged for operation and maintenance at Load Despatch Centres. 
+
+– (1) The personnel engaged for operation and maintenance at the control room shall hold degree or diploma in 
+
+Electrical Engineering or in related trade of Engineering from a recognised institute or university. 
+
+(2) The Authority shall issue guidelines for the training and certification of personnel engaged for operation and 
+
+maintenance at control room within six months of the notification of these regulations: 
+
+Provided that the roles and responsibilities of the certification agency, duration and content of the basic 
+
+and advance certification and training course shall be as specified in the guidelines. 
+
+(3) The certification agency shall be a training institute recognised by the Authority: 
+
+Provided that the Load Despatch Centre shall arrange for training and certification of load despatcher 
+
+from the certification agency recognised by the Authority as per guidelines issued under sub-regulation (2) of 
+
+this regulation within six months of their engagement: 
+
+Provided further that no personnel shall be engaged as load despatcher without certification: 
+
+Provided also that existing employee engaged in Load Despatch Centre shall be trained as per guidelines 
+
+specified under sub-regulation (2) of this regulation within two years from the date of coming in force of 
+
+these regulations. 
+
+(4) The training institute shall maintain records of the assessment of load despatcher in electronic form in the 
+
+format prescribed in guidelines specified under sub-regulation (2) of this regulation and such records shall be 
+
+made available to the Secretary, Central Electricity Authority on annual basis. 
+
+(5) The personnel other than the load despatcher engaged in the Load Despatch Centre shall undergo requisite 
+
+training in their related work in the Load Despatch Centre within six months of their engagement. 
+
+(6) The Load Despatch Centre shall submit the details of certified load despatchers and the training details of the 
+
+other personnel to Secretary, Central Electricity Authority on annual basis in the prescribed format: 
+
+Provided that Appropriate Government may provide suitable incentive to load despatchers on successful 
+
+completion of training. 
+
+10.   Keeping of records and inspection thereof. – (1) The generating company or licensee shall maintain records of 
+
+the maps, plans and sections relating to supply or transmission of electricity in physical or digital form and 
+
+provide the same to the Electrical Inspector for inspection as and when required. 
+
+
+
+106  THE GAZETTE OF INDIA : EXTRAORDINARY    [PART III—SEC.4] 
+
+      (2) The Electrical Inspector shall supply a copy of the report of inspection referred to in sub-regulation (1), to the 
+
+generating company or licensee, as the case may be.   
+
+11.  Deposit of maps. – Whenever a licence is granted by the Appropriate Commission, two sets of maps specifying 
+
+the particular for which the licence is granted shall be signed and dated corresponding to the date of notification 
+
+of the licence by an officer designated by the Appropriate Commission: 
+
+Provided that one set of maps shall be retained by the designated officer and the other set shall be 
+
+furnished to the licensee.   
+
+12.  Deposit of printed copies. – (1) Every person who is granted a licence shall, within thirty days of the grant 
+
+thereof, have physical or digital copies of the licence and maps showing the area of supply as specified in the 
+
+licence to exhibit the same for public inspection at all reasonable times at its head office, local offices, if any, and 
+
+at the office of every local authority within the area of supply.  
+
+ (2)  Every such licensee shall, within the aforesaid period of thirty days, supply free of charge one copy of the 
+
+licence along with the relevant maps to every local authority within the area of supply and shall also make 
+
+necessary arrangements for the sale of physical or digital copies of the licence and maps to all persons applying 
+
+for the same, at a price to be notified by the Appropriate Government from time to time.    
+
+13.  Plan for area of supply to be made and kept open for inspection. – (1) The licensee shall, after commencing 
+
+supply of electricity, forthwith cause a plan, to be made in physical or digital form, of the area of supply, and 
+
+shall cause to be marked thereon the alignment and in the case of underground works, the approximate depth 
+
+below the surface of all the existing electric supply lines, street distribution boxes and other works, and shall 
+
+once in every year cause that plan to be duly corrected so as to show the electric supply lines, street distribution 
+
+boxes and other works for the time being in position and shall also made sections showing the approximate level 
+
+of all his existing underground works other than service lines. 
+
+(2) Every plan shall be drawn to such horizontal and vertical scale as the Appropriate Commission may require: 
+
+Provided that no scale shall be required unless maps of the locality on that scale are for the time being 
+
+available to the public. 
+
+(3) Every plan and section so made or corrected, or a copy thereof, marked with the date when it was made or 
+
+corrected, shall be kept by the licensee at his principal office or place of business within the area of supply, and 
+
+shall at all reasonable times be open to the inspection of all applicants, and copies thereof shall be supplied. 
+
+(4) The licensee shall ensure that all new and old plans and sections shall be compatible to the Global 
+
+Positioning System mapping or mapping through any other latest technology. 
+
+(5) The licensee shall, if required by an Electrical Inspector, and, where the licensee is not a local authority, by 
+
+the local authority, if any, concerned, supply free of charge to such Electrical Inspector or local authority a 
+
+duplicate copy of every such plan or section or a part of the same duly corrected. 
+
+(6) The copies of plans and sections under this regulation shall be supplied by the licensee to every applicant on 
+
+the payment of such fee as the Appropriate Commission may, by regulation, specify. 
+
+Chapter III 
+
+General safety requirements 
+
+14. General safety requirements pertaining to construction, installation, protection, operation and 
+
+maintenance of electric supply lines and apparatus. – (1) All electric supply lines and apparatus shall be of 
+
+sufficient rating for power, insulation and estimated fault current and of sufficient mechanical strength, for the 
+
+duty cycle which they may be required to perform under the environmental conditions of installation, and shall be 
+
+constructed, installed, protected, worked and maintained in such a manner as to ensure safety of human beings, 
+
+animals and property.  
+
+(2)  Save as otherwise provided in these regulations, the relevant standards including National Electrical Code 
+
+and National Building Code shall be followed to carry out the purpose of these regulations and where relevant 
+
+Indian standards are not available, International standards shall be followed and in the event of any inconsistency, 
+
+the provisions of these regulations shall prevail. 
+
+     (3) The material and apparatus used shall conform to the relevant standards. 
+
+   (4) All electrical equipment shall be installed above the Highest Flood Level and where such equipment is not 
+
+possible to be installed above Highest Flood Level, it shall be ensured that there is no seepage or leakage or 
+
+logging of water. 
+
+15. Service lines and apparatus on consumer’s premises. – (1) The supplier shall ensure that all electric supply 
+
+lines, wires, fittings and apparatus belonging to him or under his control, up to the point of commencement of 
+
+
+
+[भाग III—खण्‍ड 4] भारत‍का‍राजपत्र‍:‍असाधारण 107 
+
+supply,  which are on a consumer‟s premises, are in a safe-condition and in all respects fit for supplying 
+
+electricity and the supplier shall take precautions to avoid danger arising on such premises from such supply lines, 
+
+wires, fittings and apparatus. 
+
+(2) The service lines placed by the supplier on the premises of a consumer which are underground or which are 
+
+accessible shall be so insulated and protected by the supplier as to be secured under all ordinary conditions 
+
+against electrical, mechanical, chemical or other injury to the insulation. 
+
+(3)  The consumer shall, as far as circumstances permit, take precautions for the safe custody of the equipment on 
+
+his premises belonging to the supplier. 
+
+(4) The consumer shall also ensure that the installation of the licensee under his control is kept in a safe 
+
+condition. 
+
+16.  Switchgear on consumer’s premises. – (1) The supplier shall provide a suitable switchgear in each conductor of 
+
+every service line other than an earthed or earthed neutral conductor or the earthed external conductor of a 
+
+concentric cable within a consumer‟s premises, in an accessible position and such switchgear shall be contained 
+
+within an adequately enclosed fireproof receptacle: 
+
+Provided that where more than one consumer is supplied through a common service line, each such 
+
+consumer shall be provided with an independent switchgear at the point of rigid junction to the common service.   
+
+(2)  Every electric supply line other than the earthed or earthed neutral conductor of any system or the earthed 
+
+external conductor of a concentric cable shall be protected by a suitable switchgear by its owner. 
+
+17.  Identification of earthed and earthed neutral conductors and position of switches and switchgear therein. – 
+
+Where the conductors include an earthed conductor of a two-wire system or an earthed neutral conductor of a 
+
+multi-wire system or a conductor which is to be connected thereto, the following conditions shall be complied 
+
+with, - 
+
+(i) an indication of a permanent nature shall be provided by the owner of the earthed or earthed neutral 
+
+conductor, or the conductor which is to be  connected thereto, to enable such conductor to be distinguished from 
+
+any live conductor and such indication shall be provided as per relevant standards, namely: – 
+
+(a) where the earthed or earthed neutral conductor is the property of the supplier, at or near the point of 
+
+commencement of supply; 
+
+(b)  where a conductor forming part of a consumer‟s system is to be connected to the supplier‟s earthed 
+
+or earthed neutral conductor, at the point where such connection is to be made; and  
+
+(c)  in all other cases, at a point corresponding to the point of commencement of supply.  
+
+(ii) no cut-out, link, switch or circuit breaker other than a linked switch arranged to operate simultaneously on 
+
+the earthed or earthed neutral conductor and live conductors shall be inserted or remain inserted in any earthed or 
+
+earthed neutral conductor of a two wire-system or in any earthed or earthed neutral conductor of a multi-wire 
+
+system or in any conductor connected thereto:   
+
+Provided that the above requirement shall not apply in case of a link for testing purposes, or a switch for 
+
+controlling a generator or transformer. 
+
+18.  Earthed terminal on consumer’s premises. – (1) The supplier shall provide and maintain on the consumer‟s 
+
+premises for the consumer‟s use, a suitable earthed terminal in an accessible position at or near the point of 
+
+commencement of supply as per relevant standards: 
+
+Provided that in the case of installation of voltage exceeding 250 V the consumer shall, in addition to 
+
+the aforementioned earthing arrangement, provide his own earthing system with an independent electrode and 
+
+the same shall be interlinked with the earthed terminal mentioned in sub-regulation (1) through a suitable link. 
+
+(2)  The consumer shall take all reasonable precautions to prevent mechanical damage to the earthed terminal 
+
+and its lead belonging to the supplier. 
+
+19. Accessibility to bare conductors. – Where bare conductors are used in a building, the owner of such conductors 
+
+shall, -  
+
+(a) ensure that they are inaccessible to general public; 
+
+(b) provide in readily accessible position switches for rendering them dead whenever necessary; and 
+
+(c)  take such other safety measures as are specified in the relevant standards. 
+
+20.  Danger Notices. – The owner of every installation of voltage exceeding 250 V shall affix permanently in a 
+
+conspicuous position a danger notice in Hindi or English and the local language of the district, with a sign of 
+
+
+
+108  THE GAZETTE OF INDIA : EXTRAORDINARY    [PART III—SEC.4] 
+
+skull and bones of a design as per relevant standards on, - 
+
+(a) every motor, generator, transformer and other electrical plant and equipment together with apparatus 
+
+used for controlling or regulating the same; 
+
+(b) all supports of overhead lines of voltage exceeding 650 V which can be easily climbed upon without the 
+
+aid of ladder or special appliances; and 
+
+(c) luminous tube sign requiring supply, X-ray and similar high frequency installations of voltage 
+
+exceeding 650 V but not exceeding 33 kV: 
+
+Provided that where it is not possible to affix such notices on any generator, motor, transformer or other 
+
+apparatus, they shall be affixed as near as possible thereto, or the word „danger‟ and the voltage of the apparatus 
+
+concerned shall be permanently painted on it: 
+
+Provided further that where the generator, motor, transformer or other apparatus is within an enclosure 
+
+one notice affixed to the said enclosure shall be sufficient for the purposes of this regulation.  
+
+Explanation. – For the purposes of clause (b) rails, tubular poles, wooden supports, reinforced cement concrete 
+
+poles and pre stressed cement concrete poles without steps, I-sections and channels, shall be deemed as supports 
+
+which cannot be easily climbed upon.   
+
+21. Handling of electric supply lines and apparatus. – (1) Before any conductor or apparatus is handled, adequate 
+
+precautions shall be taken, by earthing or other suitable means, to discharge electrically such conductor or 
+
+apparatus, and any adjacent conductor or apparatus if there is danger therefrom, and to prevent any conductor or 
+
+apparatus from being accidentally or inadvertently electrically charged when persons are working thereon shall 
+
+be followed as per the relevant standards. 
+
+(2)  Every person who is working on an electric supply line or apparatus or both shall be provided with, –  
+
+(a) personal protective equipment, tools and devices such as rubber gloves and safety footwear suitable for 
+
+working voltage, safety belts for working at height, nonconductive ladder, earthing devices of appropriate 
+
+class, helmet, line tester, hand lines, voltage detector and hand tools as per the relevant standards; and 
+
+(b) any other device for protecting him from mechanical and electrical injury due to arc flash and such 
+
+personal protective equipment, tools and devices shall conform to the relevant standards and shall always be 
+
+maintained in sound working condition. 
+
+(3) No person shall operate and undertake maintenance work on any part or whole of an electrical plant or 
+
+electric supply line or apparatus and no person shall assist such person on such work, unless he is designated in 
+
+that behalf and observes the safety precautions given in Part-I, Part-II, Part-III and Part-IV, as the case may be, 
+
+of Schedule I. 
+
+(4) Every telecommunication line on supports carrying an overhead line of voltage exceeding 650 V but not 
+
+exceeding 33 kV shall, for the purpose of working thereon, be deemed to be a line of voltage exceeding 650 V: 
+
+Provided that prior permission shall be taken from the concerned licensee before laying 
+
+telecommunication lines on electric supports. 
+
+(5) For the safety of operating personnel, all non-current carrying metal parts of switchgear and control panels 
+
+shall be properly earthed and insulating floors or mat conforming to the relevant standards, of appropriate 
+
+voltage level shall be provided in front and rear of the panels where such personnel are required to carry out 
+
+operation, maintenance or testing work. 
+
+(6)  All panels shall be painted with the description of their identification at front and at the rear. 
+
+22. Supply to vehicles and cranes. – Every person owning a vehicle, travelling crane, or the like to which 
+
+electricity is supplied from an external source shall ensure that it is efficiently controlled by a suitable switch 
+
+enabling all voltage to be cut off in one operation and, where such vehicle, travelling crane or the like runs on 
+
+metal rails, the owner shall ensure that the rails are electrically continuous and earthed at multiple points to 
+
+ensure equipotential. 
+
+23.  Cables for portable or transportable apparatus. – (1)  Flexible cables shall not be used for portable or 
+
+transportable motors, generators, transformers, rectifiers, electric drills, electric sprayers, welding sets or any 
+
+other portable or transportable apparatus unless they are insulated for required voltage as per the relevant 
+
+standards and adequately protected from mechanical damage. 
+
+(2)  Where the protection is by means of metallic covering, the covering shall be in metallic connection with the 
+
+frame of any such apparatus and earthed. 
+
+(3) The cables shall be three core type and four core type for portable and transportable apparatus working on 
+
+
+
+[भाग III—खण्‍ड 4] भारत‍का‍राजपत्र‍:‍असाधारण 109 
+
+single phase and three phase supply, respectively and the core meant to be used for earth connection shall be 
+
+easily identifiable. 
+
+24. Cables protected by bituminous materials. – (1) Where the supplier or the owner has brought into use an 
+
+electric supply line, other than an overhead line, which is not completely enclosed in a continuous metallic 
+
+covering connected with earth and is insulated or protected in situ by composition or material of a bituminous 
+
+character, – 
+
+(i) any pipe, conduit, or the like into which such electric supply line may have been drawn or placed shall, 
+
+unless other arrangements are approved by the Electrical Inspector in any particular case, be effectively 
+
+sealed at its point of entry into any street box so as to prevent any flow of gas to or from the street box; and 
+
+(ii)  such electric supply line shall be periodically inspected and tested where accessible, and the result of 
+
+each such inspection and test shall be duly recorded by the supplier or the owner. 
+
+(2) The supplier or the owner shall not bring into use any further electric supply line as aforesaid which is 
+
+insulated or protected in situ by any composition or material known to be liable to produce noxious or explosive 
+
+gases on excessive heating. 
+
+25. Street boxes. – (1) Street boxes shall not contain gas pipes, and precautions shall be taken to prevent, any influx 
+
+of water or gas. 
+
+(2)  Where electric supply lines forming part of different systems pass through the same street box, they shall be 
+
+readily distinguishable from one another and all electric supply lines at or in street boxes shall be adequately 
+
+supported and protected so as to prevent risk of damage to or danger from adjacent electric supply lines. 
+
+(3) All street boxes shall be regularly inspected for the purpose of detecting the presence of gas and if any influx 
+
+or accumulation is discovered, the owner shall give immediate notice to the agency or company owning gas 
+
+pipeline in the neighborhood of the street box and in cases where a street box is large enough to admit the 
+
+entrance of a person therein have been placed in position, provision shall be made, -   
+
+(i) to ensure that any gas which may by accident have obtained access to the box shall escape before a 
+
+person is allowed to enter and the box shall have provision for sufficient cross ventilation; and 
+
+(ii) for the prevention of danger from sparking. 
+
+ (4) The owners of all street boxes or pillar boxes containing circuits or apparatus shall ensure that their covers 
+
+and doors are kept closed and locked and are so provided that they can be opened only by means of a key or a 
+
+special appliance. 
+
+(5) The street or pillar boxes shall be erected with the live parts at least 0.6 metre above the ground level or 
+
+above the flood level of the local site condition, whichever is higher. 
+
+26. Distinction of different circuits. – The owner of every generating station, substation, junction box or pillar box 
+
+in which there are any circuits or apparatus, whether intended for operation at different voltages or at the same 
+
+voltage, shall ensure by means of indication of a permanent nature that the respective circuits are readily 
+
+distinguishable from each other. 
+
+27. Distinction of the installations having more than one feed. – The owner of every installation including 
+
+substation, double pole structure, four pole structure or any other structure having more than one feed, shall 
+
+ensure by means of indication of a permanent nature, that the installation is readily distinguishable from other 
+
+installations. 
+
+28. Accidental charging. – (1)  The owners of all circuits and apparatus shall so arrange them that there shall be no 
+
+danger of any part thereof becoming accidentally charged to any voltage beyond the limits of voltage for which 
+
+they are intended. 
+
+(2)  Where alternating current and direct current circuits are installed on the same box or support, they shall be so 
+
+arranged and protected that they shall not come into contact with each other. 
+
+29. Provisions applicable to protective equipment. – (1) Fire buckets filled with clean dry sand and ready for 
+
+immediate use for extinguishing fires, in addition to fire extinguishers suitable for dealing with fires, shall be 
+
+conspicuously marked and kept in all generating stations, enclosed substations and enclosed switching-stations in 
+
+convenient location. 
+
+(2) Appropriate type of fire extinguisher conforming to the relevant standards, shall be installed, maintained, 
+
+periodically inspected and tested as per the relevant standards for extinguishing and controlling fire and record of 
+
+such tests shall be maintained. 
+
+(3) Sufficient number of first-aid boxes or cupboards conspicuously marked and equipped with such contents as 
+
+the State Government may specify or as per the relevant standards, shall be provided and maintained at 
+
+
+
+110  THE GAZETTE OF INDIA : EXTRAORDINARY    [PART III—SEC.4] 
+
+appropriate locations in every generating station, enclosed substation, enclosed switching station and in vehicles 
+
+used for maintenance of lines so as to be readily available and accessible at all the times and all such boxes and 
+
+cupboards shall, except in the case of unattended substations and switching stations, be kept under the charge of 
+
+responsible  persons who are trained in first-aid treatment and one of such persons shall be available during 
+
+working hours. 
+
+(4) Two or more gas masks shall be provided conspicuously and installed and maintained at accessible places in 
+
+every generating station with capacity of five megawatt and above and enclosed substation with transformation 
+
+capacity of five megavolt-ampere and above for use in the event of fire or smoke: 
+
+Provided that where more than one generator with capacity of five megawatt and above is installed in a 
+
+power station, each generator shall be provided with at least two separate gas masks in an accessible and 
+
+conspicuous place. 
+
+(5) In every generating station, substation or switching station, an artificial respirator, fire extinguishers, first-aid 
+
+boxes and gas masks shall be provided and kept in good working condition and locations of the same shall be 
+
+displayed in the control room and operator cabin. 
+
+(6) Address and contact number of the nearest Doctor, Hospital with a facility for first-aid treatment for electric 
+
+shock and burns, ambulance service and fire service shall be prominently displayed near the electric shock 
+
+treatment chart in control room and operator cabin. 
+
+30. Display of instructions for resuscitation of persons suffering from electric shock. – (1)  Instructions, in 
+
+English or Hindi and the local language of the District and where Hindi is the local language, in English and 
+
+Hindi for the resuscitation of persons suffering from electric shock, shall be affixed by the owner in a 
+
+conspicuous place in every generating station, enclosed substation, enclosed switching station, mines and in 
+
+every factory as defined in the Factory Act, 1948 (63 of 1952) in which electricity is used and in such other 
+
+premises where electricity is used as the Electrical Inspector may, by notice in writing served on the owner, 
+
+direct. 
+
+(2)  The owner of every generating station, enclosed substation, enclosed switching station and every factory or 
+
+other premises to which these regulations apply, shall ensure that all designated persons or persons engaged or 
+
+appointed to operate and maintain electrical plants or transmission or distribution systems are acquainted with 
+
+and are competent to apply the instructions referred to in sub-regulation (1). 
+
+31.  Precautions to be adopted by consumers, owners, occupiers, electrical contractors, electrical workmen and 
+
+suppliers. – (1)  No electrical installation work, including additions, alterations, repairs and adjustments to 
+
+existing installations, except such replacement of lamps, fans, fuses, switches, domestic appliances of voltage not 
+
+exceeding 250 V and fittings as in no way alters its capacity or character, shall be carried out upon the premises 
+
+of or on behalf of any consumer, supplier, owner or occupier for the purpose of supply to such consumer, 
+
+supplier, owner or occupier except by an electrical contractor licenced in this behalf by the State Government and 
+
+on its behalf under the direct supervision of a person holding  a certificate of competency and by a person 
+
+holding a  permit issued or  recognised by the State Government: 
+
+Provided that in the case of works executed for or on behalf of the Central Government and in the case 
+
+of installations in mines, oil-fields and railways, the Central Government and in other cases the State 
+
+Government, may, by notification in the Official Gazette, exempt on such conditions as it may impose, any such 
+
+work described therein either generally or in the case of any specified class of consumers, suppliers, owners or 
+
+occupiers: 
+
+Provided further that in the case of works executed for or on behalf of the Central Government and in 
+
+the case of installations in mines, oil-fields and railways, an electrical contractor having licence issued by any 
+
+State Government or Union Territory administration shall not require licence from other State Government in 
+
+which the works are to be executed. 
+
+(2) No electrical installation work which has been carried out in contravention of sub-regulation (1) shall either 
+
+be energised or connected to the works of any supplier. 
+
+32. Periodic inspection and testing of installations. – (1) The periodic inspection and testing of installation of 
+
+voltage above the notified voltage belonging to the owner or supplier or consumer, as the case may be, shall be 
+
+carried out by the Electrical Inspector: 
+
+Provided that the electrical installation below or equal to the notified voltage shall be self-certified by 
+
+the owner or supplier or consumer, as the case may be. 
+
+(2) The periodicity of electrical inspection by the Electrical Inspector or the self-certification by the supplier, 
+
+owner or consumer shall be as directed by the Appropriate Government: 
+
+Provided that the periodicity of electrical inspection and self-certification shall not exceed five years: 
+
+
+
+[भाग III—खण्‍ड 4] भारत‍का‍राजपत्र‍:‍असाधारण 111 
+
+ Provided further that in respect of the electrical installation belonging to mines, oil-fields and railways, 
+
+such direction shall be issued by the Central Government. 
+
+(3) The periodic inspection and testing of installation of voltage equal to or below the notified voltage belonging 
+
+to the owner or supplier or consumer, as the case may be, shall be carried out by the owner or supplier or 
+
+consumer and shall be self-certified for ensuring observance of safety measures specified under these regulations 
+
+and the owner or supplier or consumer, as the case may be, shall submit the report of self-certification to the 
+
+Electrical Inspector in the Form I or Form II or Form III or Form IV, as the case may be, of Schedule II: 
+
+Provided that the electrical installation so self-certified shall be considered as duly inspected and tested 
+
+only after the report of self-certification is duly received by the office of Electrical Inspector and if not 
+
+acknowledged by the Electrical Inspector within three working days, it shall be deemed to be received: 
+
+Provided further that the owner or supplier or consumer has the option to get his installation inspected 
+
+and tested by the Electrical Inspector of the Appropriate Government. 
+
+(4) Notwithstanding anything contained in sub-regulation (3), every electrical installation covered under section 
+
+54 of the Act including every electrical installation of mines, oil-fields and railways shall be periodically 
+
+inspected and tested by the Electrical Inspector of the Appropriate Government. 
+
+(5)  Where the supplier is directed by the Central Government or the State Government, as the case may be, to 
+
+inspect and test the installation, such supplier shall report on the condition of the installation to the consumer 
+
+concerned in the Form I, Form II, Form III and Form IV as provided in Schedule II and shall submit a copy of 
+
+such report to the Electrical Inspector. 
+
+ (6) The Electrical Inspector may, on receipt of such report, accept the report submitted by the supplier or record 
+
+variations as the circumstances of each case may require and may recommend that the defects may be rectified 
+
+as per report. 
+
+ (7)  In the event of the failure of the owner of any installation to rectify the defects in his installation pointed out 
+
+by the Electrical Inspector in his report and within the time indicated therein, such installation shall be liable to 
+
+be disconnected under the directions of the Electrical Inspector after serving the owner of such installation with 
+
+a notice for a period not less than forty eight hours: 
+
+Provided that the installation shall not be disconnected in case an appeal is made under sub section (2) 
+
+of section 162 of the Act and appellate authority has stayed the orders of disconnection. 
+
+(8)  It shall be the responsibility of the owner of all installations to maintain and operate the installations in a 
+
+condition free from danger and as recommended by the manufacturer or by the relevant standards. 
+
+33. Testing of consumer’s installation. – (1) Upon receipt of an application for a new or additional supply of 
+
+electricity and before commencement of supply or recommencement of supply after the supply has been 
+
+disconnected for a period of six months, the supplier shall either test the installation himself or accept the test 
+
+results submitted by the consumer when same has been duly signed by the licenced electrical contractor: 
+
+Provided that in case of voltage level equal to or below the notified voltage, Chartered Electrical Safety 
+
+Engineer can also test the installation on request of owner. 
+
+(2) The testing and verifications shall be carried out as per relevant standards. 
+
+(3) The testing equipment shall be calibrated by a Government authorised or National Accreditation Board for 
+
+Testing and Calibration Laboratories accredited laboratory at periodical interval as per the periodicity specified 
+
+by them. 
+
+(4)  The supplier shall maintain a record of test results obtained at each supply point to a consumer, as per the 
+
+forms provided in Schedule III. 
+
+(5)  If as a result of such inspection and test, the supplier is satisfied that the installation is likely to be dangerous, 
+
+he shall serve on the applicant a notice in writing requiring him to make such modifications as are necessary to 
+
+render the installation safe and may refuse to connect or reconnect the supply until the required modifications 
+
+have been completed.   
+
+34.  Generating units required to be inspected by Electrical Inspector. – The capacity above which generating 
+
+units including generating units producing electricity from renewable sources of energy shall be required to be 
+
+inspected by the Electrical Inspector before commissioning, shall be as per the notification issued by the 
+
+Appropriate Government in this regard. 
+
+Chapter IV 
+
+General conditions relating to supply and use of electricity 
+
+
+
+112  THE GAZETTE OF INDIA : EXTRAORDINARY    [PART III—SEC.4] 
+
+35.  Precautions against leakage before connection. – (1) The supplier shall not connect its works with the 
+
+apparatus in the premises of any applicant seeking supply unless the supplier is satisfied that at the time of 
+
+making the connection cause a leakage from that installation or apparatus of a magnitude detrimental to safety 
+
+which shall be checked by measuring the installation‟s or apparatus‟ insulation resistance as stipulated in the 
+
+relevant standards. 
+
+(2) If the supplier declines to make a connection under the provisions of sub-regulation (1) the supplier shall 
+
+convey to the applicant the reasons thereof, in writing for so declining. 
+
+36. Leakage on consumer’s premises. – (1) If the Electrical Inspector or the supplier has reasons to believe that 
+
+there is leakage in the system of a consumer which is likely to affect injuriously the use of electricity by the 
+
+consumer or by other persons, or which is likely to cause danger, he may give notice to the consumer in writing 
+
+to inspect and test the consumer‟s installation. 
+
+(2)   If after such notice, the consumer fails to provide access to its installation for inspection and testing, or an 
+
+insulation resistance of the consumer‟s installation is so low as to prevent safe use of electricity, the supplier 
+
+may, and if directed so by the Electrical Inspector shall discontinue the supply of electricity to the installation but 
+
+only after giving to the consumer forty eight hours notice in writing for disconnection of supply and shall not 
+
+recommence the supply until he or the Electrical Inspector is satisfied that the cause of the leakage has been 
+
+removed. 
+
+37. Supply and use of electricity. – (1) The electricity shall not be supplied, transformed, converted, inverted or 
+
+used or continued to be supplied, transformed, converted, inverted or used unless the conditions provided in sub-
+
+regulations (2) to (8) are complied with. 
+
+(2) The following controls of requisite capacity to carry and break the current shall be installed as near as 
+
+possible after the point of commencement of supply so as to be readily accessible and capable of completely 
+
+isolating the supply to the installation, such equipment being in addition to any control switch installed for 
+
+controlling individual circuits or apparatus, namely: – 
+
+Supplied at voltage Control 
+
+Below 11 kV. Switch fuse unit or a circuit breaker by consumers. 
+
+11 kV and above. A circuit breaker by consumers. 
+
+ 
+
+(3) In case of every transformer the following shall be provided, namely: – 
+
+ (i) on primary side of transformer, a linked switch with fuse or gang operated air break switch with fuse or 
+
+circuit breaker of adequate capacity: 
+
+Provided that the linked switch with fuse on the primary side of the transformer may be of such 
+
+capacity as to carry the full load current and to break only the magnetising current of the transformer: 
+
+Provided further that for transformer having capacity of 1000 kVA and above, a circuit breaker shall 
+
+be provided: 
+
+Provided also that the linked switch with fuse or gang operated air break switch with fuse or circuit 
+
+breaker on the primary side of the transformer shall not be required for the unit auxiliary transformer and 
+
+generator transformer; 
+
+(ii) on the secondary side of all transformers a circuit breaker of adequate rating  shall be installed: 
+
+Provided that for supplier‟s transformers of capacity below 1000 kVA, a linked switch with fuse or 
+
+circuit breaker of adequate rating shall be installed on secondary side. 
+
+(4) Except in the case of composite control gear designed as a unit each distinct circuit is to be protected against 
+
+excess energy by means of a suitable fuse link or a circuit breaker of adequate breaking capacity, suitably located 
+
+and so constructed as to prevent danger from overheating, arcing or scattering of hot metal when it comes into 
+
+operation and to permit for ready renewal of the fuse link without danger. 
+
+(5)  The supply of electricity to each motor or a group of motors or other apparatus meant for operating one 
+
+particular machine shall be controlled by a suitable linked switch or a circuit breaker or an emergency tripping 
+
+device with manual  reset of requisite capacity placed in such a position as to be adjacent to the motor or a group 
+
+of motors or other apparatus readily accessible to and  easily operated by the person incharge and so connected 
+
+in the circuit that by its means all supply of electricity can be cut off from the motor or group of motors or 
+
+apparatus from any regulating switch, resistance of other device associated therewith. 
+
+(6) All insulating materials shall be as per their applicaton and their mechanical strength shall be sufficient for 
+
+
+
+[भाग III—खण्‍ड 4] भारत‍का‍राजपत्र‍:‍असाधारण 113 
+
+the purpose so as to maintain adequately their insulating property under all working conditions in respect of 
+
+temperature, moisture, salinity and pollution. 
+
+(7)  Adequate precautions shall be taken to ensure that no live parts are exposed as to cause danger. 
+
+(8)  Every consumer shall use all reasonable means to ensure that where electricity is supplied by the supplier, no 
+
+person other than the supplier shall interfere with service lines and apparatus placed by the supplier on the 
+
+premises of the consumer. 
+
+38.  Provisions for supply and use of electricity in multi-storeyed building more than fifteen metre in height. – 
+
+(1) The connected load and voltage of supply above which inspection is to be carried out by an Electrical 
+
+Inspector for a multi-storeyed building of more than fifteen metre height shall be notified by the Appropriate 
+
+Government. 
+
+(2) Before making an application for commencement of supply or recommencement of supply after an 
+
+installation has been disconnected for a period of six months or more, the owner or occupier of a multi-storeyed 
+
+building shall give not less than thirty days notice in writing to the Electrical Inspector specifying therein the 
+
+particulars of installation and the supply of electricity shall not be commenced or recommenced within this 
+
+period, without the  approval in writing of the Electrical Inspector. 
+
+(3) The following safety measures shall be provided  in the multi-storeyed buildings of more than fifteen metre 
+
+height and other premises such as airports, hospitals, hotels, places of entertainment, places of worship, cultural 
+
+centers, stadium, academic buildings, test labs, industrial installations, installation with explosive or flammable 
+
+material, railway or metro stations and other public buildings, namely: – 
+
+(i) the supplier or owner of the installation shall provide at the point of commencement of supply a 
+
+suitable isolating device with cut-out or breaker to operate on all phases except neutral in the three-phase, 
+
+four-wire circuit and fixed in a conspicuous position at not more than 1.70 metre above the ground so as to 
+
+completely isolate the supply to the building in case of emergency; 
+
+(ii) the owner or occupier of a multi-storeyed building shall ensure that electrical installations and works 
+
+inside the building are carried out and maintained in such a manner as to prevent danger due to shock and fire 
+
+hazards, and the installation is carried out as per the relevant standards; 
+
+(iii) no other service pipes and cables shall be taken through the ducts provided for laying of power cables 
+
+and all ducts provided for power cables and other services shall be provided with fire barrier at each floor 
+
+crossing; 
+
+(iv) the Fire Retardant Low Smoke and Low Halogen power cables shall be used in building of more than 
+
+fifteen metre height as per relevant standards: 
+
+Provided that Halogen Free Flame Retardant power cables as per the relevant standards shall be used 
+
+in airports, hospitals and hotels irrespective of height; 
+
+(v) distribution of electricity to the floors shall be done using bus bar trunking system; 
+
+(vi) lightning protection of the building shall be as per the relevant standards; 
+
+(vii) verification of electrical wiring of the building shall be carried out as per the relevant standards; and 
+
+(viii) electricity meter shall not be installed in the passage of staircase. 
+
+39. Conditions applicable to installations of voltage exceeding 250 Volts. –  The following conditions shall be 
+
+complied with where electricity of voltage above 250 V is supplied, converted, transformed or used, namely: – 
+
+(i)  all conductors, other than those of overhead lines, shall be completely enclosed in mechanically strong 
+
+metal casing or metallic covering which is electrically and mechanically continuous and adequately protected 
+
+against mechanical damage unless the said conductors are accessible only to a designated person or are installed 
+
+and protected so as to prevent danger: 
+
+Provided that non-metallic conduits conforming to the relevant standards may be used for installations of 
+
+voltage not exceeding 650 V; 
+
+(ii)  all metal works, enclosing, supporting or associated with the installation, other than that designed to serve 
+
+as a conductor shall be connected with an earthing system as per relevant standards and the provisions of 
+
+regulation 43;  
+
+(iii) every switch board shall comply with the following, namely: –  
+
+(a)  a clear space of not less than one metre in width shall be provided in front of the switchboard; 
+
+(b)  if there are any attachments or bare connections at the back of the switchboard, the space, if any, 
+
+
+
+114  THE GAZETTE OF INDIA : EXTRAORDINARY    [PART III—SEC.4] 
+
+behind the switchboard shall be either less than twenty centimetre or more than seventy five 
+
+centimetre in width, measured from the farthest protruding part of any attachment or conductor; and 
+
+(c)  if the space behind the switchboard exceeds seventy five centimetre in width, there shall be a 
+
+passage way from either end of the switchboard, clear to a height of 1.8 metre; 
+
+(iv) in case of installations provided in premises where inflammable materials including gases and chemicals 
+
+are produced, handled or stored, the electrical installations, equipment and apparatus shall comply with the 
+
+requirements of flame proof, dust tight, totally enclosed or any other suitable type of electrical fittings depending 
+
+upon the hazardous zones as per the relevant standards; 
+
+(v)  where an application has been made to a supplier for supply of electricity to any installation, the supplier 
+
+shall not commence the supply or where the supply has been discontinued for a period of six months or more, 
+
+recommence the supply unless the consumer has complied with the relevant provisions in these regulations;  
+
+(vi) where a supplier proposes to supply or use electricity at or to recommence supply of voltage exceeding 250 
+
+V but not exceeding 650 V after it has been discontinued for a period of six months, he shall, before connecting 
+
+or reconnecting the supply, give notice in writing of such intention to the Electrical Inspector; and 
+
+(vii)  if at any time after connecting the supply, the supplier is satisfied that any provision of these regulations 
+
+have not been complied with, the supplier shall give notice of the same in writing to the consumer and the 
+
+Electrical Inspector, specifying the defects and to rectify such defects in a reasonable time: 
+
+Provided that if the consumer fails to rectify such defects the supplier may discontinue the supply 
+
+after giving the consumer a reasonable opportunity of being heard and recording reasons in writing and the 
+
+supply shall be discontinued only on written orders of an officer duly notified by the supplier in this behalf and 
+
+shall be restored with all possible speed after such defects are rectified by the consumer to the satisfaction of the 
+
+supplier. 
+
+40.  Appeal to Electrical Inspector in regard to defects. –  (1) If any applicant for a supply or a consumer is 
+
+aggrieved by the action of the supplier in declining to commence, to continue or to recommence the supply of 
+
+electricity to his premises on the grounds that the installation is defective or is likely to be dangerous, he may 
+
+appeal to the Electrical Inspector to test the installation and the supplier shall not, if the Electrical Inspector 
+
+intimates that the installation is free from the defect or danger complained of, refuse supply to the consumer on 
+
+the grounds aforesaid, and shall, within twenty four hours after the receipt of such intimation from the Electrical 
+
+Inspector, commence, continue or recommence the supply of electricity. 
+
+(2)  Any test for which application has been made under sub-regulation (1), shall be carried out within seven 
+
+days after the receipt of such application. 
+
+41. Precautions against failure of supply and notice of failures. – (1) The layout of the electric supply lines of the 
+
+supplier for the supply of electricity throughout his area of supply shall under normal working conditions be 
+
+sectionalised and so arranged, and provided with switchgear or circuit-breakers, so located, as to restrict within 
+
+reasonable limits the extent of the portion of the system affected by any failure of supply. 
+
+(2) The supplier shall take all reasonable precautions to avoid any accidental interruptions of supply, and also to 
+
+avoid danger to the public or to any employee or designated person when engaged on any operation during and 
+
+in connection with the installation, extension, replacement, repair and maintenance of any works. 
+
+(3) The supplier shall send to the Electrical Inspector a notice of failure of supply of such kind as the Electrical 
+
+Inspector may from time to time require to be notified to him, and such notice shall be sent by the earliest mode 
+
+of communication after the failure occurs or after the failure becomes known to the supplier and shall be in the 
+
+Form given in Schedule  IV. 
+
+(4)  For the purpose of testing or for any other purpose connected with the efficient working of the supplier‟s 
+
+installations, the supply of electricity may be discontinued by the supplier for such period as may be necessary, 
+
+subject to not less than twenty four hours notice being given by the supplier to all consumers likely to be 
+
+affected by such discontinuance: 
+
+Provided that no such notice shall be given in cases of emergency. 
+
+Chapter V 
+
+Safety provisions for electrical installations and apparatus of voltage not  exceeding 650 V 
+
+42. Test of insulation resistance. – Where any electric supply line for use at voltages not exceeding 650 V has been 
+
+disconnected from a system for the purpose of addition, alteration or repair, such electric supply line shall not be 
+
+reconnected to the system until the supplier or the owner has carried out the test.  
+
+43. Connection with earth. – The following conditions shall apply to the connection with earth of systems at 
+
+
+
+[भाग III—खण्‍ड 4] भारत‍का‍राजपत्र‍:‍असाधारण 115 
+
+voltage exceeding  50 V but not exceeding 650 V, namely: – 
+
+(i) neutral conductor of a three phase, four-wire system and the middle conductor of a two-phase, three-wire 
+
+system shall be earthed as per the relevant standards; 
+
+(ii) neutral conductor shall also be earthed at one or more points along the distribution system or service line in 
+
+addition to any connection with earth which shall be at the consumer‟s premises;  
+
+(iii) in the case of a system comprising electric supply lines having concentric cables, the external conductor or 
+
+armour of such cables shall be earthed by two separate and distinct connections with earthing system; 
+
+(iv) in a direct current system, earthing and safety measures shall be as per the relevant standards; 
+
+(v) every building shall have protective equipotential bonding by interconnecting the exposed and extraneous 
+
+conductive parts as per the relevant standards; 
+
+(vi) the alternating current systems which are connected with the earth as provided in this regulation shall be 
+
+electrically interconnected: 
+
+ Provided that each connection with the earth is bonded to the metal sheathing and metallic armouring, if 
+
+any, of the electric supply lines; 
+
+(vii) the frame of every generator, stationary motor, portable motor, and the metallic parts, not intended as 
+
+conductors, all transformers and any other apparatus used for regulating or controlling electricity, and all 
+
+electricity consuming apparatus, of voltage exceeding 250 V but not exceeding 650 V shall be earthed by two 
+
+separate and distinct connections with earth by the owner as specified in the relevant standards; 
+
+(viii) all metal casing or metallic coverings containing or protecting any electric supply line or apparatus shall be 
+
+connected with the earth and shall be so joined and connected across all junction boxes and other openings as to 
+
+provide good mechanical and electrical connection throughout the length: 
+
+ Provided that the conditions mentioned in this regulation shall not apply, where the supply voltage does not 
+
+exceed 250 V and the apparatus consists of wall tubes or brackets, electroliers, switches, ceiling fans or other 
+
+fittings, other than portable hand lamps and portable and transportable apparatus, unless provided with the earth 
+
+terminal and to class-II apparatus and appliances of the relevant standards: 
+
+ Provided further that where the supply voltage is not exceeding 250 V and where the installations are either 
+
+new or renovated, all plug sockets shall be of the three pin type, and the third pin shall be permanently and 
+
+effectively earthed; 
+
+(ix) All earthing systems shall, –  
+
+(a) consist of equipotential bonding conductors capable of carrying the prospective earth fault current 
+
+without exceeding the allowable temperature limits  as per relevant standards in order to maintain all non-
+
+current carrying metal works reasonably at earth potential and to avoid dangerous contact potentials being 
+
+developed on such metal works; 
+
+(b) have earth fault loop impedance sufficiently low to permit adequate fault current for the operation of 
+
+protective device within the time stipulated in the relevant standards; and 
+
+(c) be mechanically strong, withstand corrosion and retain electrical continuity during the life of the 
+
+installation and all earthing systems shall be tested to ensure effective earth bonding as per the relevant 
+
+standards, before the electric supply lines or apparatus are energised; 
+
+(x) all earthing systems belonging to the supplier shall in addition, be tested for resistance on dry day during 
+
+the dry season at least once in a year; 
+
+(xi) earth fault loop impedance shall be tested to ensure the automatic operation of the protective device and a 
+
+record of every earth test made and the result thereof shall be kept by the supplier for a period of not less than 
+
+two years after the day  of testing and shall be available to the Electrical Inspector when required; 
+
+(xii) earth fault loop impedance of each circuit shall be limited to a value determined by the type and current 
+
+rating of the protective device used such that, on the occurrence of an earth fault, disconnection of the supply 
+
+shall occur before the prospective touch voltage reaches a harmful value; and 
+
+(xiii)  the neutral point of every generator and transformer shall be earthed by connecting it to the earthing 
+
+system not by less than two separate and distinct connections. 
+
+44.   Residual Current Device. – The use of electricity to electrical installation, shall be controlled by a residual 
+
+current device to disconnect the supply having rated residual current and duration as per the relevant standards: 
+
+Provided that in domestic installation, residual current device having residual operating current not 
+
+
+
+116  THE GAZETTE OF INDIA : EXTRAORDINARY    [PART III—SEC.4] 
+
+exceeding 30 milliampere shall be used: 
+
+Provided further that such protective device shall not be required for supply lines having protective 
+
+devices which are effectively bonded to the neutral of supply transformers and conforming to regulation 76.  
+
+Chapter VI 
+
+Safety provisions for electrical installations and apparatus of voltage exceeding 650 V  
+
+45.  Approval by the Electrical Inspector and self-certification. – (1) (a) Every electrical installation of notified 
+
+voltage and below shall be inspected, tested and self-certified by the owner or supplier or consumer, as the case 
+
+may be, of the installation before commencement of supply or recommencement after shutdown for six months 
+
+or more for ensuring observance of safety measures specified under these regulations and such owner or supplier 
+
+or consumer, as the case may be, shall submit the report of self-certification to the Electrical Inspector in the 
+
+forms as provided under Schedule II of these regulations: 
+
+Provided that the self-certified electrical installation shall be considered fit for the commencement of 
+
+supply or recommencement after shutdown for six months only after the report of self-certification is duly 
+
+received by the office of Electrical Inspector and if not acknowledged by the Electrical Inspector within three 
+
+working days, it shall be deemed to be received: 
+
+Provided further that the owner or supplier or consumer, as the case may be, has the option to get his 
+
+installation inspected and tested by the Electrical Inspector of the Appropriate Government;  
+
+(b) Notwithstanding anything contained in clause (a), every electrical installation covered under section 54 of the 
+
+Act including every electrical installation of railways shall be inspected and tested by the Electrical Inspector of 
+
+the Appropriate Government as specified in sub-regulation (3). 
+
+(2) The voltage above which inspection and testing of electrical installations including installations of supplier or 
+
+consumer to be carried out by the Electrical Inspector, shall be notified by the Appropriate Government;  
+
+(3)  Every electrical installation of voltage above the notified voltage and all the apparatus of the generating 
+
+units above the capacity specified under regulation 34, shall be inspected and tested by the Electrical Inspector 
+
+before commencement of supply or recommencement after shutdown for six months or more for ensuring 
+
+observance of safety measures specified under these regulations. 
+
+(4)  Before making an application to the Electrical Inspector for permission to commence or recommence supply 
+
+in installations above the notified voltage  after an installation has been disconnected for six months or more, the 
+
+supplier shall ensure that electric supply lines or apparatus of more than notified voltage belonging to him are 
+
+placed in position, properly joined, and duly completed and examined, and the supply of electricity shall not be 
+
+commenced by the supplier for installations of voltage needing inspection under these regulations unless the 
+
+provisions of regulations 14 to 31, regulations 35 to 37, regulations 46 to 53 and regulations 57 to 80 have been 
+
+complied with and the approval in writing of the Electrical Inspector has been obtained by him: 
+
+Provided that the supplier may energise the aforesaid electric supply lines or apparatus for the purpose 
+
+of tests specified in regulation 48.  
+
+(5) The owner of any installations of voltage above the notified voltage shall, before making application to the 
+
+Electrical Inspector for approval of his installation or additions thereto, test every circuit or additions thereto, 
+
+other than an overhead line, and satisfy himself that they withstand the application of the testing voltage set out 
+
+in regulation 48 and shall duly record the results of such tests and submit them to the Electrical Inspector: 
+
+Provided that the Electrical Inspector may direct such owner to carry out such tests, as he deems 
+
+necessary or accept the certified tests of the manufacturer in respect of any particular apparatus in place of the 
+
+tests required by this regulation. 
+
+(6)  The owner of any installation who makes any addition or alteration to his installation shall not connect to the 
+
+supply his apparatus or electric supply lines, comprising the said alterations or additions, unless and until such 
+
+alteration or addition has been approved in writing by the Electrical Inspector or self-certified by the owner of 
+
+the installation, as the case may be. 
+
+(7) In case of installations of mines and oil-fields, the electrical installations of voltage 650 V and above shall 
+
+not be connected to supply, unless and until such installation work including alterations or additions or 
+
+recommencement after shutdown for six months are approved in writing by the Electrical Inspector of Mines: 
+
+Provided that the electrical installations of voltage below 650 V in mines and oil-fields are to be self-
+
+certified by the owner or agent or manager of the mine before commencement of supply or recommencement 
+
+after shutdown for six months or more in the manner specified in sub-regulation (1). 
+
+46.   Use of electricity at voltage exceeding 650 V. – (1) The Electrical Inspector where the supply voltage exceeds 
+
+
+
+[भाग III—खण्‍ड 4] भारत‍का‍राजपत्र‍:‍असाधारण 117 
+
+the notified voltage shall not authorise the supplier to commence supply or recommence the supply, where the 
+
+supply has been discontinued for a period of six months or more, or the supplier, where the supply voltage is 
+
+equal to or below the notified voltage but exceeds 650 V, shall not commence supply or recommence the supply 
+
+where supply has been discontinued for a period of six months or more, to any consumer unless, – 
+
+(a)  all conductors and apparatus situated on the premises of the consumer are so placed as to be 
+
+inaccessible except to the designated person;  
+
+(b)  the consumer has provided and agreed to maintain a separate building or a locked weather proof and 
+
+fire proof enclosure of agreed design and location, to which the supplier at all times shall have access for 
+
+the purpose of housing his apparatus and metering equipment, or where the provision for a separate 
+
+building or enclosure is impracticable, the consumer has segregated the aforesaid apparatus of the 
+
+supplier from any other part of his own apparatus: 
+
+  Provided that the segregation shall be made by the fire walls, if the Electrical Inspector 
+
+considers it to be necessary: 
+
+  Provided further that in the case of an outdoor installation the consumer shall suitably 
+
+segregate the aforesaid apparatus belonging to the supplier from his own; 
+
+(c)  all pole type substations are constructed and maintained in accordance with regulation 52. 
+
+(2) Where electricity at voltage exceeding 650 V is supplied, converted, transformed or used, the owner shall, – 
+
+(i) maintain safety clearances for electrical apparatus as per relevant standards specification so that 
+
+sufficient space is available for easy operation and maintenance without any hazard to the operating and 
+
+maintenance personnel working near the equipment and for ensuring adequate ventilation: 
+
+   Provided that in case of mines, the safety clearances for electrical apparatus to be as per relevant 
+
+mining regulations; 
+
+(ii) not allow any encroachment below such installation: 
+
+  Provided that where the Electrical Inspector comes across any such encroachment, he shall direct 
+
+the owner to remove such encroachments; 
+
+(iii) maintain minimum safety working clearances specified in Schedule V for the bare conductors or 
+
+live parts of any apparatus in outdoor substations excluding overhead lines of installations of voltage 
+
+exceeding 650 V; 
+
+(iv) ensure that the live parts of all apparatus within the reach from any position in which a person may 
+
+require to be, are suitably protected to prevent danger; 
+
+(v) ensure that where the transformer is used, suitable provision shall be made, either by connecting 
+
+with earth, a point of the circuit at the lower voltage or otherwise, to guard against danger by reason of the 
+
+said circuit becoming accidentally charged above its normal voltage by leakage from or contact with the 
+
+circuit at the higher voltage; 
+
+(vi) not install a substation or a switching station with apparatus having more than 2000 litre of oil in the 
+
+basement where proper oil draining arrangement cannot be provided; 
+
+(vii) undertake the following measures, where a substation or a switching station with oil-filled 
+
+apparatus, such as transformer, static condenser, switchgear or oil circuit breaker having more than 2000 
+
+litre of oil is installed, whether indoor or outdoors,- 
+
+(a) the separation wall or fire barrier walls of thickness and dimensions as specified in the relevant 
+
+standards shall be provided between the apparatuses and between the apparatus and adjacent 
+
+building if building wall adjacent to the apparatuses is not rated for four hours fire withstand rating;  
+
+(b) provisions shall be made for suitable oil soakpit and where use of more than 9000 litre of oil in 
+
+any one oil tank, receptacle or chamber is involved, provision shall be made for the draining away or 
+
+removal of any oil which may leak or escape from the tank, receptacle or chamber containing the 
+
+same, and special precautions shall be taken to prevent the spread of any fire resulting from the 
+
+ignition of the oil from any cause and adequate provision shall be made for extinguishing any fire 
+
+which may occur;   
+
+(c) spare oil shall not be stored in the vicinity of any oil filled equipment in any such substation or 
+
+switching station; and 
+
+(d) all the transformers and switchgears shall be maintained in accordance with the maintenance 
+
+schedules prepared in accordance with the relevant standards;  
+
+
+
+118  THE GAZETTE OF INDIA : EXTRAORDINARY    [PART III—SEC.4] 
+
+(viii) without prejudice to the above measures, undertake adequate fire detection and protection 
+
+arrangement for quenching the fire of the apparatus;  
+
+(ix) ensure that every transformer of 10 MVA or reactor of 10 MVAR and above rating shall  be 
+
+provided with automatic fire fighting system as per relevant standards;  
+
+(x) undertake the following measures, where it is necessary to locate the substation, or switching station 
+
+in the basement, namely: – 
+
+(a) the transformer room be in the first basement at the periphery; 
+
+(b) the direct access to the transformer room be provided from outside and the surrounding walls 
+
+of four hours fire withstand rating be provided as per relevant standards; 
+
+(c) the entrances to the transformer room be provided with fire resistant doors of two hour fire 
+
+rating and the door shall always be kept closed and a notice of this effect be affixed on outer side of 
+
+the door; 
+
+(d) a curb  of a suitable height be provided at the entrance in order to prevent the flow of oil from a 
+
+ruptured transformer into other parts of the basement; 
+
+(e) the cables to primary side and secondary side have sealing at all floors and wall opening of 
+
+atleast two hours fire withstand rating; and 
+
+(f) Fire Retardant Low Smoke Low Halogen cable as per relevant standards be used;   
+
+(xi) ensure that oil filled transformers installed indoors in other than residential or commercial buildings 
+
+are placed on the ground floor or not below the first basement; 
+
+(xii) ensure that only dry type transformer shall be used inside the residential and commercial buildings; 
+
+(xiii) ensure that cable trenches inside the substations and switching stations containing cables are filled 
+
+with sand, pebbles or similar non-inflammable materials or completely covered with non-inflammable 
+
+slabs; and 
+
+(xiv) ensure that unless the conditions are such that all the conductors and apparatus may be made dead at 
+
+the same time for the purpose of cleaning or for other work, the said conductors and apparatus shall be so 
+
+arranged that these may be made dead in sections, and that work on any such section may be carried on by 
+
+the person designated or appointed or engaged or permited under these regulations without danger. 
+
+(3) The minimum clearances specified in Schedule VI shall be maintained for bare conductors or live parts of 
+
+any high voltage direct current apparatus in outdoor substations, excluding high voltage direct current 
+
+overhead lines. 
+
+(4) There shall not be tapping of another transmission line from the main line for 66 kV and above class of 
+
+lines: 
+
+Provided that during natural calamities, tapping may be allowed to  ensure emergency power supply 
+
+to affected areas till normalcy is restored. 
+
+47. Inter-locks and protection for use of  electricity at voltage exceeding 650 V. – (1)  The owner shall ensure 
+
+the following, namely: – 
+
+(i)  isolators and the controlling circuit breakers shall be inter-locked so that the isolators cannot be 
+
+operated unless the corresponding breaker is in open position; 
+
+(ii)  isolators and the corresponding earthing switches shall be inter-locked so that no earthing switch can 
+
+be closed unless and until the corresponding isolator is in open position; 
+
+(iii)  where two or more supplies are not intended to be operated in parallel, the respective circuit breakers 
+
+or linked switches controlling the supplies shall be inter-locked to prevent possibility of any inadvertent 
+
+paralleling or backfeed; 
+
+(iv)  when two or more transformers are operated in parallel, the system shall be so arranged as to trip the 
+
+secondary breaker of the transformer in case the primary breaker of that transformer trips; 
+
+(v)  all gates or doors which provide access to live parts of an installation shall be inter-locked in such a 
+
+way that these cannot be opened unless the live parts are made dead and proper discharging and earthing of 
+
+these parts shall be ensured before any person comes in close proximity of such parts; and  
+
+(vi)  where two or more generators operate in parallel and neutral switching is adopted, inter-lock shall be 
+
+provided to ensure that the generator breaker cannot be closed unless one of the neutrals is connected to the 
+
+earthing system. 
+
+
+
+[भाग III—खण्‍ड 4] भारत‍का‍राजपत्र‍:‍असाधारण 119 
+
+(2) The following protection shall be provided in all systems and circuits to automatically disconnect the 
+
+supply under abnormal conditions, namely: – 
+
+(i) over current protection to disconnect the supply automatically if the rated current of the equipment, 
+
+cable or supply line is exceeded for a time which the equipment, cable or supply line is not designed to 
+
+withstand;  
+
+(ii) earth fault or earth leakage protection to disconnect the supply automatically, if the earth fault current 
+
+exceeds the limit of current for keeping the contact potential within the reasonable values; 
+
+(iii) buchholz relay, pressure relief device and winding and oil temperature protection with alarm and trip 
+
+contacts shall be provided on all transformers of ratings 1000 kVA and above;   
+
+(iv) transformers of capacity 10 MVA and above shall be protected against incipient faults by differential 
+
+protection;  
+
+(v) all generators with rating of 100 kVA and above shall be protected against earth fault or leakage; 
+
+(vi) all generators of rating 1000 kVA and above shall be protected against faults within the generator 
+
+winding using restricted earth fault protection or differential protection or by both; 
+
+(vii) high speed bus bar differential protection along with local breaker back up protection shall be 
+
+commissioned and shall always be available at all 132 kV and above voltage substations and switching 
+
+stations and generating stations connected with the grid: 
+
+  Provided that in respect of existing 132 kV substations and switching stations having more than one 
+
+incoming feeders, the high speed bus bar differential protection along with local breaker back up protection, 
+
+shall be commissioned and shall always be available; and 
+
+(viii) in addition to above, all electrical protection system for generating stations, substations and 
+
+transmission lines shall be as per the regulations notified by the Authority under clause (e) of sub-section 
+
+(2) of section 177 of the Act.    
+
+48. Testing, Operation and Maintenance. – (1) Before the approval is accorded by the Electrical Inspector under 
+
+regulation 45, the manufacturer‟s test certificates shall, if required, be produced for all the type, acceptance and 
+
+routine tests as required under the relevant standards. 
+
+(2) No new  apparatus, cable or supply line of voltage exceeding 650 V shall be commissioned unless such 
+
+apparatus, cable or supply line are subjected to site tests as per relevant standards. 
+
+(3) No apparatus, cable or supply line of voltage exceeding 650 V which has been kept disconnected for a period 
+
+of six months or more from the system for alterations or repair, shall be connected to the system until such 
+
+apparatus, cable or supply line are subjected to the site tests as per relevant standards. 
+
+(4) Notwithstanding the provisions of this regulation,  the Electrical Inspector may require certain  tests to be 
+
+carried out before or after charging the installations. 
+
+(5) All apparatus, cables and supply lines shall be maintained in healthy conditions and tests shall be carried out 
+
+periodically as per the relevant standards. 
+
+(6) Records of all tests, trippings, maintenance works and repairs of all  apparatus, cables and supply lines shall 
+
+be duly kept in such a way that these records can be compared with the past records. 
+
+(7) It shall be the responsibility of the owner of all installations of voltage exceeding 650 V to maintain and 
+
+operate the installations in a condition free from danger and as recommended by the manufacturer or by the 
+
+relevant standards. 
+
+(8) Failures of any 220 kV and above voltage level transformer, reactor and transmission line towers shall be 
+
+reported by the owner of electrical installation, within forty eight hours of the occurrence of the failure, to the 
+
+Authority and the reasons for failure and measures to be taken to avoid recurrence of failure shall be sent to the 
+
+Authority within one month of the occurrence in the forms provided in Schedule VII: 
+
+Provided that in case of mines and oil-fields, the failure of 10 MVA or above transformers shall be 
+
+reported to Electrical Inspector of mines. 
+
+49. Precautions to be taken against excess leakage in case of metal sheathed electric supply lines. – The 
+
+following precautions shall be taken in case of electric supply lines other than overhead lines, for use at voltage 
+
+exceeding 650 V, namely: – 
+
+(i) the conductors of the cable except the cable with thermoplastic or cross linked polyethylene, insulation 
+
+without any metallic screen or armour shall be enclosed in metal sheathing which shall be electrically continuous 
+
+and connected with earth, and the conductivity of the metal sheathing shall be maintained and reasonable 
+
+
+
+120  THE GAZETTE OF INDIA : EXTRAORDINARY    [PART III—SEC.4] 
+
+precautions shall be taken where necessary to avoid corrosion of the sheathing; 
+
+(ii) the resistance of the earth connection with metallic sheath shall be kept low enough to permit the controlling 
+
+circuit breaker or cut-out to operate in the event of any failure of insulation between the metallic sheath and the 
+
+conductor. 
+
+Explanation. – For the purposes of this regulation; 
+
+(a)  in the case of thermoplastic insulated and sheathed cables with metallic armour, the metallic wire or 
+
+tape armour shall be considered as metal sheathing; and 
+
+(b)  where an electric supply line as aforesaid has concentric cables and the external conductor is insulated 
+
+from an outer metal sheathing and connected with earth, the external conductor may be regarded as the 
+
+metal sheathing for the purposes of this regulation provided that the foregoing provisions as to conductivity 
+
+are complied with. 
+
+50. Connection with earth for apparatus exceeding 650 V. – (1)  The entire switchyard or  substation equipment 
+
+and buildings including all non-current carrying metal parts associated with an installation shall be effectively 
+
+earthed to an earthing system or mat which shall, – 
+
+(i) limit the touch and step potential to tolerable values as per relevant standards; 
+
+(ii) limit the earth potential rise to tolerable values as per relevant standards, so as to prevent danger due to 
+
+transfer of potential through ground,  earth wires, cable sheath, fences, pipe lines or other such equipment; 
+
+and 
+
+(iii) maintain the resistance of the earth connection to such a value as to make operation of the protective 
+
+device effective. 
+
+(2)  In the case of star connected system with earthed neutrals or delta connected system with earthed artificial 
+
+neutral point,- 
+
+(i)  the neutral point of every generator and transformer shall be earthed by connecting it to the earthing 
+
+system not by less than two separate and distinct connections: 
+
+Provided that the neutral point of a generator may be connected to the earthing system through an 
+
+impedance to limit the fault current: 
+
+Provided further that in the case of multi-machine systems, neutral switching may be resorted to, for 
+
+limiting the injurious effect of harmonic current circulation in the system;  
+
+(ii) the generator or transformer neutral shall be earthed through a suitable impedance where an appreciable 
+
+harmonic current flowing in the neutral connection causes interference with the communication circuits; 
+
+and 
+
+(iii) in case of the delta connected system, the neutral point shall be obtained by the insertion of a earthing 
+
+transformer  and  current  

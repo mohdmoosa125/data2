@@ -1,0 +1,812 @@
+
+zt 
+
+(TO BE PUBLISHED IN PART IV OF THE DELHI GAZETTE EXTRAORDINARY) 
+GOVERNMENT OF NATIONAL CAPITAL TERRITORY OF DELHI 
+
+FINANCE (REVENUE-I) DEPARTMENT 
+DELHI SACHIVALAYA, I. P. ESTATE: NEW DELHI-110002 
+
+No.F.3(27)/Fin.(Rev-1)/2013-14/dsV1/,9 2 Dated the OFOY 2014 
+
+NOTIFICATION 
+
+No.F.3(27)/Fin.(Rev-I)/2013-14/ .- In exercise of the powers conferred by sub- 
+section 3 and 4 of section 13 of the Central Sales Tax Act, 1956 (Act No. 74 of 1956), and all 
+other powers enabling it in this behalf, the Lt. Governor of the National Capital Territory of 
+Delhi, hereby, makes the following rules further to amend the Central Sales Tax (Delhi) 
+Rules, 2005, namely: 
+
+1. Short title and commencement.- (1) These rules may be called the Central Sales Tax 
+(Delhi) [Amendment] Rules, 2014. 
+
+(2) They shall come into force on the date of their publication in the Delhi Gazette. 
+
+2. Amendment of rule 4.- In the said rules, rule 4, shall be substituted, namely - 
+
+“(1) In addition to the returns required under rule 3, every dealer shall also furnish to 
+the Commissioner, a Reconciliation Return for a year in Form 9 relating to receipt of 
+declarations / certificates (hereinafter referred to as ‘statutory forms’) within a period of six 
+months from the eud uf the year tv which it relates. The return shall be tiled electronically; 
+
+PROVIDED that the return can be tiled for a quarter or more than one quarter of the 
+year, any time during the year but not later than the limitation period specified in sub-rule(1): 
+
+PROVIDED ALSO that provisions of sub-rule (5) of rule 5, clause (a) of sub rule (5) 
+ofiule 7, sub-rule(2) of rule 9, rule 6A and mule 4B shall not apply in so far as periodicity of 
+filing of reconciliation return and furnishing of declaration(s) / certificate(s) is concerned.” 
+
+(2) The statutory forms received in original, in lieu of concessional sale or stock transfer 
+shall be retained by the dealer with him. The Commissioner may direct the dealer to furnish 
+such forms as and when required by him during a period of seven years from the end of the 
+year to which the forms relate. 
+
+(3) The return in Form 9, may be revised by the end of the financial year next to which it 
+relates: 
+
+PROVIDED that the Commissioner may extend the period of revision by three 
+months after end of the limitation period of revision. 
+
+PROVIDED FURTHER that notwithstanding anything contained in these rules or the 
+DVAT Rules, 2005, no further extension in the time period for such revision shall be 
+permissible. 
+
+Explanation - The word ‘year’ and ‘quarter’ for the purposes of these miles have the same 
+meaning as defined in Delhi Value added Tax Act, 2004 and rules framed there under.” 
+
+Page | of 10
+
+
+
+3. Insertion of rule 10A .- In the said rules, after rule 10, the following shall be inserted, 
+namely :- 
+
+“10A Amendment and Cancellation of Registration Certificate:- The application 
+for cancellation of registration can be filed in Form 10 and application for amendment 
+of the registration can be filed in Form 11. The applications shall be processed in the 
+manner specified under the Delhi Value Added Tax Act, 2004 and rules framed there 
+under. 
+
+4. Amendment in CST Form-1.- In the said rules, in forms appended thereto, in CST 
+Form -1.- 
+
+(i) The block R10 and R11 shall be omitted. 
+
+(11) Block ‘R12 verification’ is renumbered as block ‘R10 verification’. 
+
+5. Insertion of Form-9, Form-10, Form-11.- In the said rules, in forms appended 
+thereto, Form, 9, 10, and 11 shall be inserted, namely:- 
+
+“Department of Trade and Taxes 
+Government of NCT of Delhi 
+
+  
+
+Ward No. - 
+
+Form 9 
+[See Rule 4] Original/Revised 
+
+The Central Sales Tax (Delhi) Rules, 2005 If revised — 
+Reconciliation Return for Inter-State Sales / Stock Transfer etc. (i) Date of filing original return - 
+
+(ii) Ack, Receipt No. - 
+
+(iii) Reason for revision -       
+
+(Note - Please read instructions at the end carefully before filing up the form) 
+
+RI — Year and Tax Period(s): Year - 
+
+Tax Period | Fro To 
+
+(s) m 
+
+  
+
+R2 - Identification 
+
+R2.1 TIN 
+
+R2.2 Full Name of 
+
+Dealer 
+
+R2.3 Address 
+
+R2.4 Mobile No. 
+
+  
+
+Page 2 of 10
+
+
+
+‘ R3 — Receipt and Pendency of declarations / certificates (C/C+E-I/C+E-I/E-I/E- 
+I/F/H/I/J Forms) 
+
+(Turnover in Rs.) 
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+                        
+      
+  
+
+  
+
+  
+
+  
+
+  
+
+              
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+Sr | Tax Type of | Turnover | Value | Value | Excess | Turnover | Tax rate | Tax Tax 
+No | Period/| form of sale of of value of | for under liability already 
+
+Quarter} against /stock goods | forms | forms, | which DVAT (8*9/100) | paid 
+which transfer return | , as if any forms Act 
+
+sale / made ed menti not yet (0,2% 
+stock against oned received | for E- 
+
+transfer | the form in the (4-5-6-7) | I/II) 
+
+effected | (As per forms (%) 
+
+latest recei 
+
+return) ved 
+
+1 2 3 4 5 6 7 8 9 10 11 
+
+Total 
+
+E-I 0 
+(Recd) 
+
+E-II 0 
+(Recd) 
+
+E-I &C 0 
+(Not 
+
+Recd) 
+
+E-II and 0 
+C (Not 
+
+Recd) 
+
+E-I Not 2 
+Recd, C 
+
+recd 
+
+E-II Not 2 
+Recd, C 
+
+recd 
+
+Total 
+
+tax 
+
+R4 — Liabilities 
+
+(Amount in Rs.) 
+Sr. No. Tax payable Interest Total Amount paid Balance due 
+
+(Col. 10- Col. 11 (2+3) 
+of R3) 
+
+1 2 3 4 5 6 
+
+RS5 — Payment details relating to Col. 5 of R4 
+
+Sr. No. Date of Challan ID Name of Bank Amount paid (Rs. 
+payment Branch Tax Interest Total 
+
+1 2 3 4 5 6 7 
+
+Total               
+  
+
+Page 3 of 10 
+
+  
+  
+
+ 
+
+
+
+  
+
+  
+
+‘ R6 — Detail of the forms Received (C/E-J/E-I/F/H/I/J Forms)(Relating to R3) 
+
+(Value in Rs.) 
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+                        
+
+Sr Tax Type | State | TINof | Name | Address | Value of | Series | Form | Date Issuing 
+
+No. | Period | of Issuing | of of Party | Forms, as | No. No. of Office 
+/ form dealer | Party mentioned issue 
+Quarter (Party) in the 
+
+forms 
+
+received 
+
+I 2 3 4 6 ih 8 9 10 al 12 
+
+Total       
+
+R7 -— Pendency of forms pertaining to preceding three years before the year for which 
+
+the return is b cing filed 
+
+R7.1 Assessment details of the cases assessed for deficiency of statutory forms 
+  
+
+  
+
+  
+
+  
+
+                      
+
+  
+
+  
+
+  
+
+  
+
+  
+
+                  
+  
+
+  
+
+  
+
+SrNo. | Year Tax Reference No. Date of Amount | Whether Status, if yes in 
+
+Period of assessment Assessment of Tax | objection Col.7 
+
+order/notice Order/Notice paid /Appeal | (Pending/Disposed 
+
+Filed of) 
+(Yes/No) 
+
+1 2 3 4 5 6 aE 8 
+
+R7.2 — Payment details relating to Col. 6 of R7.1 
+
+Sr. Date of Challan ID Name of Amount paid (Rs.) 
+No. payment Bank Branch Tax | Interest Penalty Total 
+
+1 2 3 4 5 6 7 8 
+
+Total 
+
+R7.3 Details of pending forms for which assessment has not yet been framed 
+
+Sr Year Tax Type of | Turmover | Net value | Taxrate | Tax Tax paid Tax Interest | Total 
+No. Period/ | form of of forms under liability payable (10+11) 
+
+Quarter | against pending | excluding | DVAT [(5- (8-9) 
+
+which forms CST/freig | Act (0, 6)*7/100] 
+
+sale / (Col. 8 ht or 2%) 
+
+stock of R3 of | goods for E- 
+
+transfer | the returned V/Il) 
+
+effected | relevant etc. (%) 
+
+year) received 
+
+after end 
+of 
+limitation 
+period of ie 
+
+the year 
+
+1 2 3 4 5 6 7 8 9 10 ll 12                       
+  
+
+Page 4 of 10 
+
+ 
+
+
+
+R7.4 — Payment details relating to Col. 9 of R7.3 
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+Sr. No. Date of Challan ID Name of Bank Amount paid (Rs. 
+
+payment Branch Tax Interest Total 
+
+1 2 3 4 5) 6 i 
+
+‘Total               
+
+R7.5 — Detail of the forms Received (C/E-I/E-IT/F/H/1/,7 Forms)(Relating to R 7.3) 
+(Value in Rs. 
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+                            
+
+Sr Tax Type | State | TIN of | Name | Address | Valueof | Series | Form | Nate | Issning 
+No Period | of Issuing | of of Party | Forms, as | No. Mo. of Office 
+
+/ form dealer | Party mentioned issue 
+Quarter (Party) in the 
+
+forms 
+
+received 
+
+1 [2 3 4 [5 6 7 8 9 10 [11 | 12 
+
+Total 
+
+R8 = Verification 
+
+Page 5 of 10 
+
+ 
+
+
+
+  
+
+  
+
+I/We hereby solemnly affirm and declare that the information 
+  
+
+given hereinabove is true and correct to the best of my/our knowledge and belief and nothing has been concealed 
+therefrom. 
+
+Signature of Authorised Signatory 
+  
+
+Full Name (first name, middle, surname) 
+
+  
+
+  
+
+Designation/Status 
+Place 
+  
+
+  
+
+Date | | | | | 
+  
+
+              Day Month Year 
+  
+
+Instructions — 
+
+1. The return is to be filed annually by the dealers who have effected cential sale / stuck transfer 
+against statutory forms during the year or quarter as the case may be. The details of the forms 
+
+received have to be provided quarter wise. It can be filed for one tax period or more than one 
+tax period but for inclusion of information for remaining tax periods or the year, the original 
+return filed already is to be revised. The revised return shall be inclusive of the information of 
+earlier tax periods of the year. Return can also be revised for updating /correcting the 
+
+information already filed within prescribed period. The latest return original or revised shall 
+be recognised for all purposes of the Act or Rules. 
+
+Turnover means sale turnover as defined in section 2(1)(zm) of Delhi Value Added Tax Act, 
+
+2004 and 2(j) of Central sales Tax Act, 1956 and effected against the forms. It will include 
+turnover of stock transfer also. The turnover reported in the latest return (CST Form 1) should 
+be reported. 
+
+Sold goods returned by buyer /consignee/branch within the prescribed period should be 
+reported against the quarter in which the goods were sold / supplied initially. 
+
+Value of forms may be quoted as mentioned on the declaration / certificate (form) in block R3 
+
+and K6. However, for the purpose of column 6 in R7, net sale value of goods excluding 
+CST/freight or goods returned etc. involved in the forms received, is to be mentioned. 
+
+Excess value of form means if form is inclusive of CST or any other charges like transport 
+etc. or value of sold goods returned. Value over & above taxable turnover is the excess value 
+of the form(s). The details of forms for Sale / stock transfer effected in a tax period should be 
+reported against that tax period only irrespective of whether the goods have been received by 
+buyer/transferee in the subsequent tax period. 
+
+Pendency of forms means the turnover for which forms have not been received till filing of 
+the return. 
+
+Registration No. / TIN of issuing dealer /Party means the dealer who has issued forms to the 
+dealer against concessional sale, stock transfer or transit sale. 
+
+Rate of tax under DVAT Act means rates specified in schedules appended to Delhi Value 
+Added Tax Act, 2004. 
+
+For the purpose of Block R 3 and R 7, turnover of all kinds of sale / stock transfer should be 
+
+reported before the row of ‘Total’. Normal sale against ‘C’ forms and sale in transit against 
+
+‘C+E-I/E-II’ should be shown separately. In case of transit sale, details of forms ‘C’ & ‘E- 
+
+Page 6 of 10 
+
+ 
+
+
+
+12. 
+
+13. 
+
+14. 
+
+‘ YE-ID’ are to be provided separately. The details of ‘C’ forms for transit sale shall be provided 
+in upper row mentioning ‘C+E-I’ or ‘C +E-II’ in Col. 3 of R3 and col. 4 of R7.3 i.e. “Type 
+of form’. For working out tax liability, if form C is not received, irrespective of whether E-l 
+/E-II has been received or not, then tax rate applicable under DVAT Acct shall be applicable 
+on the turnover for which ‘C’ form has not been received. If form ‘C’ is received , 
+
+irrespective of whether F-I /F-IT has heen received or not, then tax liability will be ‘Nil’ for 
+
+the purpose of said row but the liability will be worked out on the basis of details to be 
+provided in the lower rows meant for form ‘E-I/E-II’. 
+
+For the lower rows in block R3 and R7.3 relating to details of form ‘E-I/E-II’ , the turnover 
+for E-I/E-II shall be the turnover of sale and not the purchase turnover for which E-I/E-II is 
+received from the seller. The tax liability shall be worked out @2% in cases where form ‘C’ 
+
+has been received but form ‘E-I/E-II’ has not been received. In other words, such transaction 
+
+shall be similar to the normal sale against ‘C’ form. In all other cases of transit sale, the tax 
+
+liability against ‘E-I/E-II’ forms whether received or not shall be ‘NIL’ for the purpose of 
+lower rows. 
+
+The total tax liability shall be the sum of tax liability of upper and lower rows. 
+
+. Interest is leviable at the prescribed rate from the date from which tax becomes due to be paid. 
+
+. Total of turnover, value of forms, tax paid etc. may be given in the last row of the relevant 
+table. _ 
+
+For the purpose of block R7, three years are to be counted preceding to the year for which the 
+return is being filed. For example, while filing return in Form 9 for the year (complete) 2013- 
+14, pendency information for 2012-13, 2011-12 & 2010-11 is to be provided. 
+
+While reporting information in block R7, the information of statutory forms received in the 
+intervening period of final return filed for a year and current information filed is to be given 
+provided the limitation period of that year should have already ended. 
+
+The details of turnover / payment / value of forms shown in one block should match with 
+corresponding details in other blocks. 
+
+Department of Trade and Taxes 
+
+Page 7 of 10
+
+
+
+Government of NCT of Delhi 
+
+Form 10 
+[See Rule 10A] 
+
+The Central Sales ‘lax (Delhi) Rules, 2105 
+
+Application for Cancellation of Registration under Central Sales Tax Act, 1956 
+
+(If not applied for cancellation under DVAT Act) 
+
+1. TIN 
+
+2. Full Name of 
+
+Dealer 
+
+3. Address 
+
+4. Mobile No. 
+
+  
+
+  5. Reason for Cancellation 
+
+  6. Date from which registration under Central 
+Sales ‘lax Act, 1956 is to be cancelled 
+
+7. Type and number of advance forms obtained and not utilised 
+  
+    
+  
+
+  Type of Form Year Tax Sl. No. of || Amount involved 
+Period/Quarter Form 
+
+unutilized 
+              
+  
+
+  8. Address for future correspondence 
+
+    
+  
+
+  
+
+  
+
+  9. Verification 
+
+I/We hereby solemnly affirm and declare 
+
+that the information given hereinabove is true and correct to the best of my/our knowledge and 
+belief and nothing has been concealed there from. 
+
+Signature of Authorised Signatory 
+  
+
+Full Name (first name, middle, 
+surname) 
+  
+
+  
+Designation/Status 
+Place     
+  
+
+  
+
+  
+
+Date | | [| | 
+Day Month Year 
+
+  
+
+  
+
+              
+  
+
+  
+
+Department of Trade and Taxes 
+
+Page 8 of 10
+
+
+
+  
+
+  
+
+Government of NCT of Delhi 
+
+Form 11 
+[See Rule 10A] 
+
+The Central Sales Tax (Delhi) Rules, 2005 
+
+Application for Amendment of Registration under Central Sales Tax Act, 1956 
+
+(If amendment is not covered under DVAT Act) 
+
+1. TIN 
+
+2. Full Name of Dealer 
+
+3. Address 
+
+4. Mobile No. 
+
+  
+
+  5. Address of additional Branch(es) / Godown(s) 
+etc. 
+
+  6. Addition of items for 
+(i) resale 
+
+(ii) use in the manufacture or processing of goods for 
+sale 
+(ili) use in mining 
+
+(iv) use in generation or distribution of electricity or 
+any other form of power 
+
+(v) use in packing of goods for sale /resale 
+  7. Deletion of items for 
+
+(i) resale 
+
+(ii) use in the manufacture or processing of goods for 
+sale 
+(iii) use in mining 
+
+(iv) use in gonoration or distribution of electricity or 
+
+any other form of power 
+(v) use in packing of goods for sale /resale     
+  
+
+  8. Verification 
+I/We 
+  
+
+hereby solemnly affirm and declare that the 
+information given hereinabove is true and correct to the best of my/our knowledge and belief and nothing 
+has been concealed there from. 
+
+Signature of Authorised Signatory 
+  
+
+Full Name (first name, middle, 
+
+surname) 
+  
+
+  Designation/Status 
+Place 
+  
+
+  
+
+Date | | [| 
+  
+
+            Day Month Year   
+  
+
+Page 9 of 10 
+
+ 
+
+
+
+By order and in the name of the Lt. Governor 
+of the National Capital Territory of Delhi, 
+
+—— 
+
+(Ravinder Kumar) 
+Dy. Secretary VI (Finance) 
+
+No.F.3(27)/Fin.(Rev-1/2013-14/dsVI/o9 9A Dated the Os7o3/ 2014 
+
+Copy forwarded for information to:- 
+1. The Principal Secretary (GAD), Government of NCT of Delhi in duplicate with the 
+
+request to publish the notification in Delhi Gazette Part-IV (extraordinary) in today’s 
+date. 
+
+2. The Principal Secretary to the Hon’ble Lieutenant Governor, Delhi. 
+3. The Principal Secretary _ (Finance), Government of NCT of 
+
+elhi, Delhi Sachivalaya, I.P. Estate, New Delhi. 
+
+ate he Commissioner, Value Added Tax, Vyapar Bhawan, I.P. Estate, New Delhi. 
+
+5. The P.A. to the Leader of Opposition, 29, Delhi Legislative Assembly, Old 
+Secretariat, Delhi. 
+
+6. The Additional Secretary (Law), Government of NCT of Delhi, Delhi Sachivalaya, 
+I.P. Estate, New Delhi. 
+
+7. OSD to Chief Secretary, Government of NCT of Delhi, Delhi Sachivalaya, I.P. Estate, 
+
+New Delhi. 
+
+8. Lhe Registrar, Delht Value Added ‘lax Appellate ‘l'ribunal, Vyapar Bhawan, LP. 
+Estate, New Delhi. 
+
+9. VAT Officer (Policy), Department of Trade and Taxes, Government of NCT of Delhi, 
+Vyapar Bhawan, New Delhi. 
+
+10. VATO (Systems). 
+11. Guard File. 
+12. Website. 
+
+Lee 
+
+(Ravinder Kumar) 
+
+Dy. Secretary VI (Finance) 
+
+Page 10 of 10
+
+

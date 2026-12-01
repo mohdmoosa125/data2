@@ -1,0 +1,241 @@
+
+CHANDIGARH ADMINISTRATION 
+HOME DEPARTMENT 
+
+NOTIFICATION 
+
+N ISR 205 Y 39 2 Dated the 8. भी 2025 
+t
+u
+m
+m
+ 
+
+In exercise of the powers conferred by the Govt. of India, Ministry of 
+Home Affairs, Notification No.2506(E) dated 28.06.2024 and in order to implement 
+
+Sections 105, 173, 176, 180, 185 and 497 of the Bharatiya Nagarik Suraksha Sanhita, 
+2023 read with Section 530 of the Bharatiya Nagarik Suraksha Sanhita, 2023 (46 of 
+2023) and Section 63 of the Bharatiya Sakshya Adhiniyam, 2023 (47 of 2023) and for 
+
+electronic management of evidence (eSakshya) during investigation in criminal 
+
+proceedings and trial, the Administrator, UT Chandigarh in consultation with Hon’ble 
+
+High Court of Punjab & Haryana, hereby frames the following rules, namely:- 
+
+1. Short title and commencement.- 
+
+a)  These rules may be called the Union Territory Chandigarh (eSakshya) Management 
+Rules, 2025. 
+
+b)  They shall come into force from the date of their publication in फिट 
+Official Gazette. 
+
+2. Definitions. 
+
+(1) Inthese rules, unless the context otherwise requires,- 
+
+a)  "CCTNS" means Crime and Criminals Tracking Network and Systems, a 2 
+system software used by the Police for the collection of data and 
+execution of instructions; 
+
+b)  "CIS" means Case Information System, used by the District Judiciary 
+and High Courts for the collection of data and execution of instructions; 
+
+¢) "eSign" means authentication of any electronic record by a | 
+subscriber or court, by means of the electronic technique specified in the 
+Second Schedule of the Information Technology Act, 2000 (21 of 2000) 
+and includes digital signature. Also, when a Pprocess or report generated 
+in electronic form is authenticated by means of electronic signature, it 
+shall be deemed to be authenticated by signature of the person who 
+affixed the electronic signature; 
+
+d)  “Hash Value” refers to a unique digital fingerprint at an electronic 
+
+
+
+. - . दर ng that the data 
+record, used to verify its authenticity and integrity, ensuring Presented in Court matches the original; 
+
+९). "High Court" दर ana, means the High Court of Punjab and Hary; 
+Chandigarh: 
+
+f) “Immutable storage” igi other means and include Digi-locker and any 
+
+i i it ¢ modified, 
+Storage method where once data is written, it cannot be 
+
+. ;o न 1 ta 
+
+deleted, or overwritten for a set or indefinite period, ensuring da integrity and compliance, 
+
+"ICIS" shall mean Inter-operable Criminal Justice System, a software presently in operation for transfer of information among various pillars of criminal justice system, which includes investigating agencies, courts, correctional homes, forensic laboratories, prosecution and any other stakeholder as notified by the central government; 
+1) “Investigatin, Officer" means any police officer or any other person 
+
+gating 
+Y P 
+
+petent authority or ¢ mpowered to undertake investigation for any offence; 
+i) "Sakshya" means any 
+
+as  a document through eSakshya Mobile Application of the National Crime Records Bureau, Minj 
+
+called SID, 8 unique 16 digit ID (ST 
+and geo-location, Each SID and 105 
+10 ensure integrity. Sakshya wil] be 
+
+व) "Sanhita" 
+
+2023), 
+
+D) with Opening, closing time Stamp contents will haye unique 850 Value stored in immutabe Storage; means the Bharatiya Nagarik Surakshq Sanhita, 2023 (46 of 
+(3) Words and eXpressions used, but not defined in these ruleg shall haye the 
+
+the Bharatiya Nagarik Suraksha 
+iya Nyaya Sanhita, 2023 (45 of 
+am, 2023 (47 of 2023) apg the 
+
+Information Technology Act, 2000 (21 0 2000) 
+
+same meaning 85 assigned to them in 
+Sanhita, 2023 (46 of 2023); the Bharat 
+2023); the Bharatiya Sakshya Adhiniy
+
+
+
+(5) 
+
+(6) 
+
+(7 
+
+(8) 
+
+(9) 
+
+(10) 
+
+५ the e-Sakshya packet will be accessible to the ¢ " ) 
+
+< 
+erned Court through the CIg appllcatlon/Sakshya portal on ICJS, 
+
+Every lnvestigating Officer shall record all audio-video recording (s) and photograph(s) evidence as required under sections 105, 173, 176, 180, 185 and 497 of the Sanhita through the eSakshya Mobile Application of the National Crime Records Bureau, Ministry of Home Affairs, Government of India or any other application developed and maintained for this purpose by 
+the State Government or the National Crime Records Bureau, Ministry of 
+Home Affairs, Government of India from time to time. 
+Investigating Officer shall generate a certificate under section 63 (4) (¢) 
+Part A of the Bharatiya Sakshya Adhiniyam, 2023 (47 of 2023) through 
+
+the eSakshya Mobile Application of the National Crime Records Bureau, 
+Ministry of Home Affairs, Government of India or any other application. 
+developed and maintained for this purpose by the State Government or 
+the National Crime Records Bureau, Ministry of Home Affairs, 
+
+Government of India from time to time. All Certificates shall be eSigned 
+
+by the investigating officer. The certificate shall include the hash value of 
+
+the electronic record and the specific algorithm used to generate that hash 
+
+value, 85 prescribed in the Schedule of the Bharatiya Sakshya Adhiniyam, 
+
+2023. 
+
+Investigating Officer shall link SID with the concerned FIR number/ GD 
+
+number generated through CCTNS or any other application developed and 
+
+maintained for this purpose by the State Government or the National Crime 
+
+Records Bureau, Ministry of Home Affairs, Government of India from time 
+
+to time. 
+
+The Sakshya uploaded to immutable storage shall be construed to be 
+
+forwarded to Magistrate as required under section 105 and 185 of the 
+
+Sanhita. 
+
+The courts may share Sakshya with accused and the victim (if represented 
+
+by an advocate) as per the provisions under section 23J of the Sanhita. The 
+
+e-Sakshya packet will be shared through electronic means (Portal or PEN 
+
+drive) only upon specific directions of the Court. 
+
+s acket The judicial officer dealing with the case can access the e-Sakshya packe 
+
+€ process pr i ich includes with the CIS, which i as per the process presently embedded नल 
+
+s 
+or transfer of th 
+
+provisions for temporary assignment of cases during leave 
+
+officer. 
+
+
+
+(11)  eSakshya packet will be archived after completion of all proceedings in the & 
+
+trial courts. It will be moved 10 a dedicated archival storage, which can be 
+
+retrieved within 8 period of 5 days upon orders from the concerned court. 
+
+(12) Nothing in these rules 50811 be deemed to limit the power of the Courts to \ 
+
+view the Sakshya by the Court. 
+
+(13) These rules shall be in addition to, not in derogation of any other law or 
+
+rules for time being in force for accepting and managing Sakshya by the 
+
+Court in terms of the provisions of Bharatiya Sakshya Adhiniyam, 2023 (47 
+
+of 2023). 
+
+(By order and in the name of 
+the Administrator, Union 
+Territory, Chandigarh) 
+
+Dated Chandigarh, the H. Rajesh Prasad, 
+
+25" October, 2025 Chief Secretary, 
+UT Chandigarh. 
+
+No. 482752-HIII(2)-2025/ (4 393 Dated: Q8-10—2S 
+
+A copy along with prescribed form is forwarded to the Controller 
+Printing & Stationary, UT, Chandigarh for publishing the above notification in the 
+Chandigarh Administration Gazettee. 
+
+Chandigarh Administration 
+
+No. 482752-HI11(2)-2025/ 1134 Dated R&—\o— 25 
+
+A copy along with prescribed form is forwarded to the following for information 
+and taking further necessary action in the matter :— 
+
+1) The Registrar, Punjab & Haryana High Court, Chandigarh. 
+2) The District &Sessions Judge, District Courts Sector-43 
+3) The Director General of Police, Union Territor: 
+4) The Legal 
+
+Administration. 
+
+Chandigarh. 
+y, Chandigarh 
+
+Remembrancer-cum-Director Prosecution, Chandigarh 
+
+5) The Deputy Commissioner-cum-District Magistrate, UT Chandigarh. 
+
+Suw inferdent (Police) 
+न for Chief Secretary, 
+
+Chandigarh Administration 
+
+

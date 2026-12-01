@@ -1,0 +1,290 @@
+
+110 GI/2022 (1) 
+
+रजिस्ट्री स.ं डी.एल.- 33004/99 REGD. No. D. L.-33004/99 
+
+  
+
+ 
+
+ 
+
+xxxGIDHxxx 
+
+xxxGIDExxx 
+
+असाधारण  
+
+EXTRAORDINARY 
+
+भाग II—खण् ड 3—उप-खण् ड (ii)  
+
+PART II—Section 3—Sub-section (ii) 
+
+प्राजधकार स ेप्रकाजित 
+
+PUBLISHED BY AUTHORITY 
+ 
+
+इलके्ट्रॉजनकी और सचूना प्रौद्योजगकी मतं्रालय 
+
+अजधसचूना 
+
+नई ददल्ली, 30 ददसम्बर, 2021 
+
+का.आ. 69(अ).—सुिासन के जलए आधार अजधप्रमाणन (समाि कल्याण, नवाचार, ज्ञान) जनयमावली, 2020 के 
+
+जनयम 5 द्वारा प्रदत्त िजियों का प्रयोग करत ेहुए, कें द्रीय सरकार द्वारा प्राजधकृत दकए िाने पर इलके्ट्रॉजनकी और सूचना 
+
+प्रौद्योजगकी मंत्रालय अजधसूजचत करता ह ैदक नेिनल इंटरनेट एक्ट्सचेंि ऑफ इंजडया [कंपनी अजधजनयम 2013 की धारा 8 
+
+के अधीन गैर लाभकारी संगठन (2013 का 18) ] को रािपत्र में  इस अजधसूचना के प्रकािन की तारीख से डोमेन बुककग 
+
+प्रदिया में स्ट्वैजछिक आधार पर आधार प्रमाणीकरण करने की अनुमजत ह।ै  
+
+2.  नेिनल इंटरनेट एक्ट्सचेंि ऑफ इंजडया (जनक्ट्सी) और इलके्ट्रॉजनकी और सूचना प्रौद्योजगकी मंत्रालय 
+
+(एमईआईटीवाई) आधार अजधप्रमाणन के उपयोग के संबंध में कें द्रीय सरकार द्वारा िारी मागगदिगन जसद्ांतों का पालन 
+
+करेंगे।          
+
+3.  जनक्ट्सी के अधीन, आईएनरजिस्ट्री कंरी कोड टॉप लेवल डोमेन (सीसीटीएलडीएस) का याजन, .आईएऩ डोमेन का 
+
+संचालन और इसकी पररचालन जस्ट्थरता, जवश्वसनीयता और सुरक्षा सुजनजित करना प्रबंधन के जलए प्राथजमक जिम्मेदारी 
+
+का कायग ह ै।  
+
+4.  चंूदक आधार आधाररत अजधप्रमाणन स्ट्वैजछिक आधार पर होता ह,ै इसजलए कागि आधाररत केवाईसी का उपयोग 
+
+तब दकया िाता ह,ै िब रजिस्ट् रीकरणकताग आधार काडग के अलावा अपनी अन्य सरकारी पहचान प्रस्ट्तुत करता ह ैऔर इस 
+
+प्रदिया में, उपभोक्  ता अपने दस्ट्तावेिों की स्ट्कैन की गई स्ट्व-सत्याजपत प्रजतयों को जनक्ट्सी पर अपलोड या मेल करत े
+
+हैं। प्रस्ट्तुत जववरण की जवजधमान् यता का सत्यापन मोबाइल और ई-मेल केवाईसी (ओटीपी के माध्यम से) के माध्यम से दकया 
+
+िाएगा ।          
+
+स.ं    68] नई ददल्ली, बहृस्ट् पजतवार, िनवरी 6, 2022/पौष 16, 1943  
+
+No.  68] NEW DELHI, THURSDAY, JANUARY 6, 2022/PAUSHA  16, 1943  
+
+सी.जी.-डी.एल.-अ.-06012022-232467
+CG-DL-E-06012022-232467
+
+
+
+2  THE GAZETTE OF INDIA : EXTRAORDINARY    [PART II—SEC. 3(ii)] 
+
+5.        ग्राहक जनम्नजलजखत दस्ट्तावेिों की स्ट्कैन की हुई स्ट्व-सत्याजपत प्रजतयां प्रदान कर सकत ेहैं: 
+
+i. फोटो के साथ बैंक पासबुक या पोस्ट्ट ऑदफस पासबुक; या 
+
+ii. मतदाता पहचान पत्र; या 
+
+iii. रािन काडग; या 
+
+iv. स्ट्थायी खाता संख्या (पैन) काडग; या 
+
+v. मोटर यान अजधजनयम, 1988 (1988 का 59) के तहत लाइसेंससग प्राजधकरण द्वारा िारी ड्राइसवग 
+
+लाइसेंस; या 
+
+vi. पासपोटग; या 
+
+vii. संस्ट्था की मुहर से िारी दकया गया पहचान पत्र; या 
+
+viii. आजधकाररक लेटर हडे पर रािपजत्रत अजधकारी या तहसीलदार द्वारा िारी दकए गए ऐसे व्यजि की फोटो 
+
+वाली पहचान का प्रमाण पत्र; या   
+
+ix. कें द्रीय सरकार द्वारा जनर्ददष्ट कोई अन्य दस्ट्तावेि । 
+
+  [फा. सं. एल-13014/10/2020-आईिीडी] 
+
+डॉ. ियदीप कुमार जमश्रा, संयुि सजचव 
+
+ 
+
+MINISTRY OF ELECTRONICS AND INFORMATION TECHNOLOGY 
+
+NOTIFICATION 
+
+New Delhi, the 30th December, 2021 
+
+ S.O. 69(E).—In exercise of the powers conferred by rule 5 of the Aadhaar Authentication for 
+
+Good Governance (Social Welfare, Innovation, Knowledge) Rules, 2020, the Ministry of Electronics and 
+
+Information Technology, having been authorised by the Central Government, hereby notifies that the 
+
+National Internet Exchange of India [a not for profit Organisation under section 8 of the Companies Act, 
+
+2013 (18 of 2013)] is allowed to perform Aadhaar authentication, on voluntary  basis, in domain booking 
+
+process, with effect from the date of publication of this notification in the Official Gazette. 
+
+2.       The National Internet Exchange of India (NIXI) and Ministry of Electronics and Information 
+
+Technology (MeitY) shall follow the guidelines issued by the Central Government with respect to use of 
+
+the Aadhaar authentication. 
+
+3.         Under NIXI, the INRegistry is a function with primary responsibility for managing the Country 
+
+Code Top Level Domains (ccTLDs) that is, operationalisation of  .IN domain and ensuring its operational 
+
+stability, reliability and security 
+
+4.         As Aadhaar based authentication is on voluntary  basis, paper based KYC may be used, when 
+
+registrant provides  Government identity card other than Aadhaar card, and in this process, the customer is 
+
+required to upload or mail the scanned self-attested copies of his  documents with the NIXI and the 
+
+verification of the validity of the details submitted shall be done through mobile and E-mail KYC (through 
+
+OTP). 
+
+5. Customers may provide scanned self-attested copies of the following documents :-- 
+
+ (i)      Bank Passbook or Post office Passbook with photo; or  
+
+(ii)     Voter Identity Card; or  
+
+(iii)    Ration Card; or 
+
+(iv)    Permanent Account Number (PAN) Card; or  
+
+(v) Driving License issued by the Licensing Authority under the Motor Vehicles Act, 1988 (59 
+
+of 1988); or  
+
+
+
+[भाग II—खण् ड 3(ii)] भारत का रािपत्र : असाधारण 3 
+
+(vi) Passport; or  
+
+(vii) Identity Card issued under seal of the institution; or  
+
+(viii) Certificate of Identity having photo of such person issued by a Gazetted  Officer or a 
+
+Tehsildar  on an official letter head; or 
+
+(ix) Any other document as specified by the Central Government. 
+
+[F.No. L-13014/10/2020-IGD]  
+
+DR. JAIDEEP KUMAR MISHRA, Jt. Secy.  
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+Uploaded by Dte. of Printing at Government of India Press, Ring Road, Mayapuri, New Delhi-110064 
+
+and Published by the Controller of Publications, Delhi-110054. 
+
+
+		2022-01-06T21:13:35+0530
+	ALOK KUMAR
+
+
+
+

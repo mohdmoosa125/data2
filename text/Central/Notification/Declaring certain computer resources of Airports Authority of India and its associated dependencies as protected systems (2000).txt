@@ -1,0 +1,175 @@
+
+4562 GI/2023 (1) 
+
+रजिस्ट्री स.ं डी.एल.- 33004/99 REGD. No. D. L.-33004/99 
+
+ 
+ 
+
+ 
+
+xxxGIDHxxx 
+xxxGIDExxx 
+
+असाधारण  
+
+EXTRAORDINARY 
+
+भाग II—खण् ड 3—उप-खण् ड (ii)  
+
+PART II—Section 3—Sub-section (ii) 
+
+प्राजधकार स ेप्रकाजित 
+
+PUBLISHED BY AUTHORITY 
+
+इलेक्‍ट रॉजिकी और सचूिा प्रौद्योजगकी मतं्रालय 
+
+अजधसचूिा 
+
+िई दिल्ली, 17 िुलाई, 2023 
+
+का.आ. 3156(अ).—(1) (i) कें द्रीय  सरकार, सूचिा  प्रौद्योजगकी  अजधजियम, 2000 (2000  का  21) की  धारा  70 
+
+की उप-धारा (1) द्वारा  प्रित्त  िजियों  का  प्रयोग  करते  हुए, भारतीय विमानपत्तन प्रावधकरण (एएआई) की िािुक सूचिा  
+
+अवसंरचिा  होि े के  कारण हिाई यातायात प्रबंधन के विए वनम्नविवित संचार, दिक्‍चािन तथा वनगरानी प्रणािी से  
+
+संबंजधत  कंप्यूटर  संसाधिों एिं इसके सहयुि आजितताओं के  कंप्यूटर  संसाधिों  को  उि अजधजियम  के  प्रयोिि  के  जलए  
+
+एततद्वारा संरजित प्रणाली घोजित करती ह,ै अर्ाात:्—   
+
+(क) इंवियन मास्ट्टर कंरोल सेंटर, इंवियन िैंि अपललंक स्ट्टेिि, जीपीएस-एिेि जीईओ संिर्धित दिक्‍चािन के 
+
+भारतीय संिभि स्ट्टेिि; 
+
+(ख) अवत उच्च फ्रीक्वेंसी वॉयस कम्युवनकेशन कंट्रोि वसस्टम, ऑटोमटैटक मैसेि जस्ट्वलचंग वसस्टम, हिाई यातायात 
+
+प्रबंधन ऑटोमेशन के विए संचार, दिक्‍चािन एिं वनगरानी प्रणािी, रेविओ विटेक्शन तथा रेंजजंग, एडवांस्ट्ड 
+
+सरफेस मूवमेंट गाइडेंस एिं जियंत्रण प्रणाली तथा ऑटोमैटटक जडपेंडेंट सर्वालांस - दिल्ली, मुबंई, कोलकाता, 
+
+चेन्नई और गुवाहाटी उडाि सूचिा िेत्र (एफआईआर) का प्रसारण; 
+
+(ग) दिल्ली और मुंबई एफआईआर की एयर टै्रदिक सर्ििसेज मैसेलिंग हैंडललगं वसस्टम; 
+
+(घ) वैमाजिकी सूचिा सेवाएं - दिल्ली एफआईआर की वैमाजिकी सूचिा प्रबंधि प्रणाली। 
+
+(ii) कें द्रीय  सरकार, सूचिा  प्रौद्योजगकी  अजधजियम, 2000 (2000  का  21) की  धारा  70 की उप-धारा (2) द्वारा  प्रित्त  
+
+िजियों का प्रयोग करते हुए, जिम्नजलजखत कार्माकों को संरजित प्रणाजलयों तक पहुचं बिाि े के जलए प्राजधकृत करती  
+
+ह,ै अर्ाात ्:— 
+
+स.ं   3027] िई दिल्ली, सोमवार, िलुाई 17, 2023/आिाढ़ 26, 1945  
+
+No. 3027] NEW DELHI, MONDAY, JULY 17, 2023/ASHADHA 26, 1945  
+
+सी.जी.-डी.एल.-अ.-17072023-247363
+CG-DL-E-17072023-247363
+
+
+
+2  THE GAZETTE OF INDIA : EXTRAORDINARY    [PART II—SEC. 3(ii)] 
+
+(क) संरजित  प्रणाली  तक  पहुचं  बिािे  के  जलए, भारतीय विमानपत्तन प्रावधकरण द्वारा  जलजखत  रूप  में  प्राजधकृत  
+
+भारतीय विमानपत्तन प्रावधकरण का कोई  अजभजहत कमाचारी; 
+
+(ख) संजविात्मक प्रबंजधत      सेवा-प्रिाता  या  तृतीय  पिकार  जवके्रता के  िल  का  कोई  सिस्ट्य  जिसे  आवश्यकता  के  
+
+आधार पर पहुचं बिाि ेके जलए भारतीय विमानपत्तन प्रावधकरण द्वारा जलजखत  रूप में प्राजधकृत दकया गया  
+
+ह;ै और   
+
+(ग) मामला  िर  मामला  के  आधार  पर, भारतीय विमानपत्तन प्रावधकरण  द्वारा  जलजखत  रूप  में  प्राजधकृत  कोई  
+
+परामिी, जवजियामक, सरकारी पिाजधकारी, संपरीिक  और पणधारी। 
+
+(2) यह अजधसूचिा रािपत्र में इसके प्रकािि की जतजर् से प्रभावी होगी । 
+
+ [फा. सं. 2(5)/2022-सीएल] 
+
+संिीप चटिी, वैज्ञाजिक िी 
+
+ 
+
+MINISTRY OF ELECTRONICS AND INFORMATION TECHNOLOGY 
+
+NOTIFICATION 
+
+New Delhi, the 17th July, 2023 
+
+S.O. 3156(E).—(1) (i) In exercise of the powers conferred by sub-section (1) of section 70 of the Information 
+
+Technology Act, 2000 (21 of 2000), the Central Government hereby declares the computer resources relating to the 
+
+following Communications, Navigation and Surveillance systems for Air Traffic Management, being Critical 
+
+Information Infrastructure of the Airports Authority of India (AAI), and the computer resources of its associated 
+
+dependencies, to be protected systems for the purpose of the said Act, namely:—  
+
+(a) Indian Master Control Centre, Indian Land Uplink Station, Indian Reference Stations of GPS Aided 
+
+GEO Augmented Navigation; 
+
+(b) Very High Frequency Voice Communication Control System, Automatic Message Switching System, 
+
+Communications, Navigation and Surveillance systems for Air Traffic Management Automation, 
+
+Radio Detection And Ranging, Advanced Surface Movement Guidance and Control System and 
+
+Automatic Dependent Surveillance - Broadcast of Delhi, Mumbai, Kolkata, Chennai and Guwahati 
+
+Flight Information Regions (FIRs); 
+
+(c) Air Traffic Services Messaging Handling System of Delhi and Mumbai FIRs; 
+
+(d) Aeronautical Information Services - Aeronautical Information Management System of Delhi FIR; 
+
+(ii) In exercise of the powers conferred by sub-section (2) of section 70 of the Information Technology Act, 2000 
+
+(21 of 2000), the Central Government authorises the following personnel to access the protected systems, 
+
+namely:— 
+
+(a) any designated employee of the Airports Authority of India authorised in writing by the Airports 
+
+Authority of India to access the protected system; 
+
+(b) any team member of contractual managed service provider or third-party vendor who have been 
+
+authorised in writing by the Airports Authority of India for need-based access; and 
+
+(c) any consultant, regulator, Government official, auditor and stakeholder authorised in writing by the 
+
+Airports Authority of India on case to case basis. 
+
+(2) This notification shall come into force on the date of its publication in the Official Gazette.  
+
+[F. No. 2(5)/2022-CL] 
+
+SANDIP CHATTERJEE, Scientist G 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+Uploaded by Dte. of Printing at Government of India Press, Ring Road, Mayapuri, New Delhi-110064 
+
+and Published by the Controller of Publications, Delhi-110054.  
+
+
+		2023-07-17T18:32:22+0530
+	MANOJ KUMAR VERMA
+
+
+
+

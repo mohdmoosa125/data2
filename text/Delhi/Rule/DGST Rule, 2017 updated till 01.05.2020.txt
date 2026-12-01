@@ -1,0 +1,1901 @@
+
+Delhi Goods and Services Tax (DGST) Rules,  
+
+2017 Part – A (Rules) 
+  
+
+Notified vide Notification No. 7/2017-State Tax (Dated 30th June 2017), Notification No. 10/2017-
+
+State Tax (Dated 30th June 2017), Notification No. 15/2017-State Tax (Dated 19th July 2017), 
+
+Notification No. 17/2017-State Tax (Dated 11th August 2017), Notification No. 22/2017-State Tax 
+
+(Dated 22nd August 2017), Notification No. 27/2017-State Tax (Dated 20th October 2017), 
+
+Notification No. 34/2017-State Tax (Dated 9th September 2017), Notification No. 36/2017- State Tax 
+
+(Dated 9th September 2017), Notification No. 45/2017- State Tax (Dated 9th November 2017), 
+
+Notification No. 47/2017- State Tax (Dated 23rd November, 2017), Notification No. 51/2017- State 
+
+Tax (Dated 27th November, 2017), Notification No. 55/2017- State Tax (Dated 22nd December, 
+
+2017), Notification No. 70/2017 State Tax (Dated 17th January, 2018) , Notification No. 75/2017- 
+
+State Tax (Dated 29th December, 2017), Notification No.03/2018 – State1515 Tax (Dated 31st 
+
+January, 2018), Notification No. 12/2018 – State Tax (Dated 28th March, 2018), Notification No. 
+
+14/2018- State Tax (Dated 22nd March, 2018), Notification No. 21/2018- State Tax (Dated 2nd July, 
+
+2018), Notification No. 26/2018- State Tax (Dated 2nd September, 2019), Notification No. 28/2018- 
+
+State Tax (Dated 2nd September, 2019), Notification No. 29/2018- State Tax (Dated 02nd 
+
+September, 2019), Notification No. 39/2018- State Tax (Dated 03rd September, 2019), Notification 
+
+No. 48/2018- State Tax (Dated 3rd September, 2019), Notification No. 49/2018-State Tax (Dated 
+
+06th September, 2019), Notification No. 53/2018-State Tax (Dated 12th December, 2019), 
+
+Notification No. 54/2018- State Tax (Dated 12th December, 2019), Notification No. 60/2018- State 
+
+Tax (Dated 16th December, 2019), Notification No. 74/2018- State Tax (Dated 19th December, 
+
+2019), Notification No. 03/2019- State Tax (Dated 20th December, 2019), Notification No. 16/2019- 
+
+State Tax (Dated 06th January 2020), Notification No. 20/2019- State Tax (Dated 11th March, 2020), 
+
+Notification No. 31/2019-State Tax (Dated 05th June, 2019), Notification No. 33/2019- State Tax 
+
+(Dated 24th June, 2020), Notification No. 49/2019-State Tax (Dated 14th October, 2020), 
+
+Notification No. 56/2019-State Tax (Dated 15th October, 2020), Notification No. 68/2019-State Tax 
+
+(Dated 29th December, 2020), Notification No. 75/2019-State Tax (Dated 29th December, 2020), 
+
+Notification No. 02/2020-State Tax (Dated 8th January, 2021), Notification No. 08/2020-State Tax 
+
+(Dated 21st December, 2020), Notification No. 16/2020-State Tax (Dated 23rd October, 2020), 
+
+Notification No. 30/2020-State Tax (Dated 21st December, 2020).  
+
+  
+
+  
+
+Note: This updated version of the Rules as amended upto 1st May, 2020 has been prepared for 
+
+convenience and easy reference of the trade and industry and has no legal binding or force. 
+
+Notifications as published in the official Gazette of the Government of Delhi only have the force of 
+
+law.  
+
+(As on 01.05.2020) 
+
+  
+
+
+
+  
+
+GOVERNMENT OF NATIONAL CAPITAL TERRITORY OF DELHI 
+FINANCE (REVENUE-I) DEPARTMENT 
+
+DELHI SACHIVALAYA, I.P. ESTATE, NEW DELHI-110002 
+ 
+ 
+
+CONTENTS 
+ 
+ 
+ 
+CHAPTER I ............................................................................................ 1  
+PRELIMINARY ....................................................................................... 1  
+CHAPTER II ........................................................................................... 2  
+COMPOSITION [LEVY] .......................................................................... 2  
+CHAPTER III .......................................................................................... 7 
+REGISTRATION ..................................................................................... 7  
+CHAPTER IV ........................................................................................ 22  
+DETERMINATION OF VALUE OF SUPPLY ............................................ 22  
+CHAPTER V ......................................................................................... 28  
+INPUT TAX CREDIT ............................................................................. 28  
+CHAPTER VI ........................................................................................ 50  
+TAX INVOICE, CREDIT AND DEBIT NOTES ........................................... 50  
+CHAPTER VII ....................................................................................... 61  
+ACCOUNTS AND RECORDS ................................................................. 61  
+CHAPTER VIII ...................................................................................... 65 
+RETURNS ............................................................................................ 65  
+CHAPTER IX ........................................................................................ 82  
+PAYMENT OF TAX .............................................................................. 82  
+CHAPTER X ......................................................................................... 89  
+REFUND ............................................................................................. 89  
+CHAPTER XI ...................................................................................... 109  
+ASSESSMENT AND AUDIT ................................................................ 109  
+CHAPTER XII ..................................................................................... 112  
+ADVANCE RULING ............................................................................ 112  
+CHAPTER XIII .................................................................................... 114  
+APPEALS AND REVISION .................................................................. 114  
+CHAPTER XIV ................................................................................... 118  
+TRANSITIONAL PROVISIONS ............................................................ 118  
+CHAPTER XV ..................................................................................... 122  
+ANTI-PROFITEERING ......................................................................... 122  
+CHAPTER XVI ..................................................................................... 130   
+E-WAY RULES .................................................................................... 130  
+CHAPTER XVII .................................................................................... 150  
+INSPECTION, SEARCH AND SEIZURE .................................................. 150  
+CHAPTER XVIII ................................................................................... 152  
+DEMANDS AND RECOVERY ............................................................... 152  
+CHAPTER XIX ..................................................................................... 160  
+OFFENCES AND PENALTIES ............................................................... 160  
+  
+
+**** 
+
+
+
+                                                                                    CHAPTER I  
+
+                                                                                  PRELIMINARY  
+
+1. Short title 1[xxx] and Commencement.- 
+
+      (1) These rules may be called the Delhi Goods and Services Tax 2[***]Rules, 2017. 
+
+     (2) They shall come into force with effect from 22nd June, 2017.  
+
+2. Definitions.-  
+
+In these rules, unless the context otherwise requires,-  
+
+      (a)  “Act” means the Delhi Goods and Services Tax Act, 2017 (03 of 2017);  
+
+      (b) “FORM” means a Form appended to these rules;  
+
+      (c)  “section” means a section of the Act;  
+
+      (d)  “Special Economic Zone” shall have the same meaning as assigned to it in clause (za) of 
+
+section 2 of the Special Economic Zones Act, 2005 (28 of 2005);  
+
+      (e)   words and expressions used herein but not defined and defined in the Act shall have the  
+
+             meanings respectively assigned to them in the Act.  
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+CHAPTER II 
+
+ 
+1 Word “Extent”omitted vide Noti. No. 7/2017-Delhi State Tax , dt. 30.06.2017, w.e.f 22.06.2017. 
+2 Words and brackets “(Composition and Registration)” omitted by the Delhi Goods and Services Tax (First Amendment 
+2017) Rules, 2017, w.e.f. 22-6-2017 vide notification no 7/2017-ST dated 30-6-2017. 
+
+ 
+
+
+
+COMPOSITION 1[LEVY] 
+
+ 
+
+ 
+3. Intimation for composition levy.- 
+      (1) Any person who has been granted registration on a provisional basis under clause (b) of sub-
+rule (1) of rule 24 and who opts to pay tax under section 10, shall electronically file an intimation in 
+FORM GST CMP-01, duly signed or verified through electronic verification code, on the common 
+portal, either directly or through a Facilitation Centre notified by the Commissioner, prior to the 
+appointed day, but not later than thirty days after the said day, or such further period as may be 
+extended by the Commissioner in this behalf:  
+ 
+     PROVIDED that where the intimation in FORM GST CMP-01 is filed after the appointed day, the 
+registered person shall not collect any tax from the appointed day but shall issue bill of supply for 
+supplies made after the said day.   
+ 
+    (2) Any person who applies for registration under sub-rule (1) of rule 8 may give an option to pay 
+tax under section 10 in Part B of FORM GST REG-01, which shall be considered as an intimation to 
+pay tax under the said section.  
+ 
+    (3) Any registered person who opts to pay tax under section 10 shall electronically file an 
+intimation in FORM GST CMP-02, duly signed or verified through electronic verification code, on the 
+common portal, either directly or through a Facilitation Centre notified by the Commissioner, prior 
+to the commencement of the financial year for which the option to pay tax under the aforesaid 
+section is exercised and shall furnish the statement in FORM GST ITC-03 in accordance with the 
+provisions of sub-rule (4) of rule 44 within a period of sixty days from the commencement of the 
+relevant financial year. 
+  
+   [PROVIDED that any registered person who opts to pay tax under section 10 for the financial year 
+2020-21 shall electronically file an intimation in FORM GST CMP-02, duly signed or verified through 
+electronic verification code, on the common portal, either directly or through a Facilitation Centre 
+notified by the Commissioner, on or before 30th day of June, 2020 and shall furnish the statement in 
+FORM GST ITC-03 in accordance with the provisions of sub-rule (4) of rule 44 upto the 31st day of 
+July, 2020.]2 
+ 
+    [(3A)Notwithstanding anything contained in sub-rules (1), (2) and (3), a person who has been 
+granted registration on a provisional basis under rule 24 or who has been granted certificate of 
+registration under sub-rule (1) of rule 10 may opt to pay tax under section 10 with effect from the 
+first day of the month immediately succeeding the month in which he files an intimation in FORM 
+GST CMP-02, on the common portal either directly or through a Facilitation Centre notified by the 
+Commissioner, on or before the 31st day of March, 2018, and shall furnish the statement in FORM 
+GST ITC-03 in accordance with the provisions of sub-rule (4) of rule 44 within a period of [one 
+hundred and eighty days]3 from the day on which such person commences to pay tax under section 
+10:  
+ 
+ 
+ 
+
+ 
+1 Substituted for the word [Rules] vide Notf no. 03/2019-ST dt. 20.12.2019 wef 01.02.2019 
+2 Inserted vide Notf no. 30/2020 – ST dt. 21.12.2020 w.e.f 31.03.2020  
+3  Substituted for the word [ninety days] vide Notf no. 03/2018- ST dt. 31.01.2018 w.e.f 23.01.2018 
+
+
+
+    PROVIDED that the said persons shall not be allowed to furnish the declaration in FORM GST 
+TRAN-1 after the statement in FORM GST ITC-03 has been furnished.]1 
+  
+
+    (4) Any person who files an intimation under sub-rule (1) to pay tax under section 10 shall furnish 
+
+the details of stock, including the inward supply of goods received from unregistered persons, held 
+
+by him on the day preceding the date from which he opts to pay tax under the said section, 
+
+electronically, in FORM GST CMP-03, on the common portal, either directly or through a Facilitation 
+
+Centre notified by the Commissioner, within a period of [ninety]2 days from the date on which the 
+
+option for composition levy is exercised or within such further period as may be extended by the 
+
+Commissioner in this behalf.  
+
+ 
+
+    (5) Any intimation under sub-rule (1) or sub-rule (3) [or sub-rule (3A)]3 in respect of any place of 
+
+business in any State or Union territory shall be deemed to be an intimation in respect of all other 
+
+places of business registered on the same Permanent Account Number.   
+
+  
+
+ 4. Effective date for composition levy.- 
+
+     (1) The option to pay tax under section 10 shall be effective from the beginning of the financial 
+
+year, where the intimation is filed under sub-rule (3) of rule 3 and the appointed day where the 
+
+intimation is filed under sub-rule (1) of the said rule.  
+
+     (2) The intimation under sub-rule (2) of rule 3, shall be considered only after the grant of 
+
+registration to the applicant and his option to pay tax under section 10 shall be effective from the 
+
+date fixed under sub-rule (2) or (3) of rule 10.  
+
+  
+
+5. Conditions and restrictions for composition levy.- 
+
+     (1) The person exercising the option to pay tax under section 10 shall comply with the following 
+
+conditions, namely:- 
+
+(a) he is neither a casual taxable person nor a non-resident taxable person; 
+(b) the goods held in stock by him on the appointed day have not been purchased in the 
+
+course of inter-State trade or commerce or imported from a place outside India or 
+received from his branch situated outside the State or from his agent or principal 
+outside the State, where the option is exercised under sub-rule (1) of rule 3; 
+
+(c) the goods held in stock by him have not been purchased from an unregistered supplier 
+and   where purchased, he pays the tax under sub-section (4) of section 9; 
+
+(d) he shall pay tax under sub-section (3) or sub-section (4) of section 9 on inward supply of 
+goods or services or both; 
+
+ 
+1 Substituted vide Notf no. 45/2017-ST dt. 09.11.2017. for ―(3A) Notwithstanding anything contained in sub 
+rules (1), (2) and (3), a person who has been granted registration on a provisional basis under rule 24 or who 
+has applied for registration under sub-rule (1) of rule 8 may opt to pay tax under section 10 with effect from 
+the first day of October, 2017 by electronically filing an intimation in FORM GST CMP-02, on the common 
+portal either directly or through a Facilitation Centre notified by the Commissioner, before the said date and 
+shall furnish the statement in FORM GST ITC-03 in accordance with the provisions of sub - rule (4) of rule 44 
+within a period of ninety days from the said date:   
+Provided that the said persons shall not be allowed to furnish the declaration in FORM GST TRAN-1 after the 
+statement in FORM GST ITC-03 has been furnished.” which was inserted vide Notf no. 34/2017-ST dt. 
+09.11.2017 w.e.f 15.09.2017 
+2 Substituted for the word [sixty]  vide Notf no. 22/2017 – ST dt. 22.08.2017  
+3 Inserted vide Notf no. 34/2017 –ST dt. 09.11.2017 w.e.f 15.09.2017   
+
+
+
+(e) he was not engaged in the manufacture of goods as notified under clause (e) of sub-
+section 
+        (2) of section 10, during the preceding financial year; 
+(f) he shall mention the words “composition taxable person, not eligible to collect tax on 
+        supplies” at the top of the bill of supply issued by him; and 
+(g) he shall mention the words “composition taxable person” on every notice or signboard 
+        displayed at a prominent place at his principal place of business and at every additional 
+        place or places of business.  
+
+  
+(2) The registered person paying tax under section 10 may not file a fresh intimation every year and 
+he may continue to pay tax under the said section subject to the provisions of the Act and these 
+rules.  
+ 
+
+  6.  Validity of composition levy 
+
+          (1)  The option exercised by a registered person to pay tax under section 10 shall remain valid so           
+long as he satisfies all the conditions mentioned in the said section and under these rules. 
+
+          (2)  The person referred to in sub-rule (1) shall be liable to pay tax under sub-section (1) of section 
+9 from the day he ceases to satisfy any of the conditions mentioned in section 10 or the 
+provisions of this Chapter and shall issue tax invoice for every taxable supply made thereafter 
+and he shall also file an intimation for withdrawal from the scheme in FORM GST CMP-04 
+within seven days of the occurrence of such event. 
+
+       (3)  The registered person who intends to withdraw from the composition scheme shall, before the 
+date of such withdrawal, file an application in FORM GST CMP-04, duly signed or verified 
+through electronic verification code, electronically on the common portal. 
+
+    (4)   Where the proper officer has reasons to believe that the registered person was not eligible to 
+pay tax under section 10 or has contravened the provisions of the Act or provisions of this 
+Chapter, he may issue a notice to such person in FORM GST CMP-05 to show cause within 
+fifteen days of the receipt of such notice as to why the option to pay tax under section 10 
+shall not be denied. 
+
+     (5)   Upon receipt of the reply to the show cause notice issued under sub-rule (4) from the 
+
+registered person in FORM GST CMP-06, the proper officer shall issue an order in FORM GST 
+
+CMP-07 within a period of thirty days of the receipt of such reply, either accepting the reply, 
+
+or denying the option to pay tax under section 10 from the date of the option or from the 
+
+date of the event concerning such contravention, as the case may be. 
+
+    (6)  Every person who has furnished an intimation under sub-rule (2) or filed an application for 
+withdrawal under sub-rule (3) or a person in respect of whom an order of withdrawal of 
+option has been passed in FORM GST CMP-07 under sub-rule (5), may electronically furnish 
+at the common portal, either directly or through a Facilitation Centre notified  by the 
+Commissioner, a statement in FORM GST ITC-01 containing details of the stock of inputs and 
+inputs contained in semi-finished or finished goods held in stock by him on the date on which 
+the option is withdrawn or denied, within a period of thirty days from the date from which 
+the option is withdrawn or from the date of the order passed in FORM GST CMP-07, as the 
+case may be.  
+
+      (7)  Any intimation or application for withdrawal under sub-rule (2) or (3) or denial of the option 
+to pay tax under section 10 in accordance with sub-rule (5) in respect of any place of business 
+in any State or Union territory, shall be deemed to be an intimation in respect of all other 
+places of business registered on the same Permanent Account Number.  
+
+ 
+ 
+ 
+
+
+
+7. Rate of tax of the composition levy 
+
+  The category of registered persons, eligible for composition levy under section 10 and the 
+
+provisions of this Chapter, specified in column (2) of the Table below shall pay tax under section 10 
+
+at the rate specified in column (3) of the said Table:- 
+
+Sl. No. Category of registered persons Rate of tax 
+
+(1) (2) (3) 
+
+1 Manufacturers, other than manufacturers of such goods 
+
+as may be notified by the Government  
+
+half per cent. of the turnover 
+in the State or Union 
+territory1 
+
+ 
+
+2 Suppliers making supplies referred to in clause (b) of 
+
+paragraph 6 of Schedule II 
+
+two and a half per cent. of the 
+
+turnover in the State or Union 
+
+territory2 
+
+ 
+
+3 Any other supplier eligible for composition levy under 
+
+section 10 and the provisions of this Chapter 
+
+half per cent. of the turnover 
+
+of taxable supplies of [goods 
+
+and services]3 in the State or 
+
+Union territory4 
+
+ 
+
+ 
+
+***** 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+1 Substituted for the word [one per cent.] with effect from 01.01.2018 vide Notf no. 03/2018- ST dt. 31.01.2018  
+2 Substituted for the word [two and a half per cent.] with effect from 01.01.2018 vide Notf no. 03/2018- ST dt. 31.01.2018 
+3 Substituted for the word ―”goods” vide Notf no. 03/2019-ST dt. 20.12.2019 w.e.f 01.02.2019 
+4 Substituted for the word [half per cent.] with effect from 01.01.2018 vide Notf no. 03/2018- ST dt. 31.01.2018 
+
+
+
+CHAPTER III 
+
+REGISTRATION 
+
+8. Application for registration 
+
+   (1) Every person, other than a non-resident taxable person, a person required to deduct tax at 
+source under section 51, a person required to collect tax at source under section 52 and a person 
+supplying online information and database access or retrieval services from a place outside India to a 
+non-taxable online recipient referred to in section 14 of the Integrated Goods and Services Tax Act, 
+2017 (13 of 2017) who is liable to be registered under sub-section (1) of section 25 and every person 
+seeking registration under sub-section (3) of section 25  (hereafter in this Chapter referred to as “the 
+applicant”) shall, before applying for registration, declare his Permanent Account Number, mobile 
+number, e-mail address, State or Union territory in Part A of FORM GST REG-01 on the common 
+portal, either directly or through a Facilitation Centre notified by the Commissioner: 
+
+[PROVIDED that a person having a unit(s) in a Special Economic Zone or being a Special 
+Economic Zone developer shall make a separate application for registration as a business vertical 
+distinct from his other units located outside the Special Economic Zone]1 
+
+PROVIDED [FURTHER]2 that every person being an Input Service Distributor shall make a 
+
+separate application for registration as such Input Service Distributor.  
+
+ 
+
+(2) (a) The Permanent Account Number shall be validated online by the common portal from the 
+database maintained by the Central Board of Direct Taxes.  
+
+      (b)  The mobile number declared under sub-rule (1) shall be verified through a one-time 
+password sent to the said mobile number; and 
+
+      (c)  The e-mail address declared under sub-rule (1) shall be verified through a separate one-time 
+password sent to the said e-mail address. 
+
+(3)  On successful verification of the Permanent Account Number, mobile number and e-mail 
+
+address, a temporary reference number shall be generated and communicated to the applicant on 
+
+the said mobile number and e-mail address. 
+
+(4)  Using the reference number generated under sub-rule (3), the applicant shall electronically 
+
+submit an application in Part B of FORM GST REG-01, duly signed or verified through electronic 
+
+verification code, along with the documents specified in the said Form at the common portal, either 
+
+directly or through a Facilitation Centre notified by the Commissioner. 
+
+[(4A) The applicant shall, while submitting an application under sub-rule (4), with effect from 
+
+01.04.2020, undergo authentication of Aadhaar number for grant of registration.]3 
+
+(5)  On receipt of an application under sub-rule (4), an acknowledgement shall be issued 
+
+electronically to the applicant in FORM GST REG-02. 
+
+(6)  A person applying for registration as a casual taxable person shall be given a temporary 
+
+reference number by the common portal for making advance deposit of tax in accordance with the 
+
+provisions of section 27 and the acknowledgement under sub-rule (5) shall be issued electronically 
+
+only after the said deposit.   
+
+ 
+1 Omitted vide Notf no. 03/2019-ST dt. 20.12.2019 w.e.f 01.02.2019 
+2 Omitted vide Notf no. 03/2019-CT dt. 20.12.2019 w.e.f 01.02.2019 
+3  Inserted vide Notf no.16/2020 – ST dt. 23.10.2020  
+
+
+
+9. Verification of the application and approval 
+
+    (1) The application shall be forwarded to the proper officer who shall examine the application and 
+
+the accompanying documents and if the same are found to be in order, approve the grant of 
+
+registration to the applicant within a period of three working days from the date of submission of 
+
+the application.  
+
+[PROVIDED that where a person, other than those notified under sub-section (6D) of section 25, fails 
+
+to undergo authentication of Aadhaar number as specified in sub-rule (4A) of rule 8, then the 
+
+registration shall be granted only after physical verification of the principle place of business in the 
+
+presence of the said person, not later than sixty days from the date of application, in the manner 
+
+provided under rule 25 and the provisions of sub-rule (5) shall not be applicable in such cases.]1 
+
+   (2) Where the application submitted under rule 8 is found to be deficient, either in terms of any 
+
+information or any document required to be furnished under the said rule, or where the proper 
+
+officer requires any clarification with regard to any information provided in the application or 
+
+documents furnished therewith, he may issue a notice to the applicant electronically in FORM GST 
+
+REG-03 within a period of three working days from the date of submission of the application and the 
+
+applicant shall furnish such clarification, information or documents electronically, in FORM GST REG-
+
+04, within a period of seven working days from the date of the receipt of such notice.  
+
+Explanation: For the purposes of this sub-rule, the expression “clarification” includes modification or 
+
+correction of particulars declared in the application for registration, other than Permanent Account 
+
+Number, State, mobile number and e-mail address declared in Part A of FORM GST REG-01. 
+
+  (3)  Where the proper officer is satisfied with the clarification, information or documents furnished 
+
+by the applicant, he may approve the grant of registration to the applicant within a period of seven 
+
+working days from the date of the receipt of such clarification or information or documents.  
+
+  (4)   Where no reply is furnished by the applicant in response to the notice issued under sub-rule (2) 
+
+or where the proper officer is not satisfied with the clarification, information or documents 
+
+furnished, he shall, for reasons to be recorded in writing, reject such application and inform the 
+
+applicant electronically in FORM GST REG-05.  
+
+  (5)   If the proper officer fails to take any action, - 
+
+(a)  within a period of three working days from the date of submission of the application; or 
+
+(b)  within a period of seven working days from the date of the receipt of the clarification,  
+
+      information or documents furnished by the applicant under sub-rule (2), 
+
+ the application for grant of registration shall be deemed to have been approved. 
+
+ 
+1 Inserted vide Notf no.16/2020 – ST dt. 23.10.2020 w.e.f 23.03.2020 
+
+
+
+10. Issue of registration certificate 
+
+      (1) Subject to the provisions of sub-section (12) of section 25, where the application for grant of 
+
+registration has been approved under rule 9, a certificate of registration in FORM GST REG-06 
+
+showing the  principal place of business and additional place or places of business shall be made 
+
+available to the applicant on the common portal and a Goods and Services Tax Identification Number 
+
+shall be assigned subject to the following characters, namely:- 
+
+(a) two characters for the State code; 
+(b) ten characters for the Permanent Account Number or the Tax Deduction and Collection   
+
+Account Number; 
+(c) two characters for the entity code; and 
+(d) one checksum character. 
+
+      (2) The registration shall be effective from the date on which the person becomes liable to 
+registration where the application for registration has been submitted within a period of thirty days 
+from such date. 
+      (3) Where an application for registration has been submitted by the applicant after the expiry of 
+thirty days from the date of his becoming liable to registration, the effective date of registration shall 
+be the date of the grant of registration under sub-rule (1) or sub-rule (3) or sub-rule (5) of rule 9.                                                                                                           
+
+      (4)  Every certificate of registration shall be 1[duly signed or verified through electronic 
+verification code] by the proper officer under the Act. 
+
+     (5)  Where the registration has been granted under sub-rule (5) of rule 9, the applicant shall be 
+communicated the registration number, and the certificate of registration under sub-rule (1), duly 
+signed or verified through electronic verification code, shall be made available to him on the 
+common portal, within a period of three days after the expiry of the period specified in sub-rule (5) 
+of rule 9. 
+
+[10A.Furnishing of Bank Account Details 
+
+After a certificate of registration in FORMGST REG-06 has been made available on the common 
+portal and a Goods and Services Tax Identification Number has been assigned, the registered person, 
+except those who have been granted registration under rule 12 or, as the case may be rule 16, shall 
+as soon as may be, but not later than forty five days from the date of grant of registration or the 
+date on which the return required under section 39 is due to be furnished, whichever is earlier, 
+furnish information with respect to details of bank account, or any other information, as may be 
+required on the common portal in order to comply with any other provision.]2 
+
+11. [Separate registration for multiple places of business within a State or a Union territory 
+       (1) Any person having multiple places of business within a State or a Union territory, requiring a 
+separate registration for any such place of business under subsection (2) of section 25 shall be 
+granted separate registration in respect of each such place of business subject to the following 
+conditions, namely:-   
+           (a) such person has more than one place of business as defined in clause (85) of section 2;   
+           (b) such person shall not pay tax under section 10 for any of his places of business if he is 
+
+paying    tax under section 9 for any other place of business;   
+           (c) all separately registered places of business of such person shall pay tax under the Act on 
+
+supply of goods or services or both made to another registered place of business of such 
+person and issue a tax invoice or a bill of supply, as the case may be, for such supply.    
+
+                Explanation:  For the purposes of clause (b), it is hereby clarified that where any place of business of 
+a registered person that has been granted a separate registration becomes ineligible to pay tax 
+
+ 
+1 Substituted vide Notf no. 7/2017-ST dt. 30.06.2017 for the words ―”digitally signed” w.e.f 22.06.2017 
+2 Inserted vide Notf no. 31/2019 – ST dt. 05.06.2020 w.e.f 28.06.2019 
+
+
+
+under section 10, all other registered places of business of the said person shall become ineligible to 
+pay tax under the said section.   
+
+                    (2)  A registered person opting to obtain separate registration for a place of business shall submit a 
+separate application in FORM GST REG-01 in respect of such place of business.  
+
+                    (3) The provisions of rule 9 and rule 10 relating to the verification and the grant of registration 
+shall, mutatis mutandis, apply to an application submitted under this rule”.]1 
+
+ 
+                12. Grant of registration to persons required to deduct tax at source or to collect tax at source 
+                      (1)  Any person required to deduct tax in accordance with the provisions of section 51 or a person 
+
+required to collect tax at source in accordance with the provisions of section 52 shall electronically 
+submit an application, duly signed or verified through electronic verification code, in FORM GST 
+REG-07 for the grant of registration through the common portal, either directly or through a 
+Facilitation Centre notified by the Commissioner. 
+
+                       [(1A) A person applying for registration to [deduct or]2collect tax in accordance with the 
+provisions of [section 51, or, as the case may be,]3 section 52, in a State or Union territory where he 
+does not have a physical presence, shall mention the name of the State or Union territory in PART A 
+of the application in FORM GST REG-07 and mention the name of the State or Union territory in 
+PART B thereof in which the principal place of business is located which may be different from the 
+State or Union territory mentioned in PART A.]4 
+
+                     (2) The proper officer may grant registration after due verification and issue a certificate of 
+registration in FORM GST REG-06 within a period of three working days from the date of submission 
+of the application.                                                   
+
+                     (3)  Where, upon an enquiry or pursuant to any other proceeding under the Act, the proper 
+officer is satisfied that a person to whom a certificate of registration in FORM GST REG-06 has been 
+issued is no longer liable to deduct tax at source under section 51 or collect tax at source under 
+section 52, the said officer may cancel the registration issued under sub-rule (2) and such 
+cancellation shall be communicated to the said person electronically in FORM GST REG-08:   
+
+                     Provided that the proper officer shall follow the procedure as provided in rule 22 for the 
+cancellation of registration.   
+
+ 
+              13. Grant of registration to non-resident taxable person.- 
+                      (1) A non-resident taxable person shall electronically submit an application, along with a self-
+
+attested copy of his valid passport, for registration, duly signed or verified through electronic 
+verification code, in FORM GST REG-09, at least five days prior to the commencement of business at 
+the common portal either directly or through a Facilitation Centre notified by the Commissioner:  
+
+ 
+1 Substituted vide Notf no. 03/2019-CT dt. 20.12.2019 w.e.f 01.02.2019 for “Separate registration for multiple business 
+verticals within a State or a Union territory.-(1)Any person having multiple business verticals within a State or a Union 
+territory, requiring a separate registration for any of its business verticals under sub-section (2) of section 25 shall be 
+granted separate registration in respect of each of the verticals subject to the following conditions, namely:-  
+(a)  such person has more than one business vertical as defined in clause (18) of section 2;  
+(b)  the business vertical of a taxable person shall not be granted registration to pay tax under section 10 if any one of the 
+other business verticals of the same person is paying tax under section 9;   
+(c)  all separately registered business verticals of such person shall pay tax under the Act on supply of goods or services or 
+both made to another registered business vertical of such person and issue a tax invoice for such supply.   
+Explanation.- For the purposes of clause (b), it is hereby clarified that where any business vertical of a registered person 
+that has been granted a separate registration becomes ineligible to pay tax under section 10, all other business verticals of 
+the said person shall become ineligible to pay tax under the said section.  
+(1) A registered person eligible to obtain separate registration for business verticals may submit a separate application in 
+
+FORM GST REG-01 in respect of each such vertical. 
+(2) (3) The provisions of rule 9 and rule 10 relating to the verification and the grant of registration shall, mutatis 
+
+mutandis, apply to an application submitted under this rule. 
+2 Inserted vide Notf no. 33/2019-ST  dt. 24.06.2020 w.e.f 18.07.2019 
+3 Inserted vide Notf no.  33/2019-ST  dt. 24.06.2020 w.e.f 18.07.2019 
+4 Inserted vide Notf no. 74/2018-ST  dt. 19.12.2019 w.e.f  31.12.2018 
+
+
+
+                         PROVIDED that in the case of a business entity incorporated or established outside India, the 
+application for registration shall be submitted along with its tax identification number or unique 
+number on the basis of which the entity is identified by the Government of that country or its 
+Permanent Account Number, if available.  
+
+  
+                     (2) A person applying for registration as a non-resident taxable person shall be given a temporary 
+
+reference number by the common portal for making an advance deposit of tax in accordance with 
+the provisions of section 27 and the acknowledgement under sub-rule (5) of rule 8 shall be issued 
+electronically only after the said deposit in his electronic cash ledger.   
+
+  
+                     (3) The provisions of rule 9 and rule 10 relating to the verification and the grant of registration 
+
+shall, mutatis mutandis, apply to an application submitted under this rule.  
+  
+                     (4) The application for registration made by a non-resident taxable person shall be [duly signed or 
+
+verified through electronic verification code]1 by his authorised signatory who shall be a person 
+resident in India having a valid Permanent Account Number.   
+
+ 
+              14. Grant of registration to a person supplying online information and database access or retrieval 
+
+services from a place outside India to a non-taxable online recipient 
+                     (1) Any person supplying online information and database access or retrieval services from a place 
+
+outside India to a non-taxable online recipient shall electronically submit an application for 
+registration, duly signed or verified through electronic verification code, in FORM GST REG-10, at the 
+common portal, either directly or through a Facilitation Centre notified by the Commissioner. 
+
+                     (2) The applicant referred to in sub-rule (1) shall be granted registration, in FORM GST REG-06, 
+subject to such conditions and restrictions and by such officer as may be notified by the Central 
+Government on the recommendations of the Council.   
+
+ 
+               15. Extension in period of operation by casual taxable person and non-resident taxable person 
+                     (1) Where a registered casual taxable person or a non-resident taxable person intends to extend 
+
+the period of registration indicated in his application of registration, an application in FORM GST 
+REG-11 shall be submitted electronically through the common portal, either directly or through a 
+Facilitation Centre notified by the Commissioner, by such person before the end of the validity of 
+registration granted to him.   (2) The application under sub-rule (1) shall be acknowledged only on 
+payment of the amount specified in sub-section (2) of section 27. 
+
+                     (2) The application under sub-rule (1) shall be acknowledged only on payment of the amount 
+specified in sub-section (2) of section 27. 
+
+                 16. Suo moto registration 
+                     (1) Where, pursuant to any survey, enquiry, inspection, search or any other proceedings under 
+
+the Act, the proper officer finds that a person liable to registration under the Act has failed to apply 
+for such registration, such officer may register the said person on a temporary basis and issue an 
+order in FORM GST REG- 12.  
+
+                      (2) The registration granted under sub-rule (1) shall be effective from the date of such order 
+granting registration.   
+
+                      (3) Every person to whom a temporary registration has been granted under sub-rule (1) shall, 
+within a period of ninety days from the date of the grant of such registration, submit an application 
+for registration in the form and manner provided in rule 8 or rule 12:    
+
+                       PROVIDED that where the said person has filed an appeal against the grant of temporary 
+registration, in such case, the application for registration shall be submitted within a period of thirty 
+days from the date of the issuance of the order upholding the liability to registration by the 
+Appellate Authority.  
+
+ 
+1 Substituted vide Notf no. 7/2017-ST dt. 30.06.2017 for  “signed” w.e.f  22.06.2019 
+
+
+
+                      (4) The provisions of rule 9 and rule 10 relating to verification and the issue of the certificate of 
+registration shall, mutatis mutandis, apply to an application submitted under sub-rule (3).  
+
+                      (5) The Goods and Services Tax Identification Number assigned, pursuant to the verification 
+under sub-rule (4), shall be effective from the date of the order granting registration under sub-rule 
+(1).  
+
+ 
+              17. Assignment of Unique Identity Number to certain special entities 
+                    (1) Every person required to be granted a Unique Identity Number in accordance with the 
+
+provisions of sub-section (9) of section 25 may submit an application electronically in FORM GST 
+REG-13, duly signed or verified through electronic verification code, in the manner specified in rule 8 
+at the common portal, either directly or through a Facilitation Centre notified by the Commissioner.   
+
+                     1[(1A) The Unique Identity Number granted under the Central Goods and Services Tax Act, 2017 
+shall be deemed to be granted under the Delhi Goods and Services Tax Act, 2017.] 
+
+                    (2) The proper officer may, upon submission of an application in FORM GST REG-13 or after filling 
+up the said form[or after receiving a recommendation from the Ministry of External Affairs, 
+Government of India]2, assign a Unique Identity Number to the said person and issue a certificate in 
+FORM GST REG-06 within a period of three working days from the date of the submission of the 
+application. 
+
+ 
+               18. Display of registration certificate and Goods and Services Tax Identification Number on the 
+
+name board 
+                     (1) Every registered person shall display his certificate of registration in a prominent location at 
+
+his principal place of business and at every additional place or places of business.   
+                     (2) Every registered person shall display his Goods and Services Tax Identification Number on the 
+
+name board exhibited at the entry of his principal place of business and at every additional place or 
+places of business.  
+
+ 
+               19. Amendment of registration 
+                     (1)  Where there is any change in any of the particulars furnished in the application for 
+
+registration in FORM GST REG-01 or FORM GST REG-07 or FORM GST REG-09 or FORM GST REG-10 
+or for Unique Identity Number in FORM GST-REG-13, either at the time of obtaining registration or 
+Unique Identity Number or as amended from time to time, the registered person shall, within a 
+period of fifteen days of such change, submit an application, duly signed or verified through 
+electronic verification code, electronically in FORM GST REG-14,  along with the documents relating 
+to such change at the common portal, either directly or through a Facilitation Centre notified by the 
+Commissioner:   
+
+                       PROVIDED that – 
+                           (a) where the change relates to,- 
+                                      (i)  legal name of business;  
+                                     (ii) address of the principal place of business or any additional place(s) of business; or  
+
+                                    (iii) addition, deletion or retirement of partners or directors, Karta, Managing 
+Committee, Board of Trustees, Chief Executive Officer or equivalent, responsible for the 
+day to day affairs of the business,-  
+
+               which does not warrant cancellation of registration under section 29, the proper officer shall, after 
+due verification, approve the amendment within a period of fifteen working days from the date of 
+the receipt of the application in FORM GST REG-14 and issue an order in FORM GST REG-15 
+electronically and such amendment shall take effect from the date of the occurrence of the event 
+warranting such amendment;  
+
+ 
+1 Inserted vide Notf no.75/2017-ST dt. 29.12.2017 w.e.f 31.01.2018 
+2 Inserted vide Notf no. 22/2017 – ST dt. 22.08.2017 w.e.f 22.06.2017  
+
+
+
+                          (b) the change relating to sub-clause (i) and sub-clause (iii) of clause (a) in any State or Union 
+territory shall be applicable for all registrations of the registered person obtained under the 
+provisions of this Chapter on the same Permanent Account Number;   
+
+                          (c) where the change relates to any particulars other than those specified in clause (a), the 
+certificate of registration shall stand amended upon submission of the application in FORM GST 
+REG- 14 on the common portal;  
+
+                         (d) where a change in the constitution of any business results in the change of the Permanent 
+Account Number of a registered person, the said person shall apply for fresh registration in FORM 
+GST REG-01:   
+
+                   PROVIDED FURTHER that any change in the mobile number or e-mail address of the authorised 
+signatory submitted under this rule, as amended from time to time, shall be carried out only after 
+online verification through the common portal in the manner provided under [sub-rule(2) of rule 8]1.  
+
+                    [(1A) Notwithstanding anything contained in sub-rule (1), any particular of the application for 
+registration shall not stand amended with effect from a date earlier than the date of submission of 
+the application in FORM GST REG-14 on the common portal except with the order of the 
+Commissioner for reasons to be recorded in writing and subject to such conditions as the 
+Commissioner may, in the said order, specify.]2  
+
+                      (2) Where the proper officer is of the opinion that the amendment sought under sub rule (1) is 
+either not warranted or the documents furnished therewith are incomplete or incorrect, he may, 
+within a period of fifteen working days from the date of the receipt of the application in FORM GST 
+REG-14, serve a notice in FORM GST REG-03, requiring the registered person to show cause, within a 
+period of seven working days of the service of the said notice, as to why the application submitted 
+under sub-rule (1) shall not be rejected. 
+
+                      (3) The registered person shall furnish a reply to the notice to show cause, issued under sub-rule 
+(2), in FORM GST REG-04, within a period of seven working days from the date of the service of the 
+said notice.  
+
+                     (4) Where the reply furnished under sub-rule (3) is found to be not satisfactory or where no reply 
+is furnished in response to the notice issued under sub-rule (2) within the period prescribed in sub-
+rule (3), the proper officer shall reject the application submitted under sub-rule (1) and pass an order 
+in FORM GST REG -05. 
+
+                     (5) If the proper officer fails to take any action,-  
+                       (a) within a period of fifteen working days from the date of submission of the application, or  
+                       (b) within a period of seven working days from the date of the receipt of the reply to the notice 
+
+to show cause under sub-rule (3), the certificate of registration shall stand amended to the 
+extent applied for and the amended certificate shall be made available to the registered 
+person on the common portal. 
+
+ 
+               20.  Application for cancellation of registration  
+                       A registered  person, other than a person to whom a registration has been granted under rule 12 
+
+or a person to whom a Unique Identity  Number has been granted under rule 17, seeking 
+cancellation of his registration under sub-section (1) of section 29 shall electronically submit an 
+application in FORM GST REG-16, including therein the details of inputs held in stock or inputs 
+contained in semi-finished or finished goods held in stock and of capital goods held in stock on the 
+date from which the cancellation of registration is sought, liability thereon, the details of the 
+payment, if any, made against such liability and may furnish, along with the application, relevant 
+documents in support thereof, at the common portal within a period of thirty days of the occurrence 
+of the event warranting the cancellation, either directly or through a Facilitation Centre notified by 
+the Commissioner:   
+
+ 
+1 Substituted vide Notf no. 7/2017-CT dt. 30.06.2017 for  “said rule” w.e.f  22.06.2019 
+2 Inserted vide Notf no. 75/2017 – ST dt. 29.12.2017 w.e.f 31.01.2018  
+
+
+
+                      [PROVIDED that no application for the cancellation of registration shall be considered in case of a 
+taxable person, who has registered voluntarily, before the expiry of a period of one year from the 
+effective date of registration.]1 
+
+ 
+               21. Registration to be cancelled in certain cases 
+                       The registration granted to a person is liable to be cancelled, if the said person,-  
+                               (a) does not conduct any business from the declared place of business; or   
+                                  (b) issues invoice or bill without supply of goods or services in violation of the provisions of 
+
+this Act, or the rules made thereunder; or  
+                               (c) violates the provisions of section 171 of the Act or the rules made thereunder]2.  
+                              [(d) violates the provision of rule 10A]3 
+ 
+               [Rule 21A Suspension of registration  
+                     (1) Where a registered person has applied for cancellation of registration under rule 20, the 
+
+registration shall be deemed to be suspended from the date of submission of the application or the 
+date from which the cancellation  is sought, whichever is later, pending the completion of 
+proceedings for cancellation of registration under rule 22.  
+
+                     (2) Where the proper officer has reasons to believe that the registration of a person is liable to be 
+cancelled under section 29 or under rule 21, he may, after affording the said person a reasonable 
+opportunity of being heard, suspend the registration of such person with effect from a date to be 
+determined by him, pending the completion of the proceedings for cancellation of registration under 
+rule 22.  
+
+                    (3) A registered person, whose registration has been suspended under sub-rule (1) or sub-rule (2), 
+shall not make any taxable supply during the period of suspension and shall not be required to 
+furnish any return under section 39. 
+
+ 
+                [Explanation: For the purposes of this sub-rule, the expression “shall not make any taxable supply” 
+
+shall mean that the registered person shall not issue a tax invoice and, accordingly, not charge tax on 
+supplies made by him during the period of suspension.]4 
+
+                    (4) The suspension of registration under sub-rule (1) or sub-rule (2) shall be deemed to be revoked 
+upon completion of the proceedings by the proper officer under rule 22 and such revocation shall be 
+effective from the date on which the suspension had come into effect.]5 
+
+                    [(5) Where any order having the effect of revocation of suspension of registration has been 
+passed, the provisions of clause (a) of sub-section (3) of section 31 and section 40 in respect of the 
+supplies made during the period of suspension and the procedure specified therein shall apply.]6 
+
+ 
+               22. Cancellation of registration  
+                     (1) Where the proper officer has reasons to believe that the registration of a person is liable to be 
+
+cancelled under section 29, he shall issue a notice to such person in FORM GST REG-17,requiring him 
+to show cause, within a period of seven working days from the date of the service of such notice, as 
+to why his registration shall not be cancelled.  
+
+                     (2) The reply to the show cause notice issued under sub-rule (1) shall be furnished in FORM REG–
+18 within the period specified in the said sub-rule.  
+
+                       (3)  Where a person who has submitted an application for cancellation of his registration is no 
+longer liable to be registered or his registration is liable to be cancelled, the proper officer shall issue 
+
+ 
+1 Omitted vide Notf no. 03/2018-ST dt. 31.01.2018 w.e.f 01.01.2018 
+2 Inserted vide Notf no. 07/2017-ST dt. 22.06.2019 
+3 Inserted vide Notf no. 31/2019 –ST dt. 05.06.2020 w.e.f  28.06.2019 
+4 Inserted vide Notf no. 49/2019-ST dt. 14.10.2020 w.e.f. 09.10.2019 
+5 Inserted vide Notf no. 03/2019-ST dt. 20.12.2019 w.e.f 01.02.2019 
+6 Inserted vide Notf no. 49/2019-ST dt. 14.10.2020 w.e.f. 09.10.2019 
+
+
+
+an order in FORM GST REG-19, within a period of thirty days from the date of application  submitted 
+under [sub-rule (1) of]1 rule 20 or, as the case may be, the date of the reply to the show cause issued 
+under sub-rule (1), cancel the registration, with effect from a date to be determined by him and 
+notify the taxable person, directing him to pay arrears of any tax, interest or penalty including the 
+amount liable to be paid under sub-section (5) of section 29.  
+
+                     (4) Where the reply furnished under sub-rule (2) is found to be satisfactory, the proper officer 
+shall drop the proceedings and pass an order in FORM GST REG –20:  
+
+                     [PROVIDED that where the person instead of replying to the notice served under sub-rule (1) for 
+contravention of the provisions contained in clause (b) or clause (c) of subsection (2) of section 29, 
+furnishes all the pending returns and makes full payment of the tax dues along with applicable 
+interest and late fee, the proper officer shall drop the proceedings and pass an order in FORM GST-
+REG 20]2 
+
+                     (5) The provisions of sub-rule (3) shall, mutatis mutandis, apply to the legal heirs of a deceased 
+proprietor, as if the application had been submitted by the proprietor himself. 
+
+ 
+               23. Revocation of cancellation of registration  
+               (1) A registered person, whose registration is cancelled by the proper officer on his own motion, may 
+
+submit an application for revocation of cancellation of registration, in FORM GST REG-21, to such 
+proper officer, within a period of thirty days from the date of the service of the order of cancellation 
+of registration at the common portal, either directly or through a Facilitation Centre notified by the 
+Commissioner:  
+
+                       PROVIDED that no application for revocation shall be filed, if the registration has been cancelled 
+for the failure of the registered person to furnish returns, unless such returns are furnished and any 
+amount due as tax, in terms of such returns, has been paid along with any amount payable towards 
+interest, penalty and late fee in respect of the said returns:  
+
+                       [PROVIDED FURTHER that all returns due for the period from the date of the order of 
+cancellation of registration till the date of the order of revocation of cancellation of registration shall 
+be furnished by the said person within a period of thirty days from the date of order of revocation of 
+cancellation of registration:  
+
+                       PROVIDED also that where the registration has been cancelled with retrospective effect, the 
+registered person shall furnish all returns relating to period from the effective date of cancellation of 
+registration till the date of order of revocation of cancellation of registration within a period of thirty 
+days from the date of order of revocation of cancellation of registration]3 
+
+                     (2) (a)  Where the proper officer is satisfied, for reasons to be recorded in writing, that there are 
+sufficient grounds for revocation of cancellation of registration, he shall revoke the 
+cancellation of registration by an order in FORM GST REG-22 within a period of thirty days 
+from the date of the receipt of the application and communicate the same to the 
+applicant.   
+
+                          (b)    The proper officer may, for reasons to be recorded in writing, under circumstances other 
+than those specified in clause (a), by an order in FORM GST REG-05, reject the application 
+for revocation of cancellation of registration and communicate the same to the applicant.  
+
+                    (3) The proper officer shall, before passing the order referred to in clause (b) of sub-rule (2), issue 
+a notice in FORM GST REG–23 requiring the applicant to show cause as to why the application 
+submitted for revocation under sub-rule (1) should not be rejected and the applicant shall furnish 
+the reply within a period of seven working days from the date of the service of the notice in FORM 
+GST REG-24.  
+
+ 
+1 Omitted vide Notf no. 07/2017-ST dt. 22.06.2019 
+2 Inserted vide Notf no. 39/2018-ST dt. 03.09.2019 w.e.f 04.09.2018 
+3 Inserted vide Notf no. 20/2019 – ST dt. 11.03.2020 w.e.f  23.04.2019  
+
+
+
+                   (4) Upon receipt of the information or clarification in FORM GST REG-24, the proper officer shall 
+proceed to dispose of the application in the manner specified in sub-rule (2) within a period of thirty 
+days from the date of the receipt of such information or clarification from the applicant. 
+
+ 
+                24. Migration of persons registered under the existing law 
+                       (1) (a) Every person, other than a person deducting tax at source or an Input Service Distributor, 
+                                   registered under an existing law and having a Permanent Account Number issued under 
+
+the provisions of the Income-tax Act, 1961 (Act 43 of 1961) shall enrol on the common 
+portal by validating his e-mail address and mobile number, either directly or through a 
+Facilitation Centre notified by the Commissioner. 
+
+                             (b) Upon enrolment under clause (a), the said person shall be granted registration on a 
+                                   provisional basis and a certificate of registration in FORM GST REG-25, incorporating the 
+                                   Goods and Services Tax Identification Number therein, shall be made available to him on 
+
+the common portal: Provided that a taxable person who has been granted multiple 
+registrations under the existing law on the basis of a single Permanent Account Number 
+shall be granted  only one provisional registration under the Act: 
+
+                     (2)  (a)  Every person who has been granted a provisional registration under sub-rule (1) shall 
+submit an application electronically in FORM GST REG–26, duly signed or verified through electronic                                   
+verification code, along with the information and documents specified in the said application,                                    
+on the common portal either directly or through a Facilitation Centre notified by the                                    
+Commissioner.  
+
+                            (b)  The information asked for in clause (a) shall be furnished within a period of three months 
+or within such further period as may be extended by the Commissioner in this behalf.  
+
+                                                 (c)  If the information and the particulars furnished in the application are found, by the 
+proper officer, to be correct and complete, a certificate of registration in FORM GST REG-06 
+shall be made available to the registered person electronically on the common portal.  
+
+     (3)  Where the particulars or information specified in sub-rule (2) have either not been furnished 
+or    not found to be correct or complete, the proper officer shall, after serving a notice to show 
+cause in FORM GST REG-27 and after affording the person concerned a reasonable opportunity of 
+being heard, cancel the provisional registration granted under sub-rule (1) and issue an order in 
+FORM GST REG-28:  
+      [(3A) Where a certificate of registration has not been made available to the applicant on the 
+common portal within a period of fifteen days from the date of the furnishing of information and 
+particulars referred to in clause (c) of sub-rule (2) and no notice has been issued under sub-rule (3) 
+within the said period, the registration shall be deemed to have been granted and the said certificate 
+of registration, duly signed or verified through electronic verification code, shall be made available 
+to the registered person on the common portal. 
+      PROVIDED that the show cause notice issued in FORM GST REG- 27 can be withdrawn by issuing 
+an order in FORM GST REG- 20, if it is found, after affording the person an opportunity of being 
+heard, that no such cause exists for which the notice was issued.]1       
+   (4)  Every person registered under any of the existing laws, who is not liable to be registered under 
+the Act may, on or before [31st March, 2018]2 3,at his option, submit an application electronically in 
+FORM GST REG-29 at the common portal for the cancellation of registration granted to him and the 
+proper officer shall, after conducting such enquiry as deemed fit, cancel the said registration.  
+ 
+25.  [Physical verification of business premises in certain cases 
+        Where the proper officer is satisfied that the physical verification of the place of business of a 
+person is required due to failure of Aadhaar authentication before the grant of registration, or due 
+
+ 
+1 Inserted vide Notf no. 7/2017-ST dt. 22.06.2019 
+2 Substituted for [30th October, 2017] vide Notf no. 51/2017-ST dt. 27.11.2017 w.e.f 28.10.2017 
+3 Substituted for [31st December, 2017] vide Notf no. 03/2018 – ST dt. 31.01.2018 w.e.f 23.01.2018 
+
+
+
+to any other reason after the grant of registration, he may get such verification of the place of 
+business, in the presence of the said person, done and the verification report along with the other 
+documents, including photographs, shall be uploaded in FORM GST REG-30 on the common portal 
+within a period of fifteen working days following the date of such verification.]1 
+ 
+26.  Method of authentication  
+      (1)  All applications, including reply, if any, to the notices, returns including the details of outward 
+and inward supplies, appeals or any other document required to be submitted under the provisions 
+of these rules shall be so submitted electronically with digital signature certificate or through e-
+signature as specified under the provisions of the Information Technology Act, 2000 (21 of 2000) or 
+verified by any other mode of signature or verification as notified by the Board in this behalf: 
+                Provided that a registered person registered under the provisions of the Companies Act, 
+2013 (18 of 2013) shall furnish the documents or application verified through digital signature 
+certificate.                
+     (2)  Each document including the return furnished online shall be signed or verified through 
+electronic verification code-  
+
+a) in the case of an individual, by the individual himself or where he is absent from India, by 
+some other person duly authorised by him in this behalf, and where the individual is 
+mentally 
+incapacitated from attending to his affairs, by his guardian or by any other person 
+competent 
+to act on his behalf;   
+
+b) in the case of a Hindu Undivided Family, by a Karta and where the Karta is absent from India 
+or is mentally incapacitated from attending to his affairs, by any other adult member of 
+such family or by the authorised signatory of such Karta;  
+
+c) in the case of a company, by the chief executive officer or authorised signatory thereof;  
+d) in the case of a Government or any Governmental agency or local authority, by an officer 
+
+authorised in this behalf;  
+e) in the case of a firm, by any partner thereof, not being a minor or authorised signatory 
+
+thereof;  
+f) in the case of any other association, by any member of the association or persons or 
+
+authorised signatory thereof; 
+g) in the case of a trust, by the trustee or any trustee or authorised signatory thereof; or  
+h) in the case of any other person, by some person competent to act on his behalf, or by a 
+
+person authorised in accordance with the provisions of section 48.  
+       (3) All notices, certificates and orders under the provisions of this Chapter shall be issued 
+electronically by the proper officer or any other officer authorised to issue such notices or 
+certificates or orders, through digital signature certificate [or through E-signature as specified under 
+the provisions of the Information Technology Act, 2000 (21 of 2000) or verified by any other mode of 
+signature or verification as notified by the Commissioner in this behalf.]2 
+
+***** 
+ 
+ 
+
+ 
+1 Substituted vide Notf no. 16/2020 – ST dt. 23.10.2020 w.e.f 23.03.2020 for “Physical verification of business 
+premises in certain cases.-Where the proper officer is satisfied that the physical verification of the place of 
+business of are registered person is required after the grant of registration, he may get such verification done 
+and the verification report along with the other documents, including photographs, shall be uploaded in FORM 
+GST REG-30 on the common portal within a period of fifteen working days following the date of such 
+verification.” 
+2 Substituted vide Notf no. 7/2017-ST dt. 22.06.2019  for “specified under the provisions of the Information 
+Technology Act, 2000 (21 of 2000)” 
+
+
+
+CHAPTER IV 
+DETERMINATION OF VALUE OF SUPPLY 
+
+ 
+27. Value of supply of goods or services where the consideration is not wholly in money 
+       Where the supply of goods or services is for a consideration not wholly in money, the value of 
+the supply shall,-   
+
+a) be the open market value of such supply; 
+b) if the open market value is not available under clause (a), be the sum total of consideration 
+
+in money and any such further amount in money as is equivalent to the consideration not 
+in money, if such amount is known at the time of supply;  
+
+c) if the value of supply is not determinable under clause (a) or clause (b), be the value of 
+supply of goods or services or both of like kind and quality;  
+
+d) if the value is not determinable under clause (a) or clause (b) or clause (c), be the sum total 
+of consideration in money and such further amount in money that is equivalent to 
+consideration not in money as determined by the application of rule 30 or rule 31 in that 
+order.   
+
+ 
+                                                                                    Illustration:  
+        (1) Where a new phone is supplied for twenty thousand rupees along with the exchange of an 
+old phone and if the price of the new phone without exchange is twenty four thousand rupees, the 
+open market value of the new phone is twenty four thousand rupees.  
+       (2) Where a laptop is supplied for forty thousand rupees along with the barter of a printer that is 
+manufactured by the recipient and the value of the printer known at the time of supply is four 
+thousand rupees but the open market value of the laptop is not known, the value of the supply of the 
+laptop is forty four thousand rupees.  
+  
+28. Value of supply of goods or services or both between distinct or related persons, other than 
+through an agent 
+        The value of the supply of goods or services or both between distinct persons as specified in 
+sub-section (4) and (5) of section 25 or where the supplier and recipient are related, other than 
+where the supply is made through an agent, shall-  
+                   (a) be the open market value of such supply; 
+                   (b) if the open market value is not available, be the value of supply of goods or services of 
+
+like kind and quality;  
+                                                 (c) if the value is not determinable under clause (a) or (b), be the value as determined 
+
+by the application of rule 30 or rule 31, in that order:  
+              PROVIDED that where the goods are intended for further supply as such by the recipient, the 
+value shall, at the option of the supplier, be an amount equivalent to ninety percent of the price 
+charged for the supply of goods of like kind and quality by the recipient to his customer not being a 
+related person:  
+               PROVIDED FURTHER that where the recipient is eligible for full input tax credit, the value 
+declared in the invoice shall be deemed to be the open market value of the goods or services. 
+ 
+ 29.  Value of supply of goods made or received through an agent  
+         The value of supply of goods between the principal and his agent shall-   
+
+(a) be the open market value of the goods being supplied, or at the option of the supplier, be 
+ninety percent. of the price charged for the supply of goods of like kind and quality by the 
+recipient to his customer not being a related person, where the goods are intended for 
+further supply by the said recipient.  
+Illustration: A principal supplies groundnut to his agent and the agent is supplying 
+groundnuts of like kind and quality in subsequent supplies at a price of five thousand rupees 
+
+
+
+per quintal on the day of the supply. Another independent supplier is supplying groundnuts 
+of like kind and quality to the said agent at the price of four thousand five hundred and fifty 
+rupees per quintal. The value of the supply made by the principal shall be four thousand five 
+hundred and fifty rupees per quintal or where he exercises the option, the value shall be 90 
+per cent. of five thousand rupees i.e., four thousand five hundred rupees per quintal.        
+
+(b) where the value of a supply is not determinable under clause (a), the same shall be 
+ determined by the application of rule 30 or rule 31 in that order.  
+
+  
+30. Value of supply of goods or services or both based on cost 
+       Where the value of a supply of goods or services or both is not determinable by any of the 
+preceding rules of this Chapter, the value shall be one hundred and ten percent of the cost of 
+production or manufacture or the cost of acquisition of such goods or the cost of provision of such 
+services.  
+  
+31.  Residual method for determination of value of supply of goods or services or both. 
+         Where the value of supply of goods or services or both cannot be determined under rules 27 to 
+30, the same shall be determined using reasonable means consistent with the principles and the         
+general provisions of section 15 and the provisions of this Chapter:    
+                  PROVIDED that in the case of supply of services, the supplier may opt for this rule, ignoring 
+rule 30.  
+ 
+[31A.  Value of supply in case of lottery, betting, gambling and horse racing 
+
+(1) Notwithstanding anything contained in the provisions of this Chapter, the value in respect of        
+supplies specified below shall be determined in the manner provided hereinafter.  
+
+       [(2) The value of supply of lottery shall be deemed to be 100/128 of the face value of ticket or of 
+the price as notified in the Official Gazette by the organising State, whichever is higher. 
+
+Explanation:– For the purposes of this sub-rule, the expression “Organising State” has the same 
+meaning as assigned to it in clause (f) of sub-rule (1) of rule 2 of the Lotteries (Regulation) Rules, 
+2010.]1 
+ (3) The value of supply of actionable claim in the form of chance to win in betting, gambling or horse 
+racing in a race club shall be 100% of the face value of the bet or the amount paid into the 
+totalisator.]2  
+  
+32.  Determination of value in respect of certain supplies 
+        (1)  Notwithstanding anything contained in the provisions of this Chapter, the value in respect of 
+supplies specified below shall, at the option of the supplier, be determined in the manner provided 
+hereinafter.  
+       (2) The value of supply of services in relation to the purchase or sale of foreign currency, 
+including money changing, shall be determined by the supplier of services in the following manner, 
+namely:-   
+
+ 
+1 Substituted vide Notf no.08/2020 – ST dt. 21.10.2020 w.e.f 01.03.2020 for “(2) (a) The value of supply of 
+lottery run by State Governments shall be deemed to be 100/112 of the face value of ticket or of the price as 
+notified in the Official Gazette by the organising State, whichever is higher. (b) The value of supply of lottery 
+authorised by State Governments shall be deemed to be 100/128 of the face value of ticket or of the price as 
+notified in the Official Gazette by the organising State, whichever is higher. Explanation:– For the purposes of 
+this sub-rule, the expressions-(a)  “lottery run by State Governments” means a lottery not allowed to be sold in 
+any State other than the organizing State; (b) “lottery authorised by State Governments” means a lottery 
+which is authorised to be sold in State(s) other than the organising State also; and  (c) “Organising State” has 
+the same meaning as assigned to it in clause (f) of sub-rule (1) of rule 2 of the Lotteries (Regulation) Rules, 
+2010.” 
+2 Inserted vide Notf no. 03/2018 – ST dt. 31.01.2018 w.e.f 23.01.2018 
+
+
+
+                         (a)  for a currency, when exchanged from, or to, Indian Rupees, the value shall be 
+equal to the difference in the buying rate or the selling rate, as the case may be, 
+and the Reserve Bank of India reference rate for that currency at that time, 
+multiplied by the total units of currency:    
+ PROVIDED that in case where the Reserve Bank of India reference rate for a 
+currency is not available, the value shall be one per cent. of the gross amount of 
+Indian Rupees provided or received by the person changing the money:    
+PROVIDED FURTHER that in case where neither of the currencies exchanged is 
+Indian Rupees, the value shall be equal to one per cent. of the lesser of the two 
+amounts the person changing the money would have received by converting any of 
+the two currencies into Indian Rupee on that day at the reference rate provided by 
+the Reserve Bank of India.  
+
+                                  PROVIDED also that a person supplying the services may exercise the option to 
+ascertain the value in terms of clause (b) for a financial year and such option shall 
+not be withdrawn during the remaining part of that financial year. 
+
+                       (b)    at the option of the supplier of services, the value in relation to the supply of 
+foreign currency, including money changing, shall be deemed to be-    
+(i)     one per cent. of the gross amount of currency exchanged for an amount up to 
+
+one lakh rupees, subject to a minimum amount of two hundred and fifty 
+rupees;  
+
+(ii)   one thousand rupees and half of a per cent. of the gross amount of currency 
+exchanged for an amount exceeding one lakh rupees and up to ten lakh 
+rupees; and 
+
+(iii)   five thousand and five hundred rupees and one tenth of a per cent. of the 
+gross amount of currency exchanged for an amount exceeding ten lakh 
+rupees, subject to a maximum amount of sixty thousand rupees. 
+
+    (3)  The value of the supply of services in relation to booking of tickets for travel by air provided by 
+an air travel agent shall be deemed to be an amount calculated at the rate of five percent. of the 
+basic fare in the case of domestic bookings, and at the rate of ten per cent. of the basic fare in the 
+case of international bookings of passage for travel by air.   
+Explanation:  For the purposes of this sub-rule, the expression “basic fare” means that part of the air 
+
+fare on which commission is normally paid to the air travel agent by the airlines.  
+   (4)  The value of supply of services in relation to life insurance business shall be,-  
+                        (a) the gross premium charged from a policy holder reduced by the amount allocated 
+
+for investment, or savings on behalf of the policy holder, if such an amount is 
+intimated to the policy holder at the time of supply of service; 
+
+                      (b)  in case of single premium annuity policies other than (a), ten per cent. of single 
+premium charged from the policy holder; or  
+
+                        (c)  in all other cases, twenty five per cent. of the premium charged from the policy 
+holder in the first year and twelve and a half per cent. of the premium charged from 
+the policy holder in subsequent years:  
+
+              PROVIDED that nothing contained in this sub-rule shall apply where the entire premium paid 
+by the policy holder is only towards the risk cover in life insurance.  
+   (5)  Where a taxable supply is provided by a person dealing in buying and selling of second hand 
+
+goods i.e., used goods as such or after such minor processing which does not change the nature of 
+the goods and where no input tax credit has been availed on the purchase of such goods, the value of 
+supply shall be the difference between the selling price and the purchase price and where the value 
+of such supply is negative, it shall be ignored:     
+              PROVIDED that the purchase value of goods repossessed from a defaulting borrower, who is 
+
+not registered, for the purpose of recovery of a loan or debt shall be deemed to be the purchase price 
+of such goods by the defaulting borrower reduced by five percentage points for every quarter or part 
+
+
+
+thereof, between the date of purchase and the date of disposal by the person making such 
+repossession. 
+    (6)  The value of a token, or a voucher, or a coupon, or a stamp (other than postage stamp) which 
+
+is redeemable against a supply of goods or services or both shall be equal to the money value of the 
+goods or services or both redeemable against such token, voucher, coupon, or stamp. 
+    (7)  The value of taxable services provided by such class of service providers as may be notified by 
+
+the Government, on the recommendations of the Council, as referred to in paragraph 2 of Schedule I 
+of the said Act between distinct persons as referred to in section 25, where input tax credit is 
+available, shall be deemed to be NIL.  
+ 
+[32A.  Value of supply in cases where Kerala Flood Cess is applicable 
+            The value of supply of goods or services or both on which Kerala Flood Cess is levied under 
+
+clause 14 of the Kerala Finance Bill, 2019 shall be deemed to be the value determined in terms of 
+section 15 of the Act, but shall not include the said cess.]1 
+ 
+33.     Value of supply of services in case of pure agent 
+           Notwithstanding anything contained in the provisions of this Chapter, the expenditure or costs 
+
+incurred by a supplier as a pure agent of the recipient of supply shall be excluded from the value of 
+supply, if all the following conditions are satisfied, namely,- 
+                   (i) the supplier acts as a pure agent of the recipient of the supply, when he makes the 
+
+payment to the third party on authorisation by such recipient; 
+                 (ii) the payment made by the pure agent on behalf of the recipient of supply has been 
+
+separately indicated in the invoice issued by the pure agent to the recipient of service; 
+and  
+
+              (iii)  the supplies procured by the pure agent from the third party as a pure agent of the 
+recipient of supply are in addition to the services he supplies on his own account. 
+
+  Explanation: For the purposes of this rule, the expression “pure agent”  means a person who- 
+              (a)  enters into a contractual agreement with the recipient of supply to act as his pure agent 
+
+to incur expenditure or costs in the course of supply of goods or services or both;  
+             (b) neither intends to hold nor holds any title to the goods or services or both so procured or 
+
+supplied as pure agent of the recipient of supply;   
+             (c) does not use for his own interest such goods or services so procured; and  (d) receives 
+
+only the actual amount incurred to procure such goods or services in addition to the 
+amount received for supply he provides on his own account.   
+
+Illustration: Corporate services firm A is engaged to handle the legal work pertaining to the 
+incorporation of Company B. Other than its service fees, A also recovers from B, registration fee and 
+approval fee for the name of the company paid to the Registrar of Companies. The fees charged by 
+the Registrar of Companies for the registration and approval of the name are compulsorily levied on 
+B. A is merely acting as a pure agent in the payment of those fees. Therefore, A‘s recovery of such 
+expenses is a disbursement and not part of the value of supply made by A to B. 
+ 
+[34.   Rate of exchange of currency, other than Indian rupees, for determination of value 
+         (1)  The rate of exchange for determination of value of taxable goods shall be the applicable 
+
+rate of exchange as notified by the Board under section 14 of the Customs Act, 1962 for the date of 
+time of supply of such goods in terms of section 12 of the Act.  
+        (2)  The rate of exchange for determination of value of taxable services shall be the applicable 
+
+rate of exchange determined as per the generally accepted accounting principles for the date of time 
+of supply of such services in terms of section 13 of the Act.]2 
+
+ 
+1 Inserted vide Notf no. 31/2019 – ST dt. 05.06.2020 with effect from 01.07.2019 
+2 Amended vide Notf no. 17/2017-CT dt. 11.08.2017 w.e.f 22.07.2017. Till then, the rule read as follows–“34. 
+Rate of exchange of currency, other than Indian rupees, for determination of value.-The rate of exchange for 
+
+
+
+  
+35.   Value of supply inclusive of integrated tax, central tax, State tax, Union territory tax 
+        Where the value of supply is inclusive of integrated tax or, as the case may be, central tax, State 
+
+tax, Union territory tax, the tax amount shall be determined in the following manner, namely,-   
+  
+Tax amount = (Value inclusive of taxes X tax rate in % of IGST or, as the case may be, CGST, SGST or 
+
+UTGST) ÷ (100+ sum of tax rates, as applicable, in %)  
+  
+        Explanation:   For the purposes of the provisions of this Chapter, the expressions-  
+                   (a)    “open market value” of a supply of goods or services or both means the full value in                       
+
+money, excluding the integrated tax, central tax, State tax, Union territory tax and 
+the cess payable by a person in a transaction, where the supplier and the recipient 
+of the supply are not related and the price is the sole consideration, to obtain such 
+supply at the same time when the supply being valued is made; 
+
+                   (b)     “supply of goods or services or both of like kind and quality” means any other supply 
+of goods or services or both made under similar circumstances that, in respect of the 
+characteristics, quality, quantity, functional components, materials, and the 
+reputation of the goods or services or both first mentioned, is the same as, or closely 
+or substantially resembles, that supply of goods or services or both. 
+
+***** 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+the determination of the value of taxable goods or services or both shall be the applicable reference rate for 
+that currency as determined by the Reserve Bank of India on the date of time of supply in respect of such 
+supply in terms of section 12 or, as the case may be, section 13 of the Act.”[***] 
+
+
+
+CHAPTER V   
+INPUT TAX CREDIT 
+
+  
+36.   Documentary requirements and conditions for claiming input tax credit 
+
+                                   (1) The input tax credit shall be availed by a registered person, including the Input Service    
+Distributor, on the basis of any of the following documents, namely,-  
+
+  
+                        (a) an invoice issued by the supplier of goods or services or both in accordance with the 
+
+provisions of section 31; 
+                        (b) an invoice issued in accordance with the provisions of clause (f) of sub-section (3) of 
+
+section 31, subject to the payment of tax; 
+                      (c)  a debit note issued by a supplier in accordance with the provisions of section 34; 
+                        (d) a bill of entry or any similar document prescribed under the Customs Act, 1962 or 
+
+rules made thereunder for the assessment of integrated tax on imports;  
+                        (e) an Input Service Distributor invoice or Input Service Distributor credit note or any 
+
+document issued by an Input Service Distributor in accordance with the provisions of 
+sub-rule (1) of rule 54.  
+
+        (2) Input tax credit shall be availed by a registered person only if all the applicable particulars as 
+specified in the provisions of Chapter VI are contained in the said document, and the relevant 
+information, as contained in the said document, is furnished in FORM GSTR-2 by such person: 
+
+                         [PROVIDED that if the said document does not contain all the specified particulars but 
+contains the details of the amount of tax charged, description of goods or services, total value of 
+supply of goods or services or both, GSTIN of the supplier and recipient and place of supply in 
+case of inter-State supply, input tax credit may be availed by such registered person.]1 
+
+  
+        (3)  No input tax credit shall be availed by a registered person in respect of any tax that has been 
+
+paid in pursuance of any order where any demand has been confirmed on account of any fraud, 
+willful misstatement or suppression of facts.  
+
+  
+      [(4)  Input tax credit to be availed by a registered person in respect of invoices or debit notes, the 
+
+details of which have not been uploaded by the suppliers under sub-section (1) of section 37, 
+shall not exceed [10 per cent]2of the eligible credit available in respect of invoices or debit notes 
+the details of which have been uploaded by the suppliers under sub-section (1) of section 37.]3 
+
+                    [PROVIDED that the said condition shall apply cumulatively for the period February, 
+March, April, May, June, July and August, 2020 and the return in FORM GSTR-3B for the tax 
+period September, 2020 shall be furnished with the cumulative adjustment of input tax credit for 
+the said months in accordance with the condition above.]4 
+
+  
+37.  Reversal of input tax credit in the case of non-payment of consideration  
+        (1)  A registered person, who has availed of input tax credit on any inward supply of goods or 
+
+services or both, but fails to pay to the supplier thereof, the value of such supply along with the 
+tax payable thereon, within the time limit specified in the second proviso to subsection(2) of 
+section 16, shall furnish the details of such supply, the amount of value not paid and the amount 
+of input tax credit availed of proportionate to such amount not paid to the supplier in FORM 
+
+ 
+1 Inserted vide Notf no. 39/2018-ST dt. 03.09.2019 w.e.f 04.09.2019 
+2 Substituted for the figures and words [20 per cent. ] with effect from 26.12.2019 vide Notf no. 75/2019 – ST 
+dt. 
+   29.12.2020 
+3 Inserted vide Notf no. 49/2019-ST dt. 14.10.2020 
+4 Inserted vide Notf no. 30/2020-ST dt. 21.12.2020 w.e.f 03.04.2020 
+
+
+
+GSTR-2 for the month immediately following the period of one hundred and eighty days from the 
+date of the issue of the invoice:  
+
+                  PROVIDED that the value of supplies made without consideration as specified in Schedule I 
+of the said Act shall be deemed to have been paid for the purposes of the second proviso to sub-
+section (2) of section 16: 
+
+                  [PROVIDED FURTHER that the value of supplies on account of any amount added in 
+accordance with the provisions of clause (b) of sub-section (2) of section 15 shall be deemed to 
+have been paid for the purposes of the second proviso to sub-section (2) of section 16.]1 
+
+  
+       (2) The amount of input tax credit referred to in sub-rule (1) shall be added to the output tax 
+
+liability of the registered person for the month in which the details are furnished.   
+  
+        (3) The registered person shall be liable to pay interest at the rate notified under subsection (1) 
+
+of section 50 for the period starting from the date of availing credit on such supplies till the date 
+when the amount added to the output tax liability, as mentioned in sub-rule (2), is paid.  
+
+  
+         (4) The time limit specified in sub-section (4) of section 16 shall not apply to a claim for re-
+
+availing of any credit, in accordance with the provisions of the Act or the provisions of this 
+Chapter, that had been reversed earlier.    
+
+  
+38.  Claim of credit by a banking company or a financial institution  
+         A banking company or a financial institution, including a non-banking financial company, 
+
+engaged in the supply of services by way of accepting deposits or extending loans or advances 
+that chooses not to comply with the provisions of sub-section (2) of section 17, in accordance 
+with the option permitted under sub-section (4) of that section, shall follow the following 
+procedure, namely,-  
+
+  
+(a) the said company or institution shall not avail the credit of,- 
+
+(i)  the tax paid on inputs and input services that are used for non-business purposes; an 
+(ii)  the credit attributable to the supplies specified in sub-section (5) of section 17, in 
+
+FORM     GSTR-2;   
+  
+
+(b)  the said company or institution shall avail the credit of tax paid on inputs and input 
+services referred to in the second proviso to sub-section (4) of section 17 and not 
+covered under clause (a);  
+
+(c)  fifty per cent. of the remaining amount of input tax shall be the input tax credit 
+admissible    to the company or the institution and shall be furnished in FORM GSTR-2;  
+
+                 (d)  the amount referred to in clauses (b) and (c) shall, subject to the provisions of sections 
+41,   42 and 43, be credited to the electronic credit ledger of the said company or the 
+institution.   
+   
+
+39.    Procedure for distribution of input tax credit by Input Service Distributor 
+          (1) An Input Service Distributor shall distribute input tax credit in the manner and subject to 
+the following conditions, namely,-  
+                        (a) the input tax credit available for distribution in a month shall be distributed in the 
+
+same month and the details thereof shall be furnished in FORM GSTR-6 in 
+accordance with the provisions of Chapter VIII of these rules;   
+
+                        (b) the Input Service Distributor shall, in accordance with the provisions of clause (d), 
+separately distribute the amount of ineligible input tax credit (ineligible under the 
+
+ 
+1 Inserted vide Notf no. 26/2018-S28T dt. 02.09.2019 w.e.f 13.06.2018 
+
+
+
+provisions of sub-section (5) of section 17 or otherwise) and the amount of eligible 
+input tax credit;    
+
+                       (c) the input tax credit on account of central tax, State tax, Union territory tax and 
+integrated tax shall be distributed separately in accordance with the provisions of 
+clause (d);  
+
+                       (d)  the input tax credit that is required to be distributed in accordance with the 
+provisions of clause (d) and (e) of sub-section (2) of section 20 to one of the 
+recipients ‘R1‘, whether registered or not, from amongst the total of all the 
+recipients to whom input tax credit is attributable, including the recipient(s) who are 
+engaged in making exempt supply, or are otherwise not registered for any reason, 
+shall be the amount, “C1”, to be calculated by applying the following formula -  
+
+  
+C1 = (t1÷T) × C 
+
+  
+where,  
+ “C” is the amount of credit to be distributed,  
+“t1” is the turnover, as referred to in section 20, of person R1 during the relevant period, 
+and  
+ “T” is the aggregate of the turnover, during the relevant period, of all recipients to 
+whom the input service is attributable in accordance with the provisions of section 20;  
+ (e) the input tax credit on account of integrated tax shall be distributed as input tax 
+credit of integrated tax to every recipient;  
+ (f)   the input tax credit on account of central tax and State tax or Union territory tax 
+shall-  
+       (i)  in respect of a recipient located in the same State or Union territory in which the 
+
+Input Service Distributor is located, be distributed as input tax credit of central 
+tax and State tax or Union territory tax respectively;   
+
+      (ii)   in respect of a recipient located in a State or Union territory other than that of 
+the Input Service Distributor, be distributed as integrated tax and the amount to 
+be so distributed shall be equal to the aggregate of the amount of input tax 
+credit of central tax and State tax or Union territory tax that qualifies for 
+distribution to such recipient in accordance with clause (d);  
+
+ (g) the Input Service Distributor shall issue an Input Service Distributor invoice, as 
+prescribed in sub-rule (1) of rule 54, clearly indicating in such invoice that it is 
+issued only for distribution of input tax credit;   
+
+ (h) the Input Service Distributor shall issue an Input Service Distributor credit note, as 
+prescribed in sub-rule (1) of rule 54, for reduction of credit in case the input tax 
+credit already distributed gets reduced for any reason;   
+
+ (i)  any additional amount of input tax credit on account of issuance of a debit note to 
+an Input Service Distributor by the supplier shall be distributed in the manner and 
+subject to the conditions specified in clauses (a) to (f) and the amount attributable 
+to any recipient shall be calculated in the manner provided in clause (d) and such 
+credit shall be distributed in the month in which the debit note is included in the 
+return in FORM GSTR-6;   
+
+ 
+ 
+ 
+  
+(j)  any input tax credit required to be reduced on account of issuance of a credit note 
+
+to the Input Service Distributor by the supplier shall be apportioned to each 
+recipient in the same ratio in which the input tax credit contained in the original 
+
+
+
+invoice was distributed in terms of clause (d), and the amount so apportioned shall 
+be-  
+
+ (i) reduced from the amount to be distributed in the month in which the credit note is 
+included in the return in FORM GSTR-6; or  
+
+(ii) added to the output tax liability of the recipient where the amount so apportioned is 
+in the negative by virtue of the amount of credit under distribution being less than 
+the amount to be adjusted.  
+
+  
+      (2)  If the amount of input tax credit distributed by an Input Service Distributor is reduced later 
+on for any other reason for any of the recipients, including that it was distributed to a wrong 
+recipient by the Input Service Distributor, the process specified in clause (j) of sub-rule (1) shall 
+apply, mutatis mutandis, for reduction of credit.   
+     (3) Subject to sub-rule (2), the Input Service Distributor shall, on the basis of the Input Service 
+Distributor credit note specified in clause (h) of sub-rule (1), issue an Input Service Distributor 
+invoice to the recipient entitled to such credit and include the Input Service Distributor credit note 
+and the Input Service Distributor invoice in the return in FORM GSTR-6 for the month in which such 
+credit note and invoice was issued.  
+
+  
+40. Manner of claiming credit in special circumstances 
+       (1) The input tax credit claimed in accordance with the provisions of sub-section (1) of section 18 
+on the inputs held in stock or inputs contained in semi-finished or finished goods held in stock, or 
+the credit claimed on capital goods in accordance with the provisions of clauses (c) and (d) of the 
+said sub-section, shall be subject to the following conditions, namely,-  
+
+  
+(a) the input tax credit on capital goods, in terms of clauses (c) and (d) of subsection (1) 
+
+of section 18, shall be claimed after reducing the tax paid on such capital goods by 
+five percentage points per quarter of a year or part thereof from the date of the 
+invoice or such other documents on which the capital goods were received by the 
+taxable person;  
+
+  
+[(b) the registered person shall within a period of thirty days from the date of becoming 
+
+eligible to avail the input tax credit under sub-section (1) of section 18, or within 
+such further period as may be extended by the Commissioner by a notification in 
+this behalf, shall make a declaration, electronically, on the common portal in FORM 
+GST ITC-01 to the effect that he is eligible to avail the input tax credit as aforesaid:  
+
+       PROVIDED that any extension of the time limit notified by the Commissioner of 
+Central shall be deemed to be notified by the Commissioner.]1 
+
+ 
+(c) the declaration under clause (b) shall clearly specify the details relating to the inputs 
+
+held in stock or inputs contained in semi-finished or finished goods held in stock, or 
+as the case may be, capital goods– 
+
+       (i)   on the day immediately preceding the date from which he becomes liable to pay 
+tax under the provisions of the Act, in the case of a claim under clause (a) of sub-
+section (1) of section 18; 
+
+     (ii)   on the day immediately preceding the date of the grant of registration, in the 
+case of a claim under clause (b) of sub-section (1) of section 18;  
+
+                             (iii)   on the day immediately preceding the date from which he becomes liable to 
+pay    tax under section 9, in the case of a claim under clause (c) of sub-section 
+(1) of section 18; 
+
+ 
+1 Substituted vide Notf no. 22/2017 – ST w.e.f 01.07.2017 dt. 22.08.2017 
+
+
+
+    (iv)  on the day immediately preceding the date from which the supplies made by the 
+registered person becomes taxable, in the case of a claim under clause (d) of 
+sub-section (1) of section 18;  
+
+ (d)  the details furnished in the declaration under clause (b) shall be duly certified by a 
+practicing chartered accountant or a cost accountant if the aggregate value of the 
+claim on account of central tax, State tax, Union territory tax and integrated tax 
+exceeds two lakh rupees;     
+
+(e)    the input tax credit claimed in accordance with the provisions of clauses (c) and (d) 
+of sub-section (1) of section 18 shall be verified with the corresponding details 
+furnished by the corresponding supplier in FORM GSTR-1 or as the case may be, in 
+FORM GSTR- 4, on the common portal.    
+
+     (2)    The amount of credit in the case of supply of capital goods or plant and machinery, for the 
+purposes of sub-section (6) of section 18, shall be calculated by reducing the input tax on the said 
+goods at the rate of five percentage points for every quarter or part thereof from the date of the 
+issue of the invoice for such goods.   
+
+  
+41.  Transfer of credit on sale, merger, amalgamation, lease or transfer of a business 
+        (1) A registered person shall, in the event of sale, merger, de-merger, amalgamation, lease or 
+transfer or change in the ownership of business for any reason, furnish the details of sale, merger, 
+de-merger, amalgamation, lease or transfer of business, in FORM GST ITC-02, electronically on the 
+common portal along with a request for transfer of unutilized input tax credit lying in his electronic 
+credit ledger to the transferee:  
+              PROVIDED that in the case of demerger, the input tax credit shall be apportioned in the ratio 
+of the value of assets of the new units as specified in the demerger scheme.   
+[Explanation:- For the purpose of this sub-rule, it is hereby clarified that the “value of assets” means 
+the value of the entire assets of the business, whether or not input tax credit has been availed 
+thereon.]1 
+      (2)  The transferor shall also submit a copy of a certificate issued by a practicing chartered 
+accountant or cost accountant certifying that the sale, merger, de-merger, amalgamation, lease or 
+transfer of 

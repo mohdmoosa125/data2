@@ -1,0 +1,672 @@
+
+(g) "Competent Authority" means the Secretaries to the Government, the Head of every Department of the 
+
+(f) "Certificate" means a certificate or certified copies required to be issued by an authority empowered 
+under the respective Act, Rule, Regulation or Order of the Government to issue a certificate to confirm 
+the status, right or responsibility of a person, either natural or artificial, in accordance with any such 
+Act, Rule, Regulation or Order of the Government and includes a certificate in electronic form printed 
+and delivered by an Authorized Service Provider with electronic signature on such stationery as may be 
+determined by the Director of Electronic Service Delivery; 
+
+(e) "Central Act" means the Information Technology Act, 2000 (Central Act No 21 of2000); 
+
+(d) "Body Corporate" means any company and includes a firm, soleproprietorship or other association of 
+individuals engaged in commercial or professional activities; 
+
+(c) "Authorized Service Provider" means an agency including a body corporate or an Agency of the 
+Government, authorized by the Director of Electronic Service Delivery, to establish and manage a 
+system of delivering services electronically, in accordance with these Rules; 
+
+(b) "Authorized Agent" means an agent of the Government or of the Authorized Service Provider and 
+includes an operator of an electronically enabled kiosk or community service center, who is permitted 
+under these Rules either by the Government or by the Authorized Service Provider, to deliver public 
+services to the users with the help of a computer resource or, any communication device, by following 
+the procedures prescribed herein; 
+
+(a) "Appellate Authority" means the official of the Government notified as the Appellate Authority. 
+
+(I) In these Rules, unless the context otherwise requires 
+
+2. Definition: 
+
+(3) These shall come into force on the date of their publication in the Official Gazette. 
+
+(2) These shall extend to the whole of the State of Jharkhand. 
+
+(I) These Rules may be called the Jharkhand Information Technology (Electronic Delivery of Services) Rules, 
+2013. 
+
+I. Short title and commencement: 
+
+In exercise of the powers conferred by section 16 of the Jharkhand Electronic Service Delivery Act, 2011 and 
+section 90 read with sections 6 and 6A of the Information Technology Act, 2000 (Central Act No 21 of 2000), the 
+Government of Jharkhand hereby makes the following Rules: 
+
+The Government of Jharkhand has laid out a clear vision to create a knowledge society by using Information 
+Technology in all aspects of development and governance. Pioneering efforts are being made to reach the benefits of 
+Information Technology to the citizens. It shall be the responsibility of the Department of Information Technology 
+to ensure that the system of Electronic Service Delivery, specified under these Rules functions efficiently and 
+effectively for the benefit of the users. 
+
+Dated: ~ b · t- · } No: !Tle-6712011 
+
+NOTIFICATION 
+
+Department of Information Technology 
+
+GOVERNMENTOFJHARKHAND 
+
+
+
+Explanation: It is hereby clarified that the present Rules provide for the administration of e-service delivery 
+through Authorized Service Providers and Authorized Agents whereas other mechanisms of e-service 
+
+(I) For the purpose of efficient delivery, the Government may authorize an Authorized Service Provider to 
+deliver public services through electronically enabled kiosks or any other mechanism for electronic service 
+delivery. 
+
+3. System of Electronic Service Delivery 
+
+(2) Words and expressions used and not defined in these Rules but defined in the JharkhandAct shall have the 
+same meanings assigned to them in the Jharkhand Act; and shall have the same meanings as assigned to 
+them in the Central Act if not otherwise defined in these Rules or the Jharkhand Act. 
+
+(t) "State Electronic Records Repository" means an electronic repository of all electronically signed 
+records, maintained by Competent Authorities, for the purpose of accessing such records and delivering 
+them to the citizens 
+
+(s) "Specified" means specified by notification in the Official Gazette; 
+
+(r) "Signing Authority" means an authority empowered under the respective Acts, Rules, Regulations or 
+Orders of the Government to issue any license, permit, certificate, sanction or approval; 
+
+(q) "Service Charge" means the amount as may be specified by the Government, or any other authority 
+notified or authorized as such by the Government, to be payable to the Authorized Service Provider for 
+electronic delivery of services rendered and does not include any duly authorized taxes, charges, dues or 
+any other moneys due in respect of a service payable by any person to the Competent Authority 
+concerned that are otherwise payable under the respective Act, Rule, Regulation or Order of the 
+Government when making an application to the concerned Competent Authority; 
+
+(p) "Public Service" means any service provided by the Government either through its Competent 
+Authorities or any of its agencies either directly or through any Authorized Service Provider, which 
+shall include, inter alia, the receipt of forms and applications, delivery of any license, permit, certificate, 
+sanction or approval and the receipt or payment of money; 
+
+( o) , "Official Gazette" means the official gazette of the Government; 
+
+(n) "Notification" means a notification published in the Official Gazette; 
+
+(m) "Jharkhand Act" means the Jharkhand Electronic Service Delivery Act, 2011; 
+
+(I) "Government" means the Government of Jharkhand; 
+
+(k) "Electronic Service Delivery" means the delivery of public services in the form of receipt of forms and 
+applications, delivery of any license, permit, certificate, sanction or approval and the receipt or payment 
+of money by electronic means or any other such public service rendered by following the procedure 
+specified under these Rules; 
+
+users; 
+U) "e-service", means a service as may be specified by notification and delivered electronically to the 
+
+(i) "Digital Signature Certificate" means the certificate issued under sub-section ( 4) of Section 35 of the 
+Central Act; 
+
+(h) Director of Electronic Service Delivery" means the official of theGovernment notified as the Director of 
+Electronic Service Delivery. ln absence of any such notification, the senior most officer of the 
+Department of Information Technology will be deemed to be Director of Electronic Service Delivery. 
+
+State Government and the Heads of Governrnent Organizations and Government Bodies, as notified by@ 
+the State Government from time to time; 
+
+
+
+(I) The Competent Authorities shall notify the list of Signing Authorities in respect of different public services 
+and local limits of their respective jurisdictions in the Stateduly specifying the nature of such service, the 
+
+6. Notification of Signing Authorities 
+
+v111. The period, which would be maximum of 15 days, within which such redressal would be completed, 
+after the complaint is filed as stated in sub-Rule (I). 
+
+(2) The Competent Authority shall, thereafter, review and update these publications every year or as frequently 
+as required. 
+
+v11. The manner of filing of grievance related to the public services and redressal of the same. 
+
+vi. The Grievance Redressal Authority of the Department who will address the grievances related with the 
+public services of the department concerned. 
+
+v. The designated officers for delivery of each such service through electronic mode. 
+
+iv. The period, within which such public services would be delivered, after the application for the same is 
+filed as stated in Rule 16. 
+
+111. The manner of delivery of such services and their service levels; 
+
+11. The date by which each such service shall be made available through electronic mode; 
+
+i. The public services of the department, agency or body which are to be delivered through electronic 
+mode; 
+
+(1) Every Competent Authority/Head of the Departments shall publish as prescribed within one hundred and 
+eighty days from the coming into force of these Rules: 
+
+5. Duty of the Competent Authority to notify the list of public services to be delivered through electronic 
+mode: 
+
+(4) The receipt or payment of money by or in favour of Government adopting the system of Electronic Service 
+Delivery shall be deemed to be a receipt or payment effected in compliance with the Jharkhand Finance 
+Rules, Jharkhand Treasury Code and other relevant Rules, Code(s) or Guidelines of the Government. 
+
+(3) Any license, permit, certificate, sanction or approval delivered in accordance with these Rules shall be 
+admissible in any proceedings, without further proof or production of the original, as evidence of any 
+contents of the original or of any fact stated therein of which direct evidence would be admissible. 
+
+(2) The nature of the license, permit, certificate, sanction or approval and of the receipt or payment of money, 
+which can be effected under the system of Electronic Service Delivery, shall be such as those notified by the 
+Government from time to time. 
+
+(1) It shall be lawful for the Competent Authorities and other Statutory Authorities to deliver public services 
+adopting the system of Electronic Service Delivery with the use of Digital Signature Certificates, in 
+accordance with these Rules. 
+
+4. Use of Digital Signature Certificates for Electronic Service Delivery: 
+
+(2) The form of application and the format of certificate issued under these Rules in relation to any e-service 
+shall be such as may be specified by the Government. 
+
+~, 
+delivery such as State Online portal, Government departmental outlets and on line services provided to the~ 
+users directly on the web shall be administered in the normal manner by the respective Government 
+departments and agencies. 
+
+
+
+(I) The Authorized Service Provider may appoint such number of Authorized Agents, as may be needed to 
+deliver the services electronically in a manner convenient to the users, and in any case, in a number 
+calculated as per the norms prescribed by the Department of Information Technology in this regard. 
+
+9. Appointment of Authorized Agents by the Authorized Service Provider 
+
+(3) The Authorized Service Providers shall be accountable for the efficiency, quality and accuracy of the 
+services provided. The participating Departments may, for this purpose, lay down norms on the efficiency, 
+quality and accuracy in provision of their respective services, in the form of service levels. 
+
+(2) It shall be the responsibility of the Authorized Service Provider to provide the notified services 
+electronically to the users in conformity with these Rules, by establishing the required delivery infrastructure 
+and a network of Authorized Agents. 
+
+(I) The Director of Electronic Service Delivery may authorize Body Corporates suitably qua Ii fied, equipped for 
+the purpose to undertake activities required for the delivery of public services electronically. 
+
+8. Authorized Service Providers for Electronic Service Delivery 
+
+(7) to make alternative arrangements for delivery of e-services, in case of such suspension or termination of 
+services of Authorized Service Providers and Authorized Agents. 
+
+(6) to determine terms and conditions relating to the authorization, suspension or termination of the services of 
+the Authorized Service Providers and Authorized Agents; and 
+
+(5) to determine service charges to be charged by the Authorized Service Providers and Authorized Agentsfor 
+providing e-services; 
+
+(4) to determine norms on the service levels to be complied with by the Authorized Service Providers and 
+Authorized Agents; 
+
+(3) to determine functions, responsibilities and liabilities of Authorized Service Providers and Authorized 
+Agents; 
+
+(2) to determine norms relating to the selection of Authorized Agentsby the Authorized Service Providers; 
+
+(I) to authorize, suspend or terminate the services of the Authorized Service Providers or Authorized Agents of 
+the Government; 
+
+The Director of Electronic Service Delivery shall discharge the following functions and powers, namely: 
+
+7. Functions and Powers of Director of Electronic Service Delivery 
+
+(3) The departments of the Government shall publish all such notifications and changes appropriately in the 
+State Portal for the information of general public, the Authorized Service Providers for Electronic Service 
+Delivery and the Authorized Agents. 
+
+(2) It shall be the responsibility of the Competent Authorities to inform the Director of Electronic Service 
+Delivery immediately with respect to retirements, transfers, suspensions or termination from services of 
+employees holding positions of Signing Authorities and also get these changes implemented in their 
+respective software applications through their technology partners. The above process should be part of 
+charge handing over and taking over consequent on such retirements, transfers, suspensions or termination 
+from services of employees. 
+
+names of the signing authorities, the duration of the authority and the extent of jurisdiction of each such 
+authority. 
+
+
+
+(1) Any fee or duly authorized taxes, charges, dues or any other moneys due in respect of a service payable by 
+any person to the Competent Authority concerned that are otherwise payable under the respective Act, 
+Rule, Regulation or Order of the Government when making an application to the concerned Competent 
+Authority, shall also be collected by the Authorized Service Provider or the authorized agent as the case 
+may be, except for those payments that are required to be made in any other form. 
+
+12. Fee to be collected by service provider 
+
+(4) The service charge shall not include any duly authorized taxes, charges, dues or any other moneys due in 
+respect of a service payable by any person to the Competent Authority concerned that are otherwise 
+payable under the respective Act, Rule, Regulation or Order of the Government when making an 
+application to the concerned Competent Authority. 
+
+(3) The service charges may be different for different e-services. 
+
+(2) The Director of Electronic Service Delivery may determine service charges by notification fore-services. 
+
+(I) The application for an e-service submitted by a user to an Authorized Service Provider or an authorized 
+agent shall be accompanied by such service charge as may be determined by the Director of Electronic 
+Service Delivery which is payable to the Authorized Service Provider, at the time of making the 
+application. 
+
+11. Authorized Service Provider to collect service charge 
+
+(2) he has installed facilities and infrastructure needed for efficient delivery of electronic services and in an 
+error-free manner in terms of norms laid down by Director of Electronic Service Delivery and confirm the 
+same in writing or through e-mail duly signed by digital signature to Director of Electronic Service 
+Delivery. 
+
+(I) he has confirmed in writing or through e-mail duly signed by digital signature to the Director of Electronic 
+Service Delivery with respect to the adoption of procedures and standards specified under these Rules; and 
+
+The Authorized Service Provider shall commence its commercial operation for Electronic Service Delivery only 
+after: 
+
+10. Commencement of operations by Authorized Service Provider 
+
+( 4) The Authorized Service Provider may also impart appropriate training to the Authorized Agent to impart 
+them the skills required to deliver the electronic services efficiently and in an error-free manner. 
+
+(3) The Authorized Service Provider shall ensure that all the Authorized Agents obtain Digital Signature 
+Certificates within a period of 6 months of these Rules coming into effect before they are permitted to 
+deliver any public service electronically. 
+
+111. The Authorized Agent should preferably have a certificate from any computer institute showing 
+that he/she knows the basic operations of the computer and usage of standard applications. 
+Otherwise the Authorized Service Provider should make arrangements for the selected Authorized 
+Agent to be trained in Basic Computer operations/usage before starting operations). 
+
+11. The Authorized Agent should be fluent in speaking, reading and writing Hindi as well as have 
+base level knowledge of English language. 
+
+1. Essential minimum education qualification of the Authorized Agent should be a I 0th pass from 
+any recognized board. 
+
+(2) Selection Criteria of Authorized Agent by Authorized Service Provider: Following stipulations are made 
+for selection of Authorized Agents by Authorized Service Provider: 
+
+
+
+17. Issue or grant of any license, permit, sanction or approval 
+
+(2) The office, authority, agency or Authorized Service Provider referred to in sub-Rule (I) shall, while 
+developing such software, take into account the following features of the electronic record, namely: (a) life 
+time; (b) preservability; (c) accessibility; (d) readability; (e) comprehensibility in respect of linked 
+information; (f) evidentiary value in terms of authenticity and integrity; (g) controlled destructibility; and 
+(h) augmentability. 
+
+(I) Any form, application or any other document referred to in clause ( a) of sub-section (I) of section 6 of the 
+Central Act may be filed with any office, authority, body, agency or Authorized Service Provider 
+authorized by the Government of Jharkhand using the application software specified by it. 
+
+16. Filing of form, application or any other document 
+
+The receipt or payment of money by or in favour of Government adopting the system of Electronic Service 
+Delivery shall be deemed to be a receipt or payment effected in compliance with the Financial Code, Treasury 
+Code or other relevant Rules or Codes of the Government. 
+
+15. Receipt or payment of money by or in favour of Government adopting the system of Electronic Service 
+Delivery 
+
+(3) Mere payment does not necessarily ensure the delivery of services, if all conditions associated with 
+delivery of the service are not met fully at the time of making payment to the Authorized Service Provider 
+or authorized agent. 
+
+(2) The payment of service charges to the Authorized Service Provider or authorized agent shall by no means 
+create any right or title, temporary or permanent in nature in favour of a person concerned regarding 
+obtaining the notified e-services, 
+
+(I) Where any person pays a service charge to an Authorized Service Provider or an authorized agent in 
+respect of any notified e-service, the print-out or the electronic prompt acknowledging the payment in the 
+relevant form and manner as may be determined by the Director of Electronic Service Delivery and 
+provided to such person by the Authorized Service Provider or authorized agent shall normally be taken as 
+proof of such payment and it shall be presumed that in normal circumstances the dues or claims, for which 
+the acknowledgement is purportedly issued, have been satisfied to that extent. 
+
+14. Presumption with regard to service charge paid to service provider and other conditions of obtaining e­ 
+services 
+
+(2) The share of the Government out of the service charge so collected shal I be remitted by the Authorized 
+Service Provider or the authorized agent to Government treasury as may be determined by the Director of 
+Electronic Service Delivery. 
+
+(I) Out of the service charge collected by the Authorized Service Provider or the authorized agent for an e­ 
+service, a percentage of the service charge as may be determined from time to time by the Director of 
+Electronic Service Delivery may be apportioned to the Government. 
+
+13. Remittance of service charge and fee by the service provider 
+
+(2) The fee collected by the Authorized Service Provider or the authorized agent shall be remitted with the 
+Government treasury as may be determined by Director of Electronic Service Delivery by the Authorized 
+Service Provider or the authorized agent as the case may be, in its entirety. 
+
+
+
+ii. secure access of Authorized Agents, to the repositories of digitally signed electronic records 
+maintained by the Competent Authorities, for printing and delivery of the digitally signed license, 
+permit, certificate, sanction or approvals; and 
+
+1. secure Login of Authorized Agents, as are required to access the application system, through use of 
+Digital Signature Certificates; 
+
+( 4) Every such application software created either by the Competent Authority or Authorized Service Provider 
+shall, inter alia, possess the following features and capabilities, namely: 
+
+(3) Every Authorized Service Provider shall create its own application software in consultation with the 
+respective Competent Authorities, which will enable such Authorized Service Providers to deliver 
+electronic services in accordance with these Rules. 
+
+(2) Every such application software shall, inter alia, possess the capability to assign a unique identification to 
+each license, permit, certificate, sanction or approval. 
+
+(I) The Competent Authorities shall get appropriate application software created, using which, the Signing 
+Authorities, shall digitally sign the license, permit, certificate, sanction or approvals, and get the same 
+audited by a third party agency, so as to ensure its security, reliability, performance and consistency, before 
+it is deployed. 
+
+20. Creation of secure application software for Electronic Service Delivery 
+
+(3) Any change effected to any record in a repository of digitally signed electronic records, and any addition or 
+deletion of a record from such repository of electronic records shall invariably be digitally signed by the 
+respective authority and an electronic audit trail of all such changes shall be maintained. 
+
+(2) Any such authority shall have privileges for making or ordering changes only in respect of the electronic 
+records pertaining to its own jurisdiction. 
+
+(I) Any Competent Authority or any signing authority, either suo motu, or on an application by an interested 
+party, may make or order to make an appropriate change in a repository of digitally signed electronic 
+records, after following the procedure prescribed in the respective Act, Rule, Regulation or Order. 
+
+19. Procedure for making changes in a Repository of Digitally Signed Electronic Records 
+
+(2) The relevant security procedures, as specified by the Government, shall be followed by such Competent 
+Authorities, in respect of the electronic data, information, applications, repository of digitally signed 
+electronic records and information technology assets under their respective control. 
+
+(I) The Competent Authorities may, as soon as, after the coming into effect of these Rules create, establish and 
+maintain a repository and database of digitally signed electronic records together with the. associated 
+application software and workflow to enable Authorized Service Providers or Authorized Agents to access 
+such licenses, permits, certificates, sanctions or approvals, as the case may be, and deliver them to the user. 
+
+18. Creation of Repository of Digitally Signed Electronic Records 
+
+(2) The license, permit, certificate, sanction or approval so issued shall be in the form prescribed in the 
+respective Act, Rule, Regulation or Order and shall contain the name and designation of the signing 
+authority who had digitally signed and approved the electronic record along with the date and time of 
+creation of such record. 
+
+e~ 
+(I) Any license, permit, sanction or approval referred to in clause (b) of sub-section (I) of section 6 of the 
+
+Central Act may be issued or granted by using the application software specified under Rule 16. 
+
+
+
+23. Audit of the Information Systems and Accounts of Authorized Service Provider and Authorized Agents 
+
+(2). Any person or authority, desirous of verifying the authenticity of any document or certificate issued under 
+these Rules, may access such portal/website using the unique number printed on the document sought to be 
+verified. 
+
+(I). The respective Competent Authority shall cause to be created a system (portal/website) of online 
+verification of any license, permit, certificate, sanction, approval or receipt in a particular manner delivered 
+by any Authorized Agent/ State Electronic Records Repository in the course of the delivery of any notified 
+electronic service. 
+
+22. Verification of Digitally Signed documents 
+
+(5) The Authorized Agent shall issue a printed receipt for all payments received. 
+
+iii. A declaration automatically generated in the name and designation of the current incumbent of the 
+office of Competent Authority, Statutory Authority or Government Authority, to the effect that the 
+electronic record was preserved from the time it was originally signed digitally till date, adopting the 
+prescribed security procedure; 
+
+ii. The name' and designation of the Competent Authority, Statutory Authority or Government Authority 
+who had digitally signed the electronic record along with the date and time of creation of such record; 
+
+i. The license, permit, certificate, sanction or approval in the form prescribed in the relevant Act, Rule, 
+Regulation or Order; 
+
+(4) The document relating to any license, permit, certificate, sanction or approval shall consist of the following 
+information 
+
+(3) The Authorized Service Provider or the Authorized Agent shall accept the prescribed fees, tax, duty, 
+payment along with the applicable service charge, download the related license, permit, certificate, sanction 
+or approval or the database record relating to any payment or receipt, print the license, permit, certificate, 
+sanction or approval from the repository of digitally signed electronic records, or the payment voucher or 
+receipt from the relevant database, and print the document using the secure application software and the 
+secure stationery. 
+
+(2) The Authorized Service Provider or the Authorized Agent shall be permitted to have such access only with 
+the use of his or her digital signature certificate. 
+
+( 1) On a request made by a user for provision of a service, relating to the issue of any license, permit, 
+certificate, sanction or approval and to the receipt or payment of money, the Authorized Service Provider or 
+the Authorized Agent shall access the respective departmental repository of digitally signed electronic 
+records through their secured application specified in Rule 20 above, in respect of any license, permit, 
+certificate or approval or the database in respect of any payment or receipt. 
+
+21. Delivery of e-Services by the Authorized Agent I Authorized Service Provider 
+
+(5) The application software shall comply with the requirement of the Information Technology (use of 
+Electronic Records and Digital Signatures) Rules 2004. The Director of Electronic Service Delivery shall 
+get such application software audited by a third party agency, as to ensure its security, reliability, 
+performance and consistency, before it is deployed by the Authorized Service Provider and also as and 
+when changes are made in the application software. 
+
+111. assign a unique identification to the voucher or receipt issued by any authorized agent while providing 
+electronic services to the citizens. 
+
+
+
+Provided that no authorization shall be suspended for a period exceeding ten days unless a notice of 15 
+days is given to the Authorized Service Provider by the Director of Electronic Service Delivery, explaining 
+the circumstances necessitating the revocation of the authorization, examine the explanation, if any, 
+submitted by the Authorized Service Provider in response to such a notice, before coming to a conclusion 
+
+(3) The Director of Electronic Service Delivery may, if it has reasonable cause to believe that there is any 
+ground for revoking an authorization under sub-Rule ( 1 ), by order suspend such authorization pending the 
+completion of any inquiry ordered by him; 
+
+(2) The Director of Electronic Service Delivery may not revoke the operation of an authorization unless the 
+Authorized Service Provider has been given a reasonable opportunity of showing cause against the 
+proposed revocation. 
+
+( 1) The Director of Electronic Service Delivery may, if it is satisfied after making such enquiry, as it may 
+think, that the Authorized Service Provider or any authorized Agent appointed by such Authorized Service 
+Provider has made a statement in, or relation to, the application for the issue or renewal of the 
+authorization, which is incorrect or false in material particulars; failed to comply with the terms and 
+conditions subject to which the authorization was granted; failed to maintain the procedures and standards 
+under the Central Act, Jharkhand Act, any Rule, Regulation or Order made thereunder, revoke the 
+authorization of such Authorized Service Provider. 
+
+26. Suspension and Revocation of Authorization by the Director of Electronic Service Delivery 
+
+(2) It has installed facilities and infrastructure associated with efficient delivery of electronic services and in an 
+error-free manner. 
+
+(I) It has confirmed to the Director of Electronic Service Delivery the adoption of procedures and standard 
+specified under these Rules; and 
+
+The Authorized Service Provider shall commence its commercial operation for Electronic Service Delivery 
+(ESD) only after - 
+
+25. Commencement of Operation by Authorized Service Provider 
+
+(2) The certificates, licenses and permits shall carry a declaration in the format as may be determined by the 
+Director of Electronics Service Delivery. 
+
+( 1) The special stationery used by the Authorized Service Providers and its agents for delivery of the services 
+shall be determined by the Director of Electronic Service Delivery with accompanying security features for 
+forms, applications, licenses, permits, certificates, receipts of payment and such other documents as part of 
+the Electronic Service Delivery. 
+
+24. Use of Special Stationery in Electronic Service Delivery 
+
+It shall be incumbent on the Authorized Service Provider and their Authorized Agents to provide such 
+information and assistance to the audit agencies appointed by the Director of Electronic Service Delivery to 
+comply with the directions given by the audit agencies and to rectify the defects and deficiencies pointed 
+out by the audit agencies. 
+
+(3) 
+
+The audit referred to in sub-Rule ( 1) may cover aspects such as security, confidentiality and privacy of 
+information, the functionality and performance of any application software used in the electronic delivery 
+of services and the accuracy of accounts kept by the Authorized Service Providers and their Authorized 
+Agents. 
+
+(2) 
+
+The Director of Electronic Service Delivery shall cause an audit to be conducted of the records and 
+accounts of the Authorized Service Providers and their Authorized Agents in the State at such intervals as 
+deemed necessary by an agency empanelled as an information security auditing organization. 
+
+(1) 
+
+
+
+(5) The Appellate Authority shall send a copy of every order made by it to the parties to the appeal. 
+
+( 4) The appellant may either appear in person or authorize one or more legal practitioners to present the case 
+before the Appellate Authority. 
+
+(3) On receipt of an appeal under sub-Rule (2), the Appellate Authority may, after giving the parties to the 
+appeal, an opportunity of being heard, pass such orders thereon as it thinks fit. 
+
+(2) Any person aggrieved by any decision or order made under these Rules may file an appeal to the Appellate 
+Authority within thirty days of such order. 
+
+(I) An Appellate Authority will be notified for hearing appeal against orders made under these Rules. 
+
+28. Appeal to the Appellate Authority 
+
+(4) Make a reasonable effort to ensure that discontinuing its certification services, causes minimal disruption to 
+its Authorized Agents and users. 
+
+(3) The notice shall be sent to the Director of Electronic Service Delivery and affected Authorized Agents by 
+digitally signed email; 
+
+(b) Advertisement in TV should be done in at least in at least 2 top-viewed TV channels in Jharkhand. 
+Advertisement should be done for at least 5 days in continuation. Advertisement should be done at least 
+2 times during peak hour, i.e. from 7 pm to 9 pm; 
+
+(a) Advertisement in print media should be done in at least 2 leading local as well as 2 leading national 
+newspapers. The content of advertisement should not be less than 5 inch by 5 inch size. The font of the 
+caption should be at least 20 in English language and at least I 8 in Hindi language. The font of the body 
+should be at least 14 in English language and at least 13 in Hindi language. 
+
+(2) Advertise sixty days before the expiry of authorization or ceasing to act as an Authorized Service Provider, 
+as the case may be, the intention in newspapers and TV channels according to the following guidelines: 
+
+(I) The notice shall be made ninety days before ceasing to act as Authorized Service Provider or ninety days 
+before the date of expiry of authorization; 
+
+Provided that - 
+
+Before ceasing to act as an Authorized Service Provider, such an Authorized Service Provider shall, give notice 
+to the Director of Electronic Service Delivery of its intention to cease acting as an Authorized Service Provider: 
+
+27. Requirements prior to Cessation as Authorized Agency 
+
+Where the authorization of an Authorized Agent is suspended or revoked, the Director of Electronic Service 
+Delivery shall publish notices of such suspension or revocation, as the case may be, in the State Portal. 
+
+(5) No Authorized Service Provider whose authorization has been suspended or any Authorized Agent 
+appointed by such Authorized Service Provider shall provide any notified services electronically to the 
+users in conformity with these Rules, during such suspension. 
+
+( 4) As soon as may be after an authorization is revoked, the Director of Electronic Service Delivery shall make 
+alternative arrangements for delivery of services electronically, to the extent they are adversely impacted by 
+such revocation. 
+
+to revoke the authorization. 
+
+
+
+Memo: ) ::r--y ~ Ranchi, Dated: .. .Q.b . .' .. 'f ' } ';, 
+Copy to: The Superintendent, Govt. Printing Press, Ranchi for publication in the extra ordinary ~meflt Gazette 
+for general information. It is requested that one hundred copy of the Gazette may kindly be made available to this 
+Dept. ~ ~11:.\C\~1) 
+
+Principal Secretary to Govt. 
+
+PRINCIPAL SECRETARY TO GOVERNMENT 
+
+(BY ORDER AND IN THE NAME OF THE GOVERNOR OF JHARKHAND) 
+lo .j..,.\c\'.)-\lP\? 
+
+(N. N. Sinha) 
+
+( I 0) procedure for on line verification of transactions, envisaged in Rule 22. 
+
+(9) the format or formats of the documents and declarations referred to therein, 
+
+(8) the norms on the service levels to be complied with by the Authorized Agency. 
+
+(7) the manner of storage and management of the Digital Signature Certificates ofthe Authorized Agents. 
+
+(6) the manner of provisioning secure access to the repository of digitally signed electronic records and 
+
+(5) the manner of digitally signing the event of deletion of a record from the repository of digitally signed 
+electronic records; 
+
+( 4) the requirements for maintaining audit trails of all changes made to digitally signed databases, specified in 
+Rule 19; 
+
+(3) the manner of implementing the security guidelines, including the requirements for the storage and 
+management of cryptographic keys, restrictions for downloading the certificates onto browsers and of 
+complying with the requirements of Competent Authorities; 
+
+(2) the manner of encrypting sensitive electronic records requiring confidentiality, while they are digitally 
+signed; 
+
+(I) the manner of creating, establishing and maintaining the repository of digitally signed electronic records 
+speci tied in the Central Act and the Jharkhand Act; 
+
+The Powers are vested with the Director of Electronic Service Delivery to issue the regulations consistent with 
+the Central Act and the Jharkhand Act, and any Rules made there under, by the Central or State Government, to 
+carry out the purposes of these Rules, which may including the following aspects: 
+
+29. Guidelines to the participating Departments to create a Secured Application for processing the requests 
+
+(6) The appeal filed before the Appellate Authority under sub-Rule (3) shall be dealt with by it as expeditiously 
+as possible and endeavour shall be made by it to dispose of the appeal finally within six months from the 
+date of receipt of the appeal. 
+
+
+
+~.P~)\~\';, 
+Principal Secretary to Govt. 
+
+necessary action. 
+
+Memo: \ 1-Y f- Ranchi, Dated: .. ¢?..k> . .' ::{-· l 3 
+Copy to: Chief Secretary/Development Commissioner/Member Revenue Board/ All Additional Chief Secretaries/ 
+/Principal Secretary to Governor/Principal Secretary to Chief Minister/ Al I Principal Secretaries/ All Secretaries/ All 
+Divisional Commissioners I All Dy. Commissioners for information and necessary action. 
+
+,j .... ~~'J-01~ 
+Principal Secretary to Govt. 
+
+. q}l,·,-·]3 Ranchi, Dated: .. 
+Audit/ Accountant General (A&E) Hinoo, Ranchi for information and 
+
+Memo: \ 1- ~ :f- 
+Copy to: Principal Accountant General, 
+
+

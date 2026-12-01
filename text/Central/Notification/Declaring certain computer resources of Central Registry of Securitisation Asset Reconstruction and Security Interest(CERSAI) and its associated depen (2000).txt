@@ -1,0 +1,183 @@
+
+1561 GI/2024 (1) 
+
+ 
+
+रजिस्ट्री स.ं डी.एल.- 33004/99 REGD. No. D. L.-33004/99 
+
+ 
+
+ 
+
+ 
+
+xxxGIDHxxx 
+xxxGIDExxx 
+
+असाधारण  
+
+EXTRAORDINARY 
+
+भाग II—खण् ड 3—उप-खण् ड (ii)  
+
+PART II—Section 3—Sub-section (ii) 
+
+प्राजधकार स ेप्रकाजित 
+
+PUBLISHED BY AUTHORITY 
+ 
+
+इलके्‍ट रॉजनक  ूर सपूना प्रोगिकीजगक  मलंालय 
+
+अजधसपूना 
+
+नई ददल्ली, 6 मापच, 2024 
+
+का.आ.1076अ).—कें द्रीय सरकार, सूपना प्रोगिकीजगक  अजधजनयम, 2000 (2000 का 21) क  धारा 70 क  उप-
+
+धारा (1) ूर उप-धारा (2) द्वारा प्रदत्त िजियों का प्रयीग करत ेहुए, भारतीय प्रजतभूजतकरण पररसंपजत्त पुनर्ननमाचण ूर 
+
+प्रजत भूजत स्ट्वत्व क  कें द्रीय रजिस्ट्री क  नािुक सूपना अवसंरपना हीने के कारण कें द्रीय नी यीर क्‍टलाइंट अजभलेख रजिस्ट्री 
+
+ऐप्लीकेिन व भंडार (सेंरल नी यीर क्‍टलाइंट ररकॉर्डसच रजिस्ट्री ऐप्लीकेिन एडं ररपॉजिटरी) ूर प्रजतभूजत जहत रजिस्ट्री 
+
+ऐप्लीकेिन व भंडार (जसक्‍टयुररटी इंटरेस्ट्ट ररकॉर्डसच रजिस्ट्री ऐप्लीकेिन एंड ररपॉजिटरी) से संबंजधत कंप्यूटर संसाधनों एवं 
+
+उनस ेसहयुि आजितताओं के कंप्यूटर संसाधनों की उि अजधजनयम के प्रयीिनों के जलए एतद्द्वारा संरजित प्रणाली घीजित 
+
+करती ह ैूर जनम्नजलजखत व्यजियों की संरजित प्रणाजलयों तक पहुपं बनाने के जलए प्राजधकृत करती ह,ै अथाचत् :- 
+
+(क)  संरजित प्रणाली तक पहुपं बनाने के जलए, भारतीय प्रजतभूजतकरण पररसंपजत्त पुनर्ननमाचण ूर प्रजत भूजत 
+
+स्ट्वत्व क  कें द्रीय रजिस्ट्री द्वारा जलजखत रूप में प्राजधकृत भारतीय प्रजतभूजतकरण पररसंपजत्त पनुर्ननमाचण ूर 
+
+प्रजत भूजत स्ट्वत्व क  कें द्रीय रजिस्ट्री का कीई अजभजहत कमचपारी; 
+
+(ख)  संजवदात्मक प्रबंजधत  सेवा-प्रदाता या तृतीय पिकार जवके्रता के दल का कीई सदस्ट्य जिसे आवश्यकता के 
+
+आधार पर पहुपं बनाने के जलए भारतीय प्रजतभूजतकरण पररसंपजत्त पुनर्ननमाचण ूर प्रजत भूजत स्ट्वत्व क  
+
+कें द्रीय रजिस्ट्री द्वारा जलजखत रूप में प्राजधकृत दकया गया ह;ैूर 
+
+स.ं   1025] नई ददल्ली, बुधवार, मापच 6, 2024/फाल् गनु 16, 1945  
+
+No. 1025] NEW DELHI, WEDNESDAY, MARCH 6, 2024/PHALGUNA 16, 1945  
+
+सी.जी.-डी.एल.-अ.-06032024-252674
+CG-DL-E-06032024-252674
+
+
+
+2  THE GAZETTE OF INDIA : EXTRAORDINARY    [PART II—SEC. 3(ii)] 
+
+(ग)  मामला दर मामला के आधार पर, भारतीय प्रजतभूजतकरण पररसंपजत्त पुनर्ननमाचण ूर प्रजत भूजत स्ट्वत्व क  
+
+कें द्रीय रजिस्ट्री द्वारा जलजखत रूप में प्राजधकृत कीई परामिी, जवजनयामक, सरकारी पदाजधकारी, संपरीिक 
+
+ूर पणधारी। 
+
+2.  यह अजधसूपना रािपल में इसके प्रकािन क  जतजथ से प्रभावी हीगी। 
+
+[फा. सं. 2(5)/2022-सीएल-भाग(2)] 
+
+संदीप पटिी, वैज्ञाजनक ‘िी’ 
+
+ 
+
+MINISTRY OF ELECTRONICS AND INFORMATION TECHNOLOGY 
+
+NOTIFICATION 
+
+New Delhi, the 6th March, 2024 
+
+S.O. 1076(E).—In exercise of the powers conferred by sub-sections (1) and (2) of section 70 of the 
+
+Information Technology Act, 2000 (21 of 2000), the Central Government hereby declares the computer resources 
+
+relating to the Central Know Your Client Records Registry Application and Repository, and Security Interest Records 
+
+Registry Application and Repository, being Critical Information Infrastructure of the Central Registry of 
+
+Securitisation Asset Reconstruction and Security Interest of India, and the computer resources of their associated 
+
+dependencies, to be protected systems for the purposes of the said Act and authorises the following persons to access 
+
+the protected systems, namely:— 
+
+(a) any designated employee of the Central Registry of Securitisation Asset Reconstruction and Security 
+
+Interest of India authorised in writing by the Central Registry of Securitisation Asset Reconstruction and 
+
+Security Interest of India to access the protected system; 
+
+(b) any team member of contractual managed service provider or third-party vendor who have been 
+
+authorised in writing by the Central Registry of Securitisation Asset Reconstruction and Security 
+
+Interest of India for need-based access; and 
+
+(c) any consultant, regulator, Government official, auditor and stakeholder authorised in writing by the 
+
+Central Registry of Securitisation Asset Reconstruction and Security Interest of India on case to case 
+
+basis. 
+
+2. This notification shall come into force on the date of its publication in the Official Gazette.  
+
+[F. No. 2(5)/2022-CL-Part(2)] 
+
+SANDIP CHATTERJEE, Scientist ‘G’ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+Uploaded by Dte. of Printing at Government of India Press, Ring Road, Mayapuri, New Delhi-110064 
+
+and Published by the Controller of Publications, Delhi-110054.  
+
+
+		2024-03-06T22:30:55+0530
+	MANOJ KUMAR VERMA
+
+
+
+

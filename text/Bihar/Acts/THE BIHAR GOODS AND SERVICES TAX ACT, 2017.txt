@@ -1,0 +1,3126 @@
+
+ 
+ 
+
+ 
+ 
+
+ 
+ 
+
+ 
+COMMERCIAL TAXES DEPARTMENT-BIHAR 
+
+ 
+ 
+
+In Association with  
+
+ 
+NTN 
+
+NATIONAL LAW BOOK PUBLICATIONS GHAZIABAD 
+email : ntnalerts@gmail.com 
+
+website : www.gstlawsindia.com 
+ 
+ 
+ 
+
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+DISCLAIMER : 
+
+The text provided here is only for information purposes. Please compare text 
+with original Gazette notification for legal purposes. 
+
+ 
+
+  
+
+ 
+  
+
+
+
+ 
+
+ 
+
+ 
+ 
+
+Sanjay Kumar Singh, IAS 
+Commissioner-cum-secretary 
+
+Commercial Taxes Department 
+
+Bihar, Patna 
+
+ 
+
+ 
+ 
+
+GOVERNMENT OF BIHAR 
+
+ 
+
+ 
+Commercial Taxes Department 
+
+Bihar, 
+
+‘Kar Bhawan’ 
+
+Birchand Patel Path, East 
+
+Gardiner Road 
+
+Patna, Bihar – 800001 
+ 
+
+MESSAGE 
+
+The GST was implemented on 1
+st
+ July, 2017. Being a truly federal legislation, all the 
+
+elements of CGST Act and Rules and amendments thereof, get reflected as mirror 
+
+image in the corresponding state enactments.  Slight, yet crucial, variations remain due 
+
+to difference in administrative structures and processes. 
+
+ GST is dynamic, always trying to find sync with evolving business methods and 
+
+models. Amendments, therefore, are frequent. The updated and compiled versions of 
+
+the extant CGST Act  and Rules alongwith all past history are available, but not that of 
+
+Bihar GST Act and Rules. 
+
+ This long due work has been successfully completed by the officers of 
+
+Commercial Taxes Department, Bihar. I acknowledge the special contribution of Mr. 
+
+Pankaj Kumar Prasad, Special Commissioner, Mr. Aditya Narayan, Additional 
+
+Commissioner, Mr. Ajitabh Mishra, Joint Commissioner and Mr. Anup Kumar, 
+
+Joint Commissioner who have burnt midnight oil in collecting, cleaning, gleaning, 
+
+sorting and sequencing texts to give a sleek and updated shape to an otherwise 
+
+labyrinthine document. 
+
+ I hope the compiled and updated form of Bihar GST Act and Rules will help all 
+
+stakeholders, inter alia the taxpayers, officers, Chartered Accountants and lawyers. 
+
+ 
+
+ 
+
+ 
+
+Sanjay Kumar Singh 
+
+Commissioner-cum-secretary 
+
+Commercial Taxes Department 
+
+Bihar, Patna 
+
+7
+th
+
+ of November 2025 
+
+
+
+
+
+2025 Contents I 
+
+ 
+
+Compiled by Commercial Taxes Department, Bihar in Association with National Law Book Publications, Ghaziabad  
+
+THE BIHAR GOODS AND SERVICES TAX ACT, 2017 
+(Bihar Act No. 12 of 2017) 
+
+CHAPTER I 
+PRELIMINARY 
+
+Section 1 Short title, extent and commencement 01 
+
+Section 2 Definitions 01 
+
+ (1) Actionable claim 01 
+
+ (2) Address of delivery 01 
+
+ (3) Address on record 01 
+
+ (4) Adjudicating authority 01 
+
+ (5) Agent 02 
+
+ (6) Aggregate turnover 02 
+
+ (7) Agriculturist 02 
+
+ (8) Appellate Authority 02 
+
+ (9) Appellate Tribunal 02 
+
+ (10) Appointed day 02 
+
+ (11) Assessment 02 
+
+ (12) Associated enterprises 02 
+
+ (13) Audit 02 
+
+ (14) Authorised bank 02 
+
+ (15) Authorised representative 02 
+
+ (16) Board 02 
+
+ (17) Business 03 
+
+ (18) Business Vertical [Omitted] 03 
+
+ (19) Capital goods 04 
+
+ (20) Casual taxable person 04 
+
+
+
+2025 Contents II 
+
+ 
+
+Compiled by Commercial Taxes Department, Bihar in Association with National Law Book Publications, Ghaziabad  
+
+ (21) Central tax 04 
+
+ (22) Cess 04 
+
+ (23) Chartered accountant 04 
+
+ (24) Commissioner 04 
+
+ (25) Commissioner in the Board 04 
+
+ (26) Common portal 04 
+
+ (27) Common working days 04 
+
+ (28) Company secretary 04 
+
+ (29) Competent authority 04 
+
+ (30) Composite supply 04 
+
+ (31) Consideration 04 
+
+ (32) Continuous supply of goods 05 
+
+ (33) Continuous supply of services 05 
+
+ (34) Conveyance 05 
+
+ (35) Cost accountant 05 
+
+ (36) Council 05 
+
+ (37) Credit note 05 
+
+ (38) Debit note 05 
+
+ (39) Deemed exports 05 
+
+ (40) Designated authority 05 
+
+ (41) Document 05 
+
+ (42) Draw back 05 
+
+ (43) Electronic cash ledger 05 
+
+ (44) Electronic commerce 05 
+
+ (45) Electronic commerce operator 06 
+
+ (46) Electronic credit ledger 06 
+
+
+
+2025 Contents III 
+
+ 
+
+Compiled by Commercial Taxes Department, Bihar in Association with National Law Book Publications, Ghaziabad  
+
+ (47) Exempt supply 06 
+
+ (48) Existing law 06 
+
+ (49) Family 06 
+
+ (50) Fixed establishment 06 
+
+ (51) Fund 06 
+
+ (52) Goods 06 
+
+ (53) Government 06 
+
+ (54) Goods and Services Tax (Compensation to 
+States) Act 
+
+06 
+
+ (55) Goods and services tax practitioner 06 
+
+ (56) India 06 
+
+ (57) Integrated Goods and Services Tax Act 06 
+
+ (58) Integrated tax 06 
+
+ (59) Input 06 
+
+ (60) Input service 07 
+
+ (61) Input Service Distributor 07 
+
+ (62) Input tax 07 
+
+ (63) Input tax credit 07 
+
+ (64) Intra-State supply of goods 07 
+
+ (65) Intra-State supply of services 07 
+
+ (66) Invoice or tax invoice 07 
+
+ (67) Inward supply 07 
+
+ (68) Job work 07 
+
+ (69) Local authority 08 
+
+ (70) Location of the recipient of services 08 
+
+ (71) Location of the supplier of services 09 
+
+
+
+2025 Contents IV 
+
+ 
+
+Compiled by Commercial Taxes Department, Bihar in Association with National Law Book Publications, Ghaziabad  
+
+ (72) Manufacture 09 
+
+ (73) Market value 09 
+
+ (74) Mixed supply 09 
+
+ (75) Money 09 
+
+ (76) Motor vehicle 09 
+
+ (77) Non-resident taxable person 09 
+
+ (78) Non-taxable supply 09 
+
+ (79) Non-taxable territory 09 
+
+ (80) Notification 10 
+
+ (80A) online gaming 10 
+
+ (80B) online money gaming 10 
+
+ (81) Other territory 10 
+
+ (82) Output tax 10 
+
+ (83) Outward supply 10 
+
+ (84) Person 10 
+
+ (85) Place of business 11 
+
+ (86) Place of supply 11 
+
+ (87) Prescribed 11 
+
+ (88) Principal 11 
+
+ (89) Principal place of business 11 
+
+ (90) Principal supply 11 
+
+ (91) Proper officer 11 
+
+ (92) Quarter 11 
+
+ (93) Recipient 11 
+
+ (94) Registered person 11 
+
+ (95) Regulations 11 
+
+
+
+2025 Contents V 
+
+ 
+
+Compiled by Commercial Taxes Department, Bihar in Association with National Law Book Publications, Ghaziabad  
+
+ (96) Removal 12 
+
+ (97) Return 12 
+
+ (98) Reverse charge 12 
+
+ (99) Revisional Authority 12 
+
+ (100) Schedule 12 
+
+ (101) Securities 12 
+
+ (102) Services 12 
+
+ (102A) Specified actionable claim 12 
+
+ (103) State 12 
+
+ (104) State tax 12 
+
+ (105) Supplier 12 
+
+ (106) Tax period 13 
+
+ (107) Taxable person 13 
+
+ (108) Taxable supply 13 
+
+ (109) Taxable territory 13 
+
+ (110) Telecommunication service 13 
+
+ (111) The Central Goods and Services Tax Act 13 
+
+ (112) Turnover in State or turnover in Union 
+
+territory 
+
+13 
+
+ (113) Usual place of residence 13 
+
+ (114) Union territory 13 
+
+ (115) Union territory tax 14 
+
+ (116) Union Territory Goods and Services Tax 
+Act 
+
+14 
+
+ (116A) Unique Identification Marking 14 
+
+ (117) Valid return 14 
+
+ (117A) Virtual digital asset 14 
+
+
+
+2025 Contents VI 
+
+ 
+
+Compiled by Commercial Taxes Department, Bihar in Association with National Law Book Publications, Ghaziabad  
+
+ (118) Voucher 14 
+
+ (119) Works contract 14 
+
+ (120) Words and expressions used 14 
+
+CHAPTER II 
+ADMINISTRATION 
+
+Section 3 Officers under this Act 15 
+
+Section 4 Appointment of officers 15 
+
+Section 5 Powers of officers 15 
+
+Section 6 Authorisation of officers of central tax as proper 
+officer in certain circumstances 
+
+16 
+
+CHAPTER III 
+LEVY AND COLLECTION OF TAX 
+
+Section 7 Scope of supply 17 
+
+Section 8 Tax liability on composite and mixed supplies 18 
+
+Section 9 Levy and collection 18 
+
+Section 10 Composition levy 19 
+
+Section 11 Power to grant exemption from tax 22 
+
+Section 11A Power not to recover Goods and Services Tax 
+not levied or short levied as a result of General 
+Practice 
+
+23 
+
+CHAPTER IV 
+
+TIME AND VALUE OF SUPPLY 
+
+Section 12 Time of supply of goods 25 
+
+Section 13 Time of supply of services 26 
+
+Section 14 Change in rate of tax in respect of supply of 
+goods or services 
+
+28 
+
+Section 15 Value of taxable supply 28 
+
+CHAPTER V 
+INPUT TAX CREDIT 
+
+
+
+2025 Contents VII 
+
+ 
+
+Compiled by Commercial Taxes Department, Bihar in Association with National Law Book Publications, Ghaziabad  
+
+Section 16 Eligibility and conditions for taking input tax 
+credit 
+
+31 
+
+Section 17 Apportionment of credit and blocked credits 33 
+
+Section 18 Availability of credit in special circumstances 37 
+
+Section 19 Taking input tax credit in respect of inputs and 
+capital goods sent for job work 
+
+38 
+
+Section 20 Manner of distribution of credit by Input 
+
+Service Distributor 
+
+39 
+
+Section 21 Manner of recovery of credit distributed in 
+excess 
+
+40 
+
+CHAPTER - VI 
+REGISTRATION 
+
+Section 22 Persons liable for registration 41 
+
+Section 23 Persons not liable for registration 42 
+
+Section 24 Compulsory registration in certain cases 42 
+
+Section 25 Procedure for registration 43 
+
+Section 26 Deemed registration 46 
+
+Section 27 Special provisions relating to casual taxable 
+person and non-resident taxable person 
+
+46 
+
+Section 28 Amendment of registration 46 
+
+Section 29 Cancellation or suspension of registration 47 
+
+Section 30 Revocation of cancellation of registration 49 
+
+CHAPTER- VII 
+TAX INVOICE, CREDIT AND DEBIT NOTES 
+
+Section 31 Tax invoice 50 
+
+Section 31A Facility of digital payment to recipient. 52 
+
+Section 32 Prohibition of unauthorised collection of tax 52 
+
+Section 33 Amount of tax to be indicated in tax invoice and 
+other documents 
+
+52 
+
+
+
+2025 Contents VIII 
+
+ 
+
+Compiled by Commercial Taxes Department, Bihar in Association with National Law Book Publications, Ghaziabad  
+
+Section 34 Credit and debit notes 52 
+
+CHAPTER VIII 
+ACCOUNTS AND RECORDS 
+
+Section 35 Accounts and other records 54 
+
+Section 36 Period of retention of accounts 55 
+
+CHAPTER- IX  
+RETURNS 
+
+Section 37 Furnishing details of outward supplies 56 
+
+Section 38 Communication of details of inward supplies 
+and input tax credit 
+
+57 
+
+Section 39 Furnishing of returns 59 
+
+Section 40 First return 63 
+
+Section 41 Availment of input tax credit 63 
+
+Section 42 Omitted 63 
+
+Section 43 Omitted 63 
+
+Section 43A Omitted 63 
+
+Section 44 Annual return 66 
+
+Section 45 Final return 67 
+
+Section 46 Notice to return defaulters 67 
+
+Section 47 Levy of late fee 67 
+
+Section 48 Goods and services tax practitioners 67 
+
+CHAPTER-X 
+PAYMENT OF TAX 
+
+Section 49 Payment of tax, interest, penalty and other 
+amounts 
+
+69 
+
+Section 49A Utilisation of input tax credit subject to certain 
+conditions 
+
+71 
+
+Section 49B Order of utilization of input tax credit 71 
+
+Section 50 Interest on delayed payment of tax 71 
+
+
+
+2025 Contents IX 
+
+ 
+
+Compiled by Commercial Taxes Department, Bihar in Association with National Law Book Publications, Ghaziabad  
+
+Section 51 Tax deduction at source 72 
+
+Section 52 Collection of tax at source 73 
+
+Section 53 Transfer of input tax credit 76 
+
+Section 53A Transfer of certain amounts 76 
+
+CHAPTER XI 
+REFUNDS 
+
+Section 54 Refund of tax 77 
+
+Section 55 Refund in certain cases 82 
+
+Section 56 Interest on delayed refunds 82 
+
+Section 57 Consumer Welfare Fund 83 
+
+Section 58 Utilisation of Fund 83 
+
+CHAPTER- XII 
+ASSESSMENT 
+
+Section 59 Self assessment 84 
+
+Section 60 Provisional assessment 84 
+
+Section 61 Scrutiny of returns 84 
+
+Section 62 Assessment of non-filers of returns 85 
+
+Section 63 Assessment of unregistered persons 85 
+
+Section 64 Summary assessment in certain special cases 86 
+
+CHAPTER XIII 
+AUDIT 
+
+Section 65 Audit by tax authorities 87 
+
+Section 66 Special audit 87 
+
+CHAPTER XIV 
+INSPECTION, SEARCH, SEIZURE AND ARREST 
+
+Section 67 Power of inspection, search and seizure 89 
+
+Section 68 Inspection of goods in movement 90 
+
+Section 69 Power to arrest 91 
+
+
+
+2025 Contents X 
+
+ 
+
+Compiled by Commercial Taxes Department, Bihar in Association with National Law Book Publications, Ghaziabad  
+
+Section 70 Power to summon persons to give evidence and 
+produce documents 
+
+91 
+
+Section 71 Access to business premises 92 
+
+Section 72 Officers to assist proper officers 92 
+
+CHAPTER XV 
+
+DEMANDS AND RECOVERY 
+
+Section 73 Determination of tax not paid or short paid or 
+erroneously refunded or input tax credit 
+wrongly availed or utilised for any reason other 
+than fraud or any wilful misstatement or 
+suppression of facts 
+
+93 
+
+Section 74 Determination of tax not paid or short paid or 
+erroneously refunded or input tax credit 
+wrongly availed or utilised by reason of fraud or 
+any wilful misstatement or suppression of facts 
+
+94 
+
+Section 74A Determination of tax not paid or short paid or 
+erroneously refunded or input tax credit 
+wrongly availed or utilised for any reason 
+pertaining to Financial Year 2024-25 onward 
+
+96 
+
+Section 75 General provisions relating to determination of 
+tax 
+
+98 
+
+Section 76 Tax collected but not paid to Government 100 
+
+Section 77 Tax wrongfully collected and paid to Central 
+Government or State Government 
+
+101 
+
+Section 78 Initiation of recovery proceedings 101 
+
+Section 79 Recovery of tax 102 
+
+Section 80 Payment of tax and other amount in 
+instalments 
+
+104 
+
+Section 81 Transfer of property to be void in certain cases 104 
+
+Section 82 Tax to be first charge on property 104 
+
+Section 83 Provisional attachment to protect revenue in 
+
+certain cases 
+
+104 
+
+Section 84 Continuation and validation of certain recovery 
+proceedings 
+
+105 
+
+
+
+2025 Contents XI 
+
+ 
+
+Compiled by Commercial Taxes Department, Bihar in Association with National Law Book Publications, Ghaziabad  
+
+CHAPTER XVI 
+
+LIABILITY TO PAY IN CERTAIN CASES 
+
+Section 85 Liability in case of transfer of business 106 
+
+Section 86 Liability of agent and principal 106 
+
+Section 87 Liability in case of amalgamation or merger of 
+companies 
+
+106 
+
+Section 88 Liability in case of company in liquidation 106 
+
+Section 89 Liability of directors of private company 107 
+
+Section 90 Liability of partners of firm to pay tax 107 
+
+Section 91 Liability of guardians, trustees, etc 107 
+
+Section 92 Liability of Court of Wards, etc 108 
+
+Section 93 Special provisions regarding liability to pay tax, 
+interest or penalty in certain cases 
+
+108 
+
+Section 94 Liability in other cases 109 
+
+CHAPTER XVII 
+ADVANCE RULING 
+
+Section 95 Definitions 111 
+
+ 95(a) Advance Ruling 111 
+
+ 95(b) Appellate Authority 111 
+
+ 95(c) Applicant 111 
+
+ 95(d) Application 111 
+
+ 95(e) Authority 111 
+
+ 95(f) National Appellate Authority 111 
+
+Section 96 Constitution of Authority for Advance Ruling 111 
+
+Section 97 Application for advance ruling 111 
+
+Section 98 Procedure on receipt of application 112 
+
+Section 99 Constitution of Appellate Authority for Advance 
+Ruling 
+
+113 
+
+
+
+2025 Contents XII 
+
+ 
+
+Compiled by Commercial Taxes Department, Bihar in Association with National Law Book Publications, Ghaziabad  
+
+Section 100 Appeal to the Appellate Authority 113 
+
+Section 101 Orders of Appellate Authority 113 
+
+Section 101A Constitution of National Appellate Authority for 
+Advance Ruling 
+
+114 
+
+Section 101B Appeal to National Appellate Authority 114 
+
+Section 101C Order of National Appellate Authority 114 
+
+Section 102 Rectification of advance ruling 115 
+
+Section 103 Applicability of advance ruling 115 
+
+Section 104 Advance ruling to be void in certain 
+circumstances 
+
+116 
+
+Section 105 Powers of Authority, Appellate Authority and 
+National Appellate Authority 
+
+117 
+
+Section 106 Procedure of Authority, Appellate Authority and 
+National Appellate Authority 
+
+117 
+
+CHAPTER-XVIII 
+APPEALS AND REVISION 
+
+Section 107 Appeals to Appellate Authority 118 
+
+Section 108 Powers of Revisional Authority 120 
+
+Section 109 Appellate Tribunal 121 
+
+Section 110 Omitted 121 
+
+Section 111 Procedure before Appellate Tribunal 122 
+
+Section 112 Appeals to Appellate Tribunal 122 
+
+Section 113 Orders of Appellate Tribunal 124 
+
+Section 114 Omitted 125 
+
+Section 115 Interest on refund of amount paid for admission 
+of appeal 
+
+125 
+
+Section 116 Appearance by authorised representative 125 
+
+Section 117 Appeal to High Court 127 
+
+Section 118 Appeal to Supreme Court 128 
+
+
+
+2025 Contents XIII 
+
+ 
+
+Compiled by Commercial Taxes Department, Bihar in Association with National Law Book Publications, Ghaziabad  
+
+Section 119 Sums due to be paid notwithstanding appeal, etc 128 
+
+Section 120 Appeal not to be filed in certain cases 128 
+
+Section 121 Non appealable decisions and orders 129 
+
+CHAPTER XIX 
+OFFENCES AND PENALTIES 
+
+Section 122 Penalty for certain offences 130 
+
+Section 122A Penalty for failure to register certain machines used 
+in manufacture of goods as per special procedure 
+
+132 
+
+Section 122B Penalty for failure to comply with track and trace 
+mechanism 
+
+133 
+
+Section 123 Penalty for failure to furnish information return 133 
+
+Section 124 Fine for failure to furnish statistics 133 
+
+Section 125 General penalty 133 
+
+Section 126 General disciplines related to penalty 134 
+
+Section 127 Power to impose penalty in certain cases 134 
+
+Section 128 Power to waive penalty or fee or both 134 
+
+Section 128A Waiver of interest or penalty or both relating to 
+demands raised under section 73, for certain 
+tax periods 
+
+135 
+
+Section 129 Detention, seizure and release of goods and 
+conveyances in transit 
+
+136 
+
+Section 130 Confiscation of goods or conveyances and levy 
+of penalty 
+
+138 
+
+Section 131 Confiscation or penalty not to interfere with 
+other punishments 
+
+139 
+
+Section 132 Punishment for certain offences 139 
+
+Section 133 Liability of officers and certain other persons 141 
+
+Section 134 Cognizance of offences 142 
+
+Section 135 Presumption of culpable mental state 142 
+
+Section 136 Relevancy of statements under certain 142 
+
+
+
+2025 Contents XIV 
+
+ 
+
+Compiled by Commercial Taxes Department, Bihar in Association with National Law Book Publications, Ghaziabad  
+
+circumstances 
+
+Section 137 Offences by companies 143 
+
+Section 138 Compounding of offences 143 
+
+CHAPTER XX 
+TRANSITIONAL PROVISIONS 
+
+Section 139 Migration of existing taxpayers 145 
+
+Section 140 Transitional arrangements for input tax credit 145 
+
+Section 141 Transitional provisions relating to job work 148 
+
+Section 142 Miscellaneous transitional provisions 149 
+
+CHAPTER XXI 
+MISCELLANEOUS 
+
+Section 143 Job work procedure 153 
+
+Section 144 Presumption as to documents in certain cases 154 
+
+Section 145 Admissibility of micro films, facsimile copies of 
+documents and computer printouts as documents 
+and as evidence 
+
+154 
+
+Section 146 Common Portal 155 
+
+Section 147 Deemed exports 155 
+
+Section 148 Special procedure for certain processes 155 
+
+Section 148A Track and trace mechanism for certain goods 155 
+
+Section 149 Goods and services tax compliance rating 156 
+
+Section 150 Obligation to furnish information return 156 
+
+Section 151 Power to collect statistics 158 
+
+Section 152 Bar on disclosure of information 158 
+
+Section 153 Taking assistance from an expert 158 
+
+Section 154 Power to take samples 158 
+
+Section 155 Burden of proof 159 
+
+
+
+2025 Contents XV 
+
+ 
+
+Compiled by Commercial Taxes Department, Bihar in Association with National Law Book Publications, Ghaziabad  
+
+Section 156 Persons deemed to be public servants 159 
+
+Section 157 Protection of action taken under this Act 159 
+
+Section 158 Disclosure of information by a public servant 159 
+
+Section 158A Consent based sharing of information furnished 
+by taxable person 
+
+160 
+
+Section 159 Publication of information in respect of persons 
+in certain cases 
+
+161 
+
+Section 160 Assessment proceedings, etc., not to be invalid on 
+certain grounds 
+
+161 
+
+Section 161 Rectification of errors apparent on the face of 
+record 
+
+162 
+
+Section 162 Bar on jurisdiction of civil courts 162 
+
+Section 163 Levy of fee 162 
+
+Section 164 Power of Government to make rules 162 
+
+Section 165 Power to make regulations 163 
+
+Section 166 Laying of rules, regulations and notifications 163 
+
+Section 167 Delegation of powers 163 
+
+Section 168 Power to issue instructions or directions 163 
+
+Section 168A Power of Government to Extend Time in Special 
+Circumstances 
+
+163 
+
+Section 169 Service of notice in certain circumstances 164 
+
+Section 170 Rounding off of tax, etc 164 
+
+Section 171 Anti profiteering measure 165 
+
+Section 172 Removal of difficulties 166 
+
+Section 173 Amendment of certain Acts 166 
+
+Section 174 Repeal and saving 166 
+
+Schedule-I Activities to be treated as supply even if made 
+without consideration 
+
+168 
+
+
+
+2025 Contents XVI 
+
+ 
+
+Compiled by Commercial Taxes Department, Bihar in Association with National Law Book Publications, Ghaziabad  
+
+Schedule-II Activities or transactions to be treated as supply 
+of goods or supply of services 
+
+169 
+
+Schedule-III Activities or transactions which shall be treated 
+neither as a supply of goods nor a supply of 
+services 
+
+172 
+
+  
+
+
+
+2025 BIHAR GOODS AND SERVICES TAX ACT, 2017 1 
+
+ 
+
+Compiled by Commercial Taxes Department, Bihar in Association with National Law Book Publications, Ghaziabad  
+
+THE BIHAR GOODS AND SERVICES TAX ACT, 2017 
+[Bihar Act 12, 2017]1 
+
+AN  
+ACT 
+
+to make a provision for levy and collection of tax on intra-State supply of 
+goods or services or both by the State of Bihar and the matters connected 
+therewith or incidental thereto  
+
+BE it enacted by Legislature of Bihar in the Sixty-eighth Year of the Republic 
+of India as follows:- 
+
+CHAPTER I 
+
+PRELIMINARY 
+
+1. Short title, extent and commencement.— 
+
+(1) This Act may be called the Bihar Goods and Services Tax Act, 2017.  
+
+(2) It extends to the whole of the State of Bihar. 
+
+(3) It shall come into force on such date as the State Government may, by 
+notification in the Official Gazette, appoint: 
+
+Provided that different dates may be appointed for different provisions of this 
+Act and any reference in any such provision to the commencement of this Act 
+shall be construed as a reference to the coming into force of that provision. 
+
+2. Definitions. 
+
+In this Act, unless the context otherwise requires :- 
+
+(1) ―actionable claim‖ shall have the same meaning as assigned to it in 
+section 3 of the Transfer of Property Act, 1882; 
+
+(2) ―address of delivery‖ means the address of the recipient of goods or 
+services or both indicated on the tax invoice issued by a registered person for 
+delivery of such goods or services or both; 
+
+(3) ―address on record‖ means the address of the recipient as available in the 
+records of the supplier; 
+
+(4). "adjudicating authority" means any authority, appointed or authorised 
+to pass any order or decision under this Act, but does not include the 
+Commissioner, Revisional Authority, the Authority for Advance Ruling, the 
+Appellate Authority for Advance Ruling, [the National Appellate Authority for 
+Advance Ruling]2, [the Appellate Authority, the Appellate Tribunal and the 
+Authority referred to in sub-section (2) of Section 171.]3 
+
+ 
+
+                                                           
+
+1. Passed by the Bihar Legislature and assented to by the Governor on May 3, 2017, published 
+
+in the Bihar Gazette Extra-ordinary under Noti. No. 378 Dated May 8, 2017. 
+
+2. Inserted by The Bihar Goods and Services Tax (Amendment) Act, 2019 (Bihar Act no. 21 of 
+
+2019) vide Notification No. 1329 Dated 12th December, 2019. 
+
+3. Substituted vide The Bihar Goods and Services Tax (Amendment) Act, 2018 (Bihar Act no. 14 
+
+of 2018) vide Notification No. 1039 Dated 10th December, 2018 for "the Appellate Authority and 
+the Appellate Tribunal". 
+
+
+
+2025 BIHAR GOODS AND SERVICES TAX ACT, 2017 2 
+
+ 
+
+Compiled by Commercial Taxes Department, Bihar in Association with National Law Book Publications, Ghaziabad  
+
+(5) "agent" means a person, including a factor, broker, commission agent, 
+arhatia, del credere agent, an auctioneer or any other mercantile agent, by 
+whatever name called, who carries on the business of supply or receipt of 
+goods or services or both on behalf of another; 
+
+(6) "aggregate turnover" means the aggregate value of all taxable supplies 
+(excluding the value of inward supplies on which tax is payable by a person 
+on reverse charge basis), exempt supplies, exports of goods or services or both 
+and inter-State supplies of persons having the same Permanent Account 
+Number, to be computed on all India basis but excludes central tax, State tax, 
+Union territory tax, integrated tax and cess; 
+
+(7) ―agriculturist‖ means an individual or a Hindu Undivided Family who 
+undertakes cultivation of land– 
+
+(a) by own labour, or 
+
+(b) by the labour of family, or 
+
+(c) by servants on wages payable in cash or kind or by hired labour 
+under personal supervision or the personal supervision of any member 
+of the family; 
+
+(8) ―Appellate Authority‖ means an authority appointed or authorised to 
+hear appeals as referred to in section 107; 
+
+(9) "Appellate Tribunal" means the Goods and Services Tax Appellate 
+Tribunal constituted under section109; 
+
+(10) "appointed day" means the date on which the provisions of this Act shall 
+come into force; 
+
+(11) "assessment" means determination of tax liability under this Act and 
+includes self-assessment, re-assessment, provisional assessment, summary 
+assessment and best judgement assessment; 
+
+(12) "associated enterprises" shall have the same meaning as assigned to it 
+in section 92A of the Income-tax Act, 1961; 
+
+(13) "audit" means the examination of records, returns and other documents 
+maintained or furnished by the registered person under this Act or the rules 
+made thereunder or under any other law for the time being in force to verify 
+the correctness of turnover declared, taxes paid, refund claimed and input tax 
+credit availed, and to assess his compliance with the provisions of this Act or 
+the rules made thereunder; 
+
+(14) ―authorised bank‖ shall mean a bank or a branch of a bank authorised 
+by the Central Government to collect the tax or any other amount payable 
+under this Act; 
+
+(15) "authorised representative" means the representative as referred to 
+under section 116; 
+
+(16) "Board" means the [Central Board of Indirect Taxes and Customs]4 
+constituted under the Central Boards of Revenue Act, 1963; 
+
+                                                           
+
+4. Substituted vide The Bihar Goods and Services Tax (Amendment) Act, 2018 (Bihar Act no. 14 
+
+of 2018) vide Notification No. 1039 Dated 10th December, 2018 for "Central Board of Excise and 
+Customs". 
+
+
+
+2025 BIHAR GOODS AND SERVICES TAX ACT, 2017 3 
+
+ 
+
+Compiled by Commercial Taxes Department, Bihar in Association with National Law Book Publications, Ghaziabad  
+
+(17) ―business‖ includes–– 
+
+(a) any trade, commerce, manufacture, profession, vocation, adventure, 
+wager or any other similar activity, whether or not it is for a pecuniary 
+benefit; 
+
+(b) any activity or transaction in connection with or incidental or 
+ancillary to sub-clause (a); 
+
+(c) any activity or transaction in the nature of sub-clause (a), whether 
+or not there is volume, frequency, continuity or regularity of such 
+transaction; 
+
+(d) supply or acquisition of goods including capital goods and services 
+in connection with commencement or closure of business; 
+
+(e) provision by a club, association, society, or any such body (for a 
+subscription or any other consideration) of the facilities or benefits to 
+its members; 
+
+(f) admission, for a consideration, of persons to any premises; 
+
+(g) services supplied by a person as the holder of an office which has 
+been accepted by him in the course or furtherance of his trade, 
+profession or vocation; 
+
+[(h) activities of a race club including by way of totalisator or a license 
+to book maker or activities of a licensed book maker in such club, 
+and]5; 
+
+(i) any activity or transaction undertaken by the Central Government, a 
+State Government or any local authority in which they are engaged as 
+public authorities; 
+
+(18). [***]6 
+
+                                                           
+
+5. Substituted vide The Bihar Goods and Services Tax (Amendment) Act, 2018 (Bihar Act no. 14 
+
+of 2018) vide Notification No. 1039 Dated 10th December, 2018. Prior to substitution clause 
+reads as under :- 
+
+"(h) services provided by a race club by way of totalisator or a licence to book maker in such 
+club; and" 
+
+6. Omitted by The Bihar Goods and Services Tax (Amendment) Act, 2018 (Bihar Act no. 14 of 
+
+2018) vide Notification No. 1039 Dated 10th December, 2018. Prior to omission clause reads as 
+under:- 
+
+2(18) "business vertical" means a distinguishable component of an enterprise that is engaged 
+in the supply of individual goods or services or a group of related goods or services which is 
+subject to risks and returns that are different from those of the other business verticals. 
+
+Explanation.-For the purposes of this clause, factors that should be considered in determining 
+whether goods or services are related include- 
+
+(a) the nature of the goods or services; 
+
+(b) the nature of the production processes; 
+
+(c) the type or class of customers for the goods or services; 
+
+(d) the methods used to distribute the goods or supply of services; and 
+
+(e) the nature of regulatory environment (wherever applicable),including banking, insurance or 
+public utilities;" 
+
+
+
+2025 BIHAR GOODS AND SERVICES TAX ACT, 2017 4 
+
+ 
+
+Compiled by Commercial Taxes Department, Bihar in Association with National Law Book Publications, Ghaziabad  
+
+(19) ―capital goods‖ means goods, the value of which is capitalized in the 
+books of account of the person claiming the input tax credit and which are 
+used or intended to be used in the course or furtherance of business; 
+
+(20) ―casual taxable person‖ means a person who occasionally under takes 
+transactions involving supply of goods or services or both in the course or 
+furtherance of business, whether as principal, agent or in any other capacity, 
+in the taxable territory where he has no fixed place of business; 
+
+(21) "central tax" means the central goods and services tax levied under 
+section9 of the Central Goods and Services Tax Act; 
+
+(22) "cess" shall have the same meaning as assigned to it in the Goods and 
+Services Tax (Compensation to States) Act; 
+
+(23) "chartered accountant" means a chartered accountant as defined in 
+clause (b) of sub-section (1) of section 2 of the Chartered Accountants Act, 
+1949; 
+
+(24) "Commissioner" means the Commissioner of State tax appointed under 
+section 3 and includes the Principal Commissioner or Chief Commissioner of 
+State tax appointed under Section 3; 
+
+(25) "Commissioner in the Board" means the Commissioner refer redtoin 
+section 168 of the Central Goods and Services Tax Act; 
+
+(26) ―common portal‖ means the common goods and services tax electronic 
+portal referred to in section 146; 
+
+(27) ―common working days‖ shall mean such days in succession which are 
+not declared as gazetted holidays by the Central Government or the 
+Government of Bihar; 
+
+(28) "company secretary" means a company secretary as defined in clause 
+(c) of sub-section (1) of section 2 of the Company Secretaries Act, 1980; 
+
+(29) ―competent authority‖ means such authority as may be notified by the 
+Government; 
+
+(30) ―composite supply‖ means a supply made by a taxable person to a 
+recipient consisting of two or more taxable supplies of goods or services or 
+both, or any combination thereof, which are naturally bundled and supplied 
+in conjunction with each other in the ordinary course of business, one of 
+which is a principal supply; 
+
+Illustration. Where goods are packed and transported with insurance, 
+the supply of goods, packing materials, transport and insurance is a 
+composite supply and supply of goods is a principal supply. 
+
+(31) ―consideration‖ in relation to the supply of goods or services or both 
+includes–– 
+
+(a) any payment made or to be made, whether in money or otherwise, 
+in respect of, in response to, or for the inducement of, the supply of 
+goods or services or both, whether by the recipient or by any other 
+person but shall not include any subsidy given by the Central 
+Government or a State Government; 
+
+(b) the monetary value of any act or forbearance, in respect of, in 
+response to, or for the in document of, the supply of goods or services 
+
+
+
+2025 BIHAR GOODS AND SERVICES TAX ACT, 2017 5 
+
+ 
+
+Compiled by Commercial Taxes Department, Bihar in Association with National Law Book Publications, Ghaziabad  
+
+or both, whether by the recipient or by any other person but shall not 
+include any subsidy given by the Central Government or a State 
+Government: 
+
+Provided that a deposit given in respect of the supply of goods or services or 
+both shall not be considered as payment made for such supply unless the 
+supplier applies such deposit as consideration for the said supply; 
+
+(32) "continuous supply of goods" means a supply of goods which is 
+provided, or agreed to be provided, continuously or on recurrent basis, under 
+a contract, whether or not by means of a wire, cable, pipeline or other 
+conduit, and for which the supplier invoices the recipient on a regular or 
+periodic basis and includes supply of such goods as the Government may, 
+subject to such conditions, as it may, by notification, specify; 
+
+(33) ―continuous supply of services‖ means a supply of services which is 
+provided, or agreed to be provided, continuously or on recurrent basis, under 
+a contract, for a period exceeding three months with periodic payment 
+obligations and includes supply of such services as the Government may, 
+subject to such conditions, as it may, by notification, specify; 
+
+(34) "conveyance" includes a vessel, an aircraft and a vehicle; 
+
+(35). "cost accountant" means a cost accountant as defined in [clause (b)]7 of 
+sub-section (1) of section 2 of the Cost and Works Accountants Act, 1959; 
+
+(36) ―Council‖ means the Goods and Services Tax Council established under 
+article 279A of the Constitution; 
+
+(37) ―credit note‖ means a document issued by a registered person under 
+sub- section (1) of section 34; 
+
+(38) ―debit note‖ means a document issued by a registered person under 
+sub- section (3) of section 34; 
+
+(39) ―deemed exports‖ means such supplies of goods as may be notified 
+under section 147; 
+
+(40) ―designated authority‖ means such authority as may be notified by the 
+Commissioner; 
+
+(41) ―document‖ includes written or printed record of any sort and electronic 
+record as defined in clause (t) of section 2 of the Information Technology Act, 
+2000; 
+
+(42) ―draw back‖ in relation to any goods manufactured in India and 
+exported, means the rebate of duty, tax or cess chargeable on any imported 
+inputs or on any domestic inputs or input services used in the manufacture of 
+such goods; 
+
+(43) ―electronic cash ledger‖ means the electronic cash ledger referred to in 
+sub- section (1) of section 49; 
+
+(44) ―electronic commerce‖ means the supply of goods or services or both, 
+including digital products over digital or electronic network; 
+
+                                                           
+
+7. Substituted vide The Bihar Goods and Services Tax (Amendment) Act, 2018 (Bihar Act no. 14 
+
+of 2018) vide Notification No. 1039 Dated 10th December, 2018 for "clause (c)". 
+
+
+
+2025 BIHAR GOODS AND SERVICES TAX ACT, 2017 6 
+
+ 
+
+Compiled by Commercial Taxes Department, Bihar in Association with National Law Book Publications, Ghaziabad  
+
+(45) ―electronic commerce operator‖ means any person who owns, operates 
+or manages digital or electronic facility or platform for electronic commerce; 
+
+(46) ―electronic credit ledger‖ means the electronic credit ledger referred to 
+in sub-section (2) of section 49; 
+
+(47) "exempt supply" means supply of any goods or services or both which 
+attracts nil rate of tax or which may be wholly exempt from tax under section 
+11, or under section 6 of the Integrated Goods and Services Tax Act, and 
+includes non- taxable supply; 
+
+(48) "existing law" means any law, notification, order, rule or regulation 
+relating to levy and collection of duty or tax on goods or services or both 
+passed or made before the commencement of this Act by the Legislature or 
+any Authority or person having the power to make such law, notification, 
+order, rule or regulation; 
+
+(49) ―family‖ means,— 
+
+(i) the spouse and children of the person, and 
+
+(ii) the parents, grand-parents, brothers and sisters of the person if 
+they are wholly or mainly dependent on the said person; 
+
+(50) ―fixed establishment‖ means a place (other than the registered place of 
+business) which is characterised by a sufficient degree of permanence and 
+suitable structure in terms of human and technical resources to supply 
+services, or to receive and use services for its own needs; 
+
+(51) "Fund" means the Consumer Welfare Fund established under section 57; 
+
+(52) ―goods‖ means every kind of movable property other than money and 
+securities but includes actionable claim, growing crops, grass and things 
+attached to or forming part of the land which are agreed to be severed before 
+supply or under a contract of supply; 
+
+(53) "Government" means the Government of Bihar; 
+
+(54) ―Goods and Services Tax (Compensation to States) Act‖ means the 
+Goods and Services Tax (Compensation to States) Act, 2017; 
+
+(55) ―goods and services tax practitioner" means any person who has been 
+approved under section 48 to act as such practitioner; 
+
+(56) "India" means the territory of India as referred to in article 1 of the 
+Constitution, its territorial waters, seabed and sub-soil underlying such 
+waters, continental shelf, exclusive economic zone or any other maritime zone 
+as referred to in the Territorial Waters, Continental Shelf, Exclusive Economic 
+Zone and other Maritime Zones Act, 1976, and the air space above its 
+territory and territorial waters; 
+
+(57) ―Integrated Goods and Services Tax Act‖ means the Integrated Goods 
+and Services Tax Act, 2017; 
+
+(58) ―integrated tax‖ means the integrated goods and services tax levied 
+under the Integrated Goods and Services Tax Act; 
+
+(59) ―input‖ means any goods other than capital goods used or intended to 
+be used by a supplier in the course or furtherance of business; 
+
+
+
+2025 BIHAR GOODS AND SERVICES TAX ACT, 2017 7 
+
+ 
+
+Compiled by Commercial Taxes Department, Bihar in Association with National Law Book Publications, Ghaziabad  
+
+(60) ―input service‖ means any service used or intended to be used by a 
+supplier in the course or furtherance of business; 
+
+[(61) "Input Service Distributor" means an office of the supplier of goods or 
+services or both which receives tax invoices towards the receipt of input 
+services, including invoices in respect of services liable to tax under sub- 
+section (3) or sub-section (4) of section 9 [of this Act or under sub-section (3) 
+or subsection (4) of section 5 of the Integrated Goods and Services Tax Act, 
+2017]8, for or on behalf of distinct persons referred to in section 25, and liable 
+to distribute the input tax credit in respect of such invoices in the manner 
+provided in section 20;'.]9 
+
+(62) "input tax" in relation to a registered person, means the central tax, 
+State tax, integrated tax or Union territory tax charged on any supply of goods 
+or services or both made to him and includes- 
+
+(a) the integrated goods and services tax charged on import of goods; 
+
+(b) the tax payable under the provisions of sub-sections (3) and (4) of section 9; 
+
+(c) the tax payable under the provisions of sub-sections (3) and (4) of 
+section 5 of the Integrated Goods and Services Tax Act; or 
+
+(d) the tax payable under the provisions of sub-sections (3) and (4) of 
+section 9 of the Central Goods and Services Tax Act, but does not include 
+the tax paid under the composition levy; 
+
+(63) "input tax credit" means the credit of input tax; 
+
+(64) "intra-State supply of goods" shall have the same meaning as assigned 
+to it in section 8 of the Integrated Goods and Services Tax Act; 
+
+(65) "intra-State supply of services" shall have the same meaning as 
+assigned to it in section 8 of the Integrated Goods and Services Tax Act; 
+
+(66) "invoice" or "tax invoice" means the tax invoice referred to in section31; 
+
+(67) ―inward supply‖ in relation to a person, shall mean receipt of goods or 
+services or both whether by purchase, acquisition or any other means, with or 
+without consideration; 
+
+(68) ―job work‖ means any treatment or process undertaken by a person on 
+goods belonging to a not her registered person and the expression ―job 
+worker‖ shall be construed accordingly; 
+
+  
+
+                                                           
+
+8. Inserted by The Bihar Goods and Services Tax (Amendment) Act, 2025 (Bihar Act no. 07 of 
+
+2025) vide Notification No. 1338 Dated 12th August, 2025 w.e.f. 01.04.2025. 
+
+9. Substituted by The Bihar Goods and Services Tax (Amendment) Act, 2024 (Bihar Act no. 15 
+
+of 2024) vide Notification No. 736 Dated 6th August, 2024. Prior to submission clause reads as 
+under :- 
+
+(61) "Input Service Distributor" means an office of the supplier of goods or services or both 
+which receives tax invoices issued under section 31 towards the receipt of input services and 
+issues a prescribed document for the purposes of distributing the credit of central tax, State 
+tax, integrated tax or Union territory tax paid on the said services to a supplier of taxable goods 
+or services or both having the same Permanent Account Number as that of the said office; 
+
+ 
+
+
+
+2025 BIHAR GOODS AND SERVICES TAX ACT, 2017 8 
+
+ 
+
+Compiled by Commercial Taxes Department, Bihar in Association with National Law Book Publications, Ghaziabad  
+
+(69) ―local authority‖ means–– 
+
+(a) a "Panchayat" as defined in clause (d) of article 243 of the Constitution; 
+
+(b) a "Municipality" as defined in clause (e) of article 243P of the Constitution; 
+
+(c) a Municipal Committee, a Zilla Parishad, a District Board, and any 
+other authority legally entitled to, or entrusted by the Central Government 
+or any State Government with the control or management of a [municipal 
+fund or local fund]10; 
+
+[Explanation.––For the purposes of this sub-clause— 
+
+(a) ―local fund‖ means any fund under the control or management of an 
+authority of a local self-government established for discharging civic 
+functions in relation to a Panchayat area and vested by law with the 
+powers to levy, collect and appropriate any tax, duty, toll, cess or fee, by 
+whatever name called; 
+
+(b) ―municipal fund‖ means any fund under the control or management of 
+an authority of a local self-government established for discharging civic 
+functions in relation to a Metropolitan area or Municipal area and vested 
+by law with the powers to levy, collect and appropriate any tax, duty, toll, 
+cess or fee, by whatever name called;]11 
+
+(d) a Cantonment Board as defined in section 3 of the Cantonments Act, 2006; 
+
+(e) a Regional Council or a District Council constituted under the Sixth 
+Schedule to the Constitution; 
+
+(f) a Development Board constituted under article 371 [and article 371J]12 
+of the Constitution; or 
+
+(g) a Regional Council constituted under article 371A of the Constitution; 
+
+(70) "location of the recipient of services" means,- 
+
+(a) where a supply is received at a place of business for which the 
+registration has been obtained, the location of such place of business; 
+
+(b) where a supply is received at a place other than the place of business 
+for which registration has been obtained (a fixed establishment elsewhere), 
+the location of such fixed establishment; 
+
+(c) where a supply is received at more than one establishment, whether the 
+place of business or fixed establishment, the location of the establishment 
+most directly concerned with the receipt of the supply; and 
+
+(d) in absence of such places, the location of the usual place of residence of 
+the recipient; 
+
+  
+
+                                                           
+
+10. Substituted for the words "municipal or local fund" by The Bihar Goods and Services Tax 
+
+(Amendment) Act, 2025 (Bihar Act no. 07 of 2025) vide Notification No. 1338 Dated 12th 
+August, 2025. 
+
+11. Inserted by The Bihar Goods and Services Tax (Amendment) Act, 2025 (Bihar Act no. 07 of 
+
+2025) vide Notification No. 1338 Dated 12th August, 2025. 
+
+12. Inserted by The Bihar Goods and Services Tax (Amendment) Act, 2018 (Bihar Act no. 14 of 
+
+2018) vide Notification No. 1039 Dated 10th December, 2018. 
+
+
+
+2025 BIHAR GOODS AND SERVICES TAX ACT, 2017 9 
+
+ 
+
+Compiled by Commercial Taxes Department, Bihar in Association with National Law Book Publications, Ghaziabad  
+
+(71) "location of the supplier of services" means,- 
+
+(a) where a supply is made from a place of business for which the 
+registration has been obtained, the location of such place of business; 
+
+(b) where a supply is made from a place other than the place of business 
+for which registration has been obtained (a fixed establishment elsewhere), 
+the location of such fixed establishment; 
+
+(c) where a supply is made from more than one establishment, whether the 
+place of business or fixed establishment, the location of the establishment 
+most directly concerned with the provisions of the supply; and 
+
+(d) in absence of such places, the location of the usual place of residence of 
+the supplier; 
+
+(72) "manufacture" means processing of raw material or inputs in any 
+manner that results in emergence of a new product having a distinct name, 
+character and use and the term "manufacturer" shall be construed 
+accordingly; 
+
+(73) "market value" shall mean the full amount which a recipient of a supply 
+is required to pay in order to obtain the goods or services or both of like kind 
+and quality at or about the same time and at the same commercial level where 
+the recipient and the supplier are not related; 
+
+(74) ―mixed supply‖ means two or more individual supplies of goods or 
+services, or any combination thereof, made in conjunction with each other by 
+a taxable person for a single price where such supply does not constitute a 
+composite supply. 
+
+Illustration: A supply of a package consisting of canned foods, sweets, 
+chocolates, cakes, dry fruits, aerated drinks and fruit juices when supplied for 
+a single price is a mixed supply. Each of these items can be supplied 
+separately and is not dependent on any other. It shall not be a mixed supply if 
+these items are supplied separately; 
+
+(75) ―money‖ means the Indian legal tender or any foreign currency, cheque, 
+promissory note, bill of exchange, letter of credit, draft, pay order, traveller 
+cheque, money order, postal or electronic remittance or any other instrument 
+recognized by the Reserve Bank of India when used as a consideration to 
+settle an obligation or exchange with Indian legal tender of another 
+denomination but shall not include any currency that is held for its 
+numismatic value; 
+
+(76) "motor vehicle" shall have the same meaning as assigned to it in clause 
+(28) of section 2 of the Motor Vehicles Act, 1988; 
+
+(77) "non-resident taxable person‖ means any person who occasionally 
+undertakes transactions involving supply of goods or services or both, 
+whether as principal or agent or in any other capacity, but who has no fixed 
+place of business or residence in India; 
+
+(78) "non-taxable supply" means a supply of goods or services or both which 
+is not leviable to tax under this Act or under the Integrated Goods and 
+Services Tax Act; 
+
+(79) "non-taxable territory" means the territory which is outside the taxable 
+territory; 
+
+
+
+2025 BIHAR GOODS AND SERVICES TAX ACT, 2017 10 
+
+ 
+
+Compiled by Commercial Taxes Department, Bihar in Association with National Law Book Publications, Ghaziabad  
+
+(80) "notification" means a notification published in the Official Gazette and 
+the expressions 'notify' and 'notified' shall be construed accordingly; 
+
+[(80A) "online gaming" means offering of a game on the internet or an 
+electronic network and includes online money gaming; 
+
+(80B) "online money gaming" means online gaming in which players pay or 
+deposit money or money's worth, including virtual digital assets, in the 
+expectation of winning money or money's worth, including virtual digital 
+assets, in any event including game, scheme, competition or any other activity 
+or process, whether or not its outcome or performance is based on skill, 
+chance or both and whether the same is permissible or otherwise under any 
+other law for the time being in force;"]13 
+
+(81) "other territory" includes territories other than those comprising in a 
+State and those referred to in sub-clauses (a) to (e) of clause(114); 
+
+(82) "output tax" in relation to a taxable person, means the tax chargeable 
+under this Act on taxable supply of goods or services or both made by him or 
+by his agent but excludes tax payable by him on reverse charge basis; 
+
+(83) "outward supply" in relation to a taxable person, means supply of goods 
+or services or both, whether by sale, transfer, barter, exchange, licence, 
+rental, lease or disposal or any other mode, made or agreed to be made by 
+such person in the course or furtherance of business; 
+
+(84) ―person‖ includes— 
+
+(a) an individual; 
+
+(b) a Hindu Undivided Family; 
+
+(c) a company; 
+
+(d) a firm; 
+
+(e) a Limited Liability Partnership; 
+
+(f) an association of persons or a body of individuals, whether 
+incorporated or not, in India or outside India; 
+
+(g) any corporation established by or under any Central Act, State Act 
+or Provincial Act or a Government company as defined in clause (45) of 
+section 2 of the Companies Act, 2013; 
+
+(h) any body corporate incorporated by or under the laws of a country 
+outside India; 
+
+(i) a co-operative society registered under any law relating to co-
+operative societies; 
+
+(j) a local authority; 
+
+(k) Central Government or a State Government; 
+
+(l) societyasdefinedundertheSocietiesRegistrationAct,1860; 
+
+(m) trust; and 
+
+                                                           
+
+13.  Inserted by The Bihar Goods and Services Tax (Second Amendment) Act, 2023 (Bihar Act 
+
+no. 16 of 2023) vide Notification No. 968 Dated 17th November, 2023 
+
+ 
+
+
+
+2025 BIHAR GOODS AND SERVICES TAX ACT, 2017 11 
+
+ 
+
+Compiled by Commercial Taxes Department, Bihar in Association with National Law Book Publications, Ghaziabad  
+
+(n) every artificial juridical person, not falling within any of the above; 
+
+(85) "place of business" includes- 
+
+(a) a place from where the business is ordinarily carried on, and 
+includes a warehouse, a godown or any other place where a taxable 
+person stores his goods, supplies or receives goods or services or both; 
+or 
+
+(b) a place where a taxable person maintains his books of account; or 
+
+(c) a place where a taxable person is engaged in business through an 
+agent, by whatever name called; 
+
+(86) ―place of supply‖ means the place of supply as referred to in Chapter V 
+of the Integrated Goods and Services Tax Act; 
+
+(87) ―prescribed’’ means prescribed by rules made under this Act on the 
+recommendations of the Council; 
+
+(88) ―principal‖ means a person on whose behalf an agent carries on the 
+business of supply or receipt of goods or services or both; 
+
+(89) ―principal place of business‖ means the place of business specified as 
+the principal place of business in the certificate of registration; 
+
+(90) "principal supply" means the supply of goods or services which 
+constitutes the predominant element of a composite supply and to which any 
+other supply forming part of that composite supply is ancillary; 
+
+(91) ―proper officer‖ in relation to any function to be performed under this 
+Act, means the Commissioner or the officer of the State tax who is assigned 
+that function by the Commissioner; 
+
+(92) "quarter" shall mean a period comprising three consecutive calendar 
+months, ending on the last day of March, June, September and December of a 
+calendar year; 
+
+(93) "recipient" of supply of goods or services or both, means— 
+
+(a) where a consideration is payable for the supply of goods or services 
+or both, the person who is liable to pay that consideration; 
+
+(b) where no consideration is payable for the supply of goods, the 
+person to whom the goods are delivered or made available, or to whom 
+possession or use of the goods is given or made available; and 
+
+(c) where no consideration is payable for the supply of a service, the 
+person to whom the service is rendered, and any reference to a person 
+to whom a supply is made shall be construed as a reference to the 
+recipient of the supply and shall include an agent acting as such on 
+behalf of the recipient in relation to the goods or services or both 
+supplied; 
+
+(94) ―registered person‖ means a person who is registered under section 25 
+but does not include a person having a Unique Identity Number. 
+
+(95) ―regulations‖ means the regulations made by the Government under 
+this Act on the recommendations of the Council; 
+  
+
+
+
+2025 BIHAR GOODS AND SERVICES TAX ACT, 2017 12 
+
+ 
+
+Compiled by Commercial Taxes Department, Bihar in Association with National Law Book Publications, Ghaziabad  
+
+(96) ―removal’’ in relation to goods, means- 
+
+(a) despatch of the goods for delivery by the supplier there of or by any 
+other person acting on behalf of such supplier; or 
+
+(b) collection of the goods by the recipient thereof or by any other 
+person acting on behalf of such recipient; 
+
+(97) ―return‖ means any return prescribed or otherwise required to be 
+furnished by or under this Act or the rules made thereunder; 
+
+(98) "reverse charge" means the liability to pay tax by the recipient of supply 
+of goods or services or both instead of the supplier of such goods or services 
+or both under sub-section (3) or sub-section (4) of section 9, or under sub-
+section (3) or sub-section (4) of section 5 of the Integrated Goods and Services 
+Tax Act; 
+
+(99) "Revisional Authority" means an authority appointed or authorised for 
+revision of decision or orders as referred to in section 108; 
+
+(100) "Schedule" means a Schedule appended to this Act; 
+
+(101) ―securities‖ shall have the same meaning as assigned to it in clause (h) 
+of section 2 of the Securities Contracts (Regulation) Act, 1956; 
+
+(102) "services" means anything other than goods, money and securities but 
+includes activities relating to the use of money or its conversion by cash or by 
+any other mode, from one form, currency or denomination, to another form, 
+currency or denomination for which a separate consideration is charged; 
+
+[EXPLANATION.-For the removal of doubts, it is hereby clarified that the 
+expression "services" includes facilitating or arranging transactions in 
+securities;]14 
+
+[(102A) "specified actionable claim" means the actionable claim involved in 
+or by way of- 
+
+(i) betting; 
+
+(ii) casinos; 
+
+(iii) gambling; 
+
+(iv) horse racing; 
+
+(v) lottery; or 
+
+(vi) online money gaming;]15 
+
+(103) "State" means the State of Bihar; 
+
+(104) "State tax" means the tax levied under this Act; 
+
+(105) ―supplier‖ in relation to any goods or services or both, shall mean the 
+person supplying the said goods or services or both and shall include an 
+agent acting as such on behalf of such supplier in relation to the goods or 
+services or both supplied; 
+
+                                                           
+
+14. Inserted by The Bihar Goods and Services Tax (Amendment) Act, 2018 (Bihar Act no. 14 of 
+
+2018) vide Notification No. 1039 Dated 10th December, 2018. 
+
+15 .  Inserted The Bihar Goods and Services Tax (Second Amendment) Act, 2023 (Bihar Act no. 
+
+16 of 2023) vide Notification No. 968 Dated 17th November, 2023. 
+
+
+
+2025 BIHAR GOODS AND SERVICES TAX ACT, 2017 13 
+
+ 
+
+Compiled by Commercial Taxes Department, Bihar in Association with National Law Book Publications, Ghaziabad  
+
+[Provided that a person who organises or arranges, directly or indirectly, 
+supply of specified actionable claims, including a person who owns, operates 
+or manages digital or electronic platform for such supply, shall be deemed to 
+be a supplier of such actionable claims, whether such actionable claims are 
+supplied by him or through him and whether consideration in money or 
+money's worth, including virtual digital assets, for supply of such actionable 
+claims is paid or conveyed to him or through him or placed at his disposal in 
+any manner, and all the provisions of this Act shall apply to such supplier of 
+specified actionable claims, as if he is the supplier liable to pay the tax in 
+relation to the supply of such actionable claims;]16 
+
+(106) ―tax period’’ means the period for which the return is required to be 
+furnished; 
+
+(107) "taxable person‖ means a person who is registered or liable to be 
+registered under section 22 or section 24; 
+
+(108) "taxable supply" means a supply of goods or services or both which is 
+leviable to tax under this Act; 
+
+(109) "taxable territory" means the territory to which the provisions of this 
+Act apply; 
+
+(110) "telecommunication service" means service of any description 
+(including electronic mail, voice mail, data services, audio text services, video 
+text services, radio paging and cellular mobile telephone services) which is 
+made available to users by means of any transmission or reception of signs, 
+signals, writing, images and sounds or intelligence of any nature, by wire, 
+radio, visual or other electromagnetic means; 
+
+(111) ―the Central Goods and Services Tax Act‖ means the Central Goods 
+and Services Tax Act, 2017; 
+
+(112) "turnover in State" or "turnover in Union territory" means the 
+aggregate value of all taxable supplies (excluding the value of inward supplies 
+on which tax is payable by a person on reverse charge basis) and exempt 
+supplies made within a State or Union territory by a taxable person, exports 
+of goods or services or both and inter-State supplies of goods or services or 
+both made from the State or Union territory by the said taxable person but 
+
+excludes central tax, State tax, Union territory tax, integrated tax and cess; 
+
+(113) "usual place of residence" means-- 
+
+(a) in case of an individual, the place where he ordinarily resides; 
+
+(b) in other cases, the place where the person is incorporated or 
+otherwise legally constituted; 
+
+(114) "Union territory" means the territory of,- 
+
+(a) the Andaman and Nicobar Islands; 
+
+(b) Lakshadweep; 
+
+[(c) Dadra and Nagar Haveli and Daman and Diu; 
+
+                                                           
+
+16. Inserted by The Bihar Goods and Services Tax (Second Amendment) Act, 2023 (Bihar Act no. 
+
+16 of 2023) vide Notification No. 968 Dated 17th November, 2023. 
+
+
+
+2025 BIHAR GOODS AND SERVICES TAX ACT, 2017 14 
+
+ 
+
+Compiled by Commercial Taxes Department, Bihar in Association with National Law Book Publications, Ghaziabad  
+
+(d) Ladakh]17 
+
+(e) Chandigarh; and 
+
+(f) Other territory; 
+
+Explanation.- For the purposes of this Act, each of the territories specified in 
+sub-clauses (a) to (f) shall be considered to be a separate Union territory. 
+
+(115) "Union territory tax" means the Union territory goods and services tax 
+levied under the Union Territory Goods and Services Tax Act; 
+
+(116) "Union Territory Goods and Services Tax Act" means the Union 
+Territory Goods and Services Tax Act, 2017; 
+
+[(116A) ―Unique Identification Marking‖ means the unique identification 
+marking referred to in clause (b) of subsection (2) of section 148A and 
+includes a digital stamp, digital mark or any other similar marking, which is 
+unique, secure and non-removable;]18 
+
+(117) "valid return" means a return furnished under sub-section (1) of 
+section 39 on which self-assessed tax has been paid in full; 
+
+[(117A) "virtual digital asset" shall have the same meaning as assigned to it 
+in clause (47A) of section 2 of the Income-tax Act, 1961]19 
+
+(118) "voucher" means an instrument where there is an obligation to accept 
+it as consideration or part consideration for a supply of goods or services or 
+both and where the goods or services or both to be supplied or the identities 
+of their potential suppliers are either indicated on the instrument itself or in 
+related documentation, including the terms and conditions of use of such 
+instrument; 
+
+(119) "works contract" means a contract for building, construction, 
+fabrication, completion, erection, installation, fitting out, improvement, 
+modification, repair, maintenance, renovation, alteration or commissioning of 
+any immovable property wherein transfer of property in goods (whether as 
+goods or in some other form) is involved in the execution of such contract; 
+
+(120) words and expressions used and not defined in this Act but defined in 
+the Integrated Goods and Services Tax Act, the Central Goods and Services 
+Tax Act, the Union Territory Goods and Services Tax Act and the Goods and 
+Services Tax (Compensation to States) Act shall have the same meanings as 
+assigned to them in those Acts. 
+
+ 
+  
+
+                                                           
+
+17. Substituted vide The Bihar Goods and Services Tax (Second Amendment) Act, 2020 (Bihar 
+
+Act no. 09 of 2020) vide Notification No. 479 Dated 10th August, 2020. Prior to substitution 
+sub-clause reads as under :- 
+
+"(c) Dadra and Nagar Haveli and (d) Daman and Diu"". 
+
+18. Inserted by The Bihar Goods and Services Tax (Amendment) Act, 2025 (Bihar Act no. 07 of 
+
+2025) vide Notification No. 1338 Dated 12th August, 2025. 
+
+19. Inserted by The Bihar Goods and Services Tax (Second Amendment) Act, 2023 (Bihar Act no. 
+
+16 of 2023) vide Notification No. 968 Dated 17th November, 2023. 
+
+
+
+2025 BIHAR GOODS AND SERVICES TAX ACT, 2017 15 
+
+ 
+
+Compiled by Commercial Taxes Department, Bihar in Association with National Law Book Publications, Ghaziabad  
+
+CHAPTER II 
+
+ADMINISTRATION 
+
+3. Officers under this Act.— 
+
+The Government shall, by notification, appoint the following classes of officers 
+for the purposes of this Act, namely:–– 
+
+(a) Principal Commissioner or Chief Commissioner of State tax, 
+
+(b) Special Commissioners of State tax, 
+
+(c) Additional Commissioners of State tax, 
+
+(d) Joint Commissioners of State tax, 
+
+(e) Deputy Commissioners of State tax, 
+
+(f) Assistant Commissioners of State tax, and 
+
+(g) any other class of officers as it may deem fit: 
+
+Provided that, the officers appointed under the Bihar Value Added Tax Act, 
+2005 shall be deemed to be the officers appointed under the provisions of this 
+Act. 
+
+4. Appointment of officers.— 
+
+(1) The Government may, in addition to the officers as may be notified under 
+section3, appoint such persons as it may think fit to be the officers under this 
+Act. 
+
+(2) The Commissioner shall have jurisdiction over the whole of the State, the 
+Special Commissioner and an Additional Commissioner in respect of all or 
+any of the functions assigned to them, shall have jurisdiction over the whole 
+of the State or where the State Government so directs, over any local area 
+thereof, and all other officers shall, subject to such conditions as may be 
+specified, have jurisdiction over the whole of the State or over such local areas 
+as the Commissioner may, by order, specify. 
+
+5. Powers of officers.— 
+
+(1) Subject to such conditions and limitations as the Commissioner may 
+impose, an officer of State tax may exercise the powers and discharge the 
+duties conferred or imposed on him under this Act. 
+
+(2) An officer of State tax may exercise the powers and discharge the duties 
+conferred or imposed under this Act on any other officer of State tax who is 
+subordinate to him. 
+
+(3) The Commissioner may, subject to such conditions and limitations as may 
+be specified in this behalf by him, delegate his powers to any other officer who 
+is subordinate to him. 
+
+(4) Notwithstanding anything contained in this section, an Appellate Authority 
+shall not exercise the powers and discharge the duties conferred or imposed 
+on any other officer of State tax. 
+
+  
+
+
+
+2025 BIHAR GOODS AND SERVICES TAX ACT, 2017 16 
+
+ 
+
+Compiled by Commercial Taxes Department, Bihar in Association with National Law Book Publications, Ghaziabad  
+
+6. Authorisation of officers of central tax as proper officer in certain 
+circumstances.—  
+
+(1) Without prejudice to the provisions of this Act, the officers appointed 
+under the Central Goods and Services Tax Act are authorised to be the proper 
+officers for the purposes of this Act, subject to such conditions as the 
+Government shall, on the recommendations of the Council, by notification, 
+specify. 
+
+(2) Subject to the conditions specified in the notification issued under sub- 
+section (1),- 
+
+(a) where any proper officer issues an order under this Act, he shall 
+also issue an order under the Central Goods and Services Tax Act, as 
+authorised by the said Act under intimation to the jurisdictional officer 
+of central tax; 
+
+(b) where a proper officer under the Central Goods and Services Tax Act 
+has initiated any proceedings on a subject matter, no proceedings shall 
+be initiated by the proper officer under this Act on the same subject 
+matter. 
+
+(3) Any proceedings for rectification, appeal and revision, wherever applicable, 
+of any order passed by an officer appointed under this Act, shall not lie before 
+an officer appointed under the Central Goods and Services Tax Act. 
+  
+
+
+
+2025 BIHAR GOODS AND SERVICES TAX ACT, 2017 17 
+
+ 
+
+Compiled by Commercial Taxes Department, Bihar in Association with National Law Book Publications, Ghaziabad  
+
+CHAPTER III 
+
+LEVY AND COLLECTION OF TAX 
+
+7. Scope of supply.— 
+
+(1) For the purposes of this Act, the expression "supply" includes— 
+
+(a) all forms of supply of goods or services or both such as sale, 
+transfer, barter, exchange, license, rental, lease or disposal made or 
+agreed to be made for a consideration by a person in the course or 
+furtherance of business; 
+
+[(aa) the activities or transactions, by a person, other than an 
+individual, to its members or constituents or vice-versa, for cash, 
+deferred payment or other valuable consideration. 
+
+Explanation.––For the purposes of this clause, it is hereby clarified that, 
+notwithstanding anything contained in any other law for the time being 
+in force or any judgment, decree or order of any Court, Tribunal or 
+Authority, the person and its members or constituents shall be deemed 
+to be two separate persons and the supply of activities or transactions 
+inter se shall be deemed to take place from one such person to 
+another;]20 
+
+(b) import of services for a consideration whether or not in the course 
+or furtherance of business;[and]21 
+
+(c) the activities specified in Schedule I, made or agreed to be made 
+without a consideration; [***]22 
+
+(d) [***]23  
+
+[(1A) where certain activities or transactions, constitute a supply in 
+accordance with the provisions of sub-section (1), they shall be treated 
+either as supply of goods or supply of services as referred to 
+in Schedule II.]24 
+
+ (2) Notwithstanding anything contained in sub-section (1),— 
+
+                                                           
+
+20. Inserted by The Bihar Goods and Services Tax (Amendment) Act, 2021 (Bihar Act no. 16 of 
+
+2021) vide Notification No. 673 Dated 09th August, 2021 and shall be deemed to have been 
+inserted w.e.f. 01 July, 2017. 
+
+21. Inserted by The Bihar Goods and Services Tax (Amendment) Act, 2018 (Bihar Act no. 14 of 
+
+2018) vide Notification No. 1039 Dated 10th December, 2018 w.e.f. 01 July, 2017. 
+
+22. The word "and" omitted by The Bihar Goods and Services Tax (Amendment) Act, 2018 
+
+(Bihar Act no. 14 of 2018) vide Notification No. 1039 Dated 10th December, 2018 w.e.f. 01 July, 
+2017. 
+
+23. Omitted by The Bihar Goods and Services Tax (Amendment) Act, 2018 (Bihar Act no. 14 of 
+
+2018) vide Notification No. 1039 Dated 10th December, 2018 w.e.f. 01 July, 2017. Prior to 
+omission the clause may reads as under :- 
+
+(d) the activities to be treated as supply of goods or supply of services as referred to in Schedule 
+II. 
+
+24. Inserted by The Bihar Goods and Services Tax (Amendment) Act, 2018 (Bihar Act no. 14 of 
+
+2018) vide Notification No. 1039 Dated 10th December, 2018 w.e.f. 01 July, 2017. 
+
+https://www.taxlok.com/online-gst-new/AC309.htm
+
+
+2025 BIHAR GOODS AND SERVICES TAX ACT, 2017 18 
+
+ 
+
+Compiled by Commercial Taxes Department, Bihar in Association with National Law Book Publications, Ghaziabad  
+
+(a) activities or transactions specified in Schedule III; or 
+
+(b) such activities or transactions under taken by the Central 
+Government, a State Government or any local authority in which they 
+are engaged as public authorities, as may be notified by the 
+Government on the recommendations of the Council, shall be treated 
+neither as a supply of goods nor a supply of services. 
+
+(3) Subject to the provisions of [sub-sections (1), (1A) and (2)]25, the 
+Government may, on the recommendations of the Council, specify, by 
+notification, the transactions that are to be treated as- 
+
+(a) a supply of goods and not as a supply of services; or 
+
+(b) a supply of services and not as a supply of goods. 
+
+8. Tax liability on composite and mixed supplies.— 
+
+The tax liability on a composite or a mixed supply shall be determined in the 
+following manner, namely: — 
+
+(a) a composite supply comprising two or more supplies, one of which is 
+a principal supply, shall be treated as a supply of such principal 
+supply; and 
+
+(b) a mixed supply comprising two or more supplies shall be treated as 
+a supply of that particular supply which attracts the highest rate of 
+tax. 
+
+9. Levy and collection.- 
+
+(1) Subject to the provisions of sub-section (2), there shall be levied a tax 
+called the Bihar goods and services tax on all intra- State supplies of goods or 
+services or both, except on the supply of alcoholic liquor for human 
+consumption, [and un-denatured extra neutral alcohol or rectified spirit used 
+for manufacture of alcoholic liquor, for human consumption]26 on the value 
+determined under section 15 and at such rates, not exceeding twenty per 
+cent., as may be notified by the Government on the recommendations of the 
+Council and collected in such manner as may be prescribed and shall be paid 
+by the taxable person. 
+
+(2) The State tax on the supply of petroleum crude, high speed diesel, motor 
+spirit (commonly known as petrol), natural gas and aviation turbine fuel, shall 
+be levied with effect from such date as may be notified by the Government on 
+the recommendations of the Council. 
+
+(3) The Government may, on the recommendations of the Council, by 
+notification, specify categories of supply of goods or services or both, the tax 
+on which shall be paid on reverse charge basis by the recipient of such goods 
+or services or both and all the provisions of this Act shall apply to such 
+recipient as if he is the person liable for paying the tax in relation to the 
+supply of such goods or services or both. 
+
+                                                           
+
+25. Inserted by The Bihar Goods and Services Tax (Amendment) Act, 2018 (Bihar Act no. 14 of 
+
+2018) vide Notification No. 1039 Dated 10th December, 2018 w.e.f. 01 July, 2017. 
+
+26. Inserted by The Bihar Goods and Services Tax (Second Amendment) Act, 2024 (Bihar Act no. 
+
+22 of 2024) vide Notification No. 1160 Dated 09th December, 2024. 
+
+
+
+2025 BIHAR GOODS AND SERVICES TAX ACT, 2017 19 
+
+ 
+
+Compiled by Commercial Taxes Department, Bihar in Association with National Law Book Publications, Ghaziabad  
+
+[(4) The Government may, on the recommendations of the Council, by 
+notification, specify a class of registered persons who shall, in respect of 
+supply of specified categories of goods or services or both received from an 
+unregistered supplier, pay the tax on reverse charge basis as the recipient of 
+such supply of goods or services or both, and all the provisions of this Act 
+shall apply to such recipient as if he is the person liable for paying the tax in 
+relation to such supply of goods or services or both.".]27 
+
+(5) The Government may, on the recommendations of the Council, by 
+notification, specify categories of services the tax on intra-State supplies of 
+which shall be paid by the electronic commerce operator if such services are 
+
+supplied through it, and all the provisions of this Act shall apply to such 
+electronic commerce operator as if he is the supplier liable for paying the tax 
+in relation to the supply of such services: 
+
+Provided that where an electronic commerce operator does not have a physical 
+presence in the taxable territory, any person representing such electronic 
+commerce operator for any purpose in the taxable territory shall be liable to 
+pay tax: 
+
+Provided further that where an electronic commerce operator does not have a 
+physical presence in the taxable territory and also he does not have a 
+representative in the said territory, such electronic commerce operator shall 
+appoint a person in the taxable territory for the purpose of paying tax and 
+such person shall be liable to pay tax. 
+
+10. Composition levy.— 
+
+(1) Notwithstanding anything to the contrary contained in this Act but subject 
+to the provisions of sub-sections (3) and (4) of section 9, a registered person, 
+whose aggregate turnover in the preceding financial year did not exceed fifty 
+lakh rupees may opt to pay, [in lieu of the tax payable by him under sub-
+section (1) of section 9, an amount of tax calculated at such rate]28 as may be 
+prescribed, but not exceeding,- 
+
+(a) one per cent. of the turnover in State in case of a manufacturer, 
+
+(b) two and a half per cent. of the turnover in State in case of persons 
+engaged in making supplies referred to in clause (b) of paragraph 6 of 
+Schedule II, and 
+
+(c) half per cent. of the turnover in State in case of other suppliers, 
+subject to such conditions and restrictions as may be prescribed: 
+
+                                                           
+
+27. Substituted vide The Bihar Goods and Services Tax (Amendment) Act, 2018 (Bihar Act no. 
+
+14 of 2018) vide Notification No. 1039 Dated 10th December, 2018. Prior to substitution clause 
+
+reads as under :- 
+
+"(4) The State tax in respect of the supply of taxable goods or services or both by a supplier, 
+who is not registered, to a registered person shall be paid by such person on reverse charge 
+basis as the recipient and all the provisions of this Act shall apply to such recipient as if he is 
+the person liable for paying the tax in relation to the supply of such goods or services or both." 
+
+28. Substituted vide The Bihar Goods and Services Tax (Amendment) Act, 2018 (Bihar Act no. 
+
+14 of 2018) vide Notification No. 1039 Dated 10th December, 2018 for "in lieu of the tax payable 
+by him, an amount calculated at such rate". 
+
+
+
+2025 BIHAR GOODS AND SERVICES TAX ACT, 2017 20 
+
+ 
+
+Compiled by Commercial Taxes Department, Bihar in Association with National Law Book Publications, Ghaziabad  
+
+Provided that the Government may, by notification, increase the said limit of 
+fifty lakh rupees to such higher amount, not exceeding [one crore and fifty 
+lakh rupees]29, as may be recommended by the Council. 
+
+[PROVIDED FURTHER that a person who opts to pay tax under clause (a) or 
+clause (b) or clause (c) may supply services (other than those referred to in 
+clause (b) of paragraph 6 of Schedule II), of value not exceeding ten per cent, 
+of turnover in the State in the preceding financial year or five lakh rupees, 
+whichever is higher.]30 
+
+[Explanation.––For the purposes of second proviso, the value of exempt supply 
+of services provided by way of extending deposits, loans or advances in so far 
+as the consideration is represented by way of interest or discount shall not be 
+taken into account for determining the value of turnover in a State. ]31 
+
+(2) The registered person shall be eligible to opt under sub-section (1), if— 
+
+[(a) save as provided in sub-section (1), he is not engaged in the supply 
+of services]32; 
+
+(b) he is not engaged in making any supply of goods which are not 
+leviable to tax under this Act [or services]33;  
+
+(c) he is not engaged in making any inter-State outward supplies of 
+goods [or services]34; 
+
+(d) he is not engaged in making any supply of [***]35 [services]36 through 
+an electronic commerce operator who is required to collect tax at 
+source under section 52 ; [***]37 
+
+                                                           
+
+29. Substituted vide The Bihar Goods and Services Tax (Amendment) Act, 2018 (Bihar Act no. 
+
+14 of 2018) vide Notification No. 1039 Dated 10th December, 2018 for "one crore rupees". 
+
+30. Inserted by The Bihar Goods and Services Tax (Amendment) Act, 2018 (Bihar Act no. 14 of 
+
+2018) vide Notification No. 1039 Dated 10th December, 2018. 
+
+31. Inserted by The Bihar Goods and Services Tax (Amendment) Act, 2019 (Bihar Act no. 21 of 
+
+2019) vide Notification No. 1329 Dated 12th December, 2019. 
+
+32. Substituted vide The Bihar Goods and Services Tax (Amendment) Act, 2018 (Bihar Act no. 
+
+14 of 2018) vide Notification No. 1039 Dated 10th December, 2018. Prior to substitution clause 
+reads as under :- 
+
+"(a) he is not engaged in the supply of services other than supplies referred to in clause (b) of 
+paragraph 6 of Schedule II"; 
+
+33. Inserted by The Bihar Goods and Services Tax (Second Amendment) Act, 2020 (Bihar Act 
+
+no. 09 of 2020) vide Notification No. 479 Dated 10th August, 202. 
+
+34. Inserted by The Bihar Goods and Services Tax (Second Amendment) Act, 2020 (Bihar Act 
+
+no. 09 of 2020) vide Notification No. 479 Dated 10th August, 2020 w.e.f. 01 January, 2021. 
+
+35. Omitted the words "goods or" by The Bihar Goods and Services Tax (Amendment) Act, 2023 
+
+(Bihar Act no. 12 of 2023) vide Notification No. 604 Dated 25th July, 2023. 
+
+36. Inserted by The Bihar Goods and Services Tax (Second Amendment) Act, 2020 (Bihar Act 
+
+no. 09 of 2020) vide Notification No. 479 Dated 10th August, 2020 w.e.f. 01 January, 2021. 
+
+37. The word "and" omitted by The Bihar Goods and Services Tax (Amendment) Act, 2019 (Bihar 
+
+Act no. 21 of 2019) vide Notification No. 1329 Dated 12th December, 2019. 
+
+
+
+2025 BIHAR GOODS AND SERVICES TAX ACT, 2017 21 
+
+ 
+
+Compiled by Commercial Taxes Department, Bihar in Association with National Law Book Publications, Ghaziabad  
+
+(e) he is not a manufacturer of such goods as may be notified by the 
+Government on the recommendations of the [Council; and]38: 
+
+[(f) he is neither a casual taxable person nor a non-resident taxable 
+person:]39 
+
+[(2A) Notwithstanding anything to the contrary contained in this Act, but 
+subject to the provisions of sub-sections (3) and (4) of section 9, a registered 
+person, not eligible to opt to pay tax under sub-section (1) and sub-section (2), 
+whose aggregate turnover in the preceding financial year did not exceed fifty 
+lakh rupees, may opt to pay, in lieu of the tax payable by him under sub-
+section (1) of section 9, an amount of tax calculated at such rate as may be 
+prescribed, but not exceeding three percent of the turnover in State, if he is 
+not–– 
+
+ (a) engaged in making any supply of goods or services which are not 
+leviable to tax under this Act; 
+
+ (b) engaged in making any inter-State outward supplies of goods or 
+services; 
+
+ (c) engaged in making any supply of [***]40 services through an 
+electronic commerce operator who is required to collect tax at source 
+under section 52; 
+
+ (d) a manufacturer of such goods or supplier of such services as may 
+be notified by the Government on the recommendations of the Council; 
+and 
+
+ (e) a casual taxable person or a non-resident taxable person: 
+
+Provided that where more than one registered person are having the same 
+Permanent Account Number issued under the Income-tax Act, 196141, the 
+registered person shall not be eligible to opt for the scheme under this sub-
+section unless all such registered persons opt to pay tax under this sub-
+section.]42 
+
+Provided that where more than one registered person are having the same 
+Permanent Account Number (issued under the Income-tax Act 1961), the 
+
+registered person shall not be eligible to opt for the scheme under sub-section 
+(1) unless all such registered persons opt to pay tax under that sub-section. 
+
+                                                           
+
+38 . Substituted by The Bihar Goods and Services Tax (Amendment) Act, 2019 (Bihar Act no. 21 
+
+of 2019) vide Notification No. 1329 Dated 12th December, 2019. 
+
+39. Inserted by The Bihar Goods and Services Tax (Amendment) Act, 2019 (Bihar Act no. 21 of 
+
+2019) vide Notification No. 1329 Dated 12th December, 2019. 
+
+40 The Words "goods or" omitted by The Bihar Goods and Services Tax (Amendment) Act, 2023 
+
+(Bihar Act no. 12 of 2023) vide Notification No. 604 Dated 25th July, 2023. 
+
+41. 43 of 1961. 
+
+42. Inserted by The Bihar Goods and Services Tax (Amendment) Act, 2019 (Bihar Act no. 21 of 
+
+2019) vide Notification No. 1329 Dated 12th December, 2019. 
+
+
+
+2025 BIHAR GOODS AND SERVICES TAX ACT, 2017 22 
+
+ 
+
+Compiled by Commercial Taxes Department, Bihar in Association with National Law Book Publications, Ghaziabad  
+
+(3) The option availed of by a registered person under sub-section (1) [or sub-
+section (2A), as the case may be,]43 shall lapse with effect from the day on 
+which his aggregate turnover during a financial year exceeds the limit 
+specified under sub-section (1) [or sub-section (2A), as the case may be,]44. 
+
+(4) A taxable person to whom the provisions of subsection (1) [or, as the case 
+may be, sub-section (2A)]45 apply shall not collect any tax from the recipient 
+on supplies made by him nor shall he be entitled to any credit of input tax. 
+
+(5) If the proper officer has reasons to believe that a taxable person has paid 
+tax under sub-section (1) [or sub-section (2A), as the case may be,]46 despite 
+not being eligible, such person shall, in addition to any tax that may be 
+payable by him under any other provisions of this Act, be liable to a penalty 
+and the provisions of section 73 or section 74 [or section 74A]47 shall, mutatis 
+mutandis, apply for determination of tax and penalty. 
+
+[Explanation 1.––For the purposes of computing aggregate turnover of a 
+person for determining his eligibility to pay tax under this section, the 
+expression ―aggregate turnover‖ shall include the value of supplies made by 
+such person to the 1st day of April of a financial year up to the date when he 
+becomes liable for registration under this Act, but shall not include the value 
+of exempt supply of services provided by way of extending deposits, loans or 
+advances in so far as the consideration is represented by way of interest or 
+discount. 
+
+Explanation 2.––For the purposes of determining the tax payable by a person 
+under this section, the expression ―turnover in State or turnover in Union 
+territory‖ shall not include the value of following supplies, namely:–– 
+
+(i) supplies to the first day of April of a financial year up to the date 
+when such person becomes liable for registration under this Act; and 
+
+(ii) exempt supply of services provided by way of extending deposits, 
+loans or advances in so far as the consideration is represented by way 
+of interest or discount.’.]48 
+
+11. Power to grant exemption from tax.— 
+
+(1) Where the Government is satisfied that it is necessary in the public 
+interest so to do, it may, on the recommendations of the Council, by 
+notification, exempt generally, either absolutely or subject to such conditions 
+
+                                                           
+
+43. Inserted by The Bihar Goods and Services Tax (Amendment) Act, 2019 (Bihar Act no. 21 of 
+
+2019) vide Notification No. 1329 Dated 12th December, 2019 
+
+44. Inserted by The Bihar Goods and Services Tax (Amendment) Act, 2019 (Bihar Act no. 21 of 
+
+2019) vide Notification No. 1329 Dated 12th December, 2019. 
+
+45. Inserted by The Bihar Goods and Services Tax (Amendment) Act, 2019 (Bihar Act no. 21 of 
+
+2019) vide Notification No. 1329 Dated 12th December, 2019. 
+
+46. Inserted by The Bihar Goods and Services Tax (Amendment) Act, 2019 (Bihar Act no. 21 of 
+
+2019) vide Notification No. 1329 Dated 12th December, 2019. 
+
+47
+. Inserted by The Bihar Goods and Services Tax (Second Amendment) Act, 2024 (Bihar Act no. 
+
+22 of 2024) vide Notification No. 1160 Dated 09th December, 2024. 
+
+48. Inserted by The Bihar Goods and Services Tax (Amendment) Act, 2019 (Bihar Act no. 21 of 
+
+2019) vide Notification No. 1329 Dated 12th December, 2019. 
+
+
+
+2025 BIHAR GOODS AND SERVICES TAX ACT, 2017 23 
+
+ 
+
+Compiled by Commercial Taxes Department, Bihar in Association with National Law Book Publications, Ghaziabad  
+
+as may be specified therein, goods or services or both of any specified 
+description from the whole or any part of the tax leviable thereon with effect 
+from such date as may be specified in such notification. 
+
+(2) Where the Government is satisfied that it is necessary in the public 
+interest so to do, it may, on the recommendations of the Council, by special 
+order in each case, under circumstances of an exceptional nature to be stated 
+in such order, exempt from payment of tax any goods or services or both on 
+which tax is leviable. 
+
+(3) The Government may, if it considers necessary or expedient so to do for 
+the purpose of clarifying the scope or applicability of any notification issued 
+
+under sub-section (1) or order issued under sub-section (2), insert an 
+explanation in such notification or order, as the case may be, by notification 
+at any time within one year of issue of the notification under sub-section (1) 
+or order under sub-section(2), and every such explanation shall have effect as 
+if it had always been the part of the first such notification or order, as the 
+case maybe. 
+
+(4) Any notification issued by the Central Government, on the 
+recommendations of the Council, under sub-section (1) of section 11 or order 
+issued under sub- section (2) of the said section of the Central Goods and 
+Services Tax Act shall be deemed to be a notification or, as the case may be, 
+an order issued under this Act. 
+
+Explanation.––For the purposes of this section, where an exemption in respect 
+of any goods or services or both from the whole or part of the tax leviable 
+thereon has been granted absolutely, the registered person supplying such 
+goods or services or both shall not collect the tax, in excess of the effective 
+rate, on such supply of goods or services or both. 
+
+[11A. Power not to recover Goods and Services Tax not levied or short 
+levied as a result of General Practice.-- 
+
+Notwithstanding anything contained in this Act, if the Government is satisfied 
+that— 
+
+(a) a practice was, or is, generally prevalent regarding levy of State tax 
+(including non-levy thereof) on any supply of goods or services or both; and 
+
+(b) such supplies were, or are, liable to,- 
+
+(i) State tax, in cases where according to the said practice, State tax 
+was not, or is not being, levied, or 
+
+(ii) a higher amount of State tax than what was, or is being, levied, in 
+accordance with the said practice, the Government may, on the 
+recommendation of the Council, by notification in the Official Gazette, 
+direct that the whole of the State tax payable on such supplies, or, as 
+the case may be, the State tax in excess of that payable on such 
+supplies, but for the said practice, shall not be required to be paid in 
+respect of the supplies on which the State tax was not, or is not being 
+
+
+
+2025 BIHAR GOODS AND SERVICES TAX ACT, 2017 24 
+
+ 
+
+Compiled by Commercial Taxes Department, Bihar in Association with National Law Book Publications, Ghaziabad  
+
+levied, or was, or is being, short-levied, in accordance with the said 
+practice.".]49 
+
+  
+
+  
+
+                                                           
+
+49. Inserted by The Bihar Goods and Services Tax (Second Amendment) Act, 2024 (Bihar Act no. 
+
+22 of 2024) vide Notification No. 1160 Dated 09th December, 2024. 
+
+
+
+2025 BIHAR GOODS AND SERVICES TAX ACT, 2017 25 
+
+ 
+
+Compiled by Commercial Taxes Department, Bihar in Association with National Law Book Publications, Ghaziabad  
+
+CHAPTER-IV 
+
+TIME AND VALUE OF SUPPLY 
+
+12. Time of supply of goods.- 
+
+(1) The liability to pay tax on goods shall arise at the time of supply, as 
+determined in accordance with the provisions of this section. 
+
+(2) The time of supply of goods shall be the earlier of the following dates, 
+namely:- 
+
+(a) the date of issue of invoice by the supplier or the last date on which 
+he is required, under [***]50 Section 31, to issue the invoice with respect 
+to the supply; or 
+
+(b) the date on which the supplier receives the payment with respect to 
+the supply: 
+
+Provided that where the supplier of taxable goods receives an amount up to 
+one thousand rupees in excess of the amount indicated in the tax invoice, the 
+time of supply to the extent of such excess amount shall, at the option of the 
+said supplier, be the date of issue of invoice in respect of such excess amount. 
+
+Explanation 1.––For the purposes of clauses (a) and (b),―supply‖ shall be 
+deemed to have been made to the extent it is covered by the invoice or, as the 
+case may be, the payment. 
+
+Explanation 2.––For the purposes of clause (b),―the date on which the supplier 
+receives the payment‖ shall be the date on which the payment is entered in 
+his books of account or the date on which the payment is credited to his bank 
+account, whichever is earlier. 
+
+(3) In case of supplies in respect of which tax is paid or liable to be paid on 
+reverse charge basis, the time of supply shall be the earliest of the following 
+dates, namely:— 
+
+(a) the date of the receipt of goods; or 
+
+(b) the date of payment as entered in the books of account of the 
+recipient or the date on which the payment is debited in his bank 
+
+account, whichever is earlier; or 
+
+(c) the date immediately following thirty days from the date of issue of 
+invoice or any other document, by whatever name called, in lieu there 
+of by the supplier: 
+
+Provided that where it is not possible to determine the time of supply under 
+clause (a) or clause (b) or clause (c), the time of supply shall be the date of 
+entry in the books of account of the recipient of supply. 
+
+4. [***]51 
+
+                                                           
+
+50. The word ―sub-section (1) of‖ Omitted by The Bihar Goods and Services Tax (Amendment) 
+
+Act, 2018 (Bihar Act no. 14 of 2018) vide Notification No. 1039 Dated 10th December, 2018. 
+
+51. Omitted by The Bihar Goods and Services Tax (Amendment) Act, 2025 (Bihar Act no. 07 of 
+
+2025) vide Notification No. 1338 Dated 12th August, 2025. Prior to omission sub-clause read as 
+under: 
+
+
+
+2025 BIHAR GOODS AND SERVICES TAX ACT, 2017 26 
+
+ 
+
+Compiled by Commercial Taxes Department, Bihar in Association with National Law Book Publications, Ghaziabad  
+
+ 
+
+(5) Where it is not possible to determine the time of supply under the 
+provisions of sub-section (2) or sub-section (3) or sub-section (4), the time of 
+supply shall- 
+
+(a) in a case where a periodical return has to be filed, be the date on 
+which such return is to be filed; or 
+
+(b) in any other case, be the date on which the tax is paid. 
+
+(6) The time of supply to the extent it relates to an addition in the value of 
+supply by way of interest, late fee or penalty for delayed payment of any 
+consideration shall be the date on which the supplier receives such addition 
+in value. 
+
+13. Time of supply of services.- 
+
+(1) The liability to pay tax on services shall arise at the time of supply, as 
+determined in accordance with the provisions of this section. 
+
+(2) The time of supply of services shall be the earliest of the following dates, 
+namely:– 
+
+(a) the date of issue of invoice by the supplier, if the invoice is issued 
+within the period prescribed under [***]52 section 31 or the date of 
+receipt of payment, whichever is earlier; or 
+
+(b) the date of provision of service, if the invoice is not issued within the 
+period prescribed under [***]53 section 31 or the date of receipt of 
+payment, whichever is earlier; or 
+
+(c) the date on which the recipient shows the receipt of services in his 
+books of account, in a case where the provisions of clause (a) or clause 
+(b) do not apply: 
+
+Providedthatwherethesupplieroftaxableservicereceivesanamountuptoone 
+thousand rupees in excess of the amount indicated in the tax invoice, the time 
+of supply to the extent of such excess amount shall, at the option of the said 
+supplier, be the date of issue of invoice relating to such excess amount. 
+
+Explanation.--For the purposes of clauses (a) and (b)- 
+
+(i) the supply shall be deemed to have been made to the extent it is 
+covered by the invoice or, as the case may be, the payment; 
+
+(ii) ―the date of receipt of payment‖ shall be the date on which the 
+payment is entered in the books of account of the supplier or the date 
+
+                                                                                                                                                                         
+
+(4) In case of supply of vouchers by a supplier, the time of supply shall be- 
+
+(a) the date of issue of voucher, if the supply is identifiable at that point; or 
+
+(b) the date of redemption of voucher, in all other cases. 
+
+52. The word ―sub-section (2) of‖ Omitted by The Bihar Goods and Services Tax (Amendment) 
+
+Act, 2018 (Bihar Act no. 14 of 2018) vide Notification No. 1039 Dated 10th December, 2018. 
+
+53. The word ―sub-section (2) of‖ Omitted by The Bihar Goods and Services Tax (Amendment) 
+
+Act, 2018 (Bihar Act no. 14 of 2018) vide Notification No. 1039 Dated 10th December, 2018. 
+
+
+
+2025 BIHAR GOODS AND SERVICES TAX ACT, 2017 27 
+
+ 
+
+Compiled by Commercial Taxes Department, Bihar in Association with National Law Book Publications, Ghaziabad  
+
+on which the payment is credited to his bank account, whichever is 
+earlier. 
+
+(3) In case of supplies in respect of which tax is paid or liable to be paid on 
+reverse charge basis, the time of supply shall be the earlier of the following 
+dates, namely:– 
+
+(a) the date of payment as entered in the books of account of the 
+recipient or the date on which the payment is debited in his bank 
+account, which ever is earlier; or 
+
+(b) the date immediately following sixty days from the date of issue of 
+invoice or any other document, by whatever name called, in lieu thereof 
+[by the supplier, in cases where invoice is required to be issued by the 
+supplier; or]54  
+
+[(c) the date of issue of invoice by the recipient, in cases where invoice 
+is to be issued by the recipient;]55 
+
+Provided that where it is not possible to determine the time of supply under 
+clause (a) or clause (b) [or clause (c)]56, the time of supply shall be the date of 
+entry in the books of account of the recipient of supply: 
+
+Provided further that in case of supply by associated enterprises, where the 
+supplier of service is located outside India, the time of supply shall be the date 
+of entry in the books of account of the recipient of supply or the date of 
+payment, whichever is earlier. 
+
+[***]57 
+
+(5) Where it is not possible to determine the time of supply under the 
+provisions of sub-section (2) or sub-section (3) or sub-section (4), the time of 
+supply shall–– 
+
+(a) in a case where a periodical return has to be filed, be the date on 
+which such return is to be filed; or 
+
+(b) in any other case, be the date on which the tax is paid. 
+
+(6) The time of supply to the extent it relates to an addition in the value of 
+supply by way of interest, late fee or penalty for delayed payment of any 
+
+                                                           
+
+54. Substituted the words "by the supplier:" by The Bihar Goods and Services Tax (Second 
+
+Amendment) Act, 2024 (Bihar Act no. 22 of 2024) vide Notification No. 1160 Dated 09th 
+December, 2024. 
+
+55. Inserted by The Bihar Goods and Services Tax (Second Amendment) Act, 2024 (Bihar Act no. 
+
+22 of 2024) vide Notification No. 1160 Dated 09th December, 2024. 
+
+56. Inserted by The Bihar Goods and Services Tax (Second Amendment) Act, 2024 (Bihar Act no. 
+
+22 of 2024) vide Notification No. 1160 Dated 09th December, 2024. 
+
+57. Omitted by The Bihar Goods and Services Tax (Amendment) Act, 2025 (Bihar Act no. 07 of 
+
+2025) vide Notification No. 1338 Dated 12th August, 2025. Prior to omission sub-clause read as 
+under: 
+
+(4) In case of supply of vouchers by a supplier, the time of supply shall be— 
+
+(a) the date of issue of voucher, if the supply is identifiable at that point; or 
+
+(b) the date of redemption of voucher, in all other cases. 
+
+
+
+2025 BIHAR GOODS AND SERVICES TAX ACT, 2017 28 
+
+ 
+
+Compiled by Commercial Taxes Department, Bihar in Association with National Law Book Publications, Ghaziabad  
+
+consideration shall be the date on which the supplier receives such addition 
+in value. 
+
+14. Change in rate of tax in respect of supply of goods or services.— 
+
+Notwithstanding anything contained in section 12 or section 13, the time of 
+supply, where there is a change in the rate of tax in respect of goods or 
+services or both, shall be determined in the following manner, namely:–– 
+
+(a) in case the goods or services or both have been supplied before the 
+change in rate of tax,–– 
+
+(i) where the invoice for the same has been issued and the payment 
+is also received after the change in rate of tax, the time of supply 
+shall be the date of receipt of payment or the date of issue of 
+invoice, whichever is earlier; or 
+
+(ii) where the invoice has been issued prior to the change in rate of 
+tax but payment is received after the change in rate of tax, the time 
+of supply shall be the date of issue of invoice; or 
+
+(iii) where the payment has been received before the change in rate 
+of tax, but the invoice for the same is issued after the change in rate 
+of tax, the time of supply shall be the date of receipt of payment; 
+
+(b) in case the goods or services or both have been supplied after the 
+change in rate of tax,–– 
+
+(i) where the payment is received after the change in rate of tax but 
+the invoice has been issued prior to the change in rate of tax, the 
+time of supply shall be the date of receipt of payment; or 
+
+(ii) where the invoice has been issued and payment is received 
+before the change in rate of tax, the time of supply shall be the date 
+of receipt of payment or date of issue of invoice, whichever is earlier; 
+or 
+
+(iii) where the invoice has been issued after the change in rate of tax 
+but the payment is received before the change in rate of tax, the 
+time of supply shall be the date of issue of invoice: 
+
+Provided that the date of receipt of payment shall be the date of credit in the 
+bank account if such credit in the bank account is after four working days 
+from the date of change in the rate of tax. 
+
+Explanation.––For the purposes of this section, ―the date of receipt of 
+payment‖ shall be the date on which the payment is entered in the books of 
+account of the supplier or the date on which the payment is credited to his 
+bank account, whichever is earlier. 
+
+15. Value of taxable supply.— 
+
+(1) The value of a supply of goods or services or both shall be the transaction 
+value, which is the price actually paid or payable for the said supply of goods 
+or services or both where the supplier and the recipient of the supply are not 
+related and the price is the sole consideration for the supply. 
+
+(2) The value of supply shall include- 
+
+
+
+2025 BIHAR GOODS AND SERVICES TAX ACT, 2017 29 
+
+ 
+
+Compiled by Commercial Taxes Department, Bihar in Association with National Law Book Publications, Ghaziabad  
+
+(a) any taxes, duties, cesses, fees and charges levied under any law for 
+the time being in force other than this Act, the Central Goods and 
+Services Tax Act and the Goods and Services Tax (Compensation to 
+States) Act, if charged separately by the supplier; 
+
+(b) any amount that the supplier is liable to pay in relation to such 
+supply but which has been incurred by the recipient of the supply and 
+not included in the price actually paid or payable for the goods or 
+services or both; 
+
+(c) incidental expenses, including commission and packing, charged by 
+the supplier to the recipient of a supply and any amount charged for 
+
+anything done by the supplier in respect of the supply of goods or 
+services or both at the time of, or before delivery of goods or supply of 
+services; 
+
+(d) interest or late fee or penalty for delayed payment of any 
+consideration for any supply; and 
+
+(e) subsidies directly linked to the price excluding subsidies provided by 
+the Central Government and State Governments. 
+
+Explanation.––For the purposes of this sub-section, the amount of subsi

@@ -1,0 +1,98 @@
+
+  
+
+scoure0? 
+
+Govt. of NCT of Delhi 
+Department of Trade & Taxes, Systems Branch 
+
+Vyapar Bhawan, IP Estate, New Delhi-2. 
+
+No.F.4.2014.Sys/ QS, 7 nati gas 
+CIRCULAR 
+
+Subject: Details of new application uploaded in the DVAT Server. 
+
+“aR 
+
+Bie ol 
+\ 
+
+3) 
+
+ne 
+For information to the following: 
+
+A. 
+
+2 
+3: 
+
+A. 
+5. 
+
+The following new applications were uploaded in the DVAT Server on 27.02.2015: 
+
+1. Notice 59(2) through System (for Department) 
+
+System Generated online notices were sent to all such dealers who have made affected their 
+
+sales through e-tailers (M/s SnapDeal, Amazon & Flipcart) during the 1* and 2" quarter, wherein 
+the sales reported by such dealers do not matched with their returns of respective quarters, the 
+
+same has been provided in login Ids of AA. The concerned AAs may follow the same, 
+
+2.TIN to TIN challan transfer ( For Department/Dealers) 
+
+In case the dealer has wrongly deposited the Tax in wrong TIN/TAN, a front end module has been 
+
+developed to redress such issues. In this module, the dealer (in whose accounts the payment has 
+
+been deposited) shall apply online for transfer of such payment to correct TIN, wherein the 
+
+dealer shall also require to provide the detailec reason along with Scan copy of the request made 
+
+to him by the affected dealer (to whom the tax is td be transferred). On receiving the online 
+request.AA concerned shall examine the same and recommend the matter to Systems Branch for 
+
+final approval. : 
+
+_3.: Data Entry form up to 2011-12. (For Department/Dealers) 
+
+The department has relaunched the application for the downloading ofthe central forms prior to the year 
+
+2012-13. Now the dealer shall require to apply online request for the same providing the requisite details. 
+
+The online application -will be reflected in the login of concerned AA. The concerned AA shall examine 
+
+same with central purchases shown by the dealers in its the manual/online returns and with the record of 
+
+total oriline forms downloaded for such financial year..On approval of the AA, the dealer can download 
+
+the same. 
+
+4. Update date of cancellation (For Department) 
+
+The department has re-launched the front end application to AA with more robust checks for updating the 
+
+effective date of cancellation in the orders issued by the same. AA may exercise the same with due 
+
+diligence. 
+
+  
+
+. Assistant Commissioner 
+
+All the Special Commissioners, Additional Commissioners and Joint Commissioners, Department of 
+
+Trade and Taxes, GNCT of Delhi. 
+
+All Assistant Commissioniers/AVATO through their concerned Zonal Incharge. 
+
+PS to Commissioner (VAT) 
+
+EDP Manager with the request to upload the letter on departmental website: =—~ : 
+
+President/ Secretary, Sales Tax Bar Association, Vyapar Bhawan, IP Estate, New Delhi.
+
+

@@ -1,0 +1,397 @@
+
+Uttar Pradesh Shasan 
+
+Sansthagat Vitta, Kar Evam Nibandhan Anubhag-2 
+
+In pursuance of the provisions of clause (3) of Article 348 of the Constitution, the 
+
+Governor is pleased to order the publication of the following English translation of notification 
+No.-KA.NI.-2-82/XI-9(42)/17-U.P.GST Rules-2017-Order-(96)-2018 dated January 18, 2018. 
+
+NOTIFICATION 
+
+No.-KA.NI.-2-82/XI1-9(42)/17-U.P.GST Rules-2017-Order-(96)-2018 
+
+# 
+
+Lucknow: Dated: January 18, 2018. 
+
+In exercise of the powers conferred by section 164 of the Uttar Pradesh Goods and 
+Services Tax Act, 2017 (U.P. Act no.1 of 2017)read with section 21 of the Uttar Pradesh General 
+
+Clauses Act, 1904 (U.P. Act no.1 of 1904), the Governor is pleased to make the following rules 
+
+with a view to amending the Uttar Pradesh Goods And Services Tax Rules, 2017 :- 
+
+THE UTTAR PRADESH GOODS AND SERVICES TAX (ELEVENTH AMENDMENT) 
+
+RULES, 2018 
+
+1. Short title and 
+
+commencement 
+
+2. Amendment of 
+
+FORM GSTR-1 
+
+(1) 
+
+(2) 
+
+(1) These rules may be called the Uttar Pradesh Goods and 
+
+Services Tax (Eleventh Amendment) Rules, 2018. 
+
+They shall be deemed to have come into force with effect 
+
+from the 21st day of December, 2017. 
+
+In the Uttar Pradesh Goods and Services Tax Rules, 2017, 
+
+hereinafter referred to as the said rules, 
+
+in FORM GSTR-1, for Table — 6, the following table shall be substituted, 
+
+namely:- 
+
+“6. Zero rated supplies and Deemed Exports 
+
+  
+
+  
+
+                              
+  
+  
+  
+
+  
+
+GSTIN of Invoice details Shipping | Integrated Central Tax State Tax/UT | Cess 
+
+recipient bill/ Bill Tax Tax 
+
+of export 
+
+No. | Date | Value | No. | Dat | R}| Tax} A | Rate | Tax} A | R | Tax | Amt 
+
+e | a} abl | mt abl | mt | at | abl 
+
+t} e e e 
+
+e| val val val 
+
+ue ue ue 
+
+| 2 3 4 5 6 1|7| 8 | 9 10 Ii | 2 14 |) 15 16 
+
+6A. Exports 
+
+6B. Supplies made to SEZ unit or SEZ Developer 
+
+  
+  
+
+  6C. Deemed exports 
+
+                                      
+  
+
+ 
+
+
+
+- (2) in FORM GST RFD-01,- 
+
+(a) in Table 7, in clause (h), for the words “Recipient of deemed export”, the 
+words “Recipient of deemed export supplies/ Supplier of deemed export 
+supplies” shall be substituted; 
+(b) after Statement 1, the following Statement shall be inserted, namely:- 
+
+“Statement 1A [rule 89(2)(h)] 
+Refund Type: ITC accumulated due to inverted tax structure [clause (ii) of first proviso to section 
+
+  
+
+  
+
+  
+
+                            
+  
+
+  
+
+  
+
+  
+
+                    
+
+54(3)] 
+
+SI. | Details of invoices of | Tax paid on inward supplies | Details of invoices of | Tax paid on outward supplies 
+No. inward supplies outward supplies 
+
+received issued 
+
+No. | Date | Taxable | Integrated | Central | State No. | Date | Taxable | Integrated | Central | State 
+
+Value Tax Tax Tax Value Tax Tax Tax 
+
+/Union /Union 
+
+territory territory 
+
+Tax Tax 
+
+1 2 3 4 5 6 7 8 9 10 ft 12 13 
+
+(c) after Statement 5A, the following Statement shall be inserted, namely:- 
+
+“Statement 5B [rule 89(2)(g)] 
+
+Refund Type: On account of deemed exports 
+
+(Amount in Rs) 
+
+SI. Details of invoices of Tax paid 
+No. outward supplies in case 
+
+refund is claimed by 
+supplier/Details of invoices 
+
+of inward supplies in case 
+
+refund is claimed by 
+recipient 
+
+No. | Date | Taxable Value | Integrated | Central State Tax /Union Cess 
+Tax Tax Territory Tax 
+
+1 2 3 4 5 6 7 8 
+
+2? 
+
+2 
+
+  
+
+  
+
+ 
+
+
+
+(d) for the DECLARATION [rule 89(2)(g)], the following shall be substituted, 
+
+namely:- 
+  
+
+“DECLARATION [rule 89(2)(g)] 
+
+(For recipient/supplier of deemed export) 
+
+In case refund claimed by recipient [| 
+
+I hereby declare that the refund has been claimed only for those invoices which have been 
+
+detailed in statement 5B for the tax period for which refund is being claimed and the amount 
+
+does not exceed the amount of input tax credit availed in the valid return filed for the said tax 
+
+period. I also declare that the supplier has not claimed refund with respect to the said supplies. 
+
+In case refund claimed by supplier [| 
+
+I hereby declare that the refund has been claimed only for those invoices which have been 
+
+detailed in statement 5B for the tax period for which refund is being claimed. I also declare that 
+
+the recipient shall not claim any refund with respect of the said supplies and also, the recipient 
+
+has not availed any input tax credit on such supplies. 
+
+Signature 
+
+Name — 
+
+Designation / Status 
+  
+
+  
+
+  
+UNDERTAKING 
+
+I hereby undertake to pay back to the Government the amount of refund sanctioned along with 
+
+interest in case it is found subsequently that the requirements of clause (c) of sub-section (2) of 
+section 16 read with sub-section (2) of section 42 of the COeteGsT Act have not been 
+complied with in respect of the amount refunded. 
+
+Signature 
+
+Name — 
+
+Designation / Status”; 
+  
+
+(3) in FORM GST RFD-01A.,- 
+
+(a) in Table 7, in clause (g), for the words “Recipient of deemed export”, the 
+words “Recipient of deemed export/ Supplier of deemed export” shall be 
+substituted; 
+
+(b) after the DECLARATION [rule 89(2)(f)], the following declaration shall 
+
+be inserted, namely:- 
+  
+
+  
+
+“DECLARATION [rule 89(2)(2)] 
+(For recipient/supplier of deemed export) 
+
+In case refund claimed by recipient | 
+
+  
+
+  
+ 
+
+
+
+  
+
+"| detailed in statement 5B for the tax period for which refund is being claimed and the amount 
+
+I hereby declare that the refund has been claimed only for those invoices which have been 
+
+does not exceed the amount of input tax credit availed in the valid return filed for the said tax 
+
+period.! also declare that the supplier has not claimed refund with respect to the said supplies. 
+
+In case refund claimed by supplier La 
+
+I hereby declare that the refund has been claimed only for those invoices which have been 
+
+detailed in statement 5B for the tax period for which refund is being claimed and the recipient 
+
+shall not claim any refund with respect of the said supplies and also, the recipient has not availed 
+
+any input tax credit on such supplies. 
+
+Signature 
+
+Name — 
+
+Designation / Status   
+  
+
+  
+
+  
+UNDERTAKING 
+
+I hereby undertake to pay back to the Government the amount of refund sanctioned along with 
+
+interest in case it is found subsequently that the requirements of clause (c) of sub-section (2) of 
+
+section 16 read with sub-section (2) of section 42 of the CGST/SGST Act have not been 
+
+complied with in respect of the amount refunded. 
+
+Signature 
+
+Name — 
+
+Designation / Status”;   
+  
+
+(c) after Statement 1, the following Statement shall be inserted, namely:- 
+
+“Statement 1A [rule 89(2)(h)] 
+Refund Type: ITC accumulated due to inverted tax structure [clause (ii) of first proviso to section 
+
+54(3)] 
+
+  
+
+  
+
+  
+
+                            
+  
+
+Sl. | Details of invoices of | Tax paid on inward supplies | Details of invoices of | Tax paid on outward supplies 
+
+No. inward supplies outward supplies 
+
+received issued 
+
+No. | Date | Taxable | Integrated | Central | State No. | Date | Taxable | Integrated | Central | State 
+
+Value Tax Tax Tax Value Tax Tax Tax 
+
+/Union /Unien 
+
+territory territory 
+
+Tax Tax 
+
+1 2 3 4 5 6 7 8 9 10 11 12 13 
+
+4 
+ 
+
+
+
+(d) after Statement 5A, the following Statement shall be inserted, namely:- 
+
+“Statement 5B [rule 89(2)(g)] 
+
+Refund Type: On account of deemed exports 
+
+(Amount in Rs) 
+
+  
+
+No. 
+
+Details of invoices of outward Tax paid 
+
+supplies in*case refund is 
+claimed by supplier/ Details of 
+
+invoices of inward supplies in 
+
+case refund is claimed by 
+
+  
+
+  
+  
+
+                
+  
+
+recipient 
+
+No. | Date Taxable Value Integrated | Central State Tax /Union Cess 
+
+Tax Tax Territory Tax 
+
+1 2 3 4 s 6 7 8 
+
+By order, 
+
+( Rajendra Kumar Tiwari ) 
+
+Apar Mukhya Sachiv. 
+
+ 
+
+
